@@ -74,7 +74,9 @@ Missed a few days? `backfill_days.py` recreates the missing digests:
 it fetches all sources once with an extended age window, partitions items
 by UTC published date and runs the full per-day pipeline for each missing
 day, oldest first (existing files are never touched; run `run.py`
-afterwards for today):
+afterwards for today). For sources with `archive_api` (W.Media and Tech
+Wire Asia), backfills longer than 48 hours use the date-bounded WordPress
+archive instead of the short RSS feed:
 
 ```bash
 FETCH_MAX_AGE_HOURS=120 pipeline/.venv/Scripts/python pipeline/backfill_days.py
@@ -114,7 +116,9 @@ financing, commissioning, land/power acquisition — market commentary and
 regulation stories are skipped), then upserts `data/projects.json`:
 
 - Matching: same operator (case-insensitive) AND (fuzzy name match OR same
-  city+country); a single LLM arbitration call resolves ambiguous cases.
+  city+country); a fuzzy, distinctive project name also matches across
+  operator wording variants. A single LLM arbitration call resolves
+  ambiguous cases.
 - Updates never regress status (operational → announced is blocked;
   `on_hold`/`cancelled` always accepted) and never shrink capacity (a
   phase figure won't overwrite a larger total-planned one). Real status

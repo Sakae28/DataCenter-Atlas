@@ -106,9 +106,37 @@ def normalize_item(entry, source: dict) -> dict | None:
     })
 
 
+def fetch_wordpress_archive(source: dict, client: httpx.Client) -> list[dict]:
+    """Fetch a date-bounded WordPress archive for backfills whose age window
+    exceeds the short RSS feed. `date_gmt` is a naive UTC timestamp."""
+    now = datetime.now(timezone.utc)
+    resp = client.get(source["archive_api"], params={
+        "after": (now - MAX_AGE).isoformat(),
+        "before": now.isoformat(),
+        "per_page": 100,
+        "_fields": "link,title,excerpt,date_gmt",
+    })
+    resp.raise_for_status()
+    items = []
+    for post in resp.json():
+        item = make_item(
+            (post.get("title") or {}).get("rendered", ""),
+            post.get("link", ""),
+            source,
+            published=parse_date_raw(post.get("date_gmt")),
+            snippet=clean_text((post.get("excerpt") or {}).get("rendered")),
+        )
+        if item and fresh_enough(item):
+            items.append(item)
+    return items
+
+
 def fetch_source(source: dict, client: httpx.Client) -> list[dict]:
     if source["type"] == "html-list":
         return fetch_html_list(source, client)
+    if (source["type"] == "rss" and source.get("archive_api")
+            and MAX_AGE > timedelta(hours=48)):
+        return fetch_wordpress_archive(source, client)
     url = source["url"] if source["type"] == "rss" else google_news_url(
         source["query"],
         hl=source.get("hl", "en-US"),

@@ -75,6 +75,7 @@ sources:
   - name: W.Media
     type: rss
     url: https://w.media/feed/
+    archive_api: https://w.media/wp-json/wp/v2/posts
     weight: 3
     priority: P1
     regions: [southeast-asia, china, japan, korea, australia]
@@ -89,6 +90,7 @@ sources:
   - name: Tech Wire Asia
     type: rss
     url: https://techwireasia.com/feed/
+    archive_api: https://techwireasia.com/wp-json/wp/v2/posts
     weight: 2
     priority: P1
     regions: [southeast-asia, global]

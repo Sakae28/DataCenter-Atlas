@@ -105270,7 +105270,176 @@
       "first_seen": "2026-11-20",
       "last_updated": "2026-11-20",
       "seed": false
+    },
+    {
+      "id": "esds-sydney-ai-factory",
+      "name": "ESDS Sydney AI Factory",
+      "operator": "ESDS",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Sydney",
+      "capacity_mw": null,
+      "status": "under_construction",
+      "developer": null,
+      "investor": null,
+      "investment": "US$1.26 billion ESDS commitment under a five-year capacity agreement with Sharon AI",
+      "phases": null,
+      "anchor_tenants": [
+        "Sharon AI"
+      ],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "under_construction",
+          "date": "2026-11-26",
+          "story_id": "2026-11-26-32c23c"
+        }
+      ],
+      "story_ids": [
+        "2026-11-26-32c23c"
+      ],
+      "first_seen": "2026-11-26",
+      "last_updated": "2026-11-26",
+      "seed": false
+    },
+    {
+      "id": "iren-wagga-wagga-redbank-data-centre",
+      "name": "Redbank Data Centre",
+      "operator": "IREN",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Wagga Wagga",
+      "capacity_mw": 900,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": "Requires a new high-voltage link to Transgrid’s local substation; transmission capacity not yet secured",
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-11-22",
+          "story_id": "2026-11-22-da73cf"
+        }
+      ],
+      "story_ids": [
+        "2026-11-22-da73cf"
+      ],
+      "first_seen": "2026-11-22",
+      "last_updated": "2026-11-22",
+      "seed": false,
+      "capacity_note": "total planned campus capacity"
+    },
+    {
+      "id": "lambruk-mulwala-campus",
+      "name": "Lambruk Mulwala Campus",
+      "operator": "Lambruk Mulwala Futures",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Mulwala",
+      "capacity_mw": 350,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": "Three stages",
+      "anchor_tenants": [],
+      "power": "350MW maximum grid demand; power not yet secured",
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-11-24",
+          "story_id": "2026-11-24-24ec33"
+        }
+      ],
+      "story_ids": [
+        "2026-11-24-24ec33"
+      ],
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "seed": false,
+      "capacity_note": "maximum grid demand across three proposed stages"
+    },
+    {
+      "id": "ntt-global-data-centers-thailand-data-center-project",
+      "name": "NTT Global Data Centers Thailand Data Center Project",
+      "operator": "NTT Global Data Centers",
+      "region": "southeast-asia",
+      "country": "Thailand",
+      "city": "",
+      "capacity_mw": 400,
+      "status": "announced",
+      "developer": "B.Grimm Power",
+      "investor": null,
+      "investment": "THB 113 billion (US$3.33 billion) proposed project value",
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-11-25",
+          "story_id": "2026-11-25-ab6d22"
+        }
+      ],
+      "story_ids": [
+        "2026-11-25-ab6d22"
+      ],
+      "first_seen": "2026-11-25",
+      "last_updated": "2026-11-25",
+      "seed": false,
+      "capacity_note": "total proposed development capacity"
     }
   ],
-  "updated_at": "2026-11-20T08:53:14Z"
+  "updated_at": "2026-11-26T15:16:05Z"
 }

@@ -1,0 +1,260 @@
+{
+  "type": "weekly",
+  "period": "2026-W47",
+  "date_range": {
+    "start": "2026-11-16",
+    "end": "2026-11-22"
+  },
+  "generated_at": "2026-11-26T15:23:26Z",
+  "complete": false,
+  "stats": {
+    "stories": 154,
+    "sources": 12,
+    "days": 6,
+    "read_minutes": 3
+  },
+  "title": "Chip curbs test Southeast Asia's AI boom",
+  "lede": "US restrictions on remote access to advanced AI chips dominated the week, turning scrutiny of semiconductor diversion into a direct test for Southeast Asia's data centre expansion. Malaysia moved toward mandatory disclosure of facility operators and GPU imports as investigations and financing delays touched Megaspeed, ByteDance and YTL Power, while Singapore, Thailand and Indonesia weighed responses to Washington's new rule. China threatened retaliation, Nvidia warned customers of legal risks and TSMC reportedly tightened China-bound orders, broadening the impact across the supply chain. Yet the week also showed the region's underlying build-out continuing: Malaysia reported a 44.5% rise in approved data centre and cloud investment, Melbourne led APAC absorption and Thai officials courted AWS. Grid access, renewable-power obligations and connectivity emerged as parallel constraints. Globally, Blackstone's AWS sale-leaseback and Nvidia's infrastructure guarantees showed capital remained available, even as neocloud commitments were trimmed and investors reassessed governance and export-control exposure.",
+  "themes": [
+    {
+      "heading": "Washington closes the remote-access loophole",
+      "narrative": "The US Commerce Department restricted remote access to advanced AI chips, extending controls beyond physical exports and prompting policy responses in Singapore, Thailand and Indonesia. China warned of retaliation and Xi Jinping criticised protectionism ahead of talks with Donald Trump. Nvidia reportedly cautioned buyers about legal exposure, while TSMC moved to halt advanced China-bound orders and supply-chain participants warned of wider disruption.",
+      "story_ids": [
+        "2026-11-17-156591",
+        "2026-11-17-7d2426",
+        "2026-11-18-746c33",
+        "2026-11-18-21b666",
+        "2026-11-17-e32344",
+        "2026-11-20-0768b0",
+        "2026-11-20-30bb99"
+      ],
+      "heading_zh": "华盛顿堵住远程访问监管漏洞",
+      "narrative_zh": "美国商务部限制对先进 AI 芯片的远程访问，将管制范围扩大到实体出口之外，并引发新加坡、泰国和印度尼西亚的政策回应。中国警告将采取反制措施，习近平在与唐纳德·特朗普会谈前批评保护主义。据报道，Nvidia 提醒买家注意法律风险，TSMC 则着手停止输往中国的先进芯片订单，供应链参与者警告称， disruption 可能进一步扩大。"
+    },
+    {
+      "heading": "Malaysia's chip scrutiny reaches operators and lenders",
+      "narrative": "Malaysia is considering laws requiring data centre operators to disclose facility locations, actual operators and GPU import records, and denied ever clearing Megaspeed or Speedmatrix. The US investigation into Megaspeed, a frozen ByteDance-linked chip loan and stalled Malaysian project financing showed compliance concerns reaching lenders and developers. Allegations that a YTL facility enabled Alibaba's remote access to Nvidia chips added pressure, although YTL management said the company was not under investigation.",
+      "story_ids": [
+        "2026-11-16-359560",
+        "2026-11-16-664196",
+        "2026-11-17-1423d8",
+        "2026-11-18-115d88",
+        "2026-11-19-1ef85d",
+        "2026-11-20-876ab0"
+      ],
+      "heading_zh": "马来西亚芯片审查波及运营商和贷款机构",
+      "narrative_zh": "马来西亚正考虑立法，要求数据中心运营商披露设施位置、实际运营商和 GPU 进口记录，并否认曾批准 Megaspeed 或 Speedmatrix。美国对 Megaspeed 的调查、一笔与 ByteDance 相关的芯片贷款被冻结，以及马来西亚项目融资停滞，表明合规担忧已波及贷款机构和开发商。有关 YTL 一处设施使 Alibaba 能够远程访问 Nvidia 芯片的指控加大了压力，不过 YTL 管理层表示该公司并未受到调查。"
+    },
+    {
+      "heading": "Investment momentum survives policy and market shocks",
+      "narrative": "Malaysia approved RM123.5 billion of data centre and cloud investment in the first nine months of 2026, up 44.5%, and Bank Negara Malaysia expects momentum to persist through 2030. CGS International called the curbs a speed bump, though other analysts identified Malaysia and Thailand as especially exposed and restrictions steered development toward American hyperscale tenants. YTL reported a near 133-fold jump in quarterly data centre earnings and further expansion plans, while Asian operator stocks and Singapore REITs fell.",
+      "story_ids": [
+        "2026-11-17-c9e360",
+        "2026-11-18-a1056d",
+        "2026-11-18-4a1bd9",
+        "2026-11-20-32254a",
+        "2026-11-20-aee143",
+        "2026-11-20-b258d7",
+        "2026-11-17-75e60b",
+        "2026-11-19-a403ae",
+        "2026-11-17-416607"
+      ],
+      "heading_zh": "投资势头经受住政策与市场冲击",
+      "narrative_zh": "马来西亚在2026年前九个月批准了1235亿令吉的数据中心和云投资，同比增长44.5%，Bank Negara Malaysia 预计这一势头将持续到2030年。CGS International 称这些限制只是“减速带”，但其他分析师认为马来西亚和泰国面临的风险尤其大，而这些限制促使开发方向转向美国 hyperscale 租户。YTL 公布季度数据中心盈利跃升近133倍，并计划进一步扩张；与此同时，亚洲运营商股票和新加坡 REITs 下跌。"
+    },
+    {
+      "heading": "Australia pairs strong demand with grid constraints",
+      "narrative": "Melbourne recorded 1.55GW of customer take-up in 2026, leading APAC absorption as power constraints pushed expansion into other markets. IREN detailed a 900MW campus near Wagga Wagga but has not secured Transgrid capacity, illustrating the transmission challenge. NEXTDC raised FY27 revenue guidance after stronger sales outside its delayed M3 project, while Nscale examined vendor ties to blacklisted Chinese firm Sugon.",
+      "story_ids": [
+        "2026-11-22-046054",
+        "2026-11-22-da73cf",
+        "2026-11-20-013de6",
+        "2026-11-20-585ffc"
+      ],
+      "heading_zh": "澳大利亚需求强劲，但电网制约并存",
+      "narrative_zh": "2026年，墨尔本录得1.55GW的客户吸纳量，领跑 APAC 吸纳表现，而电力限制推动扩张进入其他市场。IREN 详细介绍了 Wagga Wagga 附近一个900MW园区，但尚未获得 Transgrid 的输电容量，凸显了输电挑战。NEXTDC 因其推迟的 M3 项目以外销售表现更强而上调FY27收入指引，Nscale 则审查了供应商与被列入黑名单的中国公司 Sugon 之间的关联。"
+    },
+    {
+      "heading": "Power and connectivity shape Southeast Asia's build-out",
+      "narrative": "Thailand paired talks with AWS over cloud expansion with promises of faster approvals and clean energy. A proposed 30% renewable-energy quota, debate over coal-based tariffs and the ASEAN Power Grid agreement put electricity costs and supply at the centre of expansion plans. Telekom Malaysia's RM2.7 billion cable project and Digital Realty's Singapore liquid-cooling lab highlighted the connectivity and thermal infrastructure needed for AI growth.",
+      "story_ids": [
+        "2026-11-16-0313dd",
+        "2026-11-17-1d8130",
+        "2026-11-19-32af86",
+        "2026-11-18-38df0e",
+        "2026-11-18-4e304d",
+        "2026-11-18-7ef1c1"
+      ],
+      "heading_zh": "电力与连接能力塑造东南亚建设格局",
+      "narrative_zh": "泰国一边与 AWS 就云扩张展开会谈，一边承诺加快审批并提供清洁能源。拟议中的30%可再生能源配额、围绕煤电电价的争论以及 ASEAN Power Grid 协议，使电力成本和供应成为扩张计划的核心。Telekom Malaysia 的27亿令吉电缆项目和 Digital Realty 的新加坡液冷实验室，凸显了 AI 增长所需的连接和散热基础设施。"
+    },
+    {
+      "heading": "AI capital and sovereign capacity keep expanding",
+      "narrative": "Blackstone bought 75% of two AWS campus joint ventures for about $5 billion under a 12-year leaseback, while Nvidia doubled quarterly earnings and offered up to $118 billion in infrastructure guarantees. Nvidia also trimmed neocloud commitments to $32 billion and faced a Moody's outlook revision over governance concerns. In Asia, SK Hynix accelerated fabrication and testing capacity, Huawei Ascend chips powered a new Chinese data centre, and Mitsubishi Heavy Industries and Sakura Internet advanced Japan's sovereign AI plans; Tencent expects domestic chips to offset near-term restrictions.",
+      "story_ids": [
+        "2026-11-18-81a8e9",
+        "2026-11-17-79a915",
+        "2026-11-18-5a8fad",
+        "2026-11-19-97c742",
+        "2026-11-20-d6e765",
+        "2026-11-19-bbb0cd",
+        "2026-11-16-691f3b",
+        "2026-11-16-7ff63c",
+        "2026-11-20-a258b9",
+        "2026-11-18-215ed4",
+        "2026-11-20-cb5f35",
+        "2026-11-19-00b8a7"
+      ],
+      "heading_zh": "AI资本与主权算力持续扩张",
+      "narrative_zh": "Blackstone 以约50亿美元收购两个 AWS 园区合资企业75%的股权，并采用12年售后回租安排；与此同时，Nvidia 季度盈利翻倍，并提供最高1180亿美元的基础设施担保。Nvidia 还将对 neocloud 的承诺削减至320亿美元，并因治理担忧被 Moody's 调整展望。在亚洲，SK Hynix 加快扩充制造和测试产能，Huawei Ascend 芯片为中国一座新建数据中心提供动力，Mitsubishi Heavy Industries 和 Sakura Internet 推进日本的主权 AI 计划；Tencent 预计国产芯片将抵消近期限制的影响。"
+    }
+  ],
+  "project_milestones": [
+    {
+      "project_id": "greensquare-sydney-syd1",
+      "name": "SYD1",
+      "operator": "GreenSquare",
+      "date": "2026-11-17",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-11-17-04a77b"
+    },
+    {
+      "project_id": "goodman-group-sydney-project-apollo",
+      "name": "Project Apollo",
+      "operator": "Goodman Group",
+      "date": "2026-11-17",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": null,
+      "change": "First tracked as under construction",
+      "story_id": "2026-11-17-4e9bcb"
+    },
+    {
+      "project_id": "macquarie-data-centres-sydney-campus",
+      "name": "Macquarie Data Centres Sydney Campus",
+      "operator": "Macquarie Data Centres",
+      "date": "2026-11-18",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-11-18-c38aac"
+    },
+    {
+      "project_id": "princeton-digital-group-greater-tokyo-ty1-campus",
+      "name": "TY1 Campus",
+      "operator": "Princeton Digital Group",
+      "date": "2026-11-19",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": null,
+      "change": "First tracked as under construction",
+      "story_id": "2026-11-19-62a8e9"
+    },
+    {
+      "project_id": "bytedance-malaysian-data-center",
+      "name": "ByteDance Malaysian Data Center",
+      "operator": "ByteDance",
+      "date": "2026-11-19",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "on_hold",
+      "prev_status": null,
+      "change": "First tracked as on hold",
+      "story_id": "2026-11-19-1ef85d"
+    },
+    {
+      "project_id": "sydney-melbourne-dataspace",
+      "name": "Dataspace",
+      "operator": "Dataspace",
+      "date": "2026-11-19",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-11-19-2bb2b8"
+    },
+    {
+      "project_id": "gamuda-port-dickson-port-dickson-hyperscale-data-centres",
+      "name": "Port Dickson hyperscale data centres",
+      "operator": "Gamuda",
+      "date": "2026-11-20",
+      "kind": "status_change",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": "announced",
+      "change": "Status: announced → under construction",
+      "story_id": "2026-11-20-194221"
+    },
+    {
+      "project_id": "alibaba-cloud-johor-public-cloud-region",
+      "name": "Alibaba Cloud Johor Public Cloud Region",
+      "operator": "Alibaba Cloud",
+      "date": "2026-11-20",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-11-20-fa8be9"
+    },
+    {
+      "project_id": "princeton-digital-group-sydney-sydney-data-centers",
+      "name": "Sydney Data Centers",
+      "operator": "Princeton Digital Group",
+      "date": "2026-11-20",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-11-20-edbaee"
+    },
+    {
+      "project_id": "huawei-ascend-data-center",
+      "name": "Huawei Ascend Data Center",
+      "operator": "Huawei Cloud",
+      "date": "2026-11-20",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-11-20-a258b9"
+    },
+    {
+      "project_id": "sakura-internet-sovereign-ai-infrastructure-japan",
+      "name": "Sovereign AI Infrastructure Japan",
+      "operator": "Sakura Internet",
+      "date": "2026-11-20",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-11-20-cb5f35"
+    },
+    {
+      "project_id": "iren-wagga-wagga-redbank-data-centre",
+      "name": "Redbank Data Centre",
+      "operator": "IREN",
+      "date": "2026-11-22",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-11-22-da73cf"
+    }
+  ],
+  "title_zh": "芯片限制考验东南亚AI热潮",
+  "lede_zh": "美国对先进AI芯片远程访问的限制成为本周焦点，使对半导体转运的审查成为对东南亚数据中心扩张的直接考验。马来西亚趋向强制披露设施运营商和GPU进口信息，同时调查和融资延迟波及Megaspeed、ByteDance和YTL Power；新加坡、泰国和印度尼西亚则在权衡如何应对华盛顿的新规。中国威胁采取反制措施，Nvidia警告客户注意法律风险，据报道TSMC也收紧了发往中国的订单，令影响扩大至整个供应链。然而，本周也显示该地区的基础建设仍在继续：马来西亚获批的数据中心和云投资增长44.5%，墨尔本在APAC吸纳量方面领先，泰国官员则积极争取\""
+}
