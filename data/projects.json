@@ -1636,22 +1636,27 @@
       "region": "korea",
       "country": "South Korea",
       "city": "Ansan",
-      "capacity_mw": null,
+      "capacity_mw": 60,
       "status": "operational",
       "developer": null,
       "investor": null,
       "investment": null,
       "phases": null,
-      "anchor_tenants": [],
+      "anchor_tenants": [
+        "KT Cloud"
+      ],
       "power": null,
       "announced": null,
       "construction_start": null,
       "rfs": null,
       "status_history": [],
-      "story_ids": [],
+      "story_ids": [
+        "2026-11-27-9843ac"
+      ],
       "first_seen": "2026-08-14",
-      "last_updated": null,
-      "seed": true
+      "last_updated": "2026-11-27",
+      "seed": false,
+      "capacity_note": "lease signed by KT Cloud"
     },
     {
       "id": "anyang-nhn-cloud-data-center-ncc1-pyeongchon",
@@ -105439,7 +105444,49 @@
       "last_updated": "2026-11-25",
       "seed": false,
       "capacity_note": "total proposed development capacity"
+    },
+    {
+      "id": "etix-bangkok-bangkok-data-center",
+      "name": "Bangkok Data Center",
+      "operator": "Etix",
+      "region": "southeast-asia",
+      "country": "Thailand",
+      "city": "Bangkok",
+      "capacity_mw": 23,
+      "status": "operational",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "operational",
+          "date": "2026-11-27",
+          "story_id": "2026-11-27-ac53af"
+        }
+      ],
+      "story_ids": [
+        "2026-11-27-ac53af"
+      ],
+      "first_seen": "2026-11-27",
+      "last_updated": "2026-11-27",
+      "seed": false,
+      "capacity_note": "total facility capacity"
     }
   ],
-  "updated_at": "2026-11-26T15:16:05Z"
+  "updated_at": "2026-11-27T09:57:24Z"
 }
