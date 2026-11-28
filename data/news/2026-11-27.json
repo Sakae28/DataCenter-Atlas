@@ -2,11 +2,11 @@
   "date": "2026-11-27",
   "generated_at": "2026-11-27T09:44:57Z",
   "hot": [
+    "2026-11-27-4c7e2e",
+    "2026-11-27-9175b3",
     "2026-11-27-eb1ade",
     "2026-11-27-9d3139",
-    "2026-11-27-4c7e2e",
-    "2026-11-27-172c52",
-    "2026-11-27-9175b3"
+    "2026-11-27-172c52"
   ],
   "stories": [
     {
@@ -15,7 +15,7 @@
       "summary": "JERA, Japan's largest power generator, is negotiating with Anthropic, Meta, and other US tech companies to construct data centers adjacent to power plants in the Tokyo area. The arrangement would provide direct access to electricity without relying on congested transmission networks, addressing a critical infrastructure bottleneck for AI-focused facilities.",
       "why_it_matters": "Japan's grid constraints have emerged as a primary obstacle to data center expansion, and JERA's co-location model could establish a template for other markets where power availability lags behind demand. If successful, this approach would reshape site selection criteria across APAC, favoring energy security over traditional proximity to fiber networks and population centers, while potentially locking in long-term power purchase agreements that reshape utility business models.",
       "score": 95,
-      "heat": 2,
+      "heat": 4,
       "regions": [
         "japan"
       ],
@@ -37,6 +37,16 @@
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/827562",
           "type": "html-list"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/japans-jera-in-talks-with-us-hyperscalers-to-colocate-data-centers-at-thermal-power-plants-in-japan/",
+          "type": "html-list"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/jera-in-talks-with-us-tech-giants-for-japan-data-centres/136221449",
+          "type": "rss"
         }
       ],
       "companies": [
@@ -51,165 +61,6 @@
       "published_precision": "day",
       "content": "TOKYO -- JERA has entered talks with Anthropic, Meta and other U.S. tech giants to build data centers next to power plants around the Tokyo area, the chief of Japan's largest electricity producer told Nikkei.\n\nArtificial intelligence\n# Japan's JERA aims to build Anthropic, Meta data centers near power plants\n\nEnergy group in talks with tech groups about 'behind the meter' setups in Tokyo\n\nJERA plans to build a data center at the Chiba Thermal Power Station. (Photo by Shun Kato)",
       "content_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-anthropic-meta-data-centers-near-power-plants"
-    },
-    {
-      "id": "2026-11-27-2170ac",
-      "title": "Google's proposed multi-billion-ringgit investments in Malaysia not affected by MCMC's legal action — Anwar",
-      "summary": "The lawsuits filed by the Malaysian Communications and Multimedia Commission (MCMC) against Google will not affect the technology giant’s multi-billion-ringgit investment commitments in Malaysia, said Prime Minister Datuk Seri Anwar Ibrahim.",
-      "why_it_matters": "",
-      "score": 75,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "investment",
-        "hyperscale",
-        "regulation"
-      ],
-      "published_at": "2026-11-27T08:25:47Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/827653",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Google"
-      ],
-      "title_zh": "安瓦尔：Google在马来西亚拟议的数十亿令吉投资不受MCMC法律行动影响",
-      "content": "KUALA LUMPUR (Nov 27): The lawsuits filed by the Malaysian Communications and Multimedia Commission (MCMC) against Google will not affect the technology giant’s multi-billion-ringgit investment commitments in Malaysia, said Prime Minister Datuk Seri Anwar Ibrahim.\n\nHe said this assurance was obtained after he spoke directly with Alphabet and Google president and chief investment officer Ruth Porat on Thursday to discuss the issue of local regulatory compliance and cooperation in tackling online gambling content.\n\n“Yesterday, I was able to contact Ruth Porat personally and she responded that she would cooperate in addressing this issue. So, it will not actually affect (its investment commitments),” he told reporters after performing the Friday prayer at the Bandar Baru Ampang Mosque here on Friday.\n\nOn Wednesday, the MCMC announced it had filed two lawsuits against Google seeking a combined RM600 million in damages.\n\nAnwar said the legal action was taken after the government’s complaints regarding the promotion of online gambling allegedly failed to receive adequate action even after six months.\n\nEarlier this month, Porat announced the tech giant will invest US$15 billion (RM61.8 billion) in Malaysia in 2027 and 2028 to expand its digital infrastructure through new data centre campuses in Selangor and Negeri Sembilan.\n\nThis followed a 2024 announcement that Google would invest US$2 billion to develop its first data centre and cloud services infrastructure in the country.\n\nMeanwhile, commenting on the latest trade tariffs announced by the United States, the Prime Minister said Washington should reconsider any proposed tariffs on semiconductor chips manufactured in Malaysia by US companies for re-export to the US market.\n\nAnwar said the matter was among the key reports presented by Investment, Trade and Industry Minister Datuk Seri Johari Abdul Ghani at Friday's Cabinet meeting.\n\n“If the investments come from the US, with chips being manufactured here and subsequently exported to the US, they should reconsider such tariffs,” he said.\n\nRecently, Malaysia was listed among 14 economies facing proposed new US tariffs under Section 301 of the Trade Act of 1974, ranging from 15% to 35%.\n\nThis has prompted Putrajaya to step up negotiations to ensure that the tariff rate remains within the 19% ceiling while maintaining exemption for the country's semiconductor exports.\n\n*Read also: Fahmi: Over 90-day delay in handling online gambling content prompts MCMC to sue Google*\n\n*Uploaded by Evelyn Chan*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/827653"
-    },
-    {
-      "id": "2026-11-27-5d8e3a",
-      "title": "Only 1.05% of Johor's treated water approved for data centres, says MB",
-      "summary": "The Johor state government has granted approval for only 21 million litres per day of treated water for 19 operational data centers, representing merely 1.05% of the state's treated water capacity and a sharp reduction from initial applications totaling 73 MLD. The significant gap between requests and approvals highlights intensifying resource competition in Malaysia's primary data center hub.",
-      "why_it_matters": "Water scarcity is emerging as a binding constraint on Johor's data center growth trajectory, forcing operators to invest in expensive on-site water recycling and cooling efficiency upgrades that erode project economics. The state's tight allocation policy signals to investors that future capacity expansion will face resource ceilings, potentially redirecting development to locations with more abundant water supplies and pressuring existing facilities to demonstrate sustainable operations to maintain their allocations against competing industrial and agricultural demands.",
-      "score": 85,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "capacity",
-        "power",
-        "water",
-        "regulation"
-      ],
-      "published_at": "2026-11-27T08:03:18Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/827646",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "柔佛州务大臣：仅1.05%的柔佛处理水获批用于data centre",
-      "summary_zh": "Johor 州政府仅为 19 家运营中的 data center 批准了每日 2100 万升处理水，仅占该州处理水容量的 1.05%，与总计 73 MLD 的初始申请相比大幅缩减。申请与批准之间的显著差距突显了马来西亚主要 data center 枢纽日益激烈的资源竞争。",
-      "why_zh": "水资源短缺正成为 Johor data center 增长轨迹的 binding constraint，迫使运营商投资于昂贵的 onsite 水回收和冷却效率升级，侵蚀项目经济性。该州严格的分配政策向投资者发出信号，未来容量扩张将面临资源上限，可能将开发重定向至水资源更丰富的地点，并施压现有设施展示可持续运营能力，以在竞争性工业和农业需求中维持其分配额度。",
-      "content": "ISKANDAR PUTERI (Nov 27): The Johor government has approved a total of 21 million litres per day (MLD) of treated water for 19 data centres operating in the state, compared with their initial applications totalling 73 MLD.\n\nMenteri Besar Datuk Onn Hafiz Ghazi said the approved allocation represented about 1.05% of Johor’s average treated water production of 2,034 MLD.\n\nHe said the figures showed that every data centre application submitted through the Johor State Data Centre Development Coordination Committee had to undergo a technical evaluation before planning permission could be granted.\n\nAs such, he dismissed claims that data centre development would lead to water supply disruptions, stressing that the people’s well-being would not be sacrificed for the sake of investment.\n\n“Water supply security, including energy sufficiency and environmental sustainability, are matters that cannot be compromised at all,” he said when winding up Johor’s Budget 2027 debate at the Johor State Legislative Assembly sitting at Bangunan Sultan Ismail here on Friday.\n\nOnn Hafiz, who is also the Machap state assemblyman, said that apart from controlling the volume of water allocated, the state government is also encouraging data centres to adopt water-cooling technologies and alternative water sources to reduce their reliance on conventional water supplies.\n\nHe said companies that had taken such initiatives included Bridge Data Centres and Computility, which used treated wastewater.\n\n“DayOne, meanwhile, uses water from Sungai Tehran through its own water treatment plant built at the Kempas Tech Park,” he said.\n\nMeanwhile, Onn Hafiz said Johor had become a preferred destination for high-profile investors, especially in high-tech and high-value-added industries, emphasising that the state’s development is not focused solely on data centres.\n\nHe said that 60,000 potential jobs, including 15,000 premium-paying positions, have been created through investments secured between 2024 and the third quarter of this year.\n\nThe Second Meeting of the First Session of the 16th Johor State Legislative Assembly, which began on Nov 19, ended on Friday.\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/827646"
-    },
-    {
-      "id": "2026-11-27-ef0c96",
-      "title": "Swift Energy secures RM44m orders for data centre, O&G projects",
-      "summary": "Swift Energy Technology Bhd (KL:SET) has secured four purchase orders worth a combined RM44.21 million to supply power and control systems for a data centre and three offshore oil and gas (O&G) projects in Malaysia.",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "power",
-        "equipment",
-        "investment"
-      ],
-      "published_at": "2026-11-27T06:59:03Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/827624",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Swift Energy Technology"
-      ],
-      "title_zh": "Swift Energy获得4400万令吉data centre及油气项目订单",
-      "content": "KUALA LUMPUR (Nov 27): Swift Energy Technology Bhd (KL:SET) has secured four purchase orders worth a combined RM44.21 million to supply power and control systems for a data centre and three offshore oil and gas (O&G) projects in Malaysia.\n\nIn a filing with Bursa Malaysia on Friday, the industrial automation, electrical and energy solutions provider said the orders were awarded by four separate customers.\n\nIts wholly-owned subsidiary Swift Energy Sdn Bhd will supply 119 sets of 11kV Cressall neutral earthing resistors for a data centre project to Cummins Sales and Service Sdn Bhd.\n\nMeanwhile, another subsidiary, Swift Energy Oil & Gas Sdn Bhd, secured three orders — to supply an explosion-proof (Ex) solar power system, diesel generator and navigational aids system to OceanMight Sdn Bhd; a control cabin for a portable water injection module to Johnson Pump (M) Sdn Bhd; and an Ex DC UPS distribution board to Dialog E & C Sdn Bhd.\n\nSwift Energy said the contracts are expected to contribute positively to its earnings and net assets for the financial year ending Sept 30, 2027 (FY2027).\n\nAt 2.30pm on Friday, Swift Energy shares were 0.5 sen or 2.44% higher at 21 sen, giving the group a market capitalisation of RM210.17 million.\n\nEdited ByKang Siew Li\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/827624"
-    },
-    {
-      "id": "2026-11-27-089347",
-      "title": "Johor data centre projects face varying risks from US chip curbs — Fitch Ratings",
-      "summary": "Fitch Ratings has assessed that Johor data center projects face differentiated risk levels under tightened US chip restrictions, with developments serving Chinese technology companies particularly exposed to financing and operational difficulties. The rating agency's analysis highlights how geopolitical factors are creating a two-tier market within Malaysia's fastest-growing data center corridor.",
-      "why_it_matters": "Investors and lenders are now pricing geopolitical risk into Malaysian data center financing, potentially raising capital costs for China-linked projects while benefiting Western-aligned developments with more favorable terms. This bifurcation could reshape Johor's tenant mix and slow overall market growth if Chinese operators retreat or seek alternative chip access routes, undermining Malaysia's ambition to become a neutral regional hub.",
-      "score": 90,
-      "heat": 1,
-      "regions": [
-        "southeast-asia",
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "investment",
-        "hyperscale"
-      ],
-      "published_at": "2026-11-27T04:29:44Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/827596",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Fitch Ratings"
-      ],
-      "title_zh": "Fitch Ratings：柔佛data centre项目面临美国芯片限制的不同程度风险",
-      "summary_zh": "Fitch Ratings 评估认为，在收紧的美国芯片限制下，Johor 的 data center 项目面临差异化的风险水平，其中服务中国科技公司的开发项目特别容易受到融资和运营困难的影响。该评级机构的分析突显了地缘政治因素如何在马来西亚增长最快的 data center 走廊内形成双层市场。",
-      "why_zh": "投资者和贷款人现在将地缘政治风险纳入马来西亚 data center 融资定价，可能提高与中国关联项目的资本成本，同时使与西方结盟的开发项目获得更优惠条件。如果中国运营商退出或寻求替代芯片获取途径，这种分化可能重塑 Johor 的租户结构并放缓整体市场增长，削弱马来西亚成为中立区域枢纽的雄心。",
-      "content": "KUALA LUMPUR (Nov 27): Data centre projects in Johor are at varying risks under tighter US chip restrictions, according to Fitch Ratings, with developments catering to Chinese technology companies more susceptible to financing and operational challenges.\n\nThe credit rating agency pointed to Johor as an example of how projects within the same location could be affected differently, given the state’s mix of facilities serving major US technology companies and Chinese-linked developments.\n\nIn a report on Thursday (Nov 26), it said operators serving affected Chinese customers may have to find alternative clients, potentially at lower rates, or offer computing services using less advanced chips where permitted. Both could eat into their earnings or make them less competitive.\n\nFitch Ratings expects data centre investment across Asia-Pacific to slow and investors will be more selective as uncertainty builds over the US' advanced chip restrictions.\n\n“Credit pressure will be greatest for neocloud operators dependent on Chinese customers and advanced US chips, as restrictions on chip access and end-users weaken revenue visibility and complicate new project development,” it said.\n\nThe agency added that data centres nearing completion could face delays in generating revenue, as operators typically purchase graphics processing units (GPUs) and finalise customer agreements usually towards the end of the development phase.\n\nIn contrast, conventional data centre owners that earn income from leasing space and providing power, cooling and connectivity under long-term contracts are likely to be less affected initially.\n\nHowever, should their tenants face prolonged financial difficulties, data centre owners could eventually see disruptions to rental payments, fewer lease renewals and lower occupancy rates.\n\nFitch Ratings said Southeast Asian governments will also have to strike a more delicate balance between attracting investments from Chinese technology companies and retaining access to advanced US technology.\n\nWhile Chinese-made chips, such as Huawei’s Ascend processors, could eventually help ease supply constraints, Fitch Ratings does not expect them to replace advanced Nvidia chips at overseas data centres anytime soon.\n\nRather than reducing overall demand for computing power, the agency expects US restrictions to accelerate China’s efforts to develop its own chips and alternative AI infrastructure.\n\nThe latest rules introduced by the US Bureau of Industry and Security require additional licences for shipments of certain advanced chips to Malaysia, Singapore, Indonesia and Thailand.\n\nUS chip giant Nvidia Corp and its manufacturing partners have reportedly put some server shipments to the four countries on hold while assessing the new requirements, Fitch Ratings noted.\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/827596"
-    },
-    {
-      "id": "2026-11-27-1f8394",
-      "title": "Rosado delays ACE Market IPO launch following meltdown in data centre stocks",
-      "summary": "Rosado Bhd, a mechanical and electrical engineering firm, has deferred the launch of its ACE Market listing following Thursday’s meltdown in data centre stocks.",
-      "why_it_matters": "",
-      "score": 65,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "investment",
-        "capital markets",
-        "sentiment"
-      ],
-      "published_at": "2026-11-27T04:06:18Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/827589",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Rosado"
-      ],
-      "title_zh": "data centre股票暴跌后，Rosado推迟ACE市场IPO发行",
-      "content": "KUALA LUMPUR (Nov 27): Rosado Bhd, a mechanical and electrical engineering firm, has deferred the launch of its ACE Market listing following Thursday’s meltdown in data centre stocks.\n\nThe company was scheduled to launch its initial public offering (IPO) prospectus on Friday. Rosado is actively monitoring market conditions and will provide further updates in due course, according to its external investor relations firm. No new date for the launch was disclosed.\n\n“Recent volatility across global technology, data centre and artificial intelligence-related equities has weighed heavily on broader market sentiment and equity capital market conditions,” the firm said. “In light of these market conditions, the company considers it prudent to postpone the IPO.”\n\nBased in Selangor, Rosado provides mechanical, electrical, and plumbing — a suite of engineering services commonly known as MEP — for data centres that accounted for nearly all of its revenue in the past three years. The company also performs earthworks and other civil construction services.\n\nA *Financial Times* report that Nvidia had instructed its manufacturing partners to halt shipments of servers containing its chips to Malaysia, Singapore, Thailand and Indonesia raised concerns over data centre investments and triggered a selldown on Thursday.\n\nMyDCD Bhd (KL:MYDCD) and SKA Capital Bhd (KL:SKACAP) declined over 10% along with more than a dozen MEP firms with exposure to data centres. MN Holdings Bhd (KL:MNHLDG) alone lost nearly 20% on Thursday.\n\nMalacca Securities is the principal adviser, sponsor, managing underwriter and managing placement agent for the IPO while Kenanga is the joint underwriter and joint placement agent.\n\nEdited ByJason Ng\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/827589"
     },
     {
       "id": "2026-11-27-dc7e1a",
@@ -470,7 +321,8 @@
       ],
       "companies": [
         "Heptamax",
-        "SGX RegCo"
+        "SGX RegCo",
+        "SGX"
       ],
       "title_zh": "新加坡交易所监管公司就Heptamax 5亿新元反向收购数据中心公司计划提出质询",
       "summary_zh": "新加坡交易所监管公司就 Heptamax 提议的 5 亿新元 data center 公司 reverse takeover 发出正式问询，要求额外披露交易结构、估值方法和业务基本面。该监管审查反映了 SGX 在行业波动中对 data center 相关上市的高度关注。",
@@ -541,6 +393,70 @@
       "title_zh": "VORTIQX推出MemGate以提升AI数据中心效率",
       "content": "Fri, 27th Nov 2026 (Today)\nVORTIQX Consilium has opened early access to MemGate for AI datacentre operators, GPU cloud providers and enterprises running their own GPU estates. Internal testing showed gains in correct AI work per GPU-hour and lower GPU energy use per job.\n\nMemGate is designed to work alongside existing GPUs, models and operating teams, without requiring new hardware or changes to customer models. Tests on physical GPU hardware showed up to 22% more correct AI work per GPU-hour than a widely used industry method, while GPU energy use per job fell by 18.3%.\n\nVORTIQX is positioning the product around economics as much as efficiency. It says operators can use the improvement either to sell more work from the same installed base or to keep output steady while avoiding some hardware purchases and related energy and cooling costs.\n\nUsing an average market rate of USD $2.92 per GPU-hour, VORTIQX said an operator with 10,000 GPUs running at 70% utilisation could add about USD $39.4 million in annual revenue. It estimated that a 100-megawatt AI datacentre operating continuously could gain about USD $804 million a year, while output from about 125 megawatts of AI chips would push additional annual revenue beyond USD $1 billion.\n\nFor operators that choose to hold output steady, the efficiency gain could translate into roughly 18% fewer GPUs for the same amount of work. On a 10,000-GPU estate, that would mean about 1,800 GPUs would not need to be bought, powered or cooled, representing roughly USD $54 million in value.\n\n### Efficiency focus\n\nThe launch comes as data centre operators face tighter power constraints and growing scrutiny over how effectively AI systems use electricity. In that environment, suppliers are increasingly framing their products around utilisation and output per megawatt rather than chip counts alone.\n\nRaymond Steen, Founder and Chief Technology Officer at VORTIQX Consilium, linked MemGate to that shift.\n\n\"Every AI datacenter in the world is sitting on capacity it has already paid for and is not yet selling,\" said Raymond Steen, Founder and Chief Technology Officer at VORTIQX Consilium. \"MemGate turns that capacity into income. Same GPUs, same power contract, same team. One change, and every dollar works harder.\"\n\nSteen said operator metrics are changing as the sector matures and electricity supply becomes a harder limit on expansion.\n\n\"For two years the industry has measured AI by how much it buys,\" Steen said. \"Operators are now asking a better question: how much correct work does each GPU and each megawatt produce? MemGate was built to raise that number from day one. For an operator, that is the difference between adding a new campus and earning a new campus's worth of income from the one they already run.\"\n\n### Prior results\n\nVORTIQX said the new product builds on earlier efficiency work linked to its broader AI governance platform. It cited previously published testing by Hewlett Packard Enterprise showing a 25% reduction in AI energy use on enterprise traffic tested with VORTIQ-X, with governance overhead accounting for less than 0.01% of GPU energy.\n\nIt also cited its own testing on SUSE over about 53 days, which showed energy reductions of 36% to 56%. Those earlier figures relate to the company's wider software stack, while MemGate is being presented as a direct intervention at the level of GPU fleet economics.\n\nThat distinction matters because operators are under pressure to raise returns on infrastructure already in place. GPU supply has improved from the worst shortages seen earlier in the AI boom, but access to power, cooling and site capacity remains a major constraint for many operators and large enterprises.\n\nBy presenting MemGate as software that works with existing hardware and models, VORTIQX is targeting customers with limited room for physical expansion. Early access is open to AI datacentre operators, GPU cloud providers, telecom and sovereign AI cloud operators, and enterprises running production AI workloads on their own GPU estates.\n\nVORTIQX develops VORTIQ-X, an AI governance and cybersecurity platform focused on oversight, operational control and evidential records for AI use in production settings. It said every MemGate run in internal testing was recorded with verifiable evidence.\n\nIt also said VORTIQ-X is SUSE Ready certified on SUSE AI and SUSE Rancher, validated on HPE Private Cloud AI, and listed in HPE's Unleash AI catalogue. The company is also a member of NVIDIA Inception and has two Swedish patents pending.",
       "content_url": "https://datacenternews.asia/story/vortiqx-opens-memgate-to-boost-ai-datacentre-efficiency"
+    },
+    {
+      "id": "2026-11-27-2170ac",
+      "title": "Google's proposed multi-billion-ringgit investments in Malaysia not affected by MCMC's legal action — Anwar",
+      "summary": "The lawsuits filed by the Malaysian Communications and Multimedia Commission (MCMC) against Google will not affect the technology giant’s multi-billion-ringgit investment commitments in Malaysia, said Prime Minister Datuk Seri Anwar Ibrahim.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "investment",
+        "hyperscale",
+        "regulation"
+      ],
+      "published_at": "2026-11-27T08:25:47Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827653",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Google"
+      ],
+      "title_zh": "安瓦尔：Google在马来西亚拟议的数十亿令吉投资不受MCMC法律行动影响",
+      "content": "KUALA LUMPUR (Nov 27): The lawsuits filed by the Malaysian Communications and Multimedia Commission (MCMC) against Google will not affect the technology giant’s multi-billion-ringgit investment commitments in Malaysia, said Prime Minister Datuk Seri Anwar Ibrahim.\n\nHe said this assurance was obtained after he spoke directly with Alphabet and Google president and chief investment officer Ruth Porat on Thursday to discuss the issue of local regulatory compliance and cooperation in tackling online gambling content.\n\n“Yesterday, I was able to contact Ruth Porat personally and she responded that she would cooperate in addressing this issue. So, it will not actually affect (its investment commitments),” he told reporters after performing the Friday prayer at the Bandar Baru Ampang Mosque here on Friday.\n\nOn Wednesday, the MCMC announced it had filed two lawsuits against Google seeking a combined RM600 million in damages.\n\nAnwar said the legal action was taken after the government’s complaints regarding the promotion of online gambling allegedly failed to receive adequate action even after six months.\n\nEarlier this month, Porat announced the tech giant will invest US$15 billion (RM61.8 billion) in Malaysia in 2027 and 2028 to expand its digital infrastructure through new data centre campuses in Selangor and Negeri Sembilan.\n\nThis followed a 2024 announcement that Google would invest US$2 billion to develop its first data centre and cloud services infrastructure in the country.\n\nMeanwhile, commenting on the latest trade tariffs announced by the United States, the Prime Minister said Washington should reconsider any proposed tariffs on semiconductor chips manufactured in Malaysia by US companies for re-export to the US market.\n\nAnwar said the matter was among the key reports presented by Investment, Trade and Industry Minister Datuk Seri Johari Abdul Ghani at Friday's Cabinet meeting.\n\n“If the investments come from the US, with chips being manufactured here and subsequently exported to the US, they should reconsider such tariffs,” he said.\n\nRecently, Malaysia was listed among 14 economies facing proposed new US tariffs under Section 301 of the Trade Act of 1974, ranging from 15% to 35%.\n\nThis has prompted Putrajaya to step up negotiations to ensure that the tariff rate remains within the 19% ceiling while maintaining exemption for the country's semiconductor exports.\n\n*Read also: Fahmi: Over 90-day delay in handling online gambling content prompts MCMC to sue Google*\n\n*Uploaded by Evelyn Chan*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827653",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-11-27-5d8e3a",
+      "title": "Only 1.05% of Johor's treated water approved for data centres, says MB",
+      "summary": "The Johor state government has granted approval for only 21 million litres per day of treated water for 19 operational data centers, representing merely 1.05% of the state's treated water capacity and a sharp reduction from initial applications totaling 73 MLD. The significant gap between requests and approvals highlights intensifying resource competition in Malaysia's primary data center hub.",
+      "why_it_matters": "Water scarcity is emerging as a binding constraint on Johor's data center growth trajectory, forcing operators to invest in expensive on-site water recycling and cooling efficiency upgrades that erode project economics. The state's tight allocation policy signals to investors that future capacity expansion will face resource ceilings, potentially redirecting development to locations with more abundant water supplies and pressuring existing facilities to demonstrate sustainable operations to maintain their allocations against competing industrial and agricultural demands.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "capacity",
+        "power",
+        "water",
+        "regulation"
+      ],
+      "published_at": "2026-11-27T08:03:18Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827646",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "柔佛州务大臣：仅1.05%的柔佛处理水获批用于data centre",
+      "summary_zh": "Johor 州政府仅为 19 家运营中的 data center 批准了每日 2100 万升处理水，仅占该州处理水容量的 1.05%，与总计 73 MLD 的初始申请相比大幅缩减。申请与批准之间的显著差距突显了马来西亚主要 data center 枢纽日益激烈的资源竞争。",
+      "why_zh": "水资源短缺正成为 Johor data center 增长轨迹的 binding constraint，迫使运营商投资于昂贵的 onsite 水回收和冷却效率升级，侵蚀项目经济性。该州严格的分配政策向投资者发出信号，未来容量扩张将面临资源上限，可能将开发重定向至水资源更丰富的地点，并施压现有设施展示可持续运营能力，以在竞争性工业和农业需求中维持其分配额度。",
+      "content": "ISKANDAR PUTERI (Nov 27): The Johor government has approved a total of 21 million litres per day (MLD) of treated water for 19 data centres operating in the state, compared with their initial applications totalling 73 MLD.\n\nMenteri Besar Datuk Onn Hafiz Ghazi said the approved allocation represented about 1.05% of Johor’s average treated water production of 2,034 MLD.\n\nHe said the figures showed that every data centre application submitted through the Johor State Data Centre Development Coordination Committee had to undergo a technical evaluation before planning permission could be granted.\n\nAs such, he dismissed claims that data centre development would lead to water supply disruptions, stressing that the people’s well-being would not be sacrificed for the sake of investment.\n\n“Water supply security, including energy sufficiency and environmental sustainability, are matters that cannot be compromised at all,” he said when winding up Johor’s Budget 2027 debate at the Johor State Legislative Assembly sitting at Bangunan Sultan Ismail here on Friday.\n\nOnn Hafiz, who is also the Machap state assemblyman, said that apart from controlling the volume of water allocated, the state government is also encouraging data centres to adopt water-cooling technologies and alternative water sources to reduce their reliance on conventional water supplies.\n\nHe said companies that had taken such initiatives included Bridge Data Centres and Computility, which used treated wastewater.\n\n“DayOne, meanwhile, uses water from Sungai Tehran through its own water treatment plant built at the Kempas Tech Park,” he said.\n\nMeanwhile, Onn Hafiz said Johor had become a preferred destination for high-profile investors, especially in high-tech and high-value-added industries, emphasising that the state’s development is not focused solely on data centres.\n\nHe said that 60,000 potential jobs, including 15,000 premium-paying positions, have been created through investments secured between 2024 and the third quarter of this year.\n\nThe Second Meeting of the First Session of the 16th Johor State Legislative Assembly, which began on Nov 19, ended on Friday.\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827646",
+      "published_precision": "day"
     },
     {
       "id": "2026-11-27-89ceee",
@@ -637,6 +553,38 @@
       "content_url": "https://www.businesstimes.com.sg/singapore/singapore-has-not-confirmed-reports-nvidia-shipment-halts-dpm-gan"
     },
     {
+      "id": "2026-11-27-ef0c96",
+      "title": "Swift Energy secures RM44m orders for data centre, O&G projects",
+      "summary": "Swift Energy Technology Bhd (KL:SET) has secured four purchase orders worth a combined RM44.21 million to supply power and control systems for a data centre and three offshore oil and gas (O&G) projects in Malaysia.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "equipment",
+        "investment"
+      ],
+      "published_at": "2026-11-27T06:59:03Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827624",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Swift Energy Technology"
+      ],
+      "title_zh": "Swift Energy获得4400万令吉data centre及油气项目订单",
+      "content": "KUALA LUMPUR (Nov 27): Swift Energy Technology Bhd (KL:SET) has secured four purchase orders worth a combined RM44.21 million to supply power and control systems for a data centre and three offshore oil and gas (O&G) projects in Malaysia.\n\nIn a filing with Bursa Malaysia on Friday, the industrial automation, electrical and energy solutions provider said the orders were awarded by four separate customers.\n\nIts wholly-owned subsidiary Swift Energy Sdn Bhd will supply 119 sets of 11kV Cressall neutral earthing resistors for a data centre project to Cummins Sales and Service Sdn Bhd.\n\nMeanwhile, another subsidiary, Swift Energy Oil & Gas Sdn Bhd, secured three orders — to supply an explosion-proof (Ex) solar power system, diesel generator and navigational aids system to OceanMight Sdn Bhd; a control cabin for a portable water injection module to Johnson Pump (M) Sdn Bhd; and an Ex DC UPS distribution board to Dialog E & C Sdn Bhd.\n\nSwift Energy said the contracts are expected to contribute positively to its earnings and net assets for the financial year ending Sept 30, 2027 (FY2027).\n\nAt 2.30pm on Friday, Swift Energy shares were 0.5 sen or 2.44% higher at 21 sen, giving the group a market capitalisation of RM210.17 million.\n\nEdited ByKang Siew Li\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827624",
+      "published_precision": "day"
+    },
+    {
       "id": "2026-11-27-12e5f2",
       "title": "Malaysia, Singapore can win bigger deals together: Economy Minister Akmal",
       "summary": "Beyond attracting investments, businesses have room to expand and diversify their supply chains",
@@ -699,6 +647,73 @@
       "why_zh": "随着 data center 负荷增长与工业电气化和居民需求竞争，马来西亚的能源转型和电网可靠性面临前所未有的压力，可能迫使政府在气候承诺和经济发展之间进行政策权衡。政府必须加速可再生能源部署和输电升级，否则面临电力短缺风险，可能触发对新 data center 审批的暂停令，危及马来西亚相对于泰国和越南等地区竞争对手的竞争力。",
       "content": "Data centres will account for 21% of power demand by 2050, up from 11% in 2027\n\nMALAYSIAN electricity demand is set to more than double through 2050 due to a rapid buildout of power-hungry data centres.\n\nEnergy needs will rise to 49.8 gigawatts by mid-century from 22.5 gigawatts in 2027, the Ministry of Energy Transition and Water Transformation said on Thursday (Nov 26).\n\nData centres will account for 21 per cent of power demand by 2050, up from 11 per cent in 2027, the ministry said.\n\nThe South-east Asian nation has ambitious plans to be a regional hub for artificial intelligence.\n\nIt’s drawn billions of dollars of investment from tech heavyweights including Oracle, Amazon.com and Alphabet’s Google, which plans to spend US$15 billion to expand data centre and cloud operations in Malaysia over the next two years.\n\nTighter US restrictions on access to technology could hinder Malaysia’s plan, however.\n\nConcerns that Nvidia chips are being smuggled to China via South-east Asia has prompted Washington to blacklist some companies in the region, with Malaysia pledging to tell data centre operators not to host, lease space or provide services to the firms.\n\nThe country is considering replacing some of its coal fleet with nuclear power to meet the growing demand, although that isn’t slated to happen until 2040.\n\nMalaysia announced plans this month to launch a separate wholesale electricity market for large power consumers including data centres, to safeguard supply for households and factories. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
       "content_url": "https://www.businesstimes.com.sg/international/asean/data-centres-double-malaysian-electricity-demand-2050"
+    },
+    {
+      "id": "2026-11-27-089347",
+      "title": "Johor data centre projects face varying risks from US chip curbs — Fitch Ratings",
+      "summary": "Fitch Ratings has assessed that Johor data center projects face differentiated risk levels under tightened US chip restrictions, with developments serving Chinese technology companies particularly exposed to financing and operational difficulties. The rating agency's analysis highlights how geopolitical factors are creating a two-tier market within Malaysia's fastest-growing data center corridor.",
+      "why_it_matters": "Investors and lenders are now pricing geopolitical risk into Malaysian data center financing, potentially raising capital costs for China-linked projects while benefiting Western-aligned developments with more favorable terms. This bifurcation could reshape Johor's tenant mix and slow overall market growth if Chinese operators retreat or seek alternative chip access routes, undermining Malaysia's ambition to become a neutral regional hub.",
+      "score": 90,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "investment",
+        "hyperscale"
+      ],
+      "published_at": "2026-11-27T04:29:44Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827596",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Fitch Ratings"
+      ],
+      "title_zh": "Fitch Ratings：柔佛data centre项目面临美国芯片限制的不同程度风险",
+      "summary_zh": "Fitch Ratings 评估认为，在收紧的美国芯片限制下，Johor 的 data center 项目面临差异化的风险水平，其中服务中国科技公司的开发项目特别容易受到融资和运营困难的影响。该评级机构的分析突显了地缘政治因素如何在马来西亚增长最快的 data center 走廊内形成双层市场。",
+      "why_zh": "投资者和贷款人现在将地缘政治风险纳入马来西亚 data center 融资定价，可能提高与中国关联项目的资本成本，同时使与西方结盟的开发项目获得更优惠条件。如果中国运营商退出或寻求替代芯片获取途径，这种分化可能重塑 Johor 的租户结构并放缓整体市场增长，削弱马来西亚成为中立区域枢纽的雄心。",
+      "content": "KUALA LUMPUR (Nov 27): Data centre projects in Johor are at varying risks under tighter US chip restrictions, according to Fitch Ratings, with developments catering to Chinese technology companies more susceptible to financing and operational challenges.\n\nThe credit rating agency pointed to Johor as an example of how projects within the same location could be affected differently, given the state’s mix of facilities serving major US technology companies and Chinese-linked developments.\n\nIn a report on Thursday (Nov 26), it said operators serving affected Chinese customers may have to find alternative clients, potentially at lower rates, or offer computing services using less advanced chips where permitted. Both could eat into their earnings or make them less competitive.\n\nFitch Ratings expects data centre investment across Asia-Pacific to slow and investors will be more selective as uncertainty builds over the US' advanced chip restrictions.\n\n“Credit pressure will be greatest for neocloud operators dependent on Chinese customers and advanced US chips, as restrictions on chip access and end-users weaken revenue visibility and complicate new project development,” it said.\n\nThe agency added that data centres nearing completion could face delays in generating revenue, as operators typically purchase graphics processing units (GPUs) and finalise customer agreements usually towards the end of the development phase.\n\nIn contrast, conventional data centre owners that earn income from leasing space and providing power, cooling and connectivity under long-term contracts are likely to be less affected initially.\n\nHowever, should their tenants face prolonged financial difficulties, data centre owners could eventually see disruptions to rental payments, fewer lease renewals and lower occupancy rates.\n\nFitch Ratings said Southeast Asian governments will also have to strike a more delicate balance between attracting investments from Chinese technology companies and retaining access to advanced US technology.\n\nWhile Chinese-made chips, such as Huawei’s Ascend processors, could eventually help ease supply constraints, Fitch Ratings does not expect them to replace advanced Nvidia chips at overseas data centres anytime soon.\n\nRather than reducing overall demand for computing power, the agency expects US restrictions to accelerate China’s efforts to develop its own chips and alternative AI infrastructure.\n\nThe latest rules introduced by the US Bureau of Industry and Security require additional licences for shipments of certain advanced chips to Malaysia, Singapore, Indonesia and Thailand.\n\nUS chip giant Nvidia Corp and its manufacturing partners have reportedly put some server shipments to the four countries on hold while assessing the new requirements, Fitch Ratings noted.\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827596"
+    },
+    {
+      "id": "2026-11-27-1f8394",
+      "title": "Rosado delays ACE Market IPO launch following meltdown in data centre stocks",
+      "summary": "Rosado Bhd, a mechanical and electrical engineering firm, has deferred the launch of its ACE Market listing following Thursday’s meltdown in data centre stocks.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "investment",
+        "capital markets",
+        "sentiment"
+      ],
+      "published_at": "2026-11-27T04:06:18Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827589",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Rosado"
+      ],
+      "title_zh": "data centre股票暴跌后，Rosado推迟ACE市场IPO发行",
+      "content": "KUALA LUMPUR (Nov 27): Rosado Bhd, a mechanical and electrical engineering firm, has deferred the launch of its ACE Market listing following Thursday’s meltdown in data centre stocks.\n\nThe company was scheduled to launch its initial public offering (IPO) prospectus on Friday. Rosado is actively monitoring market conditions and will provide further updates in due course, according to its external investor relations firm. No new date for the launch was disclosed.\n\n“Recent volatility across global technology, data centre and artificial intelligence-related equities has weighed heavily on broader market sentiment and equity capital market conditions,” the firm said. “In light of these market conditions, the company considers it prudent to postpone the IPO.”\n\nBased in Selangor, Rosado provides mechanical, electrical, and plumbing — a suite of engineering services commonly known as MEP — for data centres that accounted for nearly all of its revenue in the past three years. The company also performs earthworks and other civil construction services.\n\nA *Financial Times* report that Nvidia had instructed its manufacturing partners to halt shipments of servers containing its chips to Malaysia, Singapore, Thailand and Indonesia raised concerns over data centre investments and triggered a selldown on Thursday.\n\nMyDCD Bhd (KL:MYDCD) and SKA Capital Bhd (KL:SKACAP) declined over 10% along with more than a dozen MEP firms with exposure to data centres. MN Holdings Bhd (KL:MNHLDG) alone lost nearly 20% on Thursday.\n\nMalacca Securities is the principal adviser, sponsor, managing underwriter and managing placement agent for the IPO while Kenanga is the joint underwriter and joint placement agent.\n\nEdited ByJason Ng\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827589",
+      "published_precision": "day"
     },
     {
       "id": "2026-11-27-9749c3",
@@ -1008,75 +1023,12 @@
       "content_url": "https://www.datacenterdynamics.com/en/news/iqm-to-deliver-radiance-r3-quantum-computer-to-qai-data-center-in-south-korea/"
     },
     {
-      "id": "2026-11-27-027b50",
-      "title": "Data centres become new mining boom, powering growth and inflation",
-      "summary": "Data centers are generating economic effects comparable to historical mining booms, driving regional growth, employment, and infrastructure investment while simultaneously contributing to inflationary pressures through energy demand and construction resource competition. The analogy highlights the dual nature of digital infrastructure as both economic stimulus and cost driver.",
-      "why_it_matters": "Policymakers in APAC resource economies must recalibrate fiscal and monetary frameworks to account for data center-driven demand surges that strain existing infrastructure and labor markets without generating commensurate export revenues like traditional commodity booms. The inflationary dimension may prompt central banks to maintain higher interest rates for longer, increasing data center financing costs and potentially triggering regulatory backlash if communities perceive digital infrastructure as extracting local resources without adequate local economic returns or environmental mitigation.",
-      "score": 80,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "power",
-        "investment",
-        "capacity",
-        "economy"
-      ],
-      "published_at": "2026-11-26T06:59:49Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/policy/economy/data-centres-become-new-mining-boom-powering-growth-and-inflation-20261126-p61hfu",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "数据中心成为新矿业繁荣，推动增长与通胀",
-      "summary_zh": "Data center 正在产生可与历史矿业繁荣相提并论的经济效应，推动区域增长、就业和基础设施投资，同时通过能源需求和建设资源竞争加剧通胀压力。这一类比突显了数字基础设施作为经济刺激和成本驱动因素的双重性质。",
-      "why_zh": "亚太资源经济体的政策制定者必须重新调整财政和货币框架，以应对 data center 驱动的需求激增，这些激增使现有基础设施和劳动力市场承压，却无法像传统商品繁荣那样产生相应的出口收入。通胀维度可能促使央行在更长时间内维持较高利率，增加 data center 融资成本，并可能在社区认为数字基础设施提取本地资源而未提供充分本地经济回报或环境缓解时引发监管反弹。",
-      "content": "Unprecedented spending on data centres has powered the biggest leap in private investment in 15 years and is propping up a weakening economy, sparking warnings that construction fuelled by the growing use of artificial intelligence is adding to inflation and increasing the risk of recession.\n\nThe new figures point to an increasingly two-speed economy, with a growing gap between the booming data centre industry and other businesses, and families that are struggling with rising costs.\n\nLoading...",
-      "content_url": "https://www.afr.com/policy/economy/data-centres-become-new-mining-boom-powering-growth-and-inflation-20261126-p61hfu"
-    },
-    {
-      "id": "2026-11-27-cd95f7",
-      "title": "US chip export crackdown imperils Asia-Pacific neoclouds",
-      "summary": "The US crackdown on chip exports is threatening Asia-Pacific neocloud providers—regional cloud companies that lease GPU-powered servers to AI startups and enterprises—by restricting their access to advanced Nvidia processors essential for competitive AI services. These operators lack the scale and lobbying power of global hyperscalers to secure alternative supply arrangements.",
-      "why_it_matters": "Neoclouds have been critical democratizing forces in APAC's AI ecosystem, enabling local startups and mid-market enterprises to access GPU compute without hyperscale commitments; their constriction would consolidate AI development resources within a handful of global platforms. The regulatory pressure may force regional neoclouds into riskier gray-market chip sourcing, accelerate partnerships with Chinese semiconductor vendors, or trigger consolidation as smaller operators exit, fundamentally altering how AI capacity reaches Asian markets below the hyperscale tier.",
-      "score": 85,
-      "heat": 1,
-      "regions": [
-        "global",
-        "australia"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "ai",
-        "cloud"
-      ],
-      "published_at": "2026-11-26T06:49:47Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/companies/infrastructure/us-chip-export-crackdown-imperils-asia-pacific-neoclouds-20261126-p61hgb",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "美国芯片出口管制危及亚太neoclouds",
-      "summary_zh": "美国芯片出口打击正威胁亚太 neocloud 提供商——向 AI 初创企业和企业出租 GPU 服务器的区域云公司——限制其获取对竞争性 AI 服务至关重要的先进 Nvidia 处理器。这些运营商缺乏全球 hyperscale 的规模与游说能力来获得替代供应安排。",
-      "why_zh": "Neocloud 一直是亚太 AI 生态系统中的关键民主化力量，使本地初创企业和中端市场企业无需 hyperscale 承诺即可获得 GPU 算力；其受限制将使 AI 开发资源集中在少数全球平台内。监管压力可能迫使区域 neocloud 进入风险更高的灰色市场芯片采购，加速与中国半导体供应商的合作，或引发 smaller operators 退出后的整合，从根本上改变 AI 容量如何到达 hyperscale 层级以下的亚洲市场。",
-      "content": "Data centre developers and neoclouds such as Firmus that operate in the Asia-Pacific have been warned they will face higher costs and delays as the US cracks down on exports of computer chips used to power artificial intelligence.\n\nFirmus, which has a small data centre in Singapore and intends to build more in Indonesia and Malaysia, is among the companies to be hit by new US rules designed to stop chips designed by Nvidia and other US manufacturers from benefiting China.\n\nLoading...",
-      "content_url": "https://www.afr.com/companies/infrastructure/us-chip-export-crackdown-imperils-asia-pacific-neoclouds-20261126-p61hgb"
-    },
-    {
       "id": "2026-11-27-9175b3",
       "title": "US chip curbs halt billions in data centre loans for Chinese firms",
       "summary": "Washington's latest semiconductor export restrictions have caused financing for data center projects involving Chinese companies to be suspended, with billions of dollars in loans now on hold. The funding freeze reflects lenders' uncertainty about the viability of deployments that depend on restricted advanced chips.",
       "why_it_matters": "Chinese data center operators and their international partners face a liquidity crunch that will delay or cancel projects across APAC, particularly in Malaysia, Singapore, and Indonesia where Chinese demand has driven significant capacity growth. Western banks and institutional lenders are retreating from China-linked infrastructure finance, creating a funding gap that state-backed Chinese financial institutions may struggle to fill entirely, potentially redrawing the capital flows that have underpinned regional data center construction.",
       "score": 85,
-      "heat": 2,
+      "heat": 4,
       "regions": [
         "china",
         "global"
@@ -1099,12 +1051,23 @@
           "name": "The Business Times",
           "url": "https://www.businesstimes.com.sg/international/global/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources",
           "type": "rss"
+        },
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/companies/infrastructure/us-chip-export-crackdown-imperils-asia-pacific-neoclouds-20261126-p61hgb",
+          "type": "html-list"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827596",
+          "type": "html-list"
         }
       ],
       "companies": [
         "ByteDance",
         "Alibaba",
-        "Tencent"
+        "Tencent",
+        "Fitch Ratings"
       ],
       "title_zh": "美国芯片限制暂停了对中国企业数十亿美元的数据中心贷款",
       "summary_zh": "华盛顿最新的半导体出口限制已导致涉及中国公司的 data center 项目融资被暂停，数十亿美元贷款目前处于搁置状态。资金冻结反映了贷款人对依赖受限先进芯片的部署可行性的不确定性。",
@@ -1154,7 +1117,72 @@
       ],
       "title_zh": "Sharon AI在澳大利亚为ESDS Software Solution部署8,208块GPU",
       "content": "Sharon AI has installed a fleet of GPUs for Indian cloud provider ESDS Software Solution in Sydney, Australia.\n\nAs per a regulatory filing by ESDS and reported by w.media, Sharon AI has installed a cluster of 8,208 Nvidia B300s for ESDS, and it is currently undergoing final testing.\n\nThe cluster is expected to be handed over in mid-December, with customer billing to begin in January 2027.\n\nESDS signed a contract with Sharon AI for the cluster in April 2026. Set to run for five years, Sharon AI said at the time it was a $1.25bn contract.\n\nRevenue was previously said to begin in Q3 2026, but ESDS said that the two mutually agreed to revise the schedule and wait for testing before accepting the cluster.\n\nESDS said it will pay Sharon AI approximately $21 million a month for the capacity, and will in turn receive customer payments of approximately $30m, leaving $9m per month in revenue before operating costs and tax. ESDS has already contracted the compute to its customers on a take-or-pay basis.\n\nSharon AI recently published its Q3 2026 earnings results for the period ending September 30, 2026. In its SEC filing, the company noted that it now has $1.68 billion in property and equipment assets, up from just $88.4m in December 2025.\n\nThis includes $89m in technology equipment, $928,198 in data center equipment, and $1.385bn of \"construction in progress.\" As of September 30, Sharon AI has 129MW of contract capacity across data centers in Australia and New Zealand. This includes a 15MW lease with GreenSquareDC in Australia, capacity in Equinix's SYD3 and SYD5 in Sydney, and 72MW at NextDC's M3 facility in Melbourne. The company also says it has signed a contract for 14MW in New Zealand, but does not share the provider.\n\nRevenue for the quarter was $9.93m, up from $506,747 in the same quarter the year prior. However, expenses were significant, with the company seeing a $37.46m loss from operations in the quarter, compared to $1.5m the year prior.\n\nThe quarterly report noted that Sharon AI is in \"an investment phase and is incurring material earnings losses, and its cash outflows in respect of investing activities continued to exceed cash inflows from operating activities ... During the third quarter of 2026, the Company accelerated the deployment of next-generation GPU clusters under long-term customer arrangements, resulting in substantial cash requirements ahead of expected revenue generation.\"\n\nThe company has a remaining performance obligation of $3.8bn, with 35 percent expected to be realized within 24 months and all of it within 6.5 years.\n\nThe neocloud listed on the Nasdaq stock exchange in February 2026 with a $125m IPO. According to that filing, the company had just 432 GPUs and 195 CPUs online across its footprint in Australia, as of September 2025.\n\nDuring the Q3 earnings call, CEO James Manning said that a 1,000-GPU cluster was accepted by a customer in August, and 30MW of capacity will be billed from January 2027.\n\nCommenting on another contract with an unnamed \"global technology customer,\" the first 20 percent of GPUs have been installed, tested, and accepted. \"Tranche two, which is the remaining 80 percent or so of the GPUs, the data hall is ready for service and installation is complete. Testing is in progress, with customer acceptance expected in December, and billing is expected to commence in January.\"\n\nFurther contracts include one signed with a US-based inference provider and global services company, with deployments planned in 2027.\n\nNvidia also has a six-year take-or-pay commitment with Sharon AI that underwrites a 72MW 40,000 GB300 deployment that is aimed to begin commissioning in early 2027.",
-      "content_url": "https://www.datacenterdynamics.com/en/news/8208-gpus-deployed-by-sharon-ai-for-esds-software-solution-in-australia/"
+      "content_url": "https://www.datacenterdynamics.com/en/news/8208-gpus-deployed-by-sharon-ai-for-esds-software-solution-in-australia/",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-11-27-027b50",
+      "title": "Data centres become new mining boom, powering growth and inflation",
+      "summary": "Data centers are generating economic effects comparable to historical mining booms, driving regional growth, employment, and infrastructure investment while simultaneously contributing to inflationary pressures through energy demand and construction resource competition. The analogy highlights the dual nature of digital infrastructure as both economic stimulus and cost driver.",
+      "why_it_matters": "Policymakers in APAC resource economies must recalibrate fiscal and monetary frameworks to account for data center-driven demand surges that strain existing infrastructure and labor markets without generating commensurate export revenues like traditional commodity booms. The inflationary dimension may prompt central banks to maintain higher interest rates for longer, increasing data center financing costs and potentially triggering regulatory backlash if communities perceive digital infrastructure as extracting local resources without adequate local economic returns or environmental mitigation.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "power",
+        "investment",
+        "capacity",
+        "economy"
+      ],
+      "published_at": "2026-11-26T06:59:49Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/policy/economy/data-centres-become-new-mining-boom-powering-growth-and-inflation-20261126-p61hfu",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "数据中心成为新矿业繁荣，推动增长与通胀",
+      "summary_zh": "Data center 正在产生可与历史矿业繁荣相提并论的经济效应，推动区域增长、就业和基础设施投资，同时通过能源需求和建设资源竞争加剧通胀压力。这一类比突显了数字基础设施作为经济刺激和成本驱动因素的双重性质。",
+      "why_zh": "亚太资源经济体的政策制定者必须重新调整财政和货币框架，以应对 data center 驱动的需求激增，这些激增使现有基础设施和劳动力市场承压，却无法像传统商品繁荣那样产生相应的出口收入。通胀维度可能促使央行在更长时间内维持较高利率，增加 data center 融资成本，并可能在社区认为数字基础设施提取本地资源而未提供充分本地经济回报或环境缓解时引发监管反弹。",
+      "content": "Unprecedented spending on data centres has powered the biggest leap in private investment in 15 years and is propping up a weakening economy, sparking warnings that construction fuelled by the growing use of artificial intelligence is adding to inflation and increasing the risk of recession.\n\nThe new figures point to an increasingly two-speed economy, with a growing gap between the booming data centre industry and other businesses, and families that are struggling with rising costs.\n\nLoading...",
+      "content_url": "https://www.afr.com/policy/economy/data-centres-become-new-mining-boom-powering-growth-and-inflation-20261126-p61hfu",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-11-27-cd95f7",
+      "title": "US chip export crackdown imperils Asia-Pacific neoclouds",
+      "summary": "The US crackdown on chip exports is threatening Asia-Pacific neocloud providers—regional cloud companies that lease GPU-powered servers to AI startups and enterprises—by restricting their access to advanced Nvidia processors essential for competitive AI services. These operators lack the scale and lobbying power of global hyperscalers to secure alternative supply arrangements.",
+      "why_it_matters": "Neoclouds have been critical democratizing forces in APAC's AI ecosystem, enabling local startups and mid-market enterprises to access GPU compute without hyperscale commitments; their constriction would consolidate AI development resources within a handful of global platforms. The regulatory pressure may force regional neoclouds into riskier gray-market chip sourcing, accelerate partnerships with Chinese semiconductor vendors, or trigger consolidation as smaller operators exit, fundamentally altering how AI capacity reaches Asian markets below the hyperscale tier.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "global",
+        "australia"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai",
+        "cloud"
+      ],
+      "published_at": "2026-11-26T06:49:47Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/companies/infrastructure/us-chip-export-crackdown-imperils-asia-pacific-neoclouds-20261126-p61hgb",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "美国芯片出口管制危及亚太neoclouds",
+      "summary_zh": "美国芯片出口打击正威胁亚太 neocloud 提供商——向 AI 初创企业和企业出租 GPU 服务器的区域云公司——限制其获取对竞争性 AI 服务至关重要的先进 Nvidia 处理器。这些运营商缺乏全球 hyperscale 的规模与游说能力来获得替代供应安排。",
+      "why_zh": "Neocloud 一直是亚太 AI 生态系统中的关键民主化力量，使本地初创企业和中端市场企业无需 hyperscale 承诺即可获得 GPU 算力；其受限制将使 AI 开发资源集中在少数全球平台内。监管压力可能迫使区域 neocloud 进入风险更高的灰色市场芯片采购，加速与中国半导体供应商的合作，或引发 smaller operators 退出后的整合，从根本上改变 AI 容量如何到达 hyperscale 层级以下的亚洲市场。",
+      "content": "Data centre developers and neoclouds such as Firmus that operate in the Asia-Pacific have been warned they will face higher costs and delays as the US cracks down on exports of computer chips used to power artificial intelligence.\n\nFirmus, which has a small data centre in Singapore and intends to build more in Indonesia and Malaysia, is among the companies to be hit by new US rules designed to stop chips designed by Nvidia and other US manufacturers from benefiting China.\n\nLoading...",
+      "content_url": "https://www.afr.com/companies/infrastructure/us-chip-export-crackdown-imperils-asia-pacific-neoclouds-20261126-p61hgb"
     },
     {
       "id": "2026-11-27-798e79",
@@ -1294,7 +1322,8 @@
       ],
       "title_zh": "Vertiv为AI数据中心市场扩展800VDC电源产品组合",
       "content": "Vertiv has expanded its 800VDC power portfolio to support the AI data center sector.\n\nThe expansion of its 800VDC offering will add systems for AI compute pods and data halls, building on the company’s initial offering, the PowerDirect 5000 Power Rack, announced in May. The system sits alongside the IT rack and can accept facility 480VAC, delivering 800VDC or ±400VDC. Vertiv said the power rack holds 30 hot-pluggable 30kW power supply units and an integrated battery backup unit designed to provide at least 50 seconds of hold-up time.\n\n“The 800VDC power train is not just a new power product or conversion methodology; it is a set of architectures and system designs,” said Scott Armul, chief product and technology officer at Vertiv. “Delivering it takes a comprehensive portfolio that brings together power conversion, energy storage, distribution, protection, controls, and safety.”\n\nThe company also unveiled the PowerDirect 3000, a 90kW DC-DC converter designed for installation inside compute racks. According to the company, the system can convert 800VDC into 54VDC for compute trays and has a peak efficiency of 98.5 percent. Vertiv claims the system will be deployed outside the IT racks, freeing up eight to 16 rack units for additional computing equipment while allowing operators to retain their existing AC infrastructure without a complete redesign.\n\nThe company also revealed information about its PowerDirect 9000 Power Centre, designed for AI compute pods. Vertiv said that the 1.5MW system is able to distribute power across an entire row or pod via DC busways and tap-off boxes. The system is also able to connect to Vertiv's EnergyCore Li5 800VDC battery cabinet, with each cabinet able to provide 200kW of backup.\n\nFinally, in the data hall, the company provided further details on its new solid-state transformer (SST) system. The PowerNexus MV SST is a 5MW solid-state transformer that can convert medium-voltage AC directly into 800VDC in just one stage. The system is containerized, liquid-cooled, and designed to sit outside the data center facility, which the company claims supports bidirectional power flow.\n\nVertiv added that the portfolio has several safety features to mitigate the dangers of a DC operating environment, including touch-proof busbars, high-voltage isolation, midpoint grounding, and ground-fault detection.\n\n“Different operators have different requirements, whether they’re building new AI facilities, upgrading existing sites, or supporting a mix of tenants and workloads,” said Kyle Keeper, SVP of Vertiv’s power management business unit. “The Vertiv 800VDC portfolio gives each of them an architecture that fits their needs. Whether deploying at the rack, compute pod, or data hall level, customers have the optionality to choose an approach that aligns with their existing infrastructure, deployment goals, and power requirements. This flexibility helps them meet today’s demands while creating a path to scale as their AI infrastructure evolves.”\n\nVertiv is not the only company to launch a medium-voltage UPS for the data center market in recent years. GE Vernova, Tesla, and On.energy have all launched similar products in recent months, seeking to secure a slice of the market.",
-      "content_url": "https://www.datacenterdynamics.com/en/news/vertiv-expands-800vdc-power-portfolio-for-ai-data-center-market/"
+      "content_url": "https://www.datacenterdynamics.com/en/news/vertiv-expands-800vdc-power-portfolio-for-ai-data-center-market/",
+      "published_precision": "day"
     },
     {
       "id": "2026-11-27-41dbc1",
@@ -1394,7 +1423,8 @@
       ],
       "title_zh": "新西兰能源公司Meridian投资Datagrid",
       "content": "New Zealand energy firm Meridian Energy has taken a stake in data center operator Datagrid.\n\nMeridian has invested US$30 million to secure an 11.27 percent equity stake in Datagrid, following Kiwi energy firm Mercury’s investment in July.\n\n\"Meridian was Datagrid’s first partner when the project launched in 2020, and now returns as a shareholder,\" Datagrid founder Rémi Galasso said. \"Meridian believed in Datagrid from day one, and we’re delighted to welcome them as a shareholder. With Meridian and Mercury both on board, Datagrid is partnered with two of NZ’s leading renewable generators.\"\n\nDatagrid is developing a 280MW data center campus on a 78,000 sqm (840,000 sq ft) site in Invercargill on New Zealand's South Island. Planning has been underway since 2021, and construction is set to start later this year.\n\nMeridian has also signed a 140MW Power Purchase Agreement option with Datagrid. If called, it would run for 15 years, commencing between July 2028 and January 2029.\n\n\"We have an opportunity to help integrate Datagrid’s development into the local community and the country’s energy system. Our focus is on supporting growth alongside the needs of existing consumers, energy affordability and security of supply,” said Meridian CEO Mike Roan. Roan has also been appointed as a director of Datagrid.\n\n## More in Investment / M&A / Financing\n\n- # Episode 2027 Trends and Outlooks: Europe",
-      "content_url": "https://www.datacenterdynamics.com/en/news/nz-energy-firm-meridian-invests-in-datagrid/"
+      "content_url": "https://www.datacenterdynamics.com/en/news/nz-energy-firm-meridian-invests-in-datagrid/",
+      "published_precision": "day"
     },
     {
       "id": "2026-11-27-3fea28",

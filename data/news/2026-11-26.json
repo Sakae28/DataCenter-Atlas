@@ -199,7 +199,7 @@
       "summary": "Nvidia has reportedly instructed manufacturing partners to stop sending servers containing its chips to Singapore, Malaysia, Thailand and Indonesia. The reported move came just over a week after the US Commerce Department’s Bureau of Industry and Security added controls on advanced semiconductor exports to those Southeast Asian markets and Brazil.",
       "why_it_matters": "A shipment stop would reach beyond chip vendors to server assemblers, distributors and data-centre customers awaiting deployments. It also shows how quickly new export controls can disrupt delivery schedules and compliance decisions across Southeast Asia’s AI infrastructure supply chain.",
       "score": 96,
-      "heat": 3,
+      "heat": 4,
       "regions": [
         "southeast-asia",
         "global"
@@ -227,6 +227,11 @@
           "name": "The Business Times",
           "url": "https://www.businesstimes.com.sg/international/global/nvidia-halts-chip-shipments-4-countries-south-east-asia-including-singapore-ft",
           "type": "rss"
+        },
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/companies-markets/data-centre-giants-singapore-play-down-double-whammy-us-chip-curbs-reported-nvidia-shipment-freeze",
+          "type": "html-list"
         }
       ],
       "companies": [
@@ -238,7 +243,8 @@
       "summary_zh": "据报道，Nvidia已指示制造合作伙伴停止向Singapore、Malaysia、Thailand和Indonesia运送搭载其芯片的服务器。此前一周多，美国商务部Bureau of Industry and Security刚刚针对上述东南亚市场及Brazil的advanced semiconductor出口出台了额外管制。",
       "why_zh": "停止发货的影响将超出芯片供应商，波及服务器组装商、分销商以及等待部署的数据中心客户。这也显示，新的出口管制可能迅速扰乱东南亚AI infrastructure供应链的交付进度与合规决策。",
       "content": "Multinational technology company Nvidia has reportedly told manufacturing partners to halt shipments of servers containing its chips to Singapore, Malaysia, Thailand, and Indonesia little over a week after the US Department of Commerce’s Bureau of Industry and Security (BIS) introduced additional controls for exports of advanced semiconductors to Southeast Asian countries and Brazil.\n\nAs reported by Reuters citing the Financial Times (FT), Nvidia partners, including Dell and Supermicro, are said to have told buyers in the four countries that Nvidia would not allow their orders to be shipped. According to people familiar with the matter, it’s unclear whether the halt is permanent or whether Nvidia and its partners are working through compliance requirements under the new rules.\n\nNvidia declined to comment to the FT, while Dell and Supermicro did not respond. None of the three firms responded to Reuters’ requests for comment.\n\nThe report emerged days after BIS amended the Export Administration Regulations and added seven businesses from Malaysia, Thailand, and Singapore to its Entity List.\n\nAs w.media reported this week, the companies targeted by BIS include MSFusion Sdn. Bhd., PT Megaspeed International, and Speedmatrix Sdn Bhd in Malaysia and Megaspeed (Thailand) Co., Ltd. in Thailand. In Singapore, Swiftdata Pte. Ltd., Megaspeed International Pte. Ltd., and Alibaba subsidiary Apex Enterprise Solutions (Singapore) Private Limited were added to the Entity List.\n\nBIS said that the businesses were added to the list because of the significant risk that they are or may become involved in diverting advanced computing commodities to unauthorized end uses or end users. Most of the companies have ties to Megaspeed, which is currently the subject of an investigation being led by the US Department of Justice with assistance from BIS. The company is being investigated for potential export control violations linked to suspected semiconductor diversion as per last week’s w.media report.\n\nThe Singapore-based cloud computing and artificial intelligence infrastructure provider said in a statement on its website that it takes its obligations under US export control laws extremely seriously and that it is committed to working constructively and transparently with the US government.\n\n“Megaspeed welcomes appropriate government scrutiny and is committed to demonstrating through concrete actions that it operates responsibly, transparently, and in accordance with applicable U.S. laws,” Tan Yong Pong, Megaspeed International Chairman and Chief Executive Officer, wrote in the statement.\n\nSingapore, Malaysia, Thailand, and Indonesia are key countries in the Southeast Asian data center market. While Arizton Advisory & Intelligence said in June 2026 that investment in the Southeast Asian data center market would grow from US$ 15.72 billion in 2025 to US$ 35.08 billion by 2031, the latest US restrictions on the region are likely to affect those projections as their full impact is felt.",
-      "content_url": "https://w.media/nvidia-partners-told-to-halt-server-shipments-to-four-southeast-asian-countries-report/"
+      "content_url": "https://w.media/nvidia-partners-told-to-halt-server-shipments-to-four-southeast-asian-countries-report/",
+      "published_precision": "day"
     },
     {
       "id": "2026-11-26-a76c19",
