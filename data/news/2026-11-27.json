@@ -4,9 +4,9 @@
   "hot": [
     "2026-11-27-4c7e2e",
     "2026-11-27-9175b3",
-    "2026-11-27-eb1ade",
-    "2026-11-27-9d3139",
-    "2026-11-27-172c52"
+    "2026-11-27-089347",
+    "2026-11-27-798e79",
+    "2026-11-27-eb1ade"
   ],
   "stories": [
     {
@@ -654,7 +654,7 @@
       "summary": "Fitch Ratings has assessed that Johor data center projects face differentiated risk levels under tightened US chip restrictions, with developments serving Chinese technology companies particularly exposed to financing and operational difficulties. The rating agency's analysis highlights how geopolitical factors are creating a two-tier market within Malaysia's fastest-growing data center corridor.",
       "why_it_matters": "Investors and lenders are now pricing geopolitical risk into Malaysian data center financing, potentially raising capital costs for China-linked projects while benefiting Western-aligned developments with more favorable terms. This bifurcation could reshape Johor's tenant mix and slow overall market growth if Chinese operators retreat or seek alternative chip access routes, undermining Malaysia's ambition to become a neutral regional hub.",
       "score": 90,
-      "heat": 1,
+      "heat": 3,
       "regions": [
         "southeast-asia",
         "global"
@@ -672,10 +672,21 @@
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/827596",
           "type": "html-list"
+        },
+        {
+          "name": "W.Media",
+          "url": "https://w.media/singapore-engaging-with-businesses-on-impact-of-us-chip-curbs/",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/data-centre-giants-singapore-play-down-double-whammy-us-chip-curbs-reported-nvidia-shipment-freeze",
+          "type": "rss"
         }
       ],
       "companies": [
-        "Fitch Ratings"
+        "Fitch Ratings",
+        "NVIDIA"
       ],
       "title_zh": "Fitch Ratings：柔佛data centre项目面临美国芯片限制的不同程度风险",
       "summary_zh": "Fitch Ratings 评估认为，在收紧的美国芯片限制下，Johor 的 data center 项目面临差异化的风险水平，其中服务中国科技公司的开发项目特别容易受到融资和运营困难的影响。该评级机构的分析突显了地缘政治因素如何在马来西亚增长最快的 data center 走廊内形成双层市场。",
@@ -1190,7 +1201,7 @@
       "summary": "Japan's data center market, forecast to grow from US$23.4 billion in 2024 to US$33.4 billion by 2030, is encountering organized opposition from urban residents concerned about noise, heat emissions, and land use. The resistance is spreading across Tokyo and other major cities where facilities are concentrated.",
       "why_it_matters": "Community opposition is emerging as a structural constraint on Japanese data center growth, potentially pushing development to secondary cities or rural areas with weaker grid connections and fiber infrastructure. Operators and local governments will need to invest in community engagement, design modifications, and compensation frameworks that add cost and complexity, while Japan's digital sovereignty ambitions may clash with democratic processes if federal authorities override local zoning decisions to maintain competitiveness with Asian rivals.",
       "score": 85,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "japan"
       ],
@@ -1212,13 +1223,19 @@
           "name": "The Business Times — Data Centres topic",
           "url": "https://www.businesstimes.com.sg/international/japans-data-centre-boom-faces-growing-revolt-urban-residents",
           "type": "html-list"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/japan-s-data-center-subsidies-to-weigh-local-impact-as-backlash-grows",
+          "type": "rss"
         }
       ],
       "title_zh": "Japan's data centre boom faces growing revolt from urban residents",
       "summary_zh": "日本 data center 市场预计将从 2024 年的 234 亿美元增长至 2030 年的 334 亿美元，但正遭遇城市居民的有组织反对，他们担心噪音、热排放和土地利用问题。这种抵制正在东京和其他设施集中的主要城市蔓延。",
       "why_zh": "社区反对正成为日本 data center 增长的结构约束，可能将开发推向电网连接和光纤基础设施较弱的二线城市或农村地区。运营商和地方政府需要投资于社区参与、设计修改和补偿框架，增加成本和复杂性，而如果联邦当局为保持与亚洲竞争对手的竞争力而推翻地方 zoning 决定，日本的数字主权雄心可能与民主进程发生冲突。",
       "content": "The country’s data centre market, measured by revenue, is expected to grow to US$33.4 billion by 2030 from US$23.4 billion in 2024\n\n#### Sharon Lee\n\n\\[KASHIWA, Japan\\] Until a few years ago, Susumu Goto’s house in Kashiwa, north-east of Tokyo, looked out on a grassy field where neighbours played baseball and football.\n\nToday, a couple of 31 m tall data centres owned by Hong Kong-based asset manager PAG loom in front of it. At least once a month, tests of backup generators send black fumes into the sky and the smell of burning fuel hangs in the air.\n\n“Every morning when I step outside, my whole view is swallowed up by the buildings,” said the retired auto mechanic. “It feels oppressive. Seeing that day after day takes a real mental toll.” Each building is the size of a large warehouse but as tall as a 10-storey apartment block.\n\nLoose regulation and political stability have made Japan a magnet for data centre investment even as other countries have put administrative brakes on the industry.\n\nBut about 60 per cent of data centres are in and around the densely populated Tokyo metropolitan area, home to about 37 million people, and growing opposition from residents has prompted a review of an industry the government is counting on to drive economic growth.\n\nAn action plan aimed partly at heading off disputes is due to be finalised by year-end. Industry group Japan Data Centre Council as well as Tokyo and several other local governments have also drawn up best-practice guidelines this year as data centres have crept ever closer to homes.\n\n### Disaster zone\n\nIn Tokyo’s Koto ward, near Tokyo Bay, Ayano Sasaki worries about what will happen once Singapore-based Empyrion Digital finishes its 51-metre data centre, due for completion in 2029.\n\nHer apartment building stands 3.7 m from the site of the planned facility, where 1.2 million litres (317,000 gallons) of heavy oil — enough to fill three 25-metre pools — will be buried underground. The area is designated as both flood-prone and among the capital’s highest earthquake-risk zones.\n\n“It’s incredible that something like this can be built here without any special regulations,” said Sasaki, a 37-year-old nurse.\n\nResidents in Koto have filed appeals with Tokyo demanding binding rules on noise, heat, fuel safety and the placement of data centres. The petitions are awaiting deliberation in the metropolitan assembly.\n\nEmpyrion referred questions about the data centre to local consulting firm USI Engineering, which said the site was chosen “after reviewing regulatory compliance, infrastructure conditions and environmental impact.”\n\nConsultancy JLL expects Japan’s data centre market, measured by revenue, to grow to US$33.4 billion by 2030 from US$23.4 billion in 2024, representing average annual growth of 6.7 per cent.\n\n### Too close for comfort\n\nOn a recent afternoon, six backup generators facing Goto’s house fired up for a test run, belching out black smoke and hot air, with a jet-engine-like whine.\n\n“I can’t stand the noise, so I close the windows or leave the house to escape it,” the 76-year-old said, looking out from his second-floor window. Exhaust settles on his laundry, he said, and the smell can be overpowering.\n\nGoto’s plea to the city to push the developer to locate the underground fuel tanks towards the middle of the roughly 10-hectare site, farther from homes, went nowhere. The data centres sit among hundreds of houses, some farmland and a baseball field.\n\nThe generators are tested whenever a new tenant moves in, and over the past two months they ran for some 110 hours combined. Two more data centres are planned, meaning the tests will only multiply.\n\n“As long as this continues, I’ll keep fighting to protect our living situation, maybe until the day I die,” Goto said.\n\nAsked whether proximity to residential areas was considered when selecting a site, PAG said: “We carefully consider numerous factors... including local environmental and community impact, and we work with city, prefectural and community leaders to understand their views before work commences.”\n\nPAG said it meets monthly with residents and that it had taken steps to address concerns, including erecting sound barriers and curtailing the hours of generator testing.\n\n“(We) will continue to engage with residents to address their concerns,” it said.\n\n### Fighting it in court\n\nIn Inzai city, between Tokyo and Narita airport, Junichi Takeda and fellow residents are going a step further by taking their issue to court.\n\nBritain’s Colt Data Centre Services began construction this year on a 32-megawatt facility that will rise directly in front of Takeda’s apartment 11 metres away, blocking the view from his spacious balcony.\n\nTakeda and fellow plaintiffs are suing the city and Japan ERI, a government-authorised building inspection and certification company, arguing the project was wrongly permitted as an office rather than a factory or warehouse — a classification that would have barred construction there.\n\n“Japan hasn’t established the proper laws,” said their lawyer, Satoshi Oikawa. “That’s why you’re seeing huge data centres being planned in residential areas or in front of train stations. That’s threatening people’s lives, and their rights. It’s a big problem.”\n\nInzai city and Japan ERI declined to comment because the cases are ongoing.\n\nCampaigners say the Inzai case could set a precedent for how — or whether — Japanese courts will police the office-zoning loophole developers have used nationwide. For now, residents are scrambling to raise awareness among the broader public with a simple warning: your community could be next. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
-      "content_url": "https://www.businesstimes.com.sg/international/japans-data-centre-boom-faces-growing-revolt-urban-residents"
+      "content_url": "https://www.businesstimes.com.sg/international/japans-data-centre-boom-faces-growing-revolt-urban-residents",
+      "published_precision": "day"
     },
     {
       "id": "2026-11-27-94bec4",
