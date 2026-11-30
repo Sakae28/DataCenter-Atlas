@@ -2,8 +2,8 @@
   "date": "2026-11-29",
   "generated_at": "2026-11-29T08:52:48Z",
   "hot": [
-    "2026-11-29-6956d5",
     "2026-11-29-5b5e7d",
+    "2026-11-29-6956d5",
     "2026-11-29-77abd9",
     "2026-11-29-40fe26",
     "2026-11-29-192750"
@@ -15,7 +15,7 @@
       "summary": "Nvidia CEO Jensen Huang testified before Chinese regulators regarding the company's compliance with US export controls, while the story bundle also covers Philippine political developments and Bangkok's automotive exhibition.",
       "why_it_matters": "Huang's direct engagement with Chinese authorities underscores Nvidia's precarious balancing act between Washington's restrictions and Beijing's market demands, with any regulatory settlement potentially establishing precedents that constrain or enable other US chipmakers' China strategies.",
       "score": 85,
-      "heat": 1,
+      "heat": 2,
       "regions": [
         "china",
         "global"
@@ -32,6 +32,11 @@
         {
           "name": "Nikkei Asia",
           "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/jensen-huang-s-china-testimony-duterte-trial-bangkok-motor-show",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/jensen-huangs-nvidia-comeback-tour-takes-him-hostile-us-congress",
           "type": "rss"
         }
       ],

@@ -1,0 +1,467 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T09:58:03Z",
+  "hot": [
+    "2026-11-30-3b45fc",
+    "2026-11-30-839c92",
+    "2026-11-30-3affde",
+    "2026-11-30-77b7ea",
+    "2026-11-30-2acb2f"
+  ],
+  "stories": [
+    {
+      "id": "2026-11-30-88f4d4",
+      "title": "Residents call on Wilson to halt data centre projects",
+      "summary": "Local residents in an unspecified jurisdiction have petitioned official Wilson to halt data center developments, citing environmental and community concerns. The opposition reflects intensifying grassroots resistance to data center proliferation across multiple APAC markets as project scales and power demands grow.",
+      "why_it_matters": "Grassroots opposition is becoming a systemic risk factor that can delay or derail projects even after regulatory approvals, particularly in jurisdictions with strong local governance traditions. Developers who fail to engage communities early may face costly litigation or political intervention, while markets with established social license frameworks like Singapore may gain competitive advantage over more contested locations.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "data center",
+        "regulation",
+        "community opposition",
+        "development"
+      ],
+      "published_at": "2026-11-30T09:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/companies/infrastructure/residents-call-on-wilson-to-halt-data-centre-projects-20261130-p61hym",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Wilson"
+      ],
+      "title_zh": "居民呼吁Wilson叫停数据中心项目",
+      "summary_zh": "某未指明司法管辖区的当地居民已请愿官员 Wilson 停止 data center 开发， citing 环境和社区关切。随着项目规模和电力需求的增长，这种反对反映了亚太多个市场对 data center 激增日益强烈的基层抵制。",
+      "why_zh": "基层反对正成为系统性风险因素，即使在监管批准后也可能延迟或破坏项目，特别是在具有强大地方治理传统的司法管辖区。未能及早与社区接触的开发商可能面临昂贵的诉讼或政治干预，而像新加坡这样具有成熟社会许可框架的市场可能比更具争议性的地点获得竞争优势。",
+      "content": "Victorians fed up with data centres being built in suburban neighbourhoods will ask the new Liberal government to halt projects already under way as they demand stricter rules on developments.\n\nFormer premier Ben Carroll introduced rules requiring 150-metre buffers from homes for new data centre proposals, but residents want new Premier Jess Wilson to apply similar rules to projects already in the planning stages.\n\nLoading...",
+      "content_url": "https://www.afr.com/companies/infrastructure/residents-call-on-wilson-to-halt-data-centre-projects-20261130-p61hym"
+    },
+    {
+      "id": "2026-11-30-3affde",
+      "title": "Nvidia-backed AI chip designer MediaTek seeks US$1.4 bil loan",
+      "summary": "MediaTek is negotiating a NT$45 billion syndicated loan to fund its expansion into custom AI chip design for data centers, leveraging its relationship with Nvidia as an investor and technology partner. The move represents a strategic pivot for Taiwan's largest chip designer beyond its traditional mobile processor stronghold into the high-margin data center market.",
+      "why_it_matters": "MediaTek's push into data center ASICs intensifies competition with Broadcom and Marvell for custom AI silicon contracts, potentially lowering costs for Chinese cloud providers seeking alternatives to restricted Nvidia GPUs. The loan size signals confidence from Taiwanese banks despite geopolitical risks, and success could accelerate the island's shift from pure foundry dominance toward chip design services.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "investment",
+        "data center"
+      ],
+      "published_at": "2026-11-30T09:32:15Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827919",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "MediaTek",
+        "NVIDIA"
+      ],
+      "title_zh": "NVIDIA支持的AI芯片设计公司MediaTek寻求14亿美元贷款",
+      "summary_zh": "MediaTek 正在谈判一笔 450 亿新台币的银团贷款，用于资助其向 data center 定制 AI chip 设计的扩张，利用其作为投资者和技术合作伙伴与 Nvidia 的关系。这一举措代表着台湾最大芯片设计公司从其传统移动处理器优势领域向高利润 data center 市场的战略转型。",
+      "why_zh": "MediaTek 进军 data center ASIC 加剧了与 Broadcom 和 Marvell 争夺定制 AI silicon 合同的竞争，可能为寻求受限 Nvidia GPU 替代方案的中国云提供商降低成本。贷款规模表明台湾银行尽管面临地缘政治风险仍有信心，而成功可能加速该岛从纯代工主导向芯片设计服务的转变。",
+      "content": "(Nov 30): MediaTek Inc is in talks with banks for a syndicated loan of around NT$45 billion (RM5.63 billion), according to people familiar with the matter, as Taiwan’s largest semiconductor designer steps up its push into custom artificial intelligence chips for data centres.\n\nProceeds from the planned borrowing will be for general working capital purposes, said the people, who asked not to be identified discussing private information. Talks are ongoing and the details could change, they added.\n\nMediaTek, which is the island’s second-largest firm after Taiwan Semiconductor Manufacturing Co, has been bolstering its liquidity as it looks to partner with major tech firms seeking to build their own AI chips. Just months ago the company sold a US$3.9 billion (RM16.08 billion) zero-coupon convertible bond, in which Nvidia Corp bought US$3.5 billion. That facility would be used to procure raw materials in foreign currencies.\n\nMediaTek declined to comment.\n\nLed by former TSMC chief Rick Tsai, MediaTek has collaborated closely with Nvidia in the past and has committed to using Nvidia’s NVLink Fusion and other technologies in helping its future data centre customers.\n\nMediaTek has emerged as a key beneficiary of a push by technology companies to design custom semiconductors, using its expertise in mobile processors to participate in the AI infrastructure rush.\n\nNow a partner of Google on data centre semiconductors, MediaTek has started shipping its first customised AI chip and said it expects revenue of US$2.5 billion from the new business in the fourth quarter.\n\nOverall, it expects its customised AI chip sales to reach about US$16 billion in 2027, or the upper limit of its previous guidance that called for the firm to win 15% to 20% of the US$80 billion market, Tsai said last month.\n\nA rare borrower in Taiwan’s syndicated loan market, MediaTek is seeking funds just as a wave of tech-sector borrowing tests bank liquidity, prompting lenders to push for higher margins to offset elevated funding costs.\n\n*Uploaded by Arion Yeow*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827919"
+    },
+    {
+      "id": "2026-11-30-ef0da2",
+      "title": "Tenaga Nasional, Google explore clean energy, AI partnership",
+      "summary": "Malaysia's national utility Tenaga Nasional and Google have signed an MOU to jointly explore renewable energy procurement and AI-powered grid optimization solutions. The partnership could address one of the critical constraints on Malaysia's data center growth by securing clean power supply while applying Google's AI capabilities to utility operations.",
+      "why_it_matters": "Google's involvement validates Malaysia as a priority market and may establish a template for how hyperscalers secure renewable energy in markets with limited green power availability. The AI grid applications could reduce TNB's technical losses and defer capital expenditure, but the deal also raises competitive concerns if Google gains preferential dispatch or pricing terms unavailable to local colocation operators.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "renewable energy",
+        "ai",
+        "hyperscale",
+        "partnership"
+      ],
+      "published_at": "2026-11-30T08:31:50Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827904",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Tenaga Nasional",
+        "Google"
+      ],
+      "title_zh": "Tenaga Nasional与Google探索清洁能源及AI合作",
+      "summary_zh": "马来西亚国家电力公司 Tenaga Nasional 和 Google 已签署谅解备忘录，共同探索可再生能源采购和 AI 驱动的电网优化解决方案。该合作可能通过确保清洁电力供应同时将 Google 的 AI 能力应用于公用事业运营，解决马来西亚 data center 增长的关键制约因素之一。",
+      "why_zh": "Google 的参与证实了马来西亚作为优先市场的地位，并可能为 hyperscale 企业如何在绿色电力有限的市场获取可再生能源建立模板。AI 电网应用可能降低 TNB 的技术损耗并推迟资本支出，但如果 Google 获得本地 colocation 运营商无法获得的优先调度或定价条款，该交易也会引发竞争担忧。",
+      "content": "KUALA LUMPUR (Nov 30): Tenaga Nasional Bhd (KL:TENAGA) and Google have signed a memorandum of understanding to explore renewable energy supply and artificial intelligence (AI) solutions in Malaysia.\n\nAccording to a statement by Tenaga on Monday, under the partnership, it will explore developing additional renewable energy capacity through the Corporate Renewable Energy Supply Scheme (CRESS) to meet Google's clean energy needs.\n\nThe companies will also assess round-the-clock clean energy supply and on-site or off-grid power generation options for Google's potential future data centres in Malaysia.\n\nTenaga will also use Google Cloud's AI and cybersecurity capabilities to improve electricity network monitoring, anticipate disruptions and strengthen grid reliability.\n\nGoogle is investing US$15 billion (RM61.8 billion) in Malaysia in 2027 and 2028 to expand its digital infrastructure through new data centre campuses in Selangor and Negeri Sembilan.\n\nThis follows its 2024 announcement of a US$2 billion investment to develop its first data centre and cloud services infrastructure in Malaysia.\n\nThe partnership comes as the government has approved a requirement for data centres to use at least 30% renewable energy, Deputy Prime Minister Datuk Seri Fadillah Yusof said in October.\n\nFadillah, who is also the energy transition and water transformation minister, said the requirement is based on data centres' total capacity or energy consumption.\n\nOperators are also encouraged to generate their own electricity through solar power to avoid shifting the cost of rising energy demand to other consumers.\n\nTenaga president and chief executive officer Datuk Seri Shamsul Ahmad said the partnership would support Malaysia's energy transition and growing electricity demand from the digital economy.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827904"
+    },
+    {
+      "id": "2026-11-30-becc46",
+      "title": "Nvidia urged to be transparent about Megaspeed, says Johari Ghani",
+      "summary": "Malaysian Investment Minister Johari Abdul Ghani has publicly pressed Nvidia to increase transparency about its Malaysian distributor Megaspeed, which has faced allegations of involvement in restricted chip diversion schemes. The government intervention signals Kuala Lumpur's sensitivity to reputational risks that could threaten its data center investment pipeline.",
+      "why_it_matters": "The minister's direct intervention elevates Megaspeed from a commercial dispute to a bilateral trade issue, potentially accelerating Nvidia's supply chain restructuring in Southeast Asia. Other distributors in the region face intensified vetting, while Malaysian data center operators may need to demonstrate more rigorous vendor selection processes to maintain access to US technology and international financing.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "transparency",
+        "data center"
+      ],
+      "published_at": "2026-11-30T06:35:52Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827878",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA",
+        "Megaspeed"
+      ],
+      "title_zh": "Johari Ghani称NVIDIA需对Megaspeed保持透明",
+      "summary_zh": "马来西亚投资部长 Johari Abdul Ghani 已公开敦促 Nvidia 增加对其马来西亚分销商 Megaspeed 的透明度，该公司面临参与受限芯片转移计划指控。政府干预表明吉隆坡对可能威胁其 data center 投资管道的声誉风险高度敏感。",
+      "why_zh": "部长的直接干预将 Megaspeed 从商业争端提升为双边贸易问题，可能加速 Nvidia 在东南亚的供应链重组。该地区其他分销商面临更严格的审查，而马来西亚 data center 运营商可能需要展示更严格的供应商选择流程，以维持对美国技术和国际融资的获取。",
+      "content": "SHAH ALAM (Nov 30): The government has urged Nvidia to be more transparent about its purchasing companies, amid issues involving the firm Megaspeed, said Investment, Trade and Industry Minister Datuk Seri Johari Abdul Ghani.\n\nJohari said such cooperation is essential to enable Malaysia to enforce regulations effectively, thereby protecting the interests of the country’s data centre industry.\n\nHe said local data centre operators should be careful and avoid engaging with the seven companies sanctioned by the US.\n\n“Hence, Nvidia needs to be transparent in its transactions. Furthermore, we (domestic investors) must also be transparent in our business dealings, as a lack of transparency could create problems for the country.\n\n“Engaging in ‘under-the-table’ or ‘back-door’ deals is simply not acceptable,” he told reporters during Toyota’s new local supplier programme memorandum of understanding signing ceremony here on Monday.\n\nJohari said Malaysia currently has 117 data centres, with about 55 to 56 already in operation, while the rest are in the development phase.\n\nMeanwhile, he said the US ban on the seven blacklisted firms over the purchase of high-performance artificial intelligence (AI) chips from Nvidia might be temporary.\n\nPreviously, the Ministry of Investment, Trade and Industry (Miti) said it had never granted any clearance to the Singapore-based Megaspeed International Pte Ltd or its Malaysian affiliate Speedmatrix Sdn Bhd.\n\nMiti said Speedmatrix is a data centre tenant in Malaysia and brings in its own servers and AI chips to the country for its operations.\n\nIn another development, Johari said the policy on imported cars for local assembly (completely knocked down or CKD) is expected to be presented at the Cabinet meeting next year.\n\nHe was previously reported as saying that Miti would re-evaluate its approach to granting CKD incentives to ensure that these facilities prioritise actual component manufacturing activities in Malaysia.\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827878"
+    },
+    {
+      "id": "2026-11-30-77b7ea",
+      "title": "Frankly Speaking: Financing jitters may cloud DC ambitions",
+      "summary": "Regional banks are reportedly applying stricter underwriting standards to data center financing amid regulatory uncertainty surrounding US chip restrictions and end-user verification requirements. The tightening follows a period of rapid capital deployment that saw some lenders reduce collateral requirements and accelerate approval timelines to capture market share.",
+      "why_it_matters": "A financing squeeze would hit mid-tier colocation operators hardest, as hyperscalers can still tap global capital markets or vendor financing. The scrutiny may force a shakeout among speculative projects in Indonesia and Thailand that lack anchor tenants, while established players with proven cash flows could acquire distressed assets at discounted valuations.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "data center",
+        "investment",
+        "regulation",
+        "financing"
+      ],
+      "published_at": "2026-11-30T05:30:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827817",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "直言不讳：融资紧张或使数据中心雄心蒙上阴影",
+      "summary_zh": "据报道，由于美国芯片限制和最终用户验证要求带来的监管不确定性，区域银行正在对 data center 融资实施更严格的承销标准。这一收紧是在一段快速资本部署期之后出现的，当时一些贷款机构为抢占市场份额而降低了抵押品要求并加快了审批时间。",
+      "why_zh": "融资紧缩将对中型 colocation 运营商打击最大，因为 hyperscale 企业仍可利用全球资本市场或供应商融资。这种审查可能迫使印尼和泰国缺乏主力租户的投机项目出现洗牌，而拥有稳定现金流的成熟玩家可能以折价估值收购困境资产。",
+      "content": "This article first appeared in The Edge Malaysia Weekly on November 30, 2026 - December 6, 2026\n\nThe hype surrounding the data centre theme could take another hit as banks are reportedly tightening their purse strings on DC financing, subjecting projects to greater scrutiny amid rising regulatory uncertainties. This comes on the back of tougher US restrictions aimed at curbing Chinese companies’ access to advanced US chips through Southeast Asian nations.\n\nSentiment has further deteriorated following reports that Nvidia Corp had instructed its manufacturing partners to halt shipments of servers containing its chips to Malaysia, Singapore, Thailand and Indonesia, although the development has yet to be verified by the chipmaker.\n\nBloomberg, citing sources, reported that banks are seeking further details from clients on the end users of their chips and requiring evidence of compliance with stricter export control rules imposed by the US Commerce Department. If strictly enforced, it will be more challenging for businesses across the DC supply chain to secure financing for various types of DC-related jobs.\n\nBeyond financing constraints, the latest US move could also have implications for Malaysia’s DC ambitions.\n\nLast Thursday, Fitch Ratings flagged varying risks facing DC projects in Johor, particularly those catering to Chinese technology companies, which are more exposed to potential financing and operational challenges. The credit rating agency warned that operators serving affected Chinese customers may need to find alternative clients, potentially at lower rates, or offer computing services using less advanced chips where permitted.\n\nCertainly, occupancy rates, rental yields and project returns may come under pressure, especially for developments with significant exposure to Chinese tech firms. The bigger question is whether Malaysia — a key player in the regional DC investment landscape — could lose some of its shine as an investment destination.\n\nData from the Malaysian Investment Development Authority shows that investments in DC and cloud computing surged 44.5% year on year to RM123.5 billion across 86 approved projects in the first nine months of 2026, accounting for 35.2% of the total approved investments.\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827817"
+    },
+    {
+      "id": "2026-11-30-9d679f",
+      "title": "Malaysia to support, comply with US rules on data centres — deputy minister",
+      "summary": "Malaysia's deputy investment minister affirmed the country will adhere to US regulations governing data centers utilizing American chip technology, signaling alignment with Washington's export control framework. The statement follows scrutiny over potential diversion of restricted semiconductors through Malaysian facilities to Chinese end users.",
+      "why_it_matters": "The explicit compliance pledge reduces regulatory risk for US chipmakers and hyperscalers operating in Malaysia, but increases compliance burdens for local operators who must now implement stricter customer screening. Malaysia's positioning as a 'trusted' hub could attract diverted investment from markets perceived as higher-risk, though the enforcement credibility will depend on visible actions rather than statements.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "data center",
+        "regulation",
+        "chips",
+        "us restrictions"
+      ],
+      "published_at": "2026-11-30T05:15:57Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827854",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "副部长称马来西亚将支持并遵守美国关于数据中心的规则",
+      "summary_zh": "马来西亚投资部副部长确认该国将遵守管理使用美国芯片技术 data center 的美国法规，表明与华盛顿出口管制框架保持一致。该声明是在对受限半导体可能通过马来西亚设施转移给中国最终用户的审查之后发表的。",
+      "why_zh": "这一明确的合规承诺降低了在马来西亚运营的美国芯片制造商和 hyperscale 企业的监管风险，但增加了本地运营商的合规负担，他们现在必须实施更严格的客户筛选。马来西亚作为\"可信\"枢纽的定位可能吸引从被视为高风险市场转移的投资，尽管执法可信度将取决于可见行动而非声明。",
+      "content": "KUALA LUMPUR (Nov 30): Malaysia will support and comply with rules set by the US regarding the operation of data centres that use chip technology from that country, according to the Ministry of Investment, Trade and Industry (Miti).\n\nDeputy Minister Sim Tze Tzin said the stance is in line with the government's decision to have all data centre operators in Malaysia comply with regulations issued by the US Bureau of Industry and Security (BIS).\n\nHe explained that the BIS had directed five countries, namely Malaysia, Indonesia, Thailand, Brazil and Singapore, to comply with the interim final rule for data centres using advanced chips of five nanometres and below.\n\n\"If they want to operate in Malaysia using chips from the US, they have to follow those regulations here in Malaysia as we want to follow the rules and comply with the regulations from the US because this is their technology and they have the right,\" he said during a question-and-answer session in the Dewan Negara on Monday.\n\nThis was the decision made by the Malaysian Investment Development Authority (Mida) and Miti, and all data centre operators in Malaysia must comply with the regulations, Sim said in reply to a supplementary question from Senator Datuk Ng Keng Heng on the impact of US sanctions on data centre projects, particularly in Johor, as well as the steps taken by the ministry following Mida's directive to all data centre operators in Malaysia not to rent out space, host or provide any services to companies listed by the US.\n\nHe said the government is constantly monitoring the dynamics of global demand in the artificial intelligence (AI), electrical and electronics sectors, including developments related to data centre investments, and assessing potential risks to the country's export performance by 2027.\n\nHe also said that in principle, the government recognises that the technology and semiconductor industries are cyclical in nature.\n\n\"Although the surge in AI-based data centre investments and semiconductor exports is the main catalyst for current growth, Miti has formulated several balanced strategic approaches to ensure that Malaysia is not exposed to the risk of a sudden economic slowdown,\" he said.\n\nHe added that the government will continue to proactively drive and monitor the development of global technology investment flows and work closely with industries to ensure the growth of the country's digital and semiconductor sectors remains balanced, sustainable and resilient.\n\nHe was replying to a question from Senator Tan Sri Low Kian Chuan who asked Miti to state the extent to which the Malaysian economy is exposed to the risk of a slowdown or sudden decline in global investment in the field of AI, given that the country has received approval for large-scale investments in the development of data centres and has recorded an increase in semiconductor exports which is also driven by AI-related demand.\n\n*For more Parliament stories, click here.*\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827854"
+    },
+    {
+      "id": "2026-11-30-2acb2f",
+      "title": "Nvidia supplier Ibiden bets $12.5bn on AI chip substrate capacity",
+      "summary": "Japanese semiconductor materials supplier Ibiden plans to invest approximately $12.5 billion to expand production capacity for AI chip substrates, the critical packaging components that connect advanced GPUs to circuit boards. The investment signals deepening supply chain bottlenecks for high-end AI hardware as demand outstrips specialized manufacturing capacity.",
+      "why_it_matters": "Substrate shortages have emerged as a hidden constraint on Nvidia and AMD GPU shipments, and Ibiden's bet validates that this bottleneck will persist for years. Rivals like Shinko Electric and Taiwan's Unimicron face pressure to match these spending levels, while data center operators may see extended lead times for AI server deployments regardless of chip availability.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "japan",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "capacity",
+        "investment"
+      ],
+      "published_at": "2026-11-30T09:58:03Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA",
+        "Ibiden"
+      ],
+      "title_zh": "NVIDIA供应商Ibiden押注125亿美元于AI chip substrate产能",
+      "summary_zh": "日本半导体材料供应商 Ibiden 计划投资约 125 亿美元，用于扩大 AI chip substrate 的生产产能，这类 substrate 是将高端 GPU 连接到电路板的关键封装组件。该投资表明，随着需求超过专业制造能力，高端 AI hardware 的供应链瓶颈正在加深。",
+      "why_zh": "Substrate 短缺已成为 Nvidia 和 AMD GPU 出货的隐性制约因素，Ibiden 的大手笔投资证实这一瓶颈将持续数年。Shinko Electric 和台湾 Unimicron 等竞争对手面临匹配这些支出水平的压力，而 data center 运营商可能会发现，无论芯片供应如何，AI server 部署的交货时间都会延长。",
+      "content": "Japan manufacturer to construct 4 buildings as it races to meet strong demand\n\nJapan's Ibiden supplies chip tech to the likes of Nvidia and Intel. (Nikkei montage/Source photo by Yuki Nakao)\n\nYUKI NAGANAWA\n\nNovember 30, 2026 16:09 JST\n\nGifu, Japan -- Japanese chip substrate maker and Nvidia supplier Ibiden said on Monday that it plans to set up four new factory buildings in central Japan's Gifu prefecture to ramp up production of its core semiconductor component, integrated circuit package substrates.",
+      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity"
+    },
+    {
+      "id": "2026-11-30-b34c66",
+      "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+      "summary": "Financial institutions across Europe and Asia are increasing investment in domestic data infrastructure and 'data repatriation' initiatives to reduce reliance on US-based cloud providers, driven by recent high-profile outages and geopolitical tensions. The spending shift encompasses both sovereign cloud deployments and regional data center capacity expansion to keep sensitive information within jurisdictional boundaries.",
+      "why_it_matters": "The repatriation trend creates a new demand segment for local and regional colocation operators distinct from hyperscale cloud growth, potentially favoring providers with strong in-country compliance credentials. US cloud giants may face pressure to localize more infrastructure and offer sovereign cloud variants, while the fragmentation of data storage could increase costs for multinational banks but reduce systemic vulnerability to single-provider failures or political leverage.",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "data sovereignty",
+        "cloud",
+        "regulation",
+        "investment"
+      ],
+      "published_at": "2026-11-30T07:18:41Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+      "summary_zh": "欧洲和亚洲的金融机构正增加对国内数据基础设施和\"数据遣返\"计划的投资，以减少对美国云提供商的依赖，这是由近期引人注目的中断事件和地缘政治紧张局势驱动的。支出转变涵盖主权云部署和区域 data center 容量扩展，以将敏感信息保留在司法管辖区边界内。",
+      "why_zh": "遣返趋势为本地和区域 colocation 运营商创造了一个不同于 hyperscale 云增长的新需求细分市场，可能有利于具有强大国内合规资质的服务提供商。美国云巨头可能面临本地化更多基础设施和提供主权云变体的压力，而数据存储的碎片化可能增加跨国银行的成本，但降低对单一供应商故障或政治杠杆的系统性脆弱性。",
+      "content": "Recent outages and geopolitical tensions have accelerated spending plans\n\n\\[LONDON\\] Top banks in Europe and Asia plan to spend to regain greater control over customer data, shifting investment from public cloud storage toward so-called sovereign-cloud infrastructure and domestic data centres to reduce dependence on US cloud providers.\n\nBig European and Asian banks are set to increase spending on data repatriation by 51 per cent per year to an average of US$196 million each by 2029, US data store firm Everpure said. It cited a poll of 371 C-suite executives from Europe and Asia combined with its analysis of banks’ published revenues and IT spending.\n\nEverpure did not provide spending data for previous years.\n\nMicrosoft’s outage on Nov 13 that prevented banks worldwide from accessing emails highlighted the risks of the financial system’s dependence on a handful of large cloud providers.\n\nThe leak of a vast trove of Deutsche Bank’s internal records, which prompted an investigation by Germany’s data protection authority, as well as global regulators’ scrutiny of the risks from AI-boosted hacks also show how lenders’ ability to protect data is under the microscope.\n\n“Everybody’s reassessing their trust relationships with the major cloud providers,” said Alex McMullan, CTO International at Everpure. For banks, that means bringing data back inside their own company-owned data centres or using sovereign cloud providers owned and operated inside the bank’s home market, he said.\n\nSukand Ramachandran, managing director and partner at BCG, said there was a growing interest among European and Asian banks in the sovereignty of their technology infrastructure and greater oversight of customer data.\n\n“Evolving regulatory expectations are also helping to shape this trend,” he added.\n\n### Stronger cyber defences\n\nWhile regulators globally have been stepping up pressure on banks to strengthen their cyber defences, McMullan said recent outages and geopolitical tensions have accelerated spending plans.\n\nEuropean businesses in particular have become more sensitive to their dependence on US technology, prompting leading cloud providers AWS, Microsoft and Google to launch Europe sovereign cloud offerings.\n\nHowever, Andrew Joint, a partner at Simmons & Simmons, said there was still a very strong argument that US laws like the CLOUD Act would still require US-headquartered providers to disclose data held in other jurisdictions in certain circumstances.\n\n### Shift to sovereign infrastructure will be gradual\n\nBanks are unlikely to abandon large technology providers altogether. Instead, they are expected to gradually move selected workloads onto sovereign infrastructure within their preferred jurisdictions, Ramachandran said.\n\nOne challenge could be securing sufficient data-centre capacity, he added, particularly as demand surges from artificial intelligence and other data-intensive applications.\n\nBanks are set to increase the percentage of their IT budgets spent on bringing such data back under their own control, rather than being stored in public clouds often overseas-based, to 13.24 per cent from 8.7 per cent, Everpure said, citing a poll of 371 C-suite executives from Europe and Asia.\n\nEverpure analysed the public revenues of big banks in Britain, France, Germany, Australia, Japan, South Korea, Singapore and India. Its estimates were based on its research that such banks spend around 3 per cent to 5 per cent of revenues on IT, and it then polled executives at the banks to understand how they plan to increase spending. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers"
+    },
+    {
+      "id": "2026-11-30-6db0a9",
+      "title": "Fujitsu's 1Finity aims to secure business with Indian companies, plans investment: Masaaki Moribayashi",
+      "summary": "Moribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.",
+      "why_it_matters": "",
+      "score": 45,
+      "heat": 1,
+      "regions": [
+        "japan"
+      ],
+      "topics": [
+        "optical networking",
+        "data center",
+        "investment",
+        "chips"
+      ],
+      "published_at": "2026-11-30T06:59:48Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/fujitsus-1finity-aims-to-secure-business-with-indian-companies-plans-investment-masaki-moribayashi/136285515",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Fujitsu"
+      ],
+      "title_zh": "Fujitsu 1Finity 瞄准印度公司业务，计划投资：Masaaki Moribayashi",
+      "content": "NEW DELHI: A top executive at Fujitsu’s 1Finity said the Japanese major aims to secure business with Indian customers for its products, adding that data center buildouts in India are accelerating.“In India, the data centers (footprint) are growing, and you need a network connecting those data centers. So I am very excited to promote our photonics systems, transponders, and line systems to telecom operators, fibre deployment companies, hyperscalers, and neoclouds,” Masaaki Moribayashi, representative director & CEO, 1Finity, told *ETTelecom* in an interview.A rising demand for generative AI (GenAI) services, enterprise digitalisation, and data consumption is driving multi-year, multi-billion-dollar investments in India’s data center industry.The installed data center capacity in India is expected to increase fivefold to approximately 7.5 GW by March 2030, attracting investments of more than ₹3 lakh crore over the four fiscal years, ratings agency CRISIL found in a recent study.Moribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.“So it is very important to maintain those ecosystems and supply chain management so as not to have a shortage of those parts.”Established in July last year, 1Finity is the Japanese multinational’s optical and network product subsidiary. It develops and delivers photonics and optical products, including open optical line systems, multi-vendor pluggable transponders, and optical network interface cards for telcos, service providers, and hyperscalers.In July this year, 1Finity launched its Indian subsidiary – 1Finity India Private Limited – to work closely with service providers and the cloud and colocation markets, and supply its full portfolio of optical, wireless, software, and services solutions.The chief executive said 1Finity’s long-term business objectives include investing in India to expand business. “In India, I see opportunities and growing demand. So having the market is key to investing, and we need scale for our hardware business.”He added that 1Finity would also increase initiatives for software-based products, including an AI-embedded operations support system (OSS).“For enterprise customers, routers and switches. Together with a company called Arrcus, in which we (Fujitsu) invested, we work together to sell layer 3 network equipment and network OS not only to telecom operators, but also to enterprise customers through our channels,” Moribayashi said. “That is another business in which I would like to invest.”Fujitsu reportedly invested $67 million in Arrcus, an American developer of hyperscale networking software, granting Fujitsu the exclusive rights to sell Arrcus’ network software for Japanese data centers.\n\n- AI & Compute Infrastructure\n- 2 min Read\n\n# Fujitsu's 1Finity aims to secure business with Indian companies, plans investment: Masaaki Moribayashi\n\nMoribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.\n\n- Updated On Nov 30, 2026 at 12:48 PM IST\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/fujitsus-1finity-aims-to-secure-business-with-indian-companies-plans-investment-masaki-moribayashi/136285515"
+    },
+    {
+      "id": "2026-11-30-3b45fc",
+      "title": "GS Group begins construction of an AI data center complex in Donghae, South Korea",
+      "summary": "GS Group's Donghae AI data center will be one of the world's largest facilities at 2.4 GW total capacity, with the first phase alone costing US$11 billion. The full KRW 30 trillion (US$22 billion) project in Gangwon State reflects South Korea's aggressive push to capture AI infrastructure demand.",
+      "why_it_matters": "South Korea is positioning itself as a top-tier AI hub, and this project could reshape regional competition for hyperscale investments. Neighboring markets like Japan and Taiwan may face pressure to accelerate their own mega-campus approvals, while the massive power requirement will test Gangwon State's grid expansion plans and renewable energy sourcing.",
+      "score": 85,
+      "heat": 2,
+      "regions": [
+        "korea"
+      ],
+      "topics": [
+        "ai",
+        "capacity",
+        "investment",
+        "hyperscale"
+      ],
+      "published_at": "2026-11-30T05:06:44Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/gs-group-begins-construction-of-an-ai-data-center-complex-in-donghae-south-korea/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/gs-group-begins-2-4-gw-ai-data-centre-construction-in-south-korea/136284822",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "GS Group"
+      ],
+      "title_zh": "GS Group开始在韩国东海建设AI数据中心综合体",
+      "summary_zh": "GS Group 的 Donghae AI data center 总容量达 2.4 GW，将成为全球最大设施之一，仅第一阶段就耗资 110 亿美元。这个位于江原道的全额 30 万亿韩元（220 亿美元）项目反映了韩国积极抢占 AI infrastructure 需求的战略。",
+      "why_zh": "韩国正将自己定位为顶级 AI hub，该项目可能重塑区域 hyperscale 投资竞争格局。日本和台湾等邻近市场可能面临加速审批 mega-campus 的压力，而巨大的电力需求将考验江原道的电网扩展计划和可再生能源采购能力。",
+      "content": "GS Group, a South Korean multinational conglomerate, has commenced construction of the Donghae GS AI data center with 2.4 GW of capacity in Gangwon State, South Korea. The first phase represents an investment of KRW 15 trillion (US$ 11 billion), while construction of the full complex is estimated to cost KRW 30 trillion (US$ 22 billion).\n\nAccording to a press release, the project followed a June 29 government announcement outlining plans to develop up to 2.4 GW of AI data center capacity in Donghae. It is the first gigawatt-scale AI data center to begin construction under the government’s three mega project initiative. The development forms part of South Korea’s plan to establish itself as a major AI infrastructure hub in the Asia Pacific region by 2030.\n\nHuh Tae-soo, Chairman, GS Group, said, “GS aims to build a world class AI data center here and make it a starting point for Korea to emerge as a global hub in the AI era, above all, we want this investment to create local jobs, open up opportunities for local businesses and allow young talent in the region to dream of a future here.”\n\nGS will develop the complex in two phases, each with 1.2 GW of planned capacity. The first phase will comprise 700 MW of data center capacity on a 264,500 square meter site in the Bukpyeong second general industrial complex and an additional 500 MW on nearby land. The first 100 MW facility is scheduled for completion in the second quarter of 2028. The remaining first phase facilities are expected to be completed and brought online in stages by 2029.\n\nAccording to Korea JoongAng Daily, the total project value, including equipment such as graphics processing units (GPUs) and memory chips, could reach KRW 120 trillion (US$ 90 billion). Donghae was selected for its power infrastructure, available land and transport links and GS plans to use Donghae as a base for expanding its data center business into other regions, including sites on land it already owns.\n\nFollowing a memorandum of understanding (MoU) with the Gangwon provincial and Donghae city governments in July, GS completed a power grid impact assessment and obtained the necessary construction permits.\n\nGS established GS AI Infra, a dedicated subsidiary under GS Holdings, in June to oversee its data center business. The group is drawing on its experience in power generation and energy, alongside the engineering and construction capabilities of GS Engineering & Construction. GS has also established partnerships with LS Electric, Posco, LG U+ and Honeywell Technologies covering equipment procurement, design, and operations.",
+      "content_url": "https://w.media/gs-group-begins-construction-of-an-ai-data-center-complex-in-donghae-south-korea/"
+    },
+    {
+      "id": "2026-11-30-839c92",
+      "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+      "summary": "Taiwanese server manufacturer Gigabyte Technology has traced AI servers containing restricted Nvidia chips that appeared in China to a Malaysian customer, claiming it was unaware of the subsequent diversion to Shanghai. The company stated it complied with all export regulations in its original sale, highlighting enforcement gaps in tracking hardware through intermediary jurisdictions.",
+      "why_it_matters": "The revelation exposes how Malaysia's data center boom creates potential transshipment vulnerabilities, putting legitimate operators at risk of enhanced scrutiny. Gigabyte's defense that it lacked visibility beyond direct customers underscores the due diligence challenges facing manufacturers, and may prompt US regulators to mandate more stringent supply chain tracking requirements that increase compliance costs across the industry.",
+      "score": 75,
+      "heat": 2,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "servers",
+        "regulation"
+      ],
+      "published_at": "2026-11-30T03:48:58Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/taiwans-gigabyte-traces-ai-servers-reportedly-found-china-malaysian-customer",
+          "type": "rss"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827830",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Gigabyte",
+        "NVIDIA"
+      ],
+      "title_zh": "台湾Gigabyte追踪据称在中国发现的AI服务器至马来西亚客户",
+      "summary_zh": "台湾服务器制造商 Gigabyte Technology 已将出现在中国的包含受限 Nvidia 芯片的 AI server 追溯至一家马来西亚客户，声称其不知道后续被转运至上海的情况。该公司表示其在原始销售中遵守了所有出口法规，凸显了通过中介司法管辖区追踪硬件的执法漏洞。",
+      "why_zh": "这一 revelation 暴露了马来西亚的 data center 繁荣如何创造潜在的转运漏洞，使合法运营商面临加强审查的风险。Gigabyte 称其缺乏直接客户之外的可视性的辩护凸显了制造商面临的尽职调查挑战，可能促使美国监管机构强制要求更严格的供应链追踪要求，从而增加整个行业的合规成本。",
+      "content": "The firm says it does not know how the servers with banned Nvidia chips got to Shanghai\n\n\\[NEW TAIPEI\\] Taiwan’s Gigabyte Technology said on Monday (Nov 30) it had traced the serial numbers of artificial intelligence servers with banned Nvidia chips that were reportedly found in Shanghai to shipments it made to a Malaysian customer in late 2025.\n\nThe comments in a press conference by Vincent Liu, a spokesperson for Gigabyte, which assembles Nvidia chips into servers, come amid mounting scrutiny of the diversion of restricted Nvidia chips to China.\n\nGigabyte said the equipment should not have ended up in Shanghai and that it did not know how it had got there. Its shares tumbled nearly 6 per cent on Monday morning even as the Taiwanese stock benchmark was up 2.5 per cent.\n\nBloomberg reported on Friday that a Gigabyte-made system containing 72 of Nvidia’s advanced Blackwell chips had been installed at a Shanghai data centre linked to Chinese businesswoman Alice Huang.\n\nThe chips are subject to US export restrictions on China.\n\nGigabyte said it would immediately halt shipments to the Malaysian customer if it found that the customer had breached their agreement. It did not identify the Malaysian customer. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/taiwans-gigabyte-traces-ai-servers-reportedly-found-china-malaysian-customer"
+    },
+    {
+      "id": "2026-11-30-76f597",
+      "title": "US to tighten controls if chips reached China, Hassett says",
+      "summary": "White House economic advisor Kevin Hassett indicated the US administration will intensify export control enforcement if evidence confirms Nvidia chips reached China through restricted channels. His comments downplayed broader market concerns while emphasizing targeted retaliation rather than systemic policy shifts against the chipmaker.",
+      "why_it_matters": "The calibrated rhetoric suggests the White House wants to isolate enforcement actions from broader AI investment sentiment, but data center operators in Southeast Asia face heightened compliance scrutiny. Banks financing regional expansion may now require stricter end-user verification, and Malaysian colocation providers in particular could see deal timelines lengthen as US due diligence intensifies.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "export-controls",
+        "geopolitics"
+      ],
+      "published_at": "2026-11-29T22:49:03Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/us-tighten-controls-if-chips-reached-china-hassett-says",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "Hassett称若芯片流入中国，美国将收紧管制",
+      "summary_zh": "白宫经济顾问 Kevin Hassett 表示，如果有证据证实 Nvidia 芯片通过受限渠道流入中国，美国政府将加强 export control 执法力度。他的言论淡化了更广泛的市场担忧，同时强调针对性报复而非对该芯片制造商的系统性政策转变。",
+      "why_zh": "这种精心拿捏的措辞表明白宫希望将执法行动与更广泛的 AI 投资情绪隔离开来，但东南亚的 data center 运营商将面临更严格的合规审查。为区域扩张提供融资的银行现在可能要求更严格的最终用户验证，特别是马来西亚的 colocation 提供商可能会因美国加强尽职调查而看到交易时间延长。",
+      "content": "He repeatedly minimises the overall fallout of the questions surrounding Nvidia’s Jensen Huang\n\nUS EXPORT controls on high-end semiconductors will be “tightened up” if it is confirmed that some of the most advanced chips have landed in Chinese hands, one of US President Donald Trump’s economic advisers said.\n\nKevin Hassett, who serves as director of Trump’s National Economic Council, told CNN’s *State of the Union* on Sunday (Nov 29) that procedures would also be more rigorous for sales of the next generation of advanced chips.\n\nStill, Hassett repeatedly minimized the overall fallout of the questions surrounding Nvidia’s Jensen Huang, saying that any chips that reached China will soon be outdated.\n\n“To the extent that the greatest chips, the latest chips, did a few of them get over into bad hands – or through data centres, that they indirectly got them into bad hands – is something that, absolutely, that has to be tightened up if that’s true,” Hassett told CNN.\n\n“Those chips are actually soon going to be outdated and reproduced with better chips that are going to have even closer scrutiny,” he said, adding that “if some previous generation chips were to end up in the wrong hands, that it’s a short-term closing of a big advantage the US has.”\n\nHassett’s comments stopped short of confirming that some of the most advanced current-model chips reached China.\n\nBloomberg News reported previously that a pair of Chinese firms installed Nvidia’s powerful Blackwell semiconductors in a Shanghai data centre linked to Alice Huang, with whom the returned Nvidia chief had a relationship.\n\nAsked about whether China should have access to Blackwell chips, Trump on Sunday told reporters, “No, they shouldn’t have. No – not to Blackwell.”\n\nA week earlier, Trump personally orchestrated a push to restore Jensen Huang atop Nvidia, prioritising his stewardship of the company over questions about his relationships or whether he knowingly or unknowingly facilitated China’s acquisition of advanced chips.\n\n“I want everybody to be concerned. I’m concerned. They’re concerned. We’re all concerned,” he said on Sunday on returning to the White House from his Florida home.\n\n“But at the same time, we have to protect people that come up with these unbelievable ideas.”\n\nWith Jensen Huang scheduled to face questions from several House and Senate committees this week, some Republicans geared up on Sunday with sharp criticism of the Nvidia CEO and the Trump administration’s handling of the case.\n\n## “No credibility”\n\nHuang “has no credibility” after published reports that he allegedly misled Nvidia’s board, Senator Pete Ricketts said on Fox News on Sunday.\n\n“And just because Jensen Huang is now back as CEO doesn’t absolve him or Nvidia from answering these questions with regard to our national security.”\n\nRicketts, who serves on the Senate Banking Committee that will hear Huang’s testimony on Thursday, said “there’s a lot of questions that have to be answered”, including “what types of information have passed on to the Chinese”.\n\nRepresentative Michael McCaul, a Republican from Texas and self-described “China hawk”, said on Sunday that Trump’s pressure to reinstate Huang created a “national security risk”.\n\nHe questioned whether the Federal Bureau of Investigation is investigating the diversion of chips to China as strongly as warranted.\n\nHuang has “done enough damage to our national security selling tens of billions of dollars of advanced AI chips to a fake company controlled” by Alice Huang, an alleged Chinese spy, McCaul said on Sunday on ABC’s *This Week*.\n\nHe said he expects the newly elected Democratic-controlled Congress that is due to be seated in January to work to tighten export controls for China.\n\n“There are China hawks, like myself, in the House and Senate, that we will come together on this,” said McCaul, a former Foreign Affairs Committee chairman who did not run for re-election and is retiring after this term.\n\n“And I think in the next Congress you’ll see strong, bipartisan support to fix this problem.”\n\nTrump, speaking on Thanksgiving, said Huang is excited by his return and waved away questions about a national security risk. “Based on information and belief, I think he’s absolutely fine,” Trump said.\n\nAnd, on Saturday, he continued his push to buoy the sector by saying the Securities and Exchange Commission will try to push to make firms use the term “super intelligence” rather than “artificial intelligence”.\n\nStill, questions continue to swirl around Jensen Huang as Democratic and Republican lawmakers demand more information from the administration and Nvidia.\n\n“I’m a lot less interested in Jensen Huang than I am in Alice Huang, right? Because Alice Huang would have been the bridge from which information flowed from Jensen Huang,” Jim Himes, the top Democrat on the House Intelligence Committee, said on CNN’s *State of the Union*.\n\nBut the administration has regularly downplayed the concerns, saying that Trump’s priority is keeping Nvidia atop the AI race.\n\n“I think that in the end the fact that Nvidia’s going to continue to make great chips and produce them almost completely for US intelligence firms is a big, big competitive advantage and security advantage for the US,” Hassett said on Sunday.\n\nHassett said the Commerce Department referred the issue to the Justice Department a year and a half ago, crediting Secretary Howard Lutnick for doing so and downplaying the public jockeying between Lutnick and Treasury Secretary Scott Bessent, who has blamed Commerce for not acting quickly enough to triage concerns.\n\n“It absolutely hasn’t been slow-walked, it was referred directly to the Justice Department the minute that it came up,” he said.\n\nYet Ricketts said “I really want to see what the Commerce was thinking” when several other cabinet department recommended that Megaspeed International, the company linked to Alice Huang, be put on the US’ entity list of companies facing exports restrictions.\n\n“We really need to establish a timeline here to find out what’s fully going on with regard to how Commerce handled all this,” Ricketts said. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/us-tighten-controls-if-chips-reached-china-hassett-says"
+    },
+    {
+      "id": "2026-11-30-8c9ad5",
+      "title": "Firmus lays fibre cables for controversial Tasmanian data centre site",
+      "summary": "Australian infrastructure firm Firmus has begun laying fiber optic cables for a contested data center project in Tasmania, advancing construction despite ongoing environmental and planning disputes. The move represents an effort to establish physical infrastructure presence that may complicate efforts by opponents to block the development entirely.",
+      "why_it_matters": "Firmus's strategy of advancing irreversible construction elements while disputes continue is a high-risk approach that could poison community relations for future projects. The Tasmanian case is being watched as a precedent for how Australia's planning system balances data center national interest arguments against local environmental protections, with outcomes likely to influence developer strategies across the country's secondary markets.",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "data center",
+        "fibre",
+        "connectivity",
+        "development"
+      ],
+      "published_at": "2026-11-29T09:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/companies/infrastructure/firmus-lays-fibre-cables-for-controversial-tasmanian-data-centre-site-20261129-p61i72",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Firmus"
+      ],
+      "title_zh": "Firmus为备受争议的塔斯马尼亚数据中心站点铺设光缆",
+      "summary_zh": "澳大利亚基础设施公司 Firmus 已开始为塔斯马尼亚一个有争议的 data center 项目铺设光纤电缆，尽管存在持续的环境和规划争议，仍推进建设。这一举措代表了建立物理基础设施存在的努力，可能使反对者完全阻止该开发的尝试复杂化。",
+      "why_zh": "Firmus 在争议持续期间推进不可逆建设要素的策略是一种高风险做法，可能破坏未来项目的社区关系。塔斯马尼亚案正被视为先例，观察澳大利亚规划系统如何平衡 data center 国家利益论点与地方环境保护，其结果可能影响开发商在该国二级市场的策略。",
+      "content": "Firmus has started laying new fibre cable connections for a proposed data centre site in northern Tasmania despite not yet securing planning approvals as it races to get projects going following its failed $7 billion float.\n\nThe data centre developer confirmed it had hired Telstra to lay underground fibre optic cables to its site on a 56-hectare industrial estate known as Mill Park at Wesley Vale on Tasmania’s north coast.\n\nLoading...",
+      "content_url": "https://www.afr.com/companies/infrastructure/firmus-lays-fibre-cables-for-controversial-tasmanian-data-centre-site-20261129-p61i72"
+    }
+  ]
+}

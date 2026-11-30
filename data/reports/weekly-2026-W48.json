@@ -1,0 +1,141 @@
+{
+  "type": "weekly",
+  "period": "2026-W48",
+  "date_range": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "generated_at": "2026-11-30T10:07:15Z",
+  "complete": true,
+  "stats": {
+    "stories": 87,
+    "sources": 12,
+    "days": 7,
+    "read_minutes": 2
+  },
+  "title": "US chip curbs rattle Asia-Pacific data centers",
+  "lede": "Tightened American semiconductor export controls dominated the Asia-Pacific data center landscape this week, triggering shipment halts, financing freezes, and strategic pivots across the region. Washington's actions against Southeast Asian intermediaries and renewed scrutiny of Nvidia's supply chains sent shockwaves through markets, with Fitch Ratings warning of slower, more selective investment. Malaysia's Johor hub faced particular scrutiny as YTL denied diversion allegations and the state government moved to restrict water allocations. Operators began actively courting US clients to replace at-risk Chinese demand, while Singapore's leadership engaged diplomatically to protect access. Beyond the trade turmoil, Japan grappled with community backlash against its data center boom, Australia saw major new capacity proposals, and Thailand attracted a multi-billion-dollar joint venture, underscoring the region's continued long-term growth even as near-term uncertainty mounts.",
+  "themes": [
+    {
+      "heading": "US chip curbs disrupt supply chains",
+      "narrative": "Washington's expanded export controls directly impacted regional data center development, with Nvidia reportedly instructing partners to halt server shipments to Singapore, Malaysia, Thailand, and Indonesia. The Bureau of Industry and Security added seven Southeast Asian firms to restricted lists, while Fitch Ratings warned the curbs would make Asia-Pacific investment slower and more selective.",
+      "story_ids": [
+        "2026-11-26-59991a",
+        "2026-11-25-4c4af3",
+        "2026-11-26-f64f27"
+      ],
+      "heading_zh": "US chip curbs disrupt supply chains（美国芯片限制扰乱供应链）",
+      "narrative_zh": "华盛顿扩大出口管制直接影响了区域数据中心发展，据报道Nvidia已指示合作伙伴停止向新加坡、马来西亚、泰国和印尼发货服务器。美国工业与安全局将七家东南亚企业列入限制清单，同时Fitch Ratings警告称，这些限制措施将使亚太地区的投资放缓且更具选择性。"
+    },
+    {
+      "heading": "Johor hub faces scrutiny and constraints",
+      "narrative": "Malaysia's flagship data center corridor encountered headwinds as YTL denied allegations linking its Johor facilities to illicit GPU transfers to China, and Fitch assessed differentiated project risks under the new curbs. The state government further tightened resources, approving only 1.05% of treated water capacity for operational data centers and slashing allocations from initial requests.",
+      "story_ids": [
+        "2026-11-24-bc7810",
+        "2026-11-27-4c7e2e",
+        "2026-11-27-5d8e3a"
+      ],
+      "heading_zh": "Johor hub faces scrutiny and constraints（柔佛枢纽面临审查与限制）",
+      "narrative_zh": "马来西亚旗舰数据中心走廊遭遇逆风，YTL否认其柔佛设施与向中国非法转移GPU有关的指控，Fitch在新的限制措施下评估了差异化的项目风险。该州政府进一步收紧资源，仅批准1.05%的处理后水容量用于运营中的数据中心，并大幅削减了初始申请的配额。"
+    },
+    {
+      "heading": "Chinese demand squeezed, financing frozen",
+      "narrative": "The crackdown on chip flows to China reverberated through project finance and customer strategies, with billions in loans for Chinese-involved data centers suspended. Asia-Pacific operators began sounding out US clients to fill vacancies, while Singapore's Deputy Prime Minister pledged government engagement with Washington to protect business access.",
+      "story_ids": [
+        "2026-11-27-9175b3",
+        "2026-11-27-487d1b",
+        "2026-11-28-8e35d2"
+      ],
+      "heading_zh": "Chinese demand squeezed, financing frozen（中国需求受挤压，融资冻结）",
+      "narrative_zh": "对中国芯片流动的打击波及项目融资和客户策略，数十亿美元涉及中资企业数据中心的贷款被暂停。亚太地区的运营商开始接触美国客户以填补空缺，同时新加坡副总理承诺政府将与华盛顿接触，以保护企业准入。"
+    },
+    {
+      "heading": "Japan's boom meets local resistance",
+      "narrative": "Japan's data center market, forecast to reach US$33.4 billion by 2030, faced organized urban opposition over noise, heat, and land use, prompting policymakers to revise subsidy criteria to include community impact assessments. Simultaneously, JERA pursued direct power-plant adjacency deals with Anthropic and Meta, and property firms backed a Hokkaido renewable-powered facility.",
+      "story_ids": [
+        "2026-11-27-798e79",
+        "2026-11-28-7297ab",
+        "2026-11-26-2c3623"
+      ],
+      "heading_zh": "Japan's boom meets local resistance（日本繁荣遭遇当地阻力）",
+      "narrative_zh": "日本数据中心市场预计到2030年将达到334亿美元，但因噪音、热量和土地使用问题面临有组织的城市反对，促使政策制定者修订补贴标准，将社区影响评估纳入其中。与此同时，JERA寻求与Anthropic和Meta达成发电厂直连协议，房地产商则支持北海道一个可再生能源供电的设施。"
+    },
+    {
+      "heading": "Australia advances large-scale projects",
+      "narrative": "Australia saw significant capacity proposals emerge, including a 350MW New South Wales campus and Lambruk Mulwala Futures' staged grid-demand development, even as analysts warned that half the nation's data center concentration in Sydney and Melbourne creates sustainability and resilience vulnerabilities.",
+      "story_ids": [
+        "2026-11-27-1d2b3c",
+        "2026-11-24-24ec33",
+        "2026-11-27-9749c3"
+      ],
+      "heading_zh": "Australia advances large-scale projects（澳大利亚推进大规模项目）",
+      "narrative_zh": "澳大利亚出现了大规模容量提案，包括新南威尔士州一个350MW园区以及Lambruk Mulwala Futures的分阶段电网需求开发，尽管分析师警告称，全国半数数据中心集中于悉尼和墨尔本会造成可持续性和韧性方面的脆弱性。"
+    },
+    {
+      "heading": "Nvidia turmoil ripples globally",
+      "narrative": "Nvidia's leadership turbulence and regulatory pressures created broader industry uncertainty, with Jensen Huang's return as CEO followed by share price declines and credit rating reviews. The company faced California subpoenas, SEC scrutiny, and Chinese regulatory testimony, while reportedly diversifying memory supply chains through a Kioxia partnership and backing chiller-free cooling startups.",
+      "story_ids": [
+        "2026-11-27-55e8e3",
+        "2026-11-27-79fb38",
+        "2026-11-23-0a0541",
+        "2026-11-29-5b5e7d",
+        "2026-11-27-8976cd",
+        "2026-11-28-3c4561"
+      ],
+      "heading_zh": "Nvidia turmoil ripples globally（Nvidia动荡波及全球）",
+      "narrative_zh": "Nvidia的领导层动荡和监管压力给整个行业带来不确定性，Jensen Huang重新担任CEO后股价下跌并面临信用评级审查。该公司面临加州传票、SEC审查以及中国监管机构质询，同时据报道正通过与Kioxia合作实现内存供应链多元化，并投资支持无chiller冷却初创企业。"
+    }
+  ],
+  "project_milestones": [
+    {
+      "project_id": "lambruk-mulwala-campus",
+      "name": "Lambruk Mulwala Campus",
+      "operator": "Lambruk Mulwala Futures",
+      "date": "2026-11-24",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-11-24-24ec33"
+    },
+    {
+      "project_id": "ntt-global-data-centers-thailand-data-center-project",
+      "name": "NTT Global Data Centers Thailand Data Center Project",
+      "operator": "NTT Global Data Centers",
+      "date": "2026-11-25",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-11-25-ab6d22"
+    },
+    {
+      "project_id": "esds-sydney-ai-factory",
+      "name": "ESDS Sydney AI Factory",
+      "operator": "ESDS",
+      "date": "2026-11-26",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": null,
+      "change": "First tracked as under construction",
+      "story_id": "2026-11-26-32c23c"
+    },
+    {
+      "project_id": "etix-bangkok-bangkok-data-center",
+      "name": "Bangkok Data Center",
+      "operator": "Etix",
+      "date": "2026-11-27",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-11-27-ac53af"
+    }
+  ],
+  "title_zh": "美国芯片管制政策震动亚太数据中心市场",
+  "lede_zh": "收紧的美国半导体出口管制本周主导了亚太数据中心格局，引发该地区范围内的发货暂停、融资冻结和战略转向。Washington对东南亚中间商的行动以及对Nvidia供应链的重新审查给市场带来冲击波，Fitch Ratings警告投资将放缓且更具选择性。马来西亚的Johor枢纽面临特别审查，YTL否认转售指控，州政府则着手限制水资源分配。运营商开始积极争取美国客户以替代面临风险的中国需求，而新加坡的领导层则开展外交活动以保护准入渠道。除贸易动荡外，日本还面临其数据中心热潮引发的社区反弹，澳大利亚"
+}
