@@ -4,44 +4,46 @@
   "hot": [
     "2026-11-30-3b45fc",
     "2026-11-30-839c92",
+    "2026-11-30-2acb2f",
     "2026-11-30-3affde",
-    "2026-11-30-77b7ea",
-    "2026-11-30-2acb2f"
+    "2026-11-30-77b7ea"
   ],
   "stories": [
     {
-      "id": "2026-11-30-88f4d4",
-      "title": "Residents call on Wilson to halt data centre projects",
-      "summary": "Local residents in an unspecified jurisdiction have petitioned official Wilson to halt data center developments, citing environmental and community concerns. The opposition reflects intensifying grassroots resistance to data center proliferation across multiple APAC markets as project scales and power demands grow.",
-      "why_it_matters": "Grassroots opposition is becoming a systemic risk factor that can delay or derail projects even after regulatory approvals, particularly in jurisdictions with strong local governance traditions. Developers who fail to engage communities early may face costly litigation or political intervention, while markets with established social license frameworks like Singapore may gain competitive advantage over more contested locations.",
-      "score": 75,
+      "id": "2026-11-30-2acb2f",
+      "title": "Nvidia supplier Ibiden bets $12.5bn on AI chip substrate capacity",
+      "summary": "Japanese semiconductor materials supplier Ibiden plans to invest approximately $12.5 billion to expand production capacity for AI chip substrates, the critical packaging components that connect advanced GPUs to circuit boards. The investment signals deepening supply chain bottlenecks for high-end AI hardware as demand outstrips specialized manufacturing capacity.",
+      "why_it_matters": "Substrate shortages have emerged as a hidden constraint on Nvidia and AMD GPU shipments, and Ibiden's bet validates that this bottleneck will persist for years. Rivals like Shinko Electric and Taiwan's Unimicron face pressure to match these spending levels, while data center operators may see extended lead times for AI server deployments regardless of chip availability.",
+      "score": 85,
       "heat": 1,
       "regions": [
-        "australia"
+        "japan",
+        "global"
       ],
       "topics": [
-        "data center",
-        "regulation",
-        "community opposition",
-        "development"
+        "ai",
+        "chips",
+        "capacity",
+        "investment"
       ],
-      "published_at": "2026-11-30T09:00:00Z",
+      "published_at": "2026-11-30T09:58:03Z",
       "featured": true,
       "sources": [
         {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/companies/infrastructure/residents-call-on-wilson-to-halt-data-centre-projects-20261130-p61hym",
-          "type": "html-list"
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity",
+          "type": "rss"
         }
       ],
       "companies": [
-        "Wilson"
+        "NVIDIA",
+        "Ibiden"
       ],
-      "title_zh": "居民呼吁Wilson叫停数据中心项目",
-      "summary_zh": "某未指明司法管辖区的当地居民已请愿官员 Wilson 停止 data center 开发， citing 环境和社区关切。随着项目规模和电力需求的增长，这种反对反映了亚太多个市场对 data center 激增日益强烈的基层抵制。",
-      "why_zh": "基层反对正成为系统性风险因素，即使在监管批准后也可能延迟或破坏项目，特别是在具有强大地方治理传统的司法管辖区。未能及早与社区接触的开发商可能面临昂贵的诉讼或政治干预，而像新加坡这样具有成熟社会许可框架的市场可能比更具争议性的地点获得竞争优势。",
-      "content": "Victorians fed up with data centres being built in suburban neighbourhoods will ask the new Liberal government to halt projects already under way as they demand stricter rules on developments.\n\nFormer premier Ben Carroll introduced rules requiring 150-metre buffers from homes for new data centre proposals, but residents want new Premier Jess Wilson to apply similar rules to projects already in the planning stages.\n\nLoading...",
-      "content_url": "https://www.afr.com/companies/infrastructure/residents-call-on-wilson-to-halt-data-centre-projects-20261130-p61hym"
+      "title_zh": "NVIDIA供应商Ibiden押注125亿美元于AI chip substrate产能",
+      "summary_zh": "日本半导体材料供应商 Ibiden 计划投资约 125 亿美元，用于扩大 AI chip substrate 的生产产能，这类 substrate 是将高端 GPU 连接到电路板的关键封装组件。该投资表明，随着需求超过专业制造能力，高端 AI hardware 的供应链瓶颈正在加深。",
+      "why_zh": "Substrate 短缺已成为 Nvidia 和 AMD GPU 出货的隐性制约因素，Ibiden 的大手笔投资证实这一瓶颈将持续数年。Shinko Electric 和台湾 Unimicron 等竞争对手面临匹配这些支出水平的压力，而 data center 运营商可能会发现，无论芯片供应如何，AI server 部署的交货时间都会延长。",
+      "content": "Japan manufacturer to construct 4 buildings as it races to meet strong demand\n\nJapan's Ibiden supplies chip tech to the likes of Nvidia and Intel. (Nikkei montage/Source photo by Yuki Nakao)\n\nYUKI NAGANAWA\n\nNovember 30, 2026 16:09 JST\n\nGifu, Japan -- Japanese chip substrate maker and Nvidia supplier Ibiden said on Monday that it plans to set up four new factory buildings in central Japan's Gifu prefecture to ramp up production of its core semiconductor component, integrated circuit package substrates.",
+      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity"
     },
     {
       "id": "2026-11-30-3affde",
@@ -80,6 +82,41 @@
       "content_url": "https://theedgemalaysia.com/node/827919"
     },
     {
+      "id": "2026-11-30-88f4d4",
+      "title": "Residents call on Wilson to halt data centre projects",
+      "summary": "Local residents in an unspecified jurisdiction have petitioned official Wilson to halt data center developments, citing environmental and community concerns. The opposition reflects intensifying grassroots resistance to data center proliferation across multiple APAC markets as project scales and power demands grow.",
+      "why_it_matters": "Grassroots opposition is becoming a systemic risk factor that can delay or derail projects even after regulatory approvals, particularly in jurisdictions with strong local governance traditions. Developers who fail to engage communities early may face costly litigation or political intervention, while markets with established social license frameworks like Singapore may gain competitive advantage over more contested locations.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "data center",
+        "regulation",
+        "community opposition",
+        "development"
+      ],
+      "published_at": "2026-11-30T09:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/companies/infrastructure/residents-call-on-wilson-to-halt-data-centre-projects-20261130-p61hym",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Wilson"
+      ],
+      "title_zh": "居民呼吁Wilson叫停数据中心项目",
+      "summary_zh": "某未指明司法管辖区的当地居民已请愿官员 Wilson 停止 data center 开发， citing 环境和社区关切。随着项目规模和电力需求的增长，这种反对反映了亚太多个市场对 data center 激增日益强烈的基层抵制。",
+      "why_zh": "基层反对正成为系统性风险因素，即使在监管批准后也可能延迟或破坏项目，特别是在具有强大地方治理传统的司法管辖区。未能及早与社区接触的开发商可能面临昂贵的诉讼或政治干预，而像新加坡这样具有成熟社会许可框架的市场可能比更具争议性的地点获得竞争优势。",
+      "content": "Victorians fed up with data centres being built in suburban neighbourhoods will ask the new Liberal government to halt projects already under way as they demand stricter rules on developments.\n\nFormer premier Ben Carroll introduced rules requiring 150-metre buffers from homes for new data centre proposals, but residents want new Premier Jess Wilson to apply similar rules to projects already in the planning stages.\n\nLoading...",
+      "content_url": "https://www.afr.com/companies/infrastructure/residents-call-on-wilson-to-halt-data-centre-projects-20261130-p61hym",
+      "published_precision": "day"
+    },
+    {
       "id": "2026-11-30-ef0da2",
       "title": "Tenaga Nasional, Google explore clean energy, AI partnership",
       "summary": "Malaysia's national utility Tenaga Nasional and Google have signed an MOU to jointly explore renewable energy procurement and AI-powered grid optimization solutions. The partnership could address one of the critical constraints on Malaysia's data center growth by securing clean power supply while applying Google's AI capabilities to utility operations.",
@@ -113,6 +150,70 @@
       "why_zh": "Google 的参与证实了马来西亚作为优先市场的地位，并可能为 hyperscale 企业如何在绿色电力有限的市场获取可再生能源建立模板。AI 电网应用可能降低 TNB 的技术损耗并推迟资本支出，但如果 Google 获得本地 colocation 运营商无法获得的优先调度或定价条款，该交易也会引发竞争担忧。",
       "content": "KUALA LUMPUR (Nov 30): Tenaga Nasional Bhd (KL:TENAGA) and Google have signed a memorandum of understanding to explore renewable energy supply and artificial intelligence (AI) solutions in Malaysia.\n\nAccording to a statement by Tenaga on Monday, under the partnership, it will explore developing additional renewable energy capacity through the Corporate Renewable Energy Supply Scheme (CRESS) to meet Google's clean energy needs.\n\nThe companies will also assess round-the-clock clean energy supply and on-site or off-grid power generation options for Google's potential future data centres in Malaysia.\n\nTenaga will also use Google Cloud's AI and cybersecurity capabilities to improve electricity network monitoring, anticipate disruptions and strengthen grid reliability.\n\nGoogle is investing US$15 billion (RM61.8 billion) in Malaysia in 2027 and 2028 to expand its digital infrastructure through new data centre campuses in Selangor and Negeri Sembilan.\n\nThis follows its 2024 announcement of a US$2 billion investment to develop its first data centre and cloud services infrastructure in Malaysia.\n\nThe partnership comes as the government has approved a requirement for data centres to use at least 30% renewable energy, Deputy Prime Minister Datuk Seri Fadillah Yusof said in October.\n\nFadillah, who is also the energy transition and water transformation minister, said the requirement is based on data centres' total capacity or energy consumption.\n\nOperators are also encouraged to generate their own electricity through solar power to avoid shifting the cost of rising energy demand to other consumers.\n\nTenaga president and chief executive officer Datuk Seri Shamsul Ahmad said the partnership would support Malaysia's energy transition and growing electricity demand from the digital economy.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
       "content_url": "https://theedgemalaysia.com/node/827904"
+    },
+    {
+      "id": "2026-11-30-b34c66",
+      "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+      "summary": "Financial institutions across Europe and Asia are increasing investment in domestic data infrastructure and 'data repatriation' initiatives to reduce reliance on US-based cloud providers, driven by recent high-profile outages and geopolitical tensions. The spending shift encompasses both sovereign cloud deployments and regional data center capacity expansion to keep sensitive information within jurisdictional boundaries.",
+      "why_it_matters": "The repatriation trend creates a new demand segment for local and regional colocation operators distinct from hyperscale cloud growth, potentially favoring providers with strong in-country compliance credentials. US cloud giants may face pressure to localize more infrastructure and offer sovereign cloud variants, while the fragmentation of data storage could increase costs for multinational banks but reduce systemic vulnerability to single-provider failures or political leverage.",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "data sovereignty",
+        "cloud",
+        "regulation",
+        "investment"
+      ],
+      "published_at": "2026-11-30T07:18:41Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+      "summary_zh": "欧洲和亚洲的金融机构正增加对国内数据基础设施和\"数据遣返\"计划的投资，以减少对美国云提供商的依赖，这是由近期引人注目的中断事件和地缘政治紧张局势驱动的。支出转变涵盖主权云部署和区域 data center 容量扩展，以将敏感信息保留在司法管辖区边界内。",
+      "why_zh": "遣返趋势为本地和区域 colocation 运营商创造了一个不同于 hyperscale 云增长的新需求细分市场，可能有利于具有强大国内合规资质的服务提供商。美国云巨头可能面临本地化更多基础设施和提供主权云变体的压力，而数据存储的碎片化可能增加跨国银行的成本，但降低对单一供应商故障或政治杠杆的系统性脆弱性。",
+      "content": "Recent outages and geopolitical tensions have accelerated spending plans\n\n\\[LONDON\\] Top banks in Europe and Asia plan to spend to regain greater control over customer data, shifting investment from public cloud storage toward so-called sovereign-cloud infrastructure and domestic data centres to reduce dependence on US cloud providers.\n\nBig European and Asian banks are set to increase spending on data repatriation by 51 per cent per year to an average of US$196 million each by 2029, US data store firm Everpure said. It cited a poll of 371 C-suite executives from Europe and Asia combined with its analysis of banks’ published revenues and IT spending.\n\nEverpure did not provide spending data for previous years.\n\nMicrosoft’s outage on Nov 13 that prevented banks worldwide from accessing emails highlighted the risks of the financial system’s dependence on a handful of large cloud providers.\n\nThe leak of a vast trove of Deutsche Bank’s internal records, which prompted an investigation by Germany’s data protection authority, as well as global regulators’ scrutiny of the risks from AI-boosted hacks also show how lenders’ ability to protect data is under the microscope.\n\n“Everybody’s reassessing their trust relationships with the major cloud providers,” said Alex McMullan, CTO International at Everpure. For banks, that means bringing data back inside their own company-owned data centres or using sovereign cloud providers owned and operated inside the bank’s home market, he said.\n\nSukand Ramachandran, managing director and partner at BCG, said there was a growing interest among European and Asian banks in the sovereignty of their technology infrastructure and greater oversight of customer data.\n\n“Evolving regulatory expectations are also helping to shape this trend,” he added.\n\n### Stronger cyber defences\n\nWhile regulators globally have been stepping up pressure on banks to strengthen their cyber defences, McMullan said recent outages and geopolitical tensions have accelerated spending plans.\n\nEuropean businesses in particular have become more sensitive to their dependence on US technology, prompting leading cloud providers AWS, Microsoft and Google to launch Europe sovereign cloud offerings.\n\nHowever, Andrew Joint, a partner at Simmons & Simmons, said there was still a very strong argument that US laws like the CLOUD Act would still require US-headquartered providers to disclose data held in other jurisdictions in certain circumstances.\n\n### Shift to sovereign infrastructure will be gradual\n\nBanks are unlikely to abandon large technology providers altogether. Instead, they are expected to gradually move selected workloads onto sovereign infrastructure within their preferred jurisdictions, Ramachandran said.\n\nOne challenge could be securing sufficient data-centre capacity, he added, particularly as demand surges from artificial intelligence and other data-intensive applications.\n\nBanks are set to increase the percentage of their IT budgets spent on bringing such data back under their own control, rather than being stored in public clouds often overseas-based, to 13.24 per cent from 8.7 per cent, Everpure said, citing a poll of 371 C-suite executives from Europe and Asia.\n\nEverpure analysed the public revenues of big banks in Britain, France, Germany, Australia, Japan, South Korea, Singapore and India. Its estimates were based on its research that such banks spend around 3 per cent to 5 per cent of revenues on IT, and it then polled executives at the banks to understand how they plan to increase spending. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers"
+    },
+    {
+      "id": "2026-11-30-6db0a9",
+      "title": "Fujitsu's 1Finity aims to secure business with Indian companies, plans investment: Masaaki Moribayashi",
+      "summary": "Moribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.",
+      "why_it_matters": "",
+      "score": 45,
+      "heat": 1,
+      "regions": [
+        "japan"
+      ],
+      "topics": [
+        "optical networking",
+        "data center",
+        "investment",
+        "chips"
+      ],
+      "published_at": "2026-11-30T06:59:48Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/fujitsus-1finity-aims-to-secure-business-with-indian-companies-plans-investment-masaki-moribayashi/136285515",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Fujitsu"
+      ],
+      "title_zh": "Fujitsu 1Finity 瞄准印度公司业务，计划投资：Masaaki Moribayashi",
+      "content": "NEW DELHI: A top executive at Fujitsu’s 1Finity said the Japanese major aims to secure business with Indian customers for its products, adding that data center buildouts in India are accelerating.“In India, the data centers (footprint) are growing, and you need a network connecting those data centers. So I am very excited to promote our photonics systems, transponders, and line systems to telecom operators, fibre deployment companies, hyperscalers, and neoclouds,” Masaaki Moribayashi, representative director & CEO, 1Finity, told *ETTelecom* in an interview.A rising demand for generative AI (GenAI) services, enterprise digitalisation, and data consumption is driving multi-year, multi-billion-dollar investments in India’s data center industry.The installed data center capacity in India is expected to increase fivefold to approximately 7.5 GW by March 2030, attracting investments of more than ₹3 lakh crore over the four fiscal years, ratings agency CRISIL found in a recent study.Moribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.“So it is very important to maintain those ecosystems and supply chain management so as not to have a shortage of those parts.”Established in July last year, 1Finity is the Japanese multinational’s optical and network product subsidiary. It develops and delivers photonics and optical products, including open optical line systems, multi-vendor pluggable transponders, and optical network interface cards for telcos, service providers, and hyperscalers.In July this year, 1Finity launched its Indian subsidiary – 1Finity India Private Limited – to work closely with service providers and the cloud and colocation markets, and supply its full portfolio of optical, wireless, software, and services solutions.The chief executive said 1Finity’s long-term business objectives include investing in India to expand business. “In India, I see opportunities and growing demand. So having the market is key to investing, and we need scale for our hardware business.”He added that 1Finity would also increase initiatives for software-based products, including an AI-embedded operations support system (OSS).“For enterprise customers, routers and switches. Together with a company called Arrcus, in which we (Fujitsu) invested, we work together to sell layer 3 network equipment and network OS not only to telecom operators, but also to enterprise customers through our channels,” Moribayashi said. “That is another business in which I would like to invest.”Fujitsu reportedly invested $67 million in Arrcus, an American developer of hyperscale networking software, granting Fujitsu the exclusive rights to sell Arrcus’ network software for Japanese data centers.\n\n- AI & Compute Infrastructure\n- 2 min Read\n\n# Fujitsu's 1Finity aims to secure business with Indian companies, plans investment: Masaaki Moribayashi\n\nMoribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.\n\n- Updated On Nov 30, 2026 at 12:48 PM IST\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/fujitsus-1finity-aims-to-secure-business-with-indian-companies-plans-investment-masaki-moribayashi/136285515"
     },
     {
       "id": "2026-11-30-becc46",
@@ -213,106 +314,6 @@
       "why_zh": "这一明确的合规承诺降低了在马来西亚运营的美国芯片制造商和 hyperscale 企业的监管风险，但增加了本地运营商的合规负担，他们现在必须实施更严格的客户筛选。马来西亚作为\"可信\"枢纽的定位可能吸引从被视为高风险市场转移的投资，尽管执法可信度将取决于可见行动而非声明。",
       "content": "KUALA LUMPUR (Nov 30): Malaysia will support and comply with rules set by the US regarding the operation of data centres that use chip technology from that country, according to the Ministry of Investment, Trade and Industry (Miti).\n\nDeputy Minister Sim Tze Tzin said the stance is in line with the government's decision to have all data centre operators in Malaysia comply with regulations issued by the US Bureau of Industry and Security (BIS).\n\nHe explained that the BIS had directed five countries, namely Malaysia, Indonesia, Thailand, Brazil and Singapore, to comply with the interim final rule for data centres using advanced chips of five nanometres and below.\n\n\"If they want to operate in Malaysia using chips from the US, they have to follow those regulations here in Malaysia as we want to follow the rules and comply with the regulations from the US because this is their technology and they have the right,\" he said during a question-and-answer session in the Dewan Negara on Monday.\n\nThis was the decision made by the Malaysian Investment Development Authority (Mida) and Miti, and all data centre operators in Malaysia must comply with the regulations, Sim said in reply to a supplementary question from Senator Datuk Ng Keng Heng on the impact of US sanctions on data centre projects, particularly in Johor, as well as the steps taken by the ministry following Mida's directive to all data centre operators in Malaysia not to rent out space, host or provide any services to companies listed by the US.\n\nHe said the government is constantly monitoring the dynamics of global demand in the artificial intelligence (AI), electrical and electronics sectors, including developments related to data centre investments, and assessing potential risks to the country's export performance by 2027.\n\nHe also said that in principle, the government recognises that the technology and semiconductor industries are cyclical in nature.\n\n\"Although the surge in AI-based data centre investments and semiconductor exports is the main catalyst for current growth, Miti has formulated several balanced strategic approaches to ensure that Malaysia is not exposed to the risk of a sudden economic slowdown,\" he said.\n\nHe added that the government will continue to proactively drive and monitor the development of global technology investment flows and work closely with industries to ensure the growth of the country's digital and semiconductor sectors remains balanced, sustainable and resilient.\n\nHe was replying to a question from Senator Tan Sri Low Kian Chuan who asked Miti to state the extent to which the Malaysian economy is exposed to the risk of a slowdown or sudden decline in global investment in the field of AI, given that the country has received approval for large-scale investments in the development of data centres and has recorded an increase in semiconductor exports which is also driven by AI-related demand.\n\n*For more Parliament stories, click here.*\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
       "content_url": "https://theedgemalaysia.com/node/827854"
-    },
-    {
-      "id": "2026-11-30-2acb2f",
-      "title": "Nvidia supplier Ibiden bets $12.5bn on AI chip substrate capacity",
-      "summary": "Japanese semiconductor materials supplier Ibiden plans to invest approximately $12.5 billion to expand production capacity for AI chip substrates, the critical packaging components that connect advanced GPUs to circuit boards. The investment signals deepening supply chain bottlenecks for high-end AI hardware as demand outstrips specialized manufacturing capacity.",
-      "why_it_matters": "Substrate shortages have emerged as a hidden constraint on Nvidia and AMD GPU shipments, and Ibiden's bet validates that this bottleneck will persist for years. Rivals like Shinko Electric and Taiwan's Unimicron face pressure to match these spending levels, while data center operators may see extended lead times for AI server deployments regardless of chip availability.",
-      "score": 85,
-      "heat": 1,
-      "regions": [
-        "japan",
-        "global"
-      ],
-      "topics": [
-        "ai",
-        "chips",
-        "capacity",
-        "investment"
-      ],
-      "published_at": "2026-11-30T09:58:03Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "Nikkei Asia",
-          "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity",
-          "type": "rss"
-        }
-      ],
-      "companies": [
-        "NVIDIA",
-        "Ibiden"
-      ],
-      "title_zh": "NVIDIA供应商Ibiden押注125亿美元于AI chip substrate产能",
-      "summary_zh": "日本半导体材料供应商 Ibiden 计划投资约 125 亿美元，用于扩大 AI chip substrate 的生产产能，这类 substrate 是将高端 GPU 连接到电路板的关键封装组件。该投资表明，随着需求超过专业制造能力，高端 AI hardware 的供应链瓶颈正在加深。",
-      "why_zh": "Substrate 短缺已成为 Nvidia 和 AMD GPU 出货的隐性制约因素，Ibiden 的大手笔投资证实这一瓶颈将持续数年。Shinko Electric 和台湾 Unimicron 等竞争对手面临匹配这些支出水平的压力，而 data center 运营商可能会发现，无论芯片供应如何，AI server 部署的交货时间都会延长。",
-      "content": "Japan manufacturer to construct 4 buildings as it races to meet strong demand\n\nJapan's Ibiden supplies chip tech to the likes of Nvidia and Intel. (Nikkei montage/Source photo by Yuki Nakao)\n\nYUKI NAGANAWA\n\nNovember 30, 2026 16:09 JST\n\nGifu, Japan -- Japanese chip substrate maker and Nvidia supplier Ibiden said on Monday that it plans to set up four new factory buildings in central Japan's Gifu prefecture to ramp up production of its core semiconductor component, integrated circuit package substrates.",
-      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity"
-    },
-    {
-      "id": "2026-11-30-b34c66",
-      "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
-      "summary": "Financial institutions across Europe and Asia are increasing investment in domestic data infrastructure and 'data repatriation' initiatives to reduce reliance on US-based cloud providers, driven by recent high-profile outages and geopolitical tensions. The spending shift encompasses both sovereign cloud deployments and regional data center capacity expansion to keep sensitive information within jurisdictional boundaries.",
-      "why_it_matters": "The repatriation trend creates a new demand segment for local and regional colocation operators distinct from hyperscale cloud growth, potentially favoring providers with strong in-country compliance credentials. US cloud giants may face pressure to localize more infrastructure and offer sovereign cloud variants, while the fragmentation of data storage could increase costs for multinational banks but reduce systemic vulnerability to single-provider failures or political leverage.",
-      "score": 65,
-      "heat": 1,
-      "regions": [
-        "southeast-asia",
-        "global"
-      ],
-      "topics": [
-        "data sovereignty",
-        "cloud",
-        "regulation",
-        "investment"
-      ],
-      "published_at": "2026-11-30T07:18:41Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Business Times",
-          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers",
-          "type": "rss"
-        }
-      ],
-      "title_zh": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
-      "summary_zh": "欧洲和亚洲的金融机构正增加对国内数据基础设施和\"数据遣返\"计划的投资，以减少对美国云提供商的依赖，这是由近期引人注目的中断事件和地缘政治紧张局势驱动的。支出转变涵盖主权云部署和区域 data center 容量扩展，以将敏感信息保留在司法管辖区边界内。",
-      "why_zh": "遣返趋势为本地和区域 colocation 运营商创造了一个不同于 hyperscale 云增长的新需求细分市场，可能有利于具有强大国内合规资质的服务提供商。美国云巨头可能面临本地化更多基础设施和提供主权云变体的压力，而数据存储的碎片化可能增加跨国银行的成本，但降低对单一供应商故障或政治杠杆的系统性脆弱性。",
-      "content": "Recent outages and geopolitical tensions have accelerated spending plans\n\n\\[LONDON\\] Top banks in Europe and Asia plan to spend to regain greater control over customer data, shifting investment from public cloud storage toward so-called sovereign-cloud infrastructure and domestic data centres to reduce dependence on US cloud providers.\n\nBig European and Asian banks are set to increase spending on data repatriation by 51 per cent per year to an average of US$196 million each by 2029, US data store firm Everpure said. It cited a poll of 371 C-suite executives from Europe and Asia combined with its analysis of banks’ published revenues and IT spending.\n\nEverpure did not provide spending data for previous years.\n\nMicrosoft’s outage on Nov 13 that prevented banks worldwide from accessing emails highlighted the risks of the financial system’s dependence on a handful of large cloud providers.\n\nThe leak of a vast trove of Deutsche Bank’s internal records, which prompted an investigation by Germany’s data protection authority, as well as global regulators’ scrutiny of the risks from AI-boosted hacks also show how lenders’ ability to protect data is under the microscope.\n\n“Everybody’s reassessing their trust relationships with the major cloud providers,” said Alex McMullan, CTO International at Everpure. For banks, that means bringing data back inside their own company-owned data centres or using sovereign cloud providers owned and operated inside the bank’s home market, he said.\n\nSukand Ramachandran, managing director and partner at BCG, said there was a growing interest among European and Asian banks in the sovereignty of their technology infrastructure and greater oversight of customer data.\n\n“Evolving regulatory expectations are also helping to shape this trend,” he added.\n\n### Stronger cyber defences\n\nWhile regulators globally have been stepping up pressure on banks to strengthen their cyber defences, McMullan said recent outages and geopolitical tensions have accelerated spending plans.\n\nEuropean businesses in particular have become more sensitive to their dependence on US technology, prompting leading cloud providers AWS, Microsoft and Google to launch Europe sovereign cloud offerings.\n\nHowever, Andrew Joint, a partner at Simmons & Simmons, said there was still a very strong argument that US laws like the CLOUD Act would still require US-headquartered providers to disclose data held in other jurisdictions in certain circumstances.\n\n### Shift to sovereign infrastructure will be gradual\n\nBanks are unlikely to abandon large technology providers altogether. Instead, they are expected to gradually move selected workloads onto sovereign infrastructure within their preferred jurisdictions, Ramachandran said.\n\nOne challenge could be securing sufficient data-centre capacity, he added, particularly as demand surges from artificial intelligence and other data-intensive applications.\n\nBanks are set to increase the percentage of their IT budgets spent on bringing such data back under their own control, rather than being stored in public clouds often overseas-based, to 13.24 per cent from 8.7 per cent, Everpure said, citing a poll of 371 C-suite executives from Europe and Asia.\n\nEverpure analysed the public revenues of big banks in Britain, France, Germany, Australia, Japan, South Korea, Singapore and India. Its estimates were based on its research that such banks spend around 3 per cent to 5 per cent of revenues on IT, and it then polled executives at the banks to understand how they plan to increase spending. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
-      "content_url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers"
-    },
-    {
-      "id": "2026-11-30-6db0a9",
-      "title": "Fujitsu's 1Finity aims to secure business with Indian companies, plans investment: Masaaki Moribayashi",
-      "summary": "Moribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.",
-      "why_it_matters": "",
-      "score": 45,
-      "heat": 1,
-      "regions": [
-        "japan"
-      ],
-      "topics": [
-        "optical networking",
-        "data center",
-        "investment",
-        "chips"
-      ],
-      "published_at": "2026-11-30T06:59:48Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "ET Datacenters",
-          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/fujitsus-1finity-aims-to-secure-business-with-indian-companies-plans-investment-masaki-moribayashi/136285515",
-          "type": "rss"
-        }
-      ],
-      "companies": [
-        "Fujitsu"
-      ],
-      "title_zh": "Fujitsu 1Finity 瞄准印度公司业务，计划投资：Masaaki Moribayashi",
-      "content": "NEW DELHI: A top executive at Fujitsu’s 1Finity said the Japanese major aims to secure business with Indian customers for its products, adding that data center buildouts in India are accelerating.“In India, the data centers (footprint) are growing, and you need a network connecting those data centers. So I am very excited to promote our photonics systems, transponders, and line systems to telecom operators, fibre deployment companies, hyperscalers, and neoclouds,” Masaaki Moribayashi, representative director & CEO, 1Finity, told *ETTelecom* in an interview.A rising demand for generative AI (GenAI) services, enterprise digitalisation, and data consumption is driving multi-year, multi-billion-dollar investments in India’s data center industry.The installed data center capacity in India is expected to increase fivefold to approximately 7.5 GW by March 2030, attracting investments of more than ₹3 lakh crore over the four fiscal years, ratings agency CRISIL found in a recent study.Moribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.“So it is very important to maintain those ecosystems and supply chain management so as not to have a shortage of those parts.”Established in July last year, 1Finity is the Japanese multinational’s optical and network product subsidiary. It develops and delivers photonics and optical products, including open optical line systems, multi-vendor pluggable transponders, and optical network interface cards for telcos, service providers, and hyperscalers.In July this year, 1Finity launched its Indian subsidiary – 1Finity India Private Limited – to work closely with service providers and the cloud and colocation markets, and supply its full portfolio of optical, wireless, software, and services solutions.The chief executive said 1Finity’s long-term business objectives include investing in India to expand business. “In India, I see opportunities and growing demand. So having the market is key to investing, and we need scale for our hardware business.”He added that 1Finity would also increase initiatives for software-based products, including an AI-embedded operations support system (OSS).“For enterprise customers, routers and switches. Together with a company called Arrcus, in which we (Fujitsu) invested, we work together to sell layer 3 network equipment and network OS not only to telecom operators, but also to enterprise customers through our channels,” Moribayashi said. “That is another business in which I would like to invest.”Fujitsu reportedly invested $67 million in Arrcus, an American developer of hyperscale networking software, granting Fujitsu the exclusive rights to sell Arrcus’ network software for Japanese data centers.\n\n- AI & Compute Infrastructure\n- 2 min Read\n\n# Fujitsu's 1Finity aims to secure business with Indian companies, plans investment: Masaaki Moribayashi\n\nMoribayashi, also the senior executive vice president of network & data center at Fujitsu, said the photonics ecosystem needs more component vendors to support equipment development and manufacturing initiatives.\n\n- Updated On Nov 30, 2026 at 12:48 PM IST\n\n## Comments\n\nWhat are your thoughts?",
-      "content_url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/fujitsus-1finity-aims-to-secure-business-with-indian-companies-plans-investment-masaki-moribayashi/136285515"
     },
     {
       "id": "2026-11-30-3b45fc",
