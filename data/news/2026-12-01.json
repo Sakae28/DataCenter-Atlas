@@ -37,7 +37,10 @@
       "summary_zh": "世界半导体贸易统计组织预测，全球半导体市场价值将在2026年达到2.6万亿美元，同比增长44%，这一增长主要由AI accelerator和高带宽存储器需求推动。该预测意味着AI相关硅片将构成芯片行业总收入的越来越大的份额，重组历史市场细分模式。",
       "why_zh": "围绕AI硅片的预测市场集中加速了资本从传统半导体领域向先进封装和存储技术的重新配置，对设备供应商和材料提供商产生重大影响。没有竞争性AI产品组合的foundries和integrated device manufacturers面临生存性收入压力，而预测的增长轨迹验证了美国、日本和韩国旨在确保国内AI芯片生产能力的巨额政府补贴。",
       "content": "Industry upgrades 2027 forecast despite risk of regulatory headwinds\n\nThe semiconductor industry expects growth despite looming risks. (Intel)\n\nSUZU ITO and MINA ASHIKAWA\n\nDecember 2, 2026 02:05 JST\n\nTOKYO -- The global semiconductor market is forecast to reach $2.59 trillion next year, a 44% increase from the 2026 forecast, as artificial intelligence-driven demand for memory and logic chips grows despite increasing regulatory and financing risks.",
-      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts"
+      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts",
+      "companies": [
+        "WSTS"
+      ]
     },
     {
       "id": "2026-12-01-8def52",
@@ -165,6 +168,38 @@
       "content_url": "https://w.media/iron-mountain-breaks-ground-on-chn2-at-chennai-data-center-campus/"
     },
     {
+      "id": "2026-12-01-f23e93",
+      "title": "Anwar urges TNB to master new energy technologies amid rising industrial demand",
+      "summary": "Tenaga Nasional Bhd (KL:TENAGA) must strengthen its capabilities in emerging energy generation technologies to meet surging industrial demand driven by data centre development, digital transformation and the growing adoption of artificial intelligence (AI) in Malaysia.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "data centre",
+        "renewable energy",
+        "ai"
+      ],
+      "published_at": "2026-12-01T13:01:11Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828127",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Tenaga Nasional Bhd"
+      ],
+      "title_zh": "Anwar敦促TNB掌握新能源技术以应对不断增长的工业需求",
+      "content": "KUALA LUMPUR (Dec 1): Tenaga Nasional Bhd (KL:TENAGA) must strengthen its capabilities in emerging energy generation technologies to meet surging industrial demand driven by data centre development, digital transformation and the growing adoption of artificial intelligence (AI) in Malaysia.\n\nPrime Minister Datuk Seri Anwar Ibrahim said that, in response to evolving industrial demands and requirements, TNB's role had expanded beyond its traditional functions to become a critical pillar of the country's national development strategy.\n\n“That is why we are now planning what is known as the energy transition. We are discussing the Asean Power Grid, which includes connections from Vietnam to the peninsula and Singapore, as well as energy transmission from Sarawak to Johor and Singapore. All these initiatives place TNB in a pivotal position.\n\n“Ten years ago, no one could have anticipated that energy demand would increase to this extent. This presents a major challenge for TNB, requiring innovation, expertise, high levels of efficiency, and investment in research and development,” he said.\n\nAnwar, who is also finance minister, said this during a “Temu Anwar” session with TNB employees at the Leo Moggie Convention Centre in Bangsar on Tuesday.\n\nAlso present were Deputy Minister of Energy Transition and Water Transformation Datuk Seri Abdul Rahman Mohamad and TNB chairman Tan Sri Abdul Razak Abdul Majid.\n\nElaborating further, Anwar said TNB's ability to meet the energy requirements of the country and its industries was a key factor in attracting foreign investment to Malaysia.\n\n“That is why, when we discuss developments in AI, semiconductors and related industries, as well as the energy transition and new investments, the conversation inevitably turns to our capacity and ability to provide the necessary water and energy supplies.\n\n“Alhamdulillah, in my recent conversation with Ruth Porat, chief investment officer of Alphabet and Google, she highlighted that Malaysia's stability and TNB's ability to ensure a reliable energy supply were among the factors that gave the company confidence to announce its US$15 billion \\[RM61.81 billion\\] investment in Malaysia,” he said.\n\nAnwar also expressed his appreciation for TNB's strong performance and effective management, describing the company as a source of national pride.\n\n“It is a great story for the country. If you ask any country, from Vietnam and Indonesia to even France, as was the case recently, they are familiar with TNB's reputation as an organisation managed efficiently and effectively,” he said.\n\n*Read also: Sabah has potential to develop wind power, investors show interest — Anwar*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828127"
+    },
+    {
       "id": "2026-12-01-c7e4e7",
       "title": "Trump administration weighs taking Nvidia stake: report",
       "summary": "Trump has raised the idea privately",
@@ -229,93 +264,6 @@
       "content_url": "https://www.businesstimes.com.sg/companies-markets/look-beyond-ai-infrastructure-boom-next-investment-winners-blackrock"
     },
     {
-      "id": "2026-12-01-44908c",
-      "title": "Dalby delay proves politics of data centres are always local",
-      "summary": "Anthropic’s giant Queensland data centre to be built near the regional town of Dalby, 200 kilometres west of Brisbane, was billed as having ticked all the social licence boxes.",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "data center",
-        "regulation",
-        "politics",
-        "community opposition"
-      ],
-      "published_at": "2026-12-01T07:13:20Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/technology/dalby-delay-proves-politics-of-data-centres-are-always-local-20261201-p61iwe",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "Dalby延迟证明数据中心的政治永远是地方性的",
-      "content": "Anthropic’s giant Queensland data centre to be built near the regional town of Dalby, 200 kilometres west of Brisbane, was billed as having ticked all the social licence boxes.\n\nThe US artificial intelligence company hoped that by engaging in proper consultation and sharing the benefits of the data centre boom with the community, it could overcome the local opposition and environmental concerns that are holding up the rollout in Australia, the United States and other parts of the world.\n\nLoading...",
-      "content_url": "https://www.afr.com/technology/dalby-delay-proves-politics-of-data-centres-are-always-local-20261201-p61iwe"
-    },
-    {
-      "id": "2026-12-01-404291",
-      "title": "Data centre imports shave nearly a percentage point off GDP growth",
-      "summary": "Record imports of data centre equipment will help shave almost a percentage point off economic growth in the September quarter, calling into question how much the artificial intelligence build-out is…",
-      "why_it_matters": "",
-      "score": 65,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "data center",
-        "economy",
-        "imports",
-        "gdp"
-      ],
-      "published_at": "2026-12-01T06:18:38Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/policy/economy/data-centre-imports-shave-nearly-a-percentage-point-off-gdp-growth-20261201-p61inc",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "数据中心进口使GDP增长减少近一个百分点",
-      "content": "Record imports of data centre equipment will help shave almost a percentage point off economic growth in the September quarter, calling into question how much the artificial intelligence build-out is contributing to the national economy.\n\nData from the Australian Bureau of Statistics released on Tuesday showed Australia’s trade deficit with the rest of the world had widened on the back of an 84.2 per cent surge in automated data-processing equipment, the category that covers imports of high-tech apparatus used in data centres such as processing units and servers.\n\nLoading...",
-      "content_url": "https://www.afr.com/policy/economy/data-centre-imports-shave-nearly-a-percentage-point-off-gdp-growth-20261201-p61inc"
-    },
-    {
-      "id": "2026-12-01-027207",
-      "title": "Hate data centres in your hood? Soon they'll be floating on rivers",
-      "summary": "Seoul | South Korean shipbuilder Samsung Heavy Industries said it expects to win an order for the world’s first large floating data centre in the United States, testing an alternative for an industry…",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "data center",
-        "innovation",
-        "floating",
-        "design"
-      ],
-      "published_at": "2026-12-01T05:00:00Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/world/asia/hate-data-centres-in-your-hood-soon-they-ll-be-floating-on-rivers-20261201-p61in7",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "讨厌你家附近的数据中心？很快它们将漂浮在河流上",
-      "content": "*Seoul* | South Korean shipbuilder Samsung Heavy Industries said it expects to win an order for the world’s first large floating data centre in the United States, testing an alternative for an industry facing a growing backlash.\n\nThe basic design work for the data centre, to be located on a river in Texas, is nearly complete, Samsung Heavy Industries executive vice president and head of the future business division Kim Kyung-hee said in an interview. The company is working with data centre developer Mousterian on the project, which could comprise two 50-megawatt units. The potential tenant is a major US hyperscaler, he said.\n\nLoading...\n\nBloomberg",
-      "content_url": "https://www.afr.com/world/asia/hate-data-centres-in-your-hood-soon-they-ll-be-floating-on-rivers-20261201-p61in7"
-    },
-    {
       "id": "2026-12-01-f02fef",
       "title": "Maas' future hinges on Firmus securing funding, analysts warn",
       "summary": "The future of Wes Maas’ electrical contracting business hinges on its top client Firmus teeing up funds to build its proposed data centres in Australia and Asia said analysts, who are slashing price…",
@@ -348,195 +296,6 @@
       "published_precision": "day",
       "content": "The future of Wes Maas’ electrical contracting business hinges on its top client Firmus teeing up funds to build its proposed data centres in Australia and Asia said analysts, who are slashing price forecasts on the group.\n\nThe warning comes despite Maas Group’s shares rebounding on Tuesday as investors reassessed its prospects after it failed to strike a deal to develop a major commercial property site at Western Sydney airport.\n\nLoading...",
       "content_url": "https://www.afr.com/technology/maas-future-hinges-on-firmus-securing-funding-warn-analysts-20261201-p61inx"
-    },
-    {
-      "id": "2026-12-01-f23e93",
-      "title": "Anwar urges TNB to master new energy technologies amid rising industrial demand",
-      "summary": "Tenaga Nasional Bhd (KL:TENAGA) must strengthen its capabilities in emerging energy generation technologies to meet surging industrial demand driven by data centre development, digital transformation and the growing adoption of artificial intelligence (AI) in Malaysia.",
-      "why_it_matters": "",
-      "score": 75,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "power",
-        "data centre",
-        "renewable energy",
-        "ai"
-      ],
-      "published_at": "2026-12-01T13:01:11Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828127",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Tenaga Nasional Bhd"
-      ],
-      "title_zh": "Anwar敦促TNB掌握新能源技术以应对不断增长的工业需求",
-      "content": "KUALA LUMPUR (Dec 1): Tenaga Nasional Bhd (KL:TENAGA) must strengthen its capabilities in emerging energy generation technologies to meet surging industrial demand driven by data centre development, digital transformation and the growing adoption of artificial intelligence (AI) in Malaysia.\n\nPrime Minister Datuk Seri Anwar Ibrahim said that, in response to evolving industrial demands and requirements, TNB's role had expanded beyond its traditional functions to become a critical pillar of the country's national development strategy.\n\n“That is why we are now planning what is known as the energy transition. We are discussing the Asean Power Grid, which includes connections from Vietnam to the peninsula and Singapore, as well as energy transmission from Sarawak to Johor and Singapore. All these initiatives place TNB in a pivotal position.\n\n“Ten years ago, no one could have anticipated that energy demand would increase to this extent. This presents a major challenge for TNB, requiring innovation, expertise, high levels of efficiency, and investment in research and development,” he said.\n\nAnwar, who is also finance minister, said this during a “Temu Anwar” session with TNB employees at the Leo Moggie Convention Centre in Bangsar on Tuesday.\n\nAlso present were Deputy Minister of Energy Transition and Water Transformation Datuk Seri Abdul Rahman Mohamad and TNB chairman Tan Sri Abdul Razak Abdul Majid.\n\nElaborating further, Anwar said TNB's ability to meet the energy requirements of the country and its industries was a key factor in attracting foreign investment to Malaysia.\n\n“That is why, when we discuss developments in AI, semiconductors and related industries, as well as the energy transition and new investments, the conversation inevitably turns to our capacity and ability to provide the necessary water and energy supplies.\n\n“Alhamdulillah, in my recent conversation with Ruth Porat, chief investment officer of Alphabet and Google, she highlighted that Malaysia's stability and TNB's ability to ensure a reliable energy supply were among the factors that gave the company confidence to announce its US$15 billion \\[RM61.81 billion\\] investment in Malaysia,” he said.\n\nAnwar also expressed his appreciation for TNB's strong performance and effective management, describing the company as a source of national pride.\n\n“It is a great story for the country. If you ask any country, from Vietnam and Indonesia to even France, as was the case recently, they are familiar with TNB's reputation as an organisation managed efficiently and effectively,” he said.\n\n*Read also: Sabah has potential to develop wind power, investors show interest — Anwar*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828127"
-    },
-    {
-      "id": "2026-12-01-1178af",
-      "title": "Kee Ming bags RM62m electrical works subcontract for data centre, its second in a month",
-      "summary": "Kee Ming Group Bhd (KL:KEEMING) said it has secured a subcontract worth RM62 million to undertake electrical engineering works for a data centre project.",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "data centre",
-        "construction",
-        "electrical"
-      ],
-      "published_at": "2026-12-01T11:04:33Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828109",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Kee Ming Group Bhd"
-      ],
-      "title_zh": "Kee Ming获得6200万令吉数据中心电气工程分包合同，一个月内第二个",
-      "content": "KUALA LUMPUR (Dec 1): Kee Ming Group Bhd (KL:KEEMING) said it has secured a subcontract worth RM62 million to undertake electrical engineering works for a data centre project.\n\nThis comes a month after the group secured a RM44 million electrical engineering contract for a hyperscale data centre in Puncak Alam.\n\nIn a bourse filing, the mechanical and electrical (M&E) engineering group said the subcontract was awarded by an undisclosed third-party contractor on Tuesday. The group did not specify the location of the data centre.\n\nThe scope of works covers the supply, delivery, installation, testing, commissioning, warranty and comprehensive maintenance of electrical work for the data centre, with the project expected to be completed by Jan 14, 2028.\n\nKee Ming said the subcontract is expected to contribute positively to its earnings and net assets for the financial year ending March 31, 2027 (FY2027) and over the duration of the contract.\n\n“While recent regulatory developments have introduced uncertainties to the data centre sector, we continue to see active tender opportunities and demand for our mechanical and electrical engineering services,” Kee Ming managing director Liew Kar Hoe said in a statement.\n\nHe added: “While data centres remain an important growth driver, we are simultaneously strengthening our presence in high-voltage and renewable energy-related interconnection facilities, as well as industrial M&E engineering, particularly within the semiconductor sector.”\n\nFor the first half of FY2027, Kee Ming’s net profit tripled to RM14.48 million from RM4.78 million a year earlier, as revenue more than doubled to RM107.41 million from RM51.63 million.\n\nShares of Kee Ming, which made its ACE Market debut on Feb 12 at an IPO price of 38 sen, have since surged more than fivefold. On Tuesday, they closed two sen or 0.93% lower at RM2.13, valuing the group at RM692.3 million.\n\nEdited ByS Kanagaraju\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828109"
-    },
-    {
-      "id": "2026-12-01-411787",
-      "title": "AI boom opens new opportunities for Malaysia-Taiwan semiconductor partnership",
-      "summary": "THE artificial intelligence (AI) boom is propelling the global semiconductor industry into an unprecedented growth cycle, creating opportunities for Malaysia to deepen its technology partnership with Taiwan as companies diversify their supply chains amid rising geopolitical tensions. Gl...",
-      "why_it_matters": "",
-      "score": 55,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "semiconductor",
-        "ai",
-        "supply chain",
-        "geopolitics"
-      ],
-      "published_at": "2026-12-01T08:00:00Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/827059",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "AI热潮为马来西亚-台湾半导体合作开辟新机遇",
-      "content": "This article first appeared in The Edge Malaysia Weekly on November 23, 2026 - November 29, 2026\n\nTHE artificial intelligence (AI) boom is propelling the global semiconductor industry into an unprecedented growth cycle, creating opportunities for Malaysia to deepen its technology partnership with Taiwan as companies diversify their supply chains amid rising geopolitical tensions.\n\nGlobal semiconductor sales surpassed US$1 trillion (RM4.12 trillion) in the first eight months of 2026, four years ahead of earlier projections. According to the Semiconductor Industry Association (SIA), full-year sales are projected to exceed US$1.6 trillion, more than double the previous year’s figure, as industry forecasts continue to be revised upwards amid stronger-than-expected demand.\n\nYet the industry may only be at the beginning of a much larger transformation, as AI applications evolve and demand grows for advanced chips, packaging, data centre infrastructure and more power-efficient technologies.\n\n“We are still at a very early stage,” says Terry Tsao, global chief marketing officer and president of SEMI Taiwan, the global industry association representing the microelectronics design and manufacturing supply chain.\n\nSEMI Taiwan’s longer-term outlook points to continued growth as AI applications evolve. It forecasts global semiconductor sales could reach US$1.5 trillion by 2030, with the next phase of growth driven by applications ranging from agentic AI (which executes tasks with greater autonomy) to physical AI (which embeds intelligence directly into machines and real-world environments).\n\nThis rapid scaling creates technological challenges that extend beyond chip manufacturing and opens opportunities across advanced packaging, optical communications, power conversion and thermal management.\n\nFor Malaysia, which already boasts a well-established semiconductor manufacturing base, the goal lies in capturing a larger share of this expanding supply chain. Realising that potential, however, will depend on developing complementary industrial capabilities, sustaining investment and maintaining a business environment conducive to cross-border partnerships.\n\nDr Chen Ming-Chi, Taiwan’s deputy minister of foreign affairs, says trade has long been a key driver of the island’s economic growth, with the surge in AI-related trade and infrastructure investment providing a further boost.\n\n“Taiwan is a major trading economy. We rely on trade for our economic growth, and particularly this year, trade in AI and AI infrastructure is expected to drive our economy to grow by more than 11%,” he says.\n\nTaiwan’s economy expanded 8.63% in 2025 — its fastest pace since 2010 and significantly above its historical average annual growth rate of about 3%. The Chung-Hua Institution for Economic Research (CIER), an independent Taiwanese economic think tank, projects Taiwan’s economy to expand by more than 12% in 2026. If realised, this will mark the island’s strongest annual expansion in the nearly four decades since 1988.\n\nChen says Taiwan is committed to promoting high-quality and fair trade, while improving labour standards and strengthening environmental sustainability. Against this backdrop, he says Taiwan sees considerable scope to deepen its economic partnership with Malaysia, particularly in semiconductor packaging.\n\n“We see it as only natural for Taiwanese companies to invest in Malaysia, building on your already solid foundation in packaging, which is a critical component of the semiconductor supply chain. Packaging is your strength, and we already invest a lot in Malaysia,” adds Chen.\n\nThe rising complexity of AI systems is increasing the importance of integrating different semiconductor components and the infrastructure needed to support them.\n\nDr Chang Shih-Chieh, general director of the Electronic and Optoelectronic System Research Laboratory at Taiwan’s Industrial Technology Research Institute (ITRI), says data centres need much more than advanced processors.\n\n“The idea of the data centre not only requires semiconductor technology, but also power, advanced packaging, innovative substrates, printed circuit board (PCB) cooling solutions to dissipate heat generated by electronic components, and electronic system integration. All this creates huge business opportunities for Taiwan and Taiwanese companies. Many companies probably participate in every layer of this data centre,” he says.\n\nOne area attracting attention is silicon photonics, which combines optical communications with semiconductor technology to transmit data using light rather than relying on electrical signals.\n\nAs AI workloads grow, faster connections between processors and memory are becoming increasingly important. Chang notes that interconnect technologies are advancing towards transmission speeds of 400 gigabits per second (Gbps), up from 200 Gbps previously. Some industry players are already looking ahead to next-generation speeds of 800 Gbps and even 1.6 terabits per second (Tbps).\n\nHowever, integrating optical and electronic components presents manufacturing challenges, including the need to align optical fibres and chips with micrometre-level precision.\n\nCiting discussions among industry participants about production throughput of only nine or 10 units an hour for certain processes, Chang notes “that is still a huge bottleneck for mass production”.\n\nSoaring power consumption of AI processors poses another set of challenges. Chang notes that processor power has leapt from about 700W to between 1,200W and 1,700W, with 2,000W chips now being discussed.\n\nThis trajectory demands more advanced thermal management and power conversion. Chang identifies gallium nitride as a potential solution for compact power conversion components, while silicon carbide serves high-voltage power electronics.\n\nSEMI’s Tsao agrees thermal management is an increasingly important part of the AI supply chain, and says liquid cooling is gaining traction as data centres seek to dissipate heat generated by increasingly powerful chips.\n\nTaiwan is uniquely positioned to benefit from these developments through its mastery of foundry fabrication, advanced packaging and electronics manufacturing services (EMS).\n\nA report titled Taiwan’s AI Ecosystem, commissioned by the Netherlands Innovation Network of the Netherlands Office Taipei, estimates that Taiwanese companies account for about 90% of global AI server production.\n\nWhile Taiwan Semiconductor Manufacturing Co (TSMC) handles upstream chip fabrication, system integrators such as Quanta Computer Inc, Wistron Corp, Hon Hai Precision Industry Co Ltd (Foxconn), Inventec Corp and Wiwynn Corp assemble the processors into server systems. Then supporting players like Delta Electronics Inc supply power management and cooling solutions.\n\nFor Malaysia, these developments present opportunities to attract investments not only in semiconductor packaging and testing but also in the supporting technologies required by AI infrastructure.\n\nThe growing industrial relationship between the two economies is already reflected in bilateral trade figures.\n\nTrade between Malaysia and Taiwan reached a record RM309 billion in the first ten months of 2026, up 59.8% y-o-y. This significantly surpassed the previous full-year record of RM233.6 billion set in 2025, when bilateral trade grew 32.3% from a year earlier.\n\nThe increase was driven primarily by a sharp rise in Malaysia’s exports to Taiwan, which surged 111.8% y-o-y to RM148.48 billion in the January-to-October period, driven by electrical and electronics (E&E) products, optical and scientific equipment, machinery and parts, as well as liquefied natural gas (LNG).\n\nMeanwhile, Malaysia’s imports from Taiwan reached RM160.51 billion, up 30.3% y-o-y. Major imports include electronics, high-tech components and industrial materials.\n\nTaiwan is now Malaysia’s fourth-largest export destination and third-largest import source. It is also Malaysia’s fourth-largest trading partner, behind China, the US and Singapore, and its seventh-largest source of foreign direct investment (FDI).\n\nNotably too, Taiwan ranks No 3 in job creation in Malaysia, having generated 408,000 local jobs, behind only Singapore and Japan. This reflects Taiwanese investments’ emphasis on localising operations, transferring technology and developing local talent.\n\nTaiwan’s ambitions extend beyond manufacturing the hardware that powers data centres. The government is also seeking to accelerate AI adoption across industries and develop solutions that can be deployed in real-world settings.\n\nAccording to the Netherlands Innovation Network report, Taiwan announced its AI New 10 Major Infrastructure Projects in August 2025, with planned investments exceeding NT$100 billion (US$3.03 billion or RM12.44 billion) and a target horizon extending to 2040.\n\nThe initiative covers three areas: smart applications, key technologies and digital foundations. Key milestones include:\n\n• Computing power: The National Centre for High-performance Computing’s cloud computing centre in Tainan went live in December 2025 with 15MW power capacity; targeting 23MW by 2029;\n\n• SME transformation: By March 2026, its AI Digital Transformation programme had assisted 2,058 enterprises — 91% of which were small and medium enterprises (SMEs); and\n\n• Talent development: Over 21,000 participants have joined state-backed AI training, with 8,464 individuals earning AI Application Planner certifications.\n\nA showcase project is AI City in Tainan, which has become a testbed for the integration of real-time computing, governance tools, smart transport, healthcare, disaster management and civic services. Platform providers like Foxconn, via its CityGPT platform, unify data across government departments, while other technology providers contribute computing infrastructure and application solutions.\n\nThis ecosystem approach presents Malaysia with another potential area of cooperation with Taiwan, particularly in smart manufacturing, healthcare, transport and urban management.\n\nTo govern this rapid adoption, Taiwan enacted its landmark Artificial Intelligence Basic Act in December 2025, which established a national governance framework covering areas such as privacy, cybersecurity, transparency and accountability.\n\nThe AI boom is unfolding alongside a structural shift in how semiconductor companies organise their manufacturing operations.\n\nHistorically concentrated in East Asia due to established industrial clusters, where specialised suppliers and manufacturing efficiencies provide significant advantages, supply chains are adapting to post-pandemic realities and rising US-China tensions.\n\nTsao describes the shift as moving away from an almost exclusive focus on “just-in-time” inventory management towards greater emphasis on “just-in-case” preparedness.\n\nThis does not necessarily mean abandoning Asian manufacturing centres. Instead, companies are developing additional capacity and partnerships in the US, Europe and other markets to meet regional requirements and diversify production.\n\nTaiwanese companies are responding through various investment models, including establishing manufacturing facilities overseas, forming joint ventures, licensing their technology to local partners and entering into strategic partnerships.\n\nTSMC, for instance, has been expanding its manufacturing footprint in the US, Japan and Europe as part of efforts to diversify production geographically and serve customers in major markets.\n\nIn the US, TSMC is investing US$265 billion in Arizona, where it plans to establish 12 semiconductor manufacturing and advanced packaging facilities. Its first fabrication plant began high-volume production in late 2024, while further facilities are being developed to manufacture increasingly advanced chips, including those used in AI and high-performance computing.\n\nIn Japan, the company established Japan Advanced Semiconductor Manufacturing (JASM) in Kumamoto through a joint venture with local partners Sony Semiconductor Solutions, Denso and Toyota Motor. TSMC holds the majority stake in the venture, which began volume production at its first fabrication plant in December 2024. A second plant is under development, expanding Japan’s capacity to manufacture chips for automotive, industrial and other applications.\n\nIn Europe, TSMC is partnering German industrial groups Bosch and Infineon Technologies, alongside Dutch chipmaker NXP Semiconductors, to establish European Semiconductor Manufacturing Co (ESMC) in Dresden, Germany. TSMC holds a 70% stake in the joint venture, which is developing a semiconductor fabrication plant to produce chips for automotive and industrial applications.\n\nMeanwhile, Powerchip Semiconductor Manufacturing Corp signed an agreement with India-based Tata Electronics in September 2024 to provide design and construction support, technology licensing and engineering assistance to facilitate technology transfer to Tata Electronics’ proposed fabrication plant in Dholera, Gujarat, that will produce chips for power management, display drivers, microcontrollers and high-performance computing. The partnership also involves training Indian engineers in Taiwan to help establish India’s domestic semiconductor ecosystem.\n\nTaiwanese semiconductor services group ASE has been expanding its international manufacturing footprint. In Malaysia, it invested RM4.5 billion in its fourth and fifth plants in the Bayan Lepas Free Industrial Zone in Penang, expanding its Malaysian manufacturing floor space from one million sq ft to about 3.4 million sq ft to bolster its global packaging and testing operations.\n\nTaiwan’s semiconductor dominance is rooted not only in its largest manufacturers but also in a network of specialised suppliers, many of which collaborate to develop more comprehensive solutions.\n\n“There are so many small and medium enterprises, and they are very specialised,” says deputy minister Chen. However, because smaller firms often lack the capital to expand globally on their own, governments can play an important role in facilitating cross-border investments through regulatory cooperation, investment protection and predictable trade arrangements, he adds.\n\n“Even seemingly business-to-business relationships require strong government-to-government ties,” he says, highlighting the importance of bilateral relations in supporting commercial partnerships.\n\nTaiwan’s transformation into a high-tech economy was built over decades of government support, with long-term industrial development initiatives. A prime driver was the ITRI, which was established in 1973 to help Taiwan transition from labour-intensive manufacturing to high-tech, innovation-driven industries.\n\nToday, ITRI employs more than 6,800 people, about 80% of whom hold master’s or doctoral degrees, and has helped establish and incubate global giants like TSMC, United Microelectronics Corp (UMC), Taiwan Mask Corp and Epistar Corp.\n\nITRI’s Chang says Taiwan’s tech sector originally evolved through original equipment manufacturing (OEM) and original design manufacturing (ODM), which enabled companies to build capabilities in cost control, operational flexibility and responsiveness to changing market requirements.\n\n“Those companies were small and specialised in one or a few technologies, so we had to cooperate with others, group together and collaborate. Over time, we formed this very efficient ecosystem,” he recalls.\n\nFor economies seeking to develop their own technology industries, Chang advises: first identify potential areas of core competitive advantages, then commit to long-term funding.\n\n“Once you identify the key technology you want to develop, there needs to be consistent investment in technology, talent and infrastructure, as well as a long-term commitment to developing that technology,” he says, while cautioning against expecting quick success through short-term investment programmes.\n\n“We have to continue telling the government that you have to invest in technology for the long term. In the short term, it is very difficult to be competitive,” he adds.\n\nEqually important is impeccable manufacturing execution, at scale. In semiconductor foundries, technological breakthroughs alone are insufficient. Companies must also be able to produce millions of chips consistently at the required quality and yield.\n\n“You cannot just make one device. You have to make millions of devices consistently with the same quality. This is what has made TSMC very successful,” Chang emphasises.\n\nThe AI boom offers Malaysia an opportunity to deepen cooperation with Taiwan in advanced packaging, semiconductor manufacturing and AI-related technologies. But the scale of future investments will depend on whether both sides can translate their complementary industrial capabilities into commercially viable partnerships.\n\n*The Edge was invited by Taiwan to examine the resilience of its globally trusted technology supply chain. The trip and interviews took place before news emerged that Taiwan had suspended investment talks with Malaysia.*\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/827059"
-    },
-    {
-      "id": "2026-12-01-4a8794",
-      "title": "Kinergy bags RM85.5m in additional data centre jobs from Gamuda group",
-      "summary": "KUALA LUMPUR (Dec 1): Kinergy Advancement Bhd (KL:KINERGY) has secured two additional data centre electrical works contracts worth RM85.5 million from Gamuda Bhd's (KL:GAMUDA) unit, bringing the combined value of three awards to RM133 million.",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "data centre",
-        "construction",
-        "electrical",
-        "investment"
-      ],
-      "published_at": "2026-12-01T06:14:24Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828044",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Kinergy Advancement Bhd",
-        "Gamuda Bhd"
-      ],
-      "title_zh": "Kinergy从Gamuda集团获得额外8550万令吉数据中心项目",
-      "content": "KUALA LUMPUR (Dec 1): Kinergy Advancement Bhd (KL:KINERGY) has secured two additional data centre electrical works contracts worth RM85.5 million from Gamuda Bhd's (KL:GAMUDA) unit, bringing the combined value of three awards to RM133 million.\n\nThe two new contracts, valued at RM42.75 million each, cover the construction, completion, testing and commissioning of core-and-shell electrical systems and associated works for the same hyperscale data centre developments in Bandar Spring Hill, Port Dickson, Kinergy said in a statement on Tuesday.\n\n“Securing three data centre contracts across Gamuda group entities reaffirms the group's confidence in Kinergy's engineering capabilities and our ability to deliver specialised electrical infrastructure,” Kinergy executive deputy chairman cum group managing director Datuk Lai Keng Onn said in the same statement.\n\nThe first award was the RM47.5 million subcontract announced on Oct 12 from Gamuda’s wholly owned subsidiary, Gamuda Engineering Sdn Bhd, for electrical works at a hyperscale data centre in the same location. That project is for an unnamed US-headquartered multinational technology company.\n\nThat contract covers electrical infrastructure including substations, transformers, power distribution systems, cabling, lighting, backup power systems and electric vehicle charging facilities. Those works are scheduled for completion in the first quarter of 2028.\n\n“Following these awards, Kinergy will continue to pursue suitable DC (data centre) opportunities, alongside a continued focus on project delivery,” Lai said.\n\nShares of Kinergy closed half a sen or 1.3% lower at 37 sen at the market noon break on Tuesday, giving the group a market capitalisation of RM808.47 million. The stock has declined about 2.6% year-to-date.\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828044"
-    },
-    {
-      "id": "2026-12-01-ed9791",
-      "title": "Govt scrutinising data centre entry to ensure balance in energy supply — Akmal Nasrullah",
-      "summary": "Malaysian Energy Minister Akmal Nasrullah has announced that new data center approvals will undergo more rigorous assessment protocols to prevent energy supply imbalances and protect residential electricity affordability. The policy intervention responds to surging data center power demand in Johor and Selangor that has strained local distribution networks and triggered concerns about cross-subsidy burdens on domestic consumers.",
-      "why_it_matters": "Malaysia's policy pivot introduces regulatory uncertainty for the pipeline of hyperscale projects that have made the country the fastest-growing Southeast Asian data center market, potentially delaying investment decisions and redirecting flows to Indonesia or Thailand. The affordability safeguard signals that Malaysian policymakers prioritize political stability over unconstrained foreign investment, establishing a precedent that other emerging markets may emulate as data center energy consumption becomes politically salient.",
-      "score": 80,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "data centre",
-        "regulation",
-        "power",
-        "policy"
-      ],
-      "published_at": "2026-12-01T05:32:01Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828036",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "政府审查数据中心准入以确保能源供应平衡——Akmal Nasrullah",
-      "summary_zh": "马来西亚能源部长Akmal Nasrullah宣布，新的datacenter审批将接受更严格的评估协议，以防止能源供应失衡并保护居民电力可负担性。这一政策干预回应了Johor和Selangor激增的datacenter电力需求，这些需求已使当地配电网络紧张，并引发了对国内消费者交叉补贴负担的担忧。",
-      "why_zh": "马来西亚的政策转向为使其成为东南亚增长最快datacenter市场的hyperscale项目管道引入了监管不确定性，可能延迟投资决策并将资金流向Indonesia或Thailand。可负担性保障措施表明马来西亚政策制定者优先考虑政治稳定而非无限制的外国投资，树立了一个先例，随着datacenter能源消耗成为政治敏感问题，其他新兴市场可能效仿。",
-      "content": "KUALA LUMPUR (Dec 1): The government will implement stricter assessments for new data centres to ensure a balance in energy supply and maintain affordability for domestic consumers.\n\nEconomy Minister Akmal Nasrullah Mohd Nasir said emphasis is also being placed on data centres that are more efficient in their use of energy and water, while ensuring that the positive spillover effects from these investments are more effectively realised.\n\nHe said the coordination between energy generation and demand management for data centres is being carried out through two dedicated committees.\n\n\"Regarding energy generation, the matter is managed by a committee chaired by Deputy Prime Minister Datuk Seri Fadillah Yusof. Meanwhile, for managing demand specifically from data centres, we have the Data Centre Task Force, which is co-chaired by the digital minister and the Ministry of Investment, Trade and Industry,\" he told the media after officiating at the launch of the ENHANCE Investment Pitching 2026 programme here on Tuesday.\n\nEmphasis is placed on those who are more efficient in their energy and water consumption, and on how the resulting spillover benefits can be better realised, said Akmal Nasrullah.\n\n\"And to ensure all of this, we are implementing more rigorous processes so that the sustainability of incoming investments does not compromise the nation's energy supply,\" he said.\n\nAkmal Nasrullah added that during Monday’s National Energy Council meeting, the government reviewed a working paper regarding the continuity of energy supply for the near term and provided assurances that the supply is sufficient.\n\nHe said efforts to strengthen the nation’s energy supply also encompass a commitment towards the energy transition through new sources, such as large-scale solar.\n\nMoving forward, greater emphasis will be placed on the integration of battery energy storage systems to provide flexibility to the national grid.\n\n\"As we chart a long-term path towards net zero by 2050, our current commitment is to ensure that existing supply meets the demand driven by robust industrial growth including sectors such as data centres.\n\n\"We are refining these matters within the National Energy Council to ensure that the energy supply remains stable and is optimised for the benefit of the nation,\" he said.\n\nEarlier, Prime Minister Datuk Seri Anwar Ibrahim said Malaysia has sufficient energy supply to meet the nation’s requirements for the next two years, despite rising demand for electricity particularly from data centres.\n\nHe added that the government is monitoring the country’s energy needs while simultaneously strengthening supply capacity through Tenaga Nasional Bhd (KL:TENAGA), Petroliam Nasional Bhd (PETRONAS), and Petroleum Sarawak Bhd (PETROS).\n\n*For more Parliament stories, click here.*\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828036"
-    },
-    {
-      "id": "2026-12-01-f9983c",
-      "title": "US chip curbs target Nvidia's high-end GPUs, not all chips, says Johari Ghani",
-      "summary": "The US' new restrictions on advanced chip exports target only Nvidia's high-end graphics processing units (GPUs), and do not affect all chips imported into Malaysia, Minister of Investment, Trade and Industry Datuk Seri Johari Abdul Ghani said on Tuesday.",
-      "why_it_matters": "",
-      "score": 75,
-      "heat": 1,
-      "regions": [
-        "southeast-asia",
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "geopolitics",
-        "nvidia"
-      ],
-      "published_at": "2026-12-01T04:51:19Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828028",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "Johari Ghani称美国芯片限制针对NVIDIA高端GPU，而非所有芯片",
-      "content": "KUALA LUMPUR (Dec 1): The US' new restrictions on advanced chip exports target only Nvidia's high-end graphics processing units (GPUs), and do not affect all chips imported into Malaysia, Minister of Investment, Trade and Industry Datuk Seri Johari Abdul Ghani said on Tuesday.\n\nHe said chips sourced from countries outside the US could continue to be imported and used in Malaysia without being affected by the restrictions.\n\n\"\\[The restriction\\] does not mean that chips sourced from countries other than the US are affected. We have no issue with those chips, and operations can continue as usual.\n\n\"Data centre operators do not need to worry about continuing their operations, as the US has informed us of its regulations,\" he told the Dewan Rakyat during the oral question-and-answer session.\n\nOn Nov 16, the US Department of Commerce announced new export rules requiring five countries — Malaysia, Singapore, Indonesia, Thailand and Brazil — to obtain US export licences for the most advanced chips to prevent them from being diverted to unauthorised users.\n\nUnder the rules, data centres, foreign foundries and chip exporters are required to conduct robust due diligence on their customers, including checking for any direct or indirect ownership or control by persons in US-embargoed destinations.\n\nJohari stressed that there was a \"misunderstanding\" over the restrictions, particularly concerning the possibility that some advanced chips had entered Malaysia through neighbouring countries.\n\nHe also noted that checks with the Royal Malaysian Customs Department had not identified where such re-exports were taking place.\n\nHowever, Johari said Malaysia needed to cooperate with Washington in enforcing the rules to avoid jeopardising bilateral trade.\n\nMalaysia's exports to the US amounted to RM233 billion last year, while shipments in the first nine months of this year had already exceeded that figure, he noted.\n\nHe also called on Washington to provide a list of Malaysian companies and data centre operators importing the affected Nvidia chips to help local authorities monitor their movement and enforce the export controls.\n\n\"Give us the list of companies or data centres in Malaysia importing these Nvidia chips. Only then can we enforce the rules,\" he said.\n\n*For more Parliament stories, click here.*\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828028"
     },
     {
       "id": "2026-12-01-b9e554",
@@ -588,6 +347,37 @@
       "content_url": "https://asia.nikkei.com/business/technology/australia-pauses-anthropic-backed-data-center-to-assess-impact"
     },
     {
+      "id": "2026-12-01-1178af",
+      "title": "Kee Ming bags RM62m electrical works subcontract for data centre, its second in a month",
+      "summary": "Kee Ming Group Bhd (KL:KEEMING) said it has secured a subcontract worth RM62 million to undertake electrical engineering works for a data centre project.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data centre",
+        "construction",
+        "electrical"
+      ],
+      "published_at": "2026-12-01T11:04:33Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828109",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Kee Ming Group Bhd"
+      ],
+      "title_zh": "Kee Ming获得6200万令吉数据中心电气工程分包合同，一个月内第二个",
+      "content": "KUALA LUMPUR (Dec 1): Kee Ming Group Bhd (KL:KEEMING) said it has secured a subcontract worth RM62 million to undertake electrical engineering works for a data centre project.\n\nThis comes a month after the group secured a RM44 million electrical engineering contract for a hyperscale data centre in Puncak Alam.\n\nIn a bourse filing, the mechanical and electrical (M&E) engineering group said the subcontract was awarded by an undisclosed third-party contractor on Tuesday. The group did not specify the location of the data centre.\n\nThe scope of works covers the supply, delivery, installation, testing, commissioning, warranty and comprehensive maintenance of electrical work for the data centre, with the project expected to be completed by Jan 14, 2028.\n\nKee Ming said the subcontract is expected to contribute positively to its earnings and net assets for the financial year ending March 31, 2027 (FY2027) and over the duration of the contract.\n\n“While recent regulatory developments have introduced uncertainties to the data centre sector, we continue to see active tender opportunities and demand for our mechanical and electrical engineering services,” Kee Ming managing director Liew Kar Hoe said in a statement.\n\nHe added: “While data centres remain an important growth driver, we are simultaneously strengthening our presence in high-voltage and renewable energy-related interconnection facilities, as well as industrial M&E engineering, particularly within the semiconductor sector.”\n\nFor the first half of FY2027, Kee Ming’s net profit tripled to RM14.48 million from RM4.78 million a year earlier, as revenue more than doubled to RM107.41 million from RM51.63 million.\n\nShares of Kee Ming, which made its ACE Market debut on Feb 12 at an IPO price of 38 sen, have since surged more than fivefold. On Tuesday, they closed two sen or 0.93% lower at RM2.13, valuing the group at RM692.3 million.\n\nEdited ByS Kanagaraju\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828109"
+    },
+    {
       "id": "2026-12-01-265ab8",
       "title": "Megaspeed records reveal US$13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
       "summary": "Leaked Megaspeed procurement records have exposed approximately $13 billion in transactions linking NVIDIA to Alibaba's cloud division and a supplier connected to Inspur, a Chinese server manufacturer previously restricted under US export controls. The documents provide granular detail on intermediary routing mechanisms used to channel restricted semiconductors into Chinese AI infrastructure despite formal prohibitions.",
@@ -629,6 +419,35 @@
       "why_zh": "记录的规避规模挑战了美国单边出口管制的效力，可能催生多边执法机制或将限制域外应用于中介司法管辖区。Singapore、Malaysia和其他转运枢纽的cloud providers和分销商面临加强的合规审查和潜在的二级制裁风险，从根本上改变了整个东南亚AI硬件交易关系的风险计算。",
       "content": "The records give a detailed picture of Megaspeed’s billion-dollar operations\n\n\\[BEIJING\\] Megaspeed, the Singapore firm once controlled by Alice Huang and now at the centre of a chip-smuggling scandal, recorded US$13.3 billion in contracts for Nvidia AI hardware subject to US export controls on China, including transactions with a subsidiary of tech giant Alibaba, according to internal documents reviewed by Reuters.\n\nThe previously unreported records reveal the scale of Megaspeed’s business linking South-east Asian suppliers of advanced US AI chips with demand from Chinese companies seeking computing power to develop frontier AI models.\n\nThe documents do not disclose the end-users of that computing power or whether Chinese firms accessed it remotely. They do not show hardware reaching China.\n\nWhile US export controls largely barred direct sales of Nvidia’s most advanced processors to China, Chinese firms could until recently access such chips through overseas data centres and cloud-computing arrangements that were not fully covered by earlier rules.\n\nReports that Megaspeed’s former head Alice Huang had a relationship with Nvidia CEO Jensen Huang and helped facilitate chip-smuggling deals to China prompted the 63-year-old’s resignation last month. He was reinstated 11 days later.\n\nReuters could not independently verify the reports or Alice Huang’s alleged links to the Chinese government. China has denied the accusations, calling them groundless and a smear.\n\nThe records, which cover 110 internal contract approvals in 2024 and 2025, and include equipment orders, customer deposits, data-centre agreements and loans, provide a detailed picture of Megaspeed’s billion-dollar operations.\n\nThey also offer a rare look inside a lucrative market that flourished as US export controls largely blocked direct sales of Nvidia’s most powerful chips to China.\n\nChinese firms instead could seek access to such computing power by renting capacity at overseas data centres, despite US rules introduced in 2023 to curb shipments of restricted chips acquired on their behalf.\n\nMegaspeed, Alibaba, and the US Commerce Department’s Bureau of Industry and Security, which oversees export controls, did not respond to requests for comment.\n\nMegaspeed has previously denied wrongdoing, saying its operations comply with all applicable laws, including US export control requirements, and that Alice Huang departed the company in August 2025.\n\nAn Nvidia spokesperson said in a statement that the company is cooperating with ongoing congressional investigations and has responded to Washington’s request for documents related to Megaspeed.\n\n“Our policy is to comply with export control restrictions, strictly following the Commerce Department and Treasury sanctions lists and prohibited end users.”\n\n### Alibaba’s billions\n\nSome of Megaspeed’s largest recorded transactions involve Apex Enterprise Solutions, a Singapore subsidiary of Chinese technology firm Alibaba.\n\nOne entry shows a refundable deposit of US$2.12 billion for 615 computing systems, while another records a US$1.52 billion order for 440 systems powered by Nvidia’s Blackwell chips, among the most advanced processors for training and running AI models.\n\nBoth were amendments to an existing agreement to supply computing power, allowing customers to use advanced chips housed in overseas data centres rather than purchasing the hardware directly.\n\nOther entries cover additional capacity and projects in Malaysia, Thailand and Indonesia.\n\nReuters previously reported that Apex made around US$4.2 billion in advance payments to Megaspeed and other companies for computing capacity in South-east Asia.\n\nWashington blacklisted Apex and Megaspeed on Nov 23 over concerns about the possible diversion of advanced computing equipment to unauthorised users.\n\nAlibaba disputed Apex’s designation, saying the company had never diverted chips in violation of US restrictions.\n\n### Megaspeed’s extensive links\n\nThe documents reviewed by Reuters also contain extensive details on individual contracts, suppliers and data-centre projects linked to Megaspeed’s operations.\n\nA companion Reuters factbox outlines the most significant transactions, including purchases from California-based Aivres Systems, a server manufacturer with ownership ties to Inspur, and proposed AI infrastructure developments across South-east Asia.\n\nThe new US rules could complicate such arrangements. They require licences for certain overseas data centres providing significant computing capacity to Chinese firms and tighten restrictions on exports of advanced AI chips to several South-east Asian nations.\n\nInspur, one of China’s largest server makers, was blacklisted by Washington in 2023 over concerns it was acquiring American technology to support China’s military modernisation. Neither Inspur nor Aivres responded to requests for comment.\n\nThe Nvidia spokesperson said the company was completing its due diligence on Aivres and did not plan to sell to it. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
       "content_url": "https://www.businesstimes.com.sg/international/global/megaspeed-records-reveal-us13-billion-nvidia-deals-alibaba-unit-inspur-linked-supplier"
+    },
+    {
+      "id": "2026-12-01-411787",
+      "title": "AI boom opens new opportunities for Malaysia-Taiwan semiconductor partnership",
+      "summary": "THE artificial intelligence (AI) boom is propelling the global semiconductor industry into an unprecedented growth cycle, creating opportunities for Malaysia to deepen its technology partnership with Taiwan as companies diversify their supply chains amid rising geopolitical tensions. Gl...",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "semiconductor",
+        "ai",
+        "supply chain",
+        "geopolitics"
+      ],
+      "published_at": "2026-12-01T08:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827059",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "AI热潮为马来西亚-台湾半导体合作开辟新机遇",
+      "content": "This article first appeared in The Edge Malaysia Weekly on November 23, 2026 - November 29, 2026\n\nTHE artificial intelligence (AI) boom is propelling the global semiconductor industry into an unprecedented growth cycle, creating opportunities for Malaysia to deepen its technology partnership with Taiwan as companies diversify their supply chains amid rising geopolitical tensions.\n\nGlobal semiconductor sales surpassed US$1 trillion (RM4.12 trillion) in the first eight months of 2026, four years ahead of earlier projections. According to the Semiconductor Industry Association (SIA), full-year sales are projected to exceed US$1.6 trillion, more than double the previous year’s figure, as industry forecasts continue to be revised upwards amid stronger-than-expected demand.\n\nYet the industry may only be at the beginning of a much larger transformation, as AI applications evolve and demand grows for advanced chips, packaging, data centre infrastructure and more power-efficient technologies.\n\n“We are still at a very early stage,” says Terry Tsao, global chief marketing officer and president of SEMI Taiwan, the global industry association representing the microelectronics design and manufacturing supply chain.\n\nSEMI Taiwan’s longer-term outlook points to continued growth as AI applications evolve. It forecasts global semiconductor sales could reach US$1.5 trillion by 2030, with the next phase of growth driven by applications ranging from agentic AI (which executes tasks with greater autonomy) to physical AI (which embeds intelligence directly into machines and real-world environments).\n\nThis rapid scaling creates technological challenges that extend beyond chip manufacturing and opens opportunities across advanced packaging, optical communications, power conversion and thermal management.\n\nFor Malaysia, which already boasts a well-established semiconductor manufacturing base, the goal lies in capturing a larger share of this expanding supply chain. Realising that potential, however, will depend on developing complementary industrial capabilities, sustaining investment and maintaining a business environment conducive to cross-border partnerships.\n\nDr Chen Ming-Chi, Taiwan’s deputy minister of foreign affairs, says trade has long been a key driver of the island’s economic growth, with the surge in AI-related trade and infrastructure investment providing a further boost.\n\n“Taiwan is a major trading economy. We rely on trade for our economic growth, and particularly this year, trade in AI and AI infrastructure is expected to drive our economy to grow by more than 11%,” he says.\n\nTaiwan’s economy expanded 8.63% in 2025 — its fastest pace since 2010 and significantly above its historical average annual growth rate of about 3%. The Chung-Hua Institution for Economic Research (CIER), an independent Taiwanese economic think tank, projects Taiwan’s economy to expand by more than 12% in 2026. If realised, this will mark the island’s strongest annual expansion in the nearly four decades since 1988.\n\nChen says Taiwan is committed to promoting high-quality and fair trade, while improving labour standards and strengthening environmental sustainability. Against this backdrop, he says Taiwan sees considerable scope to deepen its economic partnership with Malaysia, particularly in semiconductor packaging.\n\n“We see it as only natural for Taiwanese companies to invest in Malaysia, building on your already solid foundation in packaging, which is a critical component of the semiconductor supply chain. Packaging is your strength, and we already invest a lot in Malaysia,” adds Chen.\n\nThe rising complexity of AI systems is increasing the importance of integrating different semiconductor components and the infrastructure needed to support them.\n\nDr Chang Shih-Chieh, general director of the Electronic and Optoelectronic System Research Laboratory at Taiwan’s Industrial Technology Research Institute (ITRI), says data centres need much more than advanced processors.\n\n“The idea of the data centre not only requires semiconductor technology, but also power, advanced packaging, innovative substrates, printed circuit board (PCB) cooling solutions to dissipate heat generated by electronic components, and electronic system integration. All this creates huge business opportunities for Taiwan and Taiwanese companies. Many companies probably participate in every layer of this data centre,” he says.\n\nOne area attracting attention is silicon photonics, which combines optical communications with semiconductor technology to transmit data using light rather than relying on electrical signals.\n\nAs AI workloads grow, faster connections between processors and memory are becoming increasingly important. Chang notes that interconnect technologies are advancing towards transmission speeds of 400 gigabits per second (Gbps), up from 200 Gbps previously. Some industry players are already looking ahead to next-generation speeds of 800 Gbps and even 1.6 terabits per second (Tbps).\n\nHowever, integrating optical and electronic components presents manufacturing challenges, including the need to align optical fibres and chips with micrometre-level precision.\n\nCiting discussions among industry participants about production throughput of only nine or 10 units an hour for certain processes, Chang notes “that is still a huge bottleneck for mass production”.\n\nSoaring power consumption of AI processors poses another set of challenges. Chang notes that processor power has leapt from about 700W to between 1,200W and 1,700W, with 2,000W chips now being discussed.\n\nThis trajectory demands more advanced thermal management and power conversion. Chang identifies gallium nitride as a potential solution for compact power conversion components, while silicon carbide serves high-voltage power electronics.\n\nSEMI’s Tsao agrees thermal management is an increasingly important part of the AI supply chain, and says liquid cooling is gaining traction as data centres seek to dissipate heat generated by increasingly powerful chips.\n\nTaiwan is uniquely positioned to benefit from these developments through its mastery of foundry fabrication, advanced packaging and electronics manufacturing services (EMS).\n\nA report titled Taiwan’s AI Ecosystem, commissioned by the Netherlands Innovation Network of the Netherlands Office Taipei, estimates that Taiwanese companies account for about 90% of global AI server production.\n\nWhile Taiwan Semiconductor Manufacturing Co (TSMC) handles upstream chip fabrication, system integrators such as Quanta Computer Inc, Wistron Corp, Hon Hai Precision Industry Co Ltd (Foxconn), Inventec Corp and Wiwynn Corp assemble the processors into server systems. Then supporting players like Delta Electronics Inc supply power management and cooling solutions.\n\nFor Malaysia, these developments present opportunities to attract investments not only in semiconductor packaging and testing but also in the supporting technologies required by AI infrastructure.\n\nThe growing industrial relationship between the two economies is already reflected in bilateral trade figures.\n\nTrade between Malaysia and Taiwan reached a record RM309 billion in the first ten months of 2026, up 59.8% y-o-y. This significantly surpassed the previous full-year record of RM233.6 billion set in 2025, when bilateral trade grew 32.3% from a year earlier.\n\nThe increase was driven primarily by a sharp rise in Malaysia’s exports to Taiwan, which surged 111.8% y-o-y to RM148.48 billion in the January-to-October period, driven by electrical and electronics (E&E) products, optical and scientific equipment, machinery and parts, as well as liquefied natural gas (LNG).\n\nMeanwhile, Malaysia’s imports from Taiwan reached RM160.51 billion, up 30.3% y-o-y. Major imports include electronics, high-tech components and industrial materials.\n\nTaiwan is now Malaysia’s fourth-largest export destination and third-largest import source. It is also Malaysia’s fourth-largest trading partner, behind China, the US and Singapore, and its seventh-largest source of foreign direct investment (FDI).\n\nNotably too, Taiwan ranks No 3 in job creation in Malaysia, having generated 408,000 local jobs, behind only Singapore and Japan. This reflects Taiwanese investments’ emphasis on localising operations, transferring technology and developing local talent.\n\nTaiwan’s ambitions extend beyond manufacturing the hardware that powers data centres. The government is also seeking to accelerate AI adoption across industries and develop solutions that can be deployed in real-world settings.\n\nAccording to the Netherlands Innovation Network report, Taiwan announced its AI New 10 Major Infrastructure Projects in August 2025, with planned investments exceeding NT$100 billion (US$3.03 billion or RM12.44 billion) and a target horizon extending to 2040.\n\nThe initiative covers three areas: smart applications, key technologies and digital foundations. Key milestones include:\n\n• Computing power: The National Centre for High-performance Computing’s cloud computing centre in Tainan went live in December 2025 with 15MW power capacity; targeting 23MW by 2029;\n\n• SME transformation: By March 2026, its AI Digital Transformation programme had assisted 2,058 enterprises — 91% of which were small and medium enterprises (SMEs); and\n\n• Talent development: Over 21,000 participants have joined state-backed AI training, with 8,464 individuals earning AI Application Planner certifications.\n\nA showcase project is AI City in Tainan, which has become a testbed for the integration of real-time computing, governance tools, smart transport, healthcare, disaster management and civic services. Platform providers like Foxconn, via its CityGPT platform, unify data across government departments, while other technology providers contribute computing infrastructure and application solutions.\n\nThis ecosystem approach presents Malaysia with another potential area of cooperation with Taiwan, particularly in smart manufacturing, healthcare, transport and urban management.\n\nTo govern this rapid adoption, Taiwan enacted its landmark Artificial Intelligence Basic Act in December 2025, which established a national governance framework covering areas such as privacy, cybersecurity, transparency and accountability.\n\nThe AI boom is unfolding alongside a structural shift in how semiconductor companies organise their manufacturing operations.\n\nHistorically concentrated in East Asia due to established industrial clusters, where specialised suppliers and manufacturing efficiencies provide significant advantages, supply chains are adapting to post-pandemic realities and rising US-China tensions.\n\nTsao describes the shift as moving away from an almost exclusive focus on “just-in-time” inventory management towards greater emphasis on “just-in-case” preparedness.\n\nThis does not necessarily mean abandoning Asian manufacturing centres. Instead, companies are developing additional capacity and partnerships in the US, Europe and other markets to meet regional requirements and diversify production.\n\nTaiwanese companies are responding through various investment models, including establishing manufacturing facilities overseas, forming joint ventures, licensing their technology to local partners and entering into strategic partnerships.\n\nTSMC, for instance, has been expanding its manufacturing footprint in the US, Japan and Europe as part of efforts to diversify production geographically and serve customers in major markets.\n\nIn the US, TSMC is investing US$265 billion in Arizona, where it plans to establish 12 semiconductor manufacturing and advanced packaging facilities. Its first fabrication plant began high-volume production in late 2024, while further facilities are being developed to manufacture increasingly advanced chips, including those used in AI and high-performance computing.\n\nIn Japan, the company established Japan Advanced Semiconductor Manufacturing (JASM) in Kumamoto through a joint venture with local partners Sony Semiconductor Solutions, Denso and Toyota Motor. TSMC holds the majority stake in the venture, which began volume production at its first fabrication plant in December 2024. A second plant is under development, expanding Japan’s capacity to manufacture chips for automotive, industrial and other applications.\n\nIn Europe, TSMC is partnering German industrial groups Bosch and Infineon Technologies, alongside Dutch chipmaker NXP Semiconductors, to establish European Semiconductor Manufacturing Co (ESMC) in Dresden, Germany. TSMC holds a 70% stake in the joint venture, which is developing a semiconductor fabrication plant to produce chips for automotive and industrial applications.\n\nMeanwhile, Powerchip Semiconductor Manufacturing Corp signed an agreement with India-based Tata Electronics in September 2024 to provide design and construction support, technology licensing and engineering assistance to facilitate technology transfer to Tata Electronics’ proposed fabrication plant in Dholera, Gujarat, that will produce chips for power management, display drivers, microcontrollers and high-performance computing. The partnership also involves training Indian engineers in Taiwan to help establish India’s domestic semiconductor ecosystem.\n\nTaiwanese semiconductor services group ASE has been expanding its international manufacturing footprint. In Malaysia, it invested RM4.5 billion in its fourth and fifth plants in the Bayan Lepas Free Industrial Zone in Penang, expanding its Malaysian manufacturing floor space from one million sq ft to about 3.4 million sq ft to bolster its global packaging and testing operations.\n\nTaiwan’s semiconductor dominance is rooted not only in its largest manufacturers but also in a network of specialised suppliers, many of which collaborate to develop more comprehensive solutions.\n\n“There are so many small and medium enterprises, and they are very specialised,” says deputy minister Chen. However, because smaller firms often lack the capital to expand globally on their own, governments can play an important role in facilitating cross-border investments through regulatory cooperation, investment protection and predictable trade arrangements, he adds.\n\n“Even seemingly business-to-business relationships require strong government-to-government ties,” he says, highlighting the importance of bilateral relations in supporting commercial partnerships.\n\nTaiwan’s transformation into a high-tech economy was built over decades of government support, with long-term industrial development initiatives. A prime driver was the ITRI, which was established in 1973 to help Taiwan transition from labour-intensive manufacturing to high-tech, innovation-driven industries.\n\nToday, ITRI employs more than 6,800 people, about 80% of whom hold master’s or doctoral degrees, and has helped establish and incubate global giants like TSMC, United Microelectronics Corp (UMC), Taiwan Mask Corp and Epistar Corp.\n\nITRI’s Chang says Taiwan’s tech sector originally evolved through original equipment manufacturing (OEM) and original design manufacturing (ODM), which enabled companies to build capabilities in cost control, operational flexibility and responsiveness to changing market requirements.\n\n“Those companies were small and specialised in one or a few technologies, so we had to cooperate with others, group together and collaborate. Over time, we formed this very efficient ecosystem,” he recalls.\n\nFor economies seeking to develop their own technology industries, Chang advises: first identify potential areas of core competitive advantages, then commit to long-term funding.\n\n“Once you identify the key technology you want to develop, there needs to be consistent investment in technology, talent and infrastructure, as well as a long-term commitment to developing that technology,” he says, while cautioning against expecting quick success through short-term investment programmes.\n\n“We have to continue telling the government that you have to invest in technology for the long term. In the short term, it is very difficult to be competitive,” he adds.\n\nEqually important is impeccable manufacturing execution, at scale. In semiconductor foundries, technological breakthroughs alone are insufficient. Companies must also be able to produce millions of chips consistently at the required quality and yield.\n\n“You cannot just make one device. You have to make millions of devices consistently with the same quality. This is what has made TSMC very successful,” Chang emphasises.\n\nThe AI boom offers Malaysia an opportunity to deepen cooperation with Taiwan in advanced packaging, semiconductor manufacturing and AI-related technologies. But the scale of future investments will depend on whether both sides can translate their complementary industrial capabilities into commercially viable partnerships.\n\n*The Edge was invited by Taiwan to examine the resilience of its globally trusted technology supply chain. The trip and interviews took place before news emerged that Taiwan had suspended investment talks with Malaysia.*\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827059"
     },
     {
       "id": "2026-12-01-234aec",
@@ -699,6 +518,36 @@
       "content_url": "https://www.businesstimes.com.sg/international/asean/malaysia-asks-us-nvidia-chip-buyer-list-enforce-curbs"
     },
     {
+      "id": "2026-12-01-44908c",
+      "title": "Dalby delay proves politics of data centres are always local",
+      "summary": "Anthropic’s giant Queensland data centre to be built near the regional town of Dalby, 200 kilometres west of Brisbane, was billed as having ticked all the social licence boxes.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "data center",
+        "regulation",
+        "politics",
+        "community opposition"
+      ],
+      "published_at": "2026-12-01T07:13:20Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/technology/dalby-delay-proves-politics-of-data-centres-are-always-local-20261201-p61iwe",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "Dalby延迟证明数据中心的政治永远是地方性的",
+      "content": "Anthropic’s giant Queensland data centre to be built near the regional town of Dalby, 200 kilometres west of Brisbane, was billed as having ticked all the social licence boxes.\n\nThe US artificial intelligence company hoped that by engaging in proper consultation and sharing the benefits of the data centre boom with the community, it could overcome the local opposition and environmental concerns that are holding up the rollout in Australia, the United States and other parts of the world.\n\nLoading...",
+      "content_url": "https://www.afr.com/technology/dalby-delay-proves-politics-of-data-centres-are-always-local-20261201-p61iwe",
+      "published_precision": "day"
+    },
+    {
       "id": "2026-12-01-38abdc",
       "title": "Keppel Ltd secures kt cloud as tenant for planned 60 MW South Korea data center",
       "summary": "Keppel Ltd has secured kt cloud as the anchor tenant for its planned 60 MW data center in Ansan, South Korea, with the Korean cloud and AI infrastructure provider committing to lease the entire facility through an agreement with Keppel Data Centre Fund. The full pre-leasing eliminates vacancy risk for the development and validates Keppel's strategy of targeting domestic Korean digital transformation demand.",
@@ -737,6 +586,69 @@
       "why_zh": "kt cloud的承诺表明韩国企业正在加速国内AI基础设施部署，而非完全依赖全球hyperscalers，为本地开发商和运营商创造机会。对Keppel而言，在建设完成前锁定全设施租户，展示了其综合基金管理和发展平台的竞争优势，在这个机构投资者越来越要求降低风险切入点的市场中尤为重要。",
       "content": "Keppel Ltd, a global alternative asset manager and operator, has secured kt cloud, a South Korean cloud computing, AI infrastructure, and internet data center (IDC) company, as a full-capacity tenant for its planned 60 MW data center in Ansan, South Korea, committing to lease the entire facility under an agreement with Keppel Data Centre Fund III (KDCF III), the company’s private fund.\n\nLocated in the Seoul Metropolitan Area, the data center will span 52,622 square meters across two basement levels and eight above-ground floors. It will have 60 MW of secured gross power capacity and be built to Tier III-equivalent specifications. The facility will also feature liquid cooling infrastructure to manage heat from high-performance GPU servers and support the demands of AI computing.\n\nAccording to a press release, the agreement marks a key step forward for the greenfield development, which Keppel acquired in June 2026. Construction is expected to begin in November, with the facility scheduled to become operational by 2030. The development comes amid tight supply in the Greater Seoul data center market. Absorption rates reached 99.7 percent in 2024 and 99.4 percent in 2025, reflecting strong demand and constraints on new capacity and power availability.\n\nLee Hui Fang, Chief Investment Officer, Data Centres, Keppel, said, “Since securing the site in June this year, we have made good progress in advancing the Ansan development. Securing kt cloud as master tenant for the data centre’s full capacity, together with the commencement of construction, marks key milestones for KDCF III. The project demonstrates Keppel’s ability to bring together our investment, development and operating capabilities to create high-quality data centre opportunities for our investors.”\n\nRobert Sung, Keppel’s Chief Representative, Korea and CEO, Korea, Keppel Investment Management, said, “South Korea is an attractive data centre investment market, supported by strong demand for digital infrastructure and constrained supply, particularly in the Seoul Metropolitan Area. The participation of Korean co-investors alongside KDCF III is a strong endorsement of the attractiveness of the opportunity. We see the Ansan development as an important springboard for KDCF III to capture further high-quality data centre investment opportunities in South Korea and create value for our investors.”\n\nFor kt cloud, the facility will be integrated with an existing data center to form a campus, allowing the company to expand infrastructure capacity in stages as customer demand grows.\n\nBong-gyun Kim, CEO, kt cloud, said, “The competitiveness of an AI data centre goes beyond capacity. What matters is the ability to deliver infrastructure in response to customer demand with reliability. By linking this data centre with another existing data centre as an integrated campus, we will support our customers’ infrastructure scaling in phases and continue to expand our data centre business in line with actual customer needs.”\n\nThe Ansan project brings KDCF III’s investments to three, with the fund managing approximately S$ 5.1 billion (US$ 3.95 billion) in assets as of September 30, 2026. It also adds to Keppel’s portfolio of 39 data centers, which had more than 800 MW of gross power capacity at the end of 2025, including projects under development. The development is not expected to have a material impact on its net tangible assets per share or earnings per share for the current fiscal year.",
       "content_url": "https://w.media/keppel-ltd-secures-kt-cloud-as-a-tenant-for-a-planned-60-mw-south-korea-data-center/"
+    },
+    {
+      "id": "2026-12-01-404291",
+      "title": "Data centre imports shave nearly a percentage point off GDP growth",
+      "summary": "Record imports of data centre equipment will help shave almost a percentage point off economic growth in the September quarter, calling into question how much the artificial intelligence build-out is…",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "data center",
+        "economy",
+        "imports",
+        "gdp"
+      ],
+      "published_at": "2026-12-01T06:18:38Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/policy/economy/data-centre-imports-shave-nearly-a-percentage-point-off-gdp-growth-20261201-p61inc",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "数据中心进口使GDP增长减少近一个百分点",
+      "content": "Record imports of data centre equipment will help shave almost a percentage point off economic growth in the September quarter, calling into question how much the artificial intelligence build-out is contributing to the national economy.\n\nData from the Australian Bureau of Statistics released on Tuesday showed Australia’s trade deficit with the rest of the world had widened on the back of an 84.2 per cent surge in automated data-processing equipment, the category that covers imports of high-tech apparatus used in data centres such as processing units and servers.\n\nLoading...",
+      "content_url": "https://www.afr.com/policy/economy/data-centre-imports-shave-nearly-a-percentage-point-off-gdp-growth-20261201-p61inc",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-01-4a8794",
+      "title": "Kinergy bags RM85.5m in additional data centre jobs from Gamuda group",
+      "summary": "KUALA LUMPUR (Dec 1): Kinergy Advancement Bhd (KL:KINERGY) has secured two additional data centre electrical works contracts worth RM85.5 million from Gamuda Bhd's (KL:GAMUDA) unit, bringing the combined value of three awards to RM133 million.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data centre",
+        "construction",
+        "electrical",
+        "investment"
+      ],
+      "published_at": "2026-12-01T06:14:24Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828044",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Kinergy Advancement Bhd",
+        "Gamuda Bhd"
+      ],
+      "title_zh": "Kinergy从Gamuda集团获得额外8550万令吉数据中心项目",
+      "content": "KUALA LUMPUR (Dec 1): Kinergy Advancement Bhd (KL:KINERGY) has secured two additional data centre electrical works contracts worth RM85.5 million from Gamuda Bhd's (KL:GAMUDA) unit, bringing the combined value of three awards to RM133 million.\n\nThe two new contracts, valued at RM42.75 million each, cover the construction, completion, testing and commissioning of core-and-shell electrical systems and associated works for the same hyperscale data centre developments in Bandar Spring Hill, Port Dickson, Kinergy said in a statement on Tuesday.\n\n“Securing three data centre contracts across Gamuda group entities reaffirms the group's confidence in Kinergy's engineering capabilities and our ability to deliver specialised electrical infrastructure,” Kinergy executive deputy chairman cum group managing director Datuk Lai Keng Onn said in the same statement.\n\nThe first award was the RM47.5 million subcontract announced on Oct 12 from Gamuda’s wholly owned subsidiary, Gamuda Engineering Sdn Bhd, for electrical works at a hyperscale data centre in the same location. That project is for an unnamed US-headquartered multinational technology company.\n\nThat contract covers electrical infrastructure including substations, transformers, power distribution systems, cabling, lighting, backup power systems and electric vehicle charging facilities. Those works are scheduled for completion in the first quarter of 2028.\n\n“Following these awards, Kinergy will continue to pursue suitable DC (data centre) opportunities, alongside a continued focus on project delivery,” Lai said.\n\nShares of Kinergy closed half a sen or 1.3% lower at 37 sen at the market noon break on Tuesday, giving the group a market capitalisation of RM808.47 million. The stock has declined about 2.6% year-to-date.\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828044"
     },
     {
       "id": "2026-12-01-3cc17a",
@@ -779,6 +691,37 @@
       "content_url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-jensen-huang-denies-knowing-of-alice-huang-s-alleged-china-links"
     },
     {
+      "id": "2026-12-01-ed9791",
+      "title": "Govt scrutinising data centre entry to ensure balance in energy supply — Akmal Nasrullah",
+      "summary": "Malaysian Energy Minister Akmal Nasrullah has announced that new data center approvals will undergo more rigorous assessment protocols to prevent energy supply imbalances and protect residential electricity affordability. The policy intervention responds to surging data center power demand in Johor and Selangor that has strained local distribution networks and triggered concerns about cross-subsidy burdens on domestic consumers.",
+      "why_it_matters": "Malaysia's policy pivot introduces regulatory uncertainty for the pipeline of hyperscale projects that have made the country the fastest-growing Southeast Asian data center market, potentially delaying investment decisions and redirecting flows to Indonesia or Thailand. The affordability safeguard signals that Malaysian policymakers prioritize political stability over unconstrained foreign investment, establishing a precedent that other emerging markets may emulate as data center energy consumption becomes politically salient.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data centre",
+        "regulation",
+        "power",
+        "policy"
+      ],
+      "published_at": "2026-12-01T05:32:01Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828036",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "政府审查数据中心准入以确保能源供应平衡——Akmal Nasrullah",
+      "summary_zh": "马来西亚能源部长Akmal Nasrullah宣布，新的datacenter审批将接受更严格的评估协议，以防止能源供应失衡并保护居民电力可负担性。这一政策干预回应了Johor和Selangor激增的datacenter电力需求，这些需求已使当地配电网络紧张，并引发了对国内消费者交叉补贴负担的担忧。",
+      "why_zh": "马来西亚的政策转向为使其成为东南亚增长最快datacenter市场的hyperscale项目管道引入了监管不确定性，可能延迟投资决策并将资金流向Indonesia或Thailand。可负担性保障措施表明马来西亚政策制定者优先考虑政治稳定而非无限制的外国投资，树立了一个先例，随着datacenter能源消耗成为政治敏感问题，其他新兴市场可能效仿。",
+      "content": "KUALA LUMPUR (Dec 1): The government will implement stricter assessments for new data centres to ensure a balance in energy supply and maintain affordability for domestic consumers.\n\nEconomy Minister Akmal Nasrullah Mohd Nasir said emphasis is also being placed on data centres that are more efficient in their use of energy and water, while ensuring that the positive spillover effects from these investments are more effectively realised.\n\nHe said the coordination between energy generation and demand management for data centres is being carried out through two dedicated committees.\n\n\"Regarding energy generation, the matter is managed by a committee chaired by Deputy Prime Minister Datuk Seri Fadillah Yusof. Meanwhile, for managing demand specifically from data centres, we have the Data Centre Task Force, which is co-chaired by the digital minister and the Ministry of Investment, Trade and Industry,\" he told the media after officiating at the launch of the ENHANCE Investment Pitching 2026 programme here on Tuesday.\n\nEmphasis is placed on those who are more efficient in their energy and water consumption, and on how the resulting spillover benefits can be better realised, said Akmal Nasrullah.\n\n\"And to ensure all of this, we are implementing more rigorous processes so that the sustainability of incoming investments does not compromise the nation's energy supply,\" he said.\n\nAkmal Nasrullah added that during Monday’s National Energy Council meeting, the government reviewed a working paper regarding the continuity of energy supply for the near term and provided assurances that the supply is sufficient.\n\nHe said efforts to strengthen the nation’s energy supply also encompass a commitment towards the energy transition through new sources, such as large-scale solar.\n\nMoving forward, greater emphasis will be placed on the integration of battery energy storage systems to provide flexibility to the national grid.\n\n\"As we chart a long-term path towards net zero by 2050, our current commitment is to ensure that existing supply meets the demand driven by robust industrial growth including sectors such as data centres.\n\n\"We are refining these matters within the National Energy Council to ensure that the energy supply remains stable and is optimised for the benefit of the nation,\" he said.\n\nEarlier, Prime Minister Datuk Seri Anwar Ibrahim said Malaysia has sufficient energy supply to meet the nation’s requirements for the next two years, despite rising demand for electricity particularly from data centres.\n\nHe added that the government is monitoring the country’s energy needs while simultaneously strengthening supply capacity through Tenaga Nasional Bhd (KL:TENAGA), Petroliam Nasional Bhd (PETRONAS), and Petroleum Sarawak Bhd (PETROS).\n\n*For more Parliament stories, click here.*\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828036"
+    },
+    {
       "id": "2026-12-01-a68c11",
       "title": "Trump's one-man state capitalism is the US' economic model",
       "summary": "It is seen in his decisions to reinstate Jensen Huang and impose tariffs on South-east Asia",
@@ -806,6 +749,69 @@
       "title_zh": "特朗普的一人国家资本主义是美国的经济模式",
       "content": "It is seen in his decisions to reinstate Jensen Huang and impose tariffs on South-east Asia\n\nIN THE space of three days, US President Donald Trump demonstrated two sides of his economic model.\n\nOn Nov 23, he got Jensen Huang reinstated, after pressing Nvidia’s board to reverse its earlier decision not to bring him back following revelations about his relationship with a woman suspected by US officials of spying for China.\n\nOn Nov 25, the US Trade Representative (USTR) proposed additional tariffs on 14 economies that Washington accused of contributing to “structural excess capacity”, six of them in South-east Asia.\n\nThe proposed tariffs are up to 20 per cent for Singapore, up to 18 per cent for Malaysia, Thailand, Indonesia and Cambodia, and up to 35 per cent for Vietnam.\n\nThe two moves may appear unrelated, but both reflect a form of state capitalism driven less by institutions than by one man’s preferences.\n\nIn 2025, Washington took a stake in Intel and secured a 25 per cent share of Nvidia’s revenue from certain chip sales to China. It has now also had a say in who runs Nvidia itself.\n\nAbroad, the logic is the same: Tariff rates are initially pitched, then open to negotiation for governments that sign deals. Vietnam’s 35 per cent rate could become 20 per cent if Hanoi finalises an agreement with the US, while Malaysia’s 18 per cent could rise to 25 per cent if trade consultations are unsatisfactory.\n\nFor Trump, policy is a bargaining chip and accommodation is rewarded.\n\nThe contradiction is hard to miss. The administration vouched for an executive under counter-intelligence scrutiny because Nvidia was deemed too important to fail.\n\nYet, even though most semiconductor exports are exempt from US tariffs, the White House is still economically penalising the region whose factories assemble, test and ship a large share of the chips Nvidia depends on.\n\nSingapore, a reliable security partner with which America runs a trade surplus, says about a third of its domestic exports to the US – some S$9.4 billion – would be hit.\n\nSingapore’s government is “very disappointed” and disputes the findings, which it says are “misguided and wrong”. The lesson for the region: Favour is personal, punishment is systemic.\n\nSouth-east Asian governments have spent years hedging between Washington and Beijing.\n\nRaising their costs while waving through a CEO with alleged Chinese entanglements strengthens the case, in every Asean capital, that American commitments are provisional.\n\n## Democrats have limited powers\n\nCan Democrats change the White House’s policy? Partly. Following their midterm victory in November, Democrats will take control of Congress in January 2027. House Democratic leader Hakeem Jeffries, who is expected to become Speaker of the House, has made reversing Trump’s tariffs a priority.\n\nBut the proposed duties rest on Section 301 of the Trade Act of 1974, authority Congress long ago delegated to the USTR and president.\n\nAny legislation seeking to repeal the measures could face the Senate’s 60-vote threshold to overcome a filibuster. If Trump vetoed the Bill, Congress would need a two-thirds majority in both chambers to override it.\n\nHowever, some Democrats, particularly those representing industrial states, support tariffs on specific goods, and want to preserve it as a policy tool for a future Democratic administration.\n\nTheir real leverage is narrower. They can pass targeted Bills, such as tariff exemptions for certain products, that appeal to Republicans worried about prices.\n\nThey can use committee power to examine how tariff targets and exemptions were chosen, as well as ask harder questions during the Huang inquiry already under way. They can also submit comments before the public consultation period on the proposed tariffs closes in January 2027.\n\nBeyond these measures, Democrats can point to what Trump’s one-man economic model has sometimes buried: It is rules, not phone calls, that make the US a dependable market and ally.\n\nBut for now, Nvidia has its leader back, while South-east Asia faces the prospect of higher tariffs. Both episodes have reinforced the extent to which US economic policy ultimately remains concentrated in the hands of the president.",
       "content_url": "https://www.businesstimes.com.sg/opinion-features/trumps-one-man-state-capitalism-us-economic-model"
+    },
+    {
+      "id": "2026-12-01-027207",
+      "title": "Hate data centres in your hood? Soon they'll be floating on rivers",
+      "summary": "Seoul | South Korean shipbuilder Samsung Heavy Industries said it expects to win an order for the world’s first large floating data centre in the United States, testing an alternative for an industry…",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "data center",
+        "innovation",
+        "floating",
+        "design"
+      ],
+      "published_at": "2026-12-01T05:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/world/asia/hate-data-centres-in-your-hood-soon-they-ll-be-floating-on-rivers-20261201-p61in7",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "讨厌你家附近的数据中心？很快它们将漂浮在河流上",
+      "content": "*Seoul* | South Korean shipbuilder Samsung Heavy Industries said it expects to win an order for the world’s first large floating data centre in the United States, testing an alternative for an industry facing a growing backlash.\n\nThe basic design work for the data centre, to be located on a river in Texas, is nearly complete, Samsung Heavy Industries executive vice president and head of the future business division Kim Kyung-hee said in an interview. The company is working with data centre developer Mousterian on the project, which could comprise two 50-megawatt units. The potential tenant is a major US hyperscaler, he said.\n\nLoading...\n\nBloomberg",
+      "content_url": "https://www.afr.com/world/asia/hate-data-centres-in-your-hood-soon-they-ll-be-floating-on-rivers-20261201-p61in7",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-01-f9983c",
+      "title": "US chip curbs target Nvidia's high-end GPUs, not all chips, says Johari Ghani",
+      "summary": "The US' new restrictions on advanced chip exports target only Nvidia's high-end graphics processing units (GPUs), and do not affect all chips imported into Malaysia, Minister of Investment, Trade and Industry Datuk Seri Johari Abdul Ghani said on Tuesday.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "geopolitics",
+        "nvidia"
+      ],
+      "published_at": "2026-12-01T04:51:19Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828028",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "Johari Ghani称美国芯片限制针对NVIDIA高端GPU，而非所有芯片",
+      "content": "KUALA LUMPUR (Dec 1): The US' new restrictions on advanced chip exports target only Nvidia's high-end graphics processing units (GPUs), and do not affect all chips imported into Malaysia, Minister of Investment, Trade and Industry Datuk Seri Johari Abdul Ghani said on Tuesday.\n\nHe said chips sourced from countries outside the US could continue to be imported and used in Malaysia without being affected by the restrictions.\n\n\"\\[The restriction\\] does not mean that chips sourced from countries other than the US are affected. We have no issue with those chips, and operations can continue as usual.\n\n\"Data centre operators do not need to worry about continuing their operations, as the US has informed us of its regulations,\" he told the Dewan Rakyat during the oral question-and-answer session.\n\nOn Nov 16, the US Department of Commerce announced new export rules requiring five countries — Malaysia, Singapore, Indonesia, Thailand and Brazil — to obtain US export licences for the most advanced chips to prevent them from being diverted to unauthorised users.\n\nUnder the rules, data centres, foreign foundries and chip exporters are required to conduct robust due diligence on their customers, including checking for any direct or indirect ownership or control by persons in US-embargoed destinations.\n\nJohari stressed that there was a \"misunderstanding\" over the restrictions, particularly concerning the possibility that some advanced chips had entered Malaysia through neighbouring countries.\n\nHe also noted that checks with the Royal Malaysian Customs Department had not identified where such re-exports were taking place.\n\nHowever, Johari said Malaysia needed to cooperate with Washington in enforcing the rules to avoid jeopardising bilateral trade.\n\nMalaysia's exports to the US amounted to RM233 billion last year, while shipments in the first nine months of this year had already exceeded that figure, he noted.\n\nHe also called on Washington to provide a list of Malaysian companies and data centre operators importing the affected Nvidia chips to help local authorities monitor their movement and enforce the export controls.\n\n\"Give us the list of companies or data centres in Malaysia importing these Nvidia chips. Only then can we enforce the rules,\" he said.\n\n*For more Parliament stories, click here.*\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828028"
     },
     {
       "id": "2026-12-01-3a67cd",
