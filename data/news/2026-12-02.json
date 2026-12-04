@@ -3,10 +3,10 @@
   "generated_at": "2026-12-02T22:49:56Z",
   "hot": [
     "2026-12-02-f15c8c",
+    "2026-12-02-091088",
+    "2026-12-02-9b28d0",
     "2026-12-02-90943d",
-    "2026-12-02-a74ae4",
-    "2026-12-02-bae8f1",
-    "2026-12-02-4f9224"
+    "2026-12-02-a74ae4"
   ],
   "stories": [
     {
@@ -209,12 +209,45 @@
       "content_url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/japan-steer-data-centres-power-rich-sites-meet-rising-demand"
     },
     {
+      "id": "2026-12-02-6de4c0",
+      "title": "WTS Capital commits up to RM1.39 bil, over 12 times its market cap, to lease AI data centre capacity in Japan",
+      "summary": "WTS Capital Bhd (KL:WTS), formerly known as Systech Bhd, is committing RM1.39 billion over the next five years — more than 12 times its current market capitalisation of roughly RM113.1 million — to secure dedicated data centre capacity in Japan to grow its AI infrastructure business.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "japan"
+      ],
+      "topics": [
+        "ai",
+        "investment",
+        "colocation",
+        "capacity"
+      ],
+      "published_at": "2026-12-02T12:18:35Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828266",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "WTS Capital"
+      ],
+      "title_zh": "WTS Capital承诺投入高达13.9亿令吉，超过其市值12倍，在日本租赁AI data centre容量",
+      "content": "KUALA LUMPUR (Dec 2): WTS Capital Bhd (KL:WTS), formerly known as Systech Bhd, is committing RM1.39 billion over the next five years — more than 12 times its current market capitalisation of roughly RM113.1 million — to secure dedicated data centre capacity in Japan to grow its AI infrastructure business.\n\nIn a bourse filing, WTS Capital said its wholly owned subsidiary Systech Digital Solutions Sdn Bhd has signed four data centre lease agreements and four operations and maintenance (O&M) agreements with a Japan-based data infrastructure provider that plans, designs, builds and operates data centres.\n\nUnder the arrangement, Systech Digital will lease data centre facilities in Japan for RM678.07 million, while the Japanese partner will be paid RM714.94 million to commission and run them. WTS Capital did not disclose the partner's identity, citing confidentiality obligations.\n\nWTS Capital is principally involved in providing digital transformation and automation via AI and enterprise resource planning, Internet of Things and human capital management solutions.\n\nIt said the move will give the group its own operating base for AI computing in Japan, extending its role from delivering AI infrastructure projects for clients in Malaysia to running dedicated AI data centre capacity in one of Asia's most important technology markets.\n\nThis asset-light leasing model allows the group to enter the market faster with lower upfront capital, and the agreements are also not expected to have any material effect on its gearing, it said.\n\n“Japan is one of Asia's most important markets for AI, with strong demand, a stable operating environment and a mature data centre ecosystem,” WTS Capital managing director Dr Wilson Low Min Yew said in a statement. \"Rather than spending years building our own facilities, this model lets us secure ready capacity quickly, with an experienced partner running the operations,” he said, noting it is a “capital-efficient” way to grow its AI infrastructure business beyond Malaysia.\n\nThe move is described as a timely and strategic one, given recent uncertainties surrounding Malaysia’s data centre industry arising from evolving US policies. \"With a ready foothold in one of Asia’s largest data centre markets, the group is well positioned to diversify its geographical exposure, mitigate market-specific risks and capture growth opportunities beyond Malaysia,\" the group said.\n\nThe structure is also built for flexibility, it added. The leases run for five years and subsequently renew automatically each year, while Systech Digital may end a lease early with three months’ notice. Each O&M agreement is also renewed, extended or ended together with its corresponding lease so the group’s operating costs move in step with the capacity it uses, it said.\n\nIts board expects the agreements to generate recurring revenue over the five-year tenure and contribute positively to its earnings and net assets for the financial year ending March 31, 2027 (FY2027), while providing further business opportunities for the group.\n\nNeither its bourse filing nor the accompanying press release specified the source of funding for the commitment. As at end September this year, WTS Capital held RM11.69 million in cash and bank balances, down sharply from RM70.96 million six months earlier.\n\nThe group incurred a net loss of RM1.61 million on a revenue of RM274.57 million for FY2026.\n\nFor its latest second quarter ended Sept 30, 2026, the group reported a net profit of RM1.49 million, up from RM1.25 million for the corresponding second quarter of FY2026, as revenue expanded to RM48.03 million from RM16.65 million. This raised its net profit for the six months ended Sept 30 (1HFY2027) to RM2.94 million on a revenue of RM200.07 million, up from a net profit of RM734,000 on revenue of RM31.76 million for 1HFY2026.\n\nWTS Capital shares ended half a sen or 3.23% higher at 16 sen on Wednesday, giving the group a market capitalisation of RM113.1 million. The stock price is unchanged from a year ago.\n\nEdited ByTan Choe Choe\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828266"
+    },
+    {
       "id": "2026-12-02-091088",
       "title": "AWS and Anthropic team up to bring Claude to AWS' on-prem AI offering",
       "summary": "Amazon Web Services (AWS) and Anthropic are bringing Anthropic’s AI models to AWS’ on-prem platform.",
       "why_it_matters": "",
       "score": 65,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "global"
       ],
@@ -236,6 +269,11 @@
           "name": "Data Center Dynamics — News archive",
           "url": "https://www.datacenterdynamics.com/en/news/aws-and-anthropic-team-up-to-bring-claude-to-aws-on-prem-ai-offering/",
           "type": "html-list"
+        },
+        {
+          "name": "DataCenterNews Asia",
+          "url": "https://datacenternews.asia/story/aws-anthropic-bring-claude-on-premises-for-clients",
+          "type": "rss"
         }
       ],
       "companies": [
@@ -253,7 +291,7 @@
       "summary": "Infleqtion is set to deploy a neutral atom quantum computer at Nvidia’s Accelerated Quantum Research Center (NVAQC) in Boston, Massachusetts.",
       "why_it_matters": "",
       "score": 50,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "global"
       ],
@@ -275,6 +313,11 @@
           "name": "Data Center Dynamics — News archive",
           "url": "https://www.datacenterdynamics.com/en/news/infleqtion-to-deploy-neutral-atom-quantum-computer-at-nvidias-accelerated-quantum-research-center/",
           "type": "html-list"
+        },
+        {
+          "name": "W.Media",
+          "url": "https://w.media/infleqtion-to-install-neutral-atom-quantum-computer-at-nvidia-research-center/",
+          "type": "rss"
         }
       ],
       "companies": [
@@ -434,349 +477,6 @@
       "content_url": "https://www.datacenterdynamics.com/en/news/hyperscaler-could-lease-floating-data-center-being-built-by-samsung-heavy-industries-and-mousterian/"
     },
     {
-      "id": "2026-12-02-915f9d",
-      "title": "Melbourne twins make millions in data centre software buyout",
-      "summary": "Melbourne identical twin entrepreneurs Iain and Tim Stewart are set for a multimillion-dollar payday after a Swedish-listed industrial cooling firm bought their seven-year-old software company…",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "software",
-        "investment",
-        "acquisition"
-      ],
-      "published_at": "2026-12-02T04:00:00Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/technology/melbourne-twins-make-millions-in-data-centre-software-buyout-20261202-p61iin",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "墨尔本双胞胎在data centre software buyout中赚取数百万",
-      "content": "Melbourne identical twin entrepreneurs Iain and Tim Stewart are set for a multimillion-dollar payday after a Swedish-listed industrial cooling firm bought their seven-year-old software company Exergenics, in an effort to win more business from data centre operators.\n\nExergenics, an artificial intelligence-powered software company that assesses air conditioning and water cooling, was sold to Munters for $25 million in a deal that values the business at a revenue multiple of 16.6 times.\n\nLoading...",
-      "content_url": "https://www.afr.com/technology/melbourne-twins-make-millions-in-data-centre-software-buyout-20261202-p61iin"
-    },
-    {
-      "id": "2026-12-02-6de4c0",
-      "title": "WTS Capital commits up to RM1.39 bil, over 12 times its market cap, to lease AI data centre capacity in Japan",
-      "summary": "WTS Capital Bhd (KL:WTS), formerly known as Systech Bhd, is committing RM1.39 billion over the next five years — more than 12 times its current market capitalisation of roughly RM113.1 million — to secure dedicated data centre capacity in Japan to grow its AI infrastructure business.",
-      "why_it_matters": "",
-      "score": 75,
-      "heat": 1,
-      "regions": [
-        "southeast-asia",
-        "japan"
-      ],
-      "topics": [
-        "ai",
-        "investment",
-        "colocation",
-        "capacity"
-      ],
-      "published_at": "2026-12-02T12:18:35Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828266",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "WTS Capital"
-      ],
-      "title_zh": "WTS Capital承诺投入高达13.9亿令吉，超过其市值12倍，在日本租赁AI data centre容量",
-      "content": "KUALA LUMPUR (Dec 2): WTS Capital Bhd (KL:WTS), formerly known as Systech Bhd, is committing RM1.39 billion over the next five years — more than 12 times its current market capitalisation of roughly RM113.1 million — to secure dedicated data centre capacity in Japan to grow its AI infrastructure business.\n\nIn a bourse filing, WTS Capital said its wholly owned subsidiary Systech Digital Solutions Sdn Bhd has signed four data centre lease agreements and four operations and maintenance (O&M) agreements with a Japan-based data infrastructure provider that plans, designs, builds and operates data centres.\n\nUnder the arrangement, Systech Digital will lease data centre facilities in Japan for RM678.07 million, while the Japanese partner will be paid RM714.94 million to commission and run them. WTS Capital did not disclose the partner's identity, citing confidentiality obligations.\n\nWTS Capital is principally involved in providing digital transformation and automation via AI and enterprise resource planning, Internet of Things and human capital management solutions.\n\nIt said the move will give the group its own operating base for AI computing in Japan, extending its role from delivering AI infrastructure projects for clients in Malaysia to running dedicated AI data centre capacity in one of Asia's most important technology markets.\n\nThis asset-light leasing model allows the group to enter the market faster with lower upfront capital, and the agreements are also not expected to have any material effect on its gearing, it said.\n\n“Japan is one of Asia's most important markets for AI, with strong demand, a stable operating environment and a mature data centre ecosystem,” WTS Capital managing director Dr Wilson Low Min Yew said in a statement. \"Rather than spending years building our own facilities, this model lets us secure ready capacity quickly, with an experienced partner running the operations,” he said, noting it is a “capital-efficient” way to grow its AI infrastructure business beyond Malaysia.\n\nThe move is described as a timely and strategic one, given recent uncertainties surrounding Malaysia’s data centre industry arising from evolving US policies. \"With a ready foothold in one of Asia’s largest data centre markets, the group is well positioned to diversify its geographical exposure, mitigate market-specific risks and capture growth opportunities beyond Malaysia,\" the group said.\n\nThe structure is also built for flexibility, it added. The leases run for five years and subsequently renew automatically each year, while Systech Digital may end a lease early with three months’ notice. Each O&M agreement is also renewed, extended or ended together with its corresponding lease so the group’s operating costs move in step with the capacity it uses, it said.\n\nIts board expects the agreements to generate recurring revenue over the five-year tenure and contribute positively to its earnings and net assets for the financial year ending March 31, 2027 (FY2027), while providing further business opportunities for the group.\n\nNeither its bourse filing nor the accompanying press release specified the source of funding for the commitment. As at end September this year, WTS Capital held RM11.69 million in cash and bank balances, down sharply from RM70.96 million six months earlier.\n\nThe group incurred a net loss of RM1.61 million on a revenue of RM274.57 million for FY2026.\n\nFor its latest second quarter ended Sept 30, 2026, the group reported a net profit of RM1.49 million, up from RM1.25 million for the corresponding second quarter of FY2026, as revenue expanded to RM48.03 million from RM16.65 million. This raised its net profit for the six months ended Sept 30 (1HFY2027) to RM2.94 million on a revenue of RM200.07 million, up from a net profit of RM734,000 on revenue of RM31.76 million for 1HFY2026.\n\nWTS Capital shares ended half a sen or 3.23% higher at 16 sen on Wednesday, giving the group a market capitalisation of RM113.1 million. The stock price is unchanged from a year ago.\n\nEdited ByTan Choe Choe\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828266"
-    },
-    {
-      "id": "2026-12-02-ef49f1",
-      "title": "Solarvest JV inks 20-year deal to supply solar power to US tech firm via 114MW project",
-      "summary": "Solarvest Holdings Bhd (KL:SLVEST) has secured a 20-year deal to supply renewable electricity to a US-based multinational technology company through a 114-megawatt (MW) solar farm equipped with a battery energy storage system in Negeri Sembilan.",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "power",
-        "renewable-energy",
-        "hyperscale"
-      ],
-      "published_at": "2026-12-02T10:05:59Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828246",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Solarvest Holdings"
-      ],
-      "title_zh": "Solarvest合资企业签署20年协议，通过114MW项目向US tech firm供应太阳能电力",
-      "content": "KUALA LUMPUR (Dec 2): Solarvest Holdings Bhd (KL:SLVEST) has secured a 20-year deal to supply renewable electricity to a US-based multinational technology company through a 114-megawatt (MW) solar farm equipped with a battery energy storage system in Negeri Sembilan.\n\nIts indirect 51% owned subsidiary Vesfiel Angelim Sdn Bhd on Wednesday (Dec 2) signed a power purchase agreement (PPA) with the technology company under the Corporate Renewable Energy Supply Scheme (CRESS), the renewable energy group said in a filing with Bursa Malaysia.\n\nSolarvest did not identify the customer or disclose the value of the agreement, the electricity tariff or the estimated development cost of the project.\n\nUnder the agreement, Vesfiel Angelim will design, construct, own, operate and maintain the integrated solar and battery energy storage facility, which is expected to commence commercial operations by end-2029.\n\nThe agreement covers the sale of electricity generated by the facility and its associated environmental attributes for 20 years while the customer has the option to extend the agreement for two additional five-year periods.\n\nVesfiel Angelim is wholly-owned by Vesfiel Renewables Sdn Bhd, a joint venture in which Solarvest holds a 51% stake while Brookfield CTF Vesfiel Holdings Pte Ltd, an investment vehicle of Canadian asset management giant Brookfield, owns the remaining 49%.\n\nThe agreement is subject to several conditions precedent, including the execution of grid access and electricity supply agreements prescribed under CRESS as well as approval for the project's participation in the scheme.\n\nIn September last year, Solarvest entered into a joint investment framework agreement with Brookfield to jointly develop, construct and operate at least 1.5 gigawatts (GW) of utility-scale solar and battery energy storage projects in Malaysia over three to five years.\n\nUnder the partnership, Solarvest is responsible for developing and deploying the projects while Brookfield assists in securing corporate customers and financing.\n\nIntroduced in September 2024, CRESS allows businesses to purchase renewable electricity directly from independent power producers using the national grid operated by Tenaga Nasional Bhd (KL:TENAGA), subject to grid access charges.\n\nThe scheme is expected to benefit from growing demand for renewable electricity among data centre operators, particularly as the government has approved a requirement for data centres in Malaysia to source at least 30% of their electricity from renewable energy.\n\nThe Energy Commission is currently developing the framework and guidelines for the requirement, Deputy Prime Minister and Energy Transition and Water Transformation Minister Datuk Seri Fadillah Yusof told Parliament in October.\n\nSolarvest reported record quarterly earnings for the second quarter ended Sept 30, 2026 (2QFY2027), as higher income from its energy farms and profit contributions from associates lifted net profit by 35% year-on-year to RM25.25 million.\n\nQuarterly revenue surged 51% year-on-year to RM255.16 million.\n\nAs at its latest results announcement on Nov 17, Solarvest had an outstanding order book of RM2.18 billion.\n\nFor the first half of FY2027, Solarvest's net profit rose 28% year-on-year to RM44.27 million while revenue climbed 34% to RM411.09 million.\n\nShares in Solarvest closed up 10 sen, or 2.8%, at RM3.66 on Wednesday, valuing the group at RM3.59 billion.\n\nEdited ByEmir Zainul\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828246"
-    },
-    {
-      "id": "2026-12-02-8a5bbb",
-      "title": "EcoWorld teams up with Ditrolic Energy to supply renewable power to industrial park clients",
-      "summary": "Eco World Development Group Bhd (KL:ECOWLD) has signed a collaboration agreement with Ditrolic Energy Holdings Sdn Bhd to explore supplying renewable electricity to corporate customers across its industrial parks, including data centre operators and multinational manufacturers.",
-      "why_it_matters": "",
-      "score": 55,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "power",
-        "renewable-energy",
-        "industrial-park"
-      ],
-      "published_at": "2026-12-02T08:55:53Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828233",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "EcoWorld",
-        "Ditrolic Energy"
-      ],
-      "title_zh": "EcoWorld与Ditrolic Energy合作，向industrial park客户供应renewable power",
-      "content": "KUALA LUMPUR (Dec 2): Eco World Development Group Bhd (KL:ECOWLD) has signed a collaboration agreement with Ditrolic Energy Holdings Sdn Bhd to explore supplying renewable electricity to corporate customers across its industrial parks, including data centre operators and multinational manufacturers.\n\n\"This agreement marks an important step forward in our efforts to support the continued growth of our Eco Business Parks and QUANTUM industrial pillars while assisting our data centre customers to fulfil the government's requirement that they source at least 30% of their power from renewable sources,\" said EcoWorld deputy chief executive officer Liew Tian Xiong, who added that the collaboration is part of a bigger comprehensive digital physical ecosystem for the group to expand its operations.\n\nUnder the agreement, EcoWorld will promote Ditrolic Energy's renewable electricity capacity to existing and prospective customers within its QUANTUM and Eco Business Parks developments, while sharing relevant customer demand profiles subject to consent.\n\nDitrolic Energy in turn will reserve and allocate part of its renewable energy supply capacity to approved EcoWorld customers, while both parties will keep each other updated on regulatory approvals and ongoing off-taker negotiations.\n\nThe initiative targets corporate clients qualifying as \"Green Consumers\" under the Corporate Renewable Energy Supply Scheme (CRESS) guidelines, alongside other potential off-takers seeking green power for their operational and sustainability targets.\n\nDitrolic Energy is the master developer of the Southern Johor Renewable Energy Corridor (SJREC), a US$6 billion (RM24.39 billion) solar and battery storage project in Johor co-developed with the Johor government's strategic investment arm, Permodalan Darul Ta'zim.\n\nDitrolic Energy group CEO Tham Chee Aun said: \"We are pleased to collaborate with EcoWorld to facilitate the supply of green electricity from our solar farm developments under the Southern Johor Renewable Energy Corridor (SJREC) to its data centre parks.\"\n\n\"As demand for reliable and sustainable energy continues to grow, particularly within the data centre sector, this collaboration represents an important step in connecting large-scale renewable energy generation with the evolving energy needs of Malaysia's digital infrastructure,\" Tham added.\n\nEdited ByWong King Wai\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828233"
-    },
-    {
-      "id": "2026-12-02-aa3883",
-      "title": "South Korea to boost record budget, cut bond sales on chip boom",
-      "summary": "South Korea will expand its already record budget for next year, directing spending toward semiconductors, energy and defence while tapping a chip-driven tax windfall to finance additional outlays and reduce bond issuance.",
-      "why_it_matters": "",
-      "score": 50,
-      "heat": 1,
-      "regions": [
-        "korea"
-      ],
-      "topics": [
-        "chips",
-        "investment",
-        "government"
-      ],
-      "published_at": "2026-12-02T08:46:23Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828232",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "South Korea将扩大创纪录预算，因chip boom削减债券发行",
-      "content": "(Dec 2): South Korea will expand its already record budget for next year, directing spending toward semiconductors, energy and defence while tapping a chip-driven tax windfall to finance additional outlays and reduce bond issuance.\n\nThe ruling and opposition parties agreed to set total spending for next year at KRW825 trillion (RM2.59 trillion), up KRW4.1 trillion from the government’s initial proposal, according to a statement Wednesday (Dec 2). The National Assembly is scheduled to convene a plenary session at 6pm local time (5pm Malaysia) to pass the budget and related legislation.\n\nThe agreement also calls for an additional KRW5 trillion reduction in net government bond issuance next year, bringing the total planned reduction to KRW17.5 trillion from the KRW12.5 trillion outlined in the original proposal.\n\nThe move paves the way for South Korea’s largest-ever annual budget, underscoring how a semiconductor-led tax windfall is allowing the government to boost spending while reducing its borrowing needs.\n\nBooming demand for artificial intelligence chips has boosted corporate profits and tax receipts, allowing the government to channel more resources into investments aimed at sustaining the economy’s growth momentum.\n\nUnder the original proposal, South Korea planned to nearly double spending on its massive chip investment project, known as the mega project, and a broader AI push to KRW21.3 trillion. The initiatives cover semiconductors, physical AI and data centres, along with the power and industrial infrastructure needed to support them.\n\nSpending on defence is also set to increase 8.2% to KRW73.3 trillion from a year earlier while allocating KRW43.3 trillion to support young people through education, employment, housing, marriage and childcare, an increase of more than 50%.\n\nThe nation’s three-year and 10-year bond yields pared earlier gains each by about 1 basis point following the news before rising back up to 3.76% and 3.94% respectively.\n\nThe additional spending will be financed through the newly proposed Future Response Fund without extra bond issuance. The parties agreed to establish a legal basis for using the fund’s surplus resources to repay government debt.\n\nAt the centre of the government’s original proposal was the creation of the fund to set aside tax revenue exceeding its long-term trend, largely reflecting a surge in receipts generated by the semiconductor boom. The government had projected KRW162.3 trillion would be transferred into the fund.\n\nThe bipartisan agreement also lowers the cap on how much the government can adjust the fund’s spending plan without parliamentary approval to 20%, down from 30% in the initial proposal.\n\nThe parties agreed to provide KRW15.8 trillion in support for local government finances, including an additional KRW10.8 trillion drawn from this year’s excess tax revenue. Funding for childcare and education will also be increased.\n\nKorea had initially planned KRW96.3 trillion of net bond issuance for 2027 in its budget proposal. The additional reduction in the new budget would bring net issuance to about KRW91.3 trillion, according to *Bloomberg* calculations.\n\n*Uploaded by Arion Yeow*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828232"
-    },
-    {
-      "id": "2026-12-02-62adcd",
-      "title": "Crescendo delays Johor land sale to Digital Edge over power supply, task force approvals",
-      "summary": "Crescendo Corporation Bhd (KL:CRESNDO) said its proposed Johor land disposal to Digital Edge Data Centers (Malaysia) Sdn Bhd has been delayed by another six months, as it needs more time to satisfy several conditions — including power supply clearance from Tenaga Nasional Bhd (KL:TENAGA).",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "data-center",
-        "investment",
-        "power",
-        "land"
-      ],
-      "published_at": "2026-12-02T06:56:39Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828218",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Crescendo Corporation",
-        "Digital Edge",
-        "Tenaga Nasional"
-      ],
-      "title_zh": "Crescendo因power supply和task force审批延迟向Digital Edge出售Johor土地",
-      "content": "KUALA LUMPUR (Dec 2): Crescendo Corporation Bhd (KL:CRESNDO) said its proposed Johor land disposal to Digital Edge Data Centers (Malaysia) Sdn Bhd has been delayed by another six months, as it needs more time to satisfy several conditions — including power supply clearance from Tenaga Nasional Bhd (KL:TENAGA).\n\nIn a Bursa filing on Wednesday, the company noted that its subsidiary Crescendo Development Sdn Bhd and Digital Edge have entered into an addendum to the sale and purchase agreement (SPA) on Tuesday, Dec 1.\n\nThis extends the SPA conditional period from Dec 10, 2026 to June 9, 2027.\n\nThe extension gives the parties more time to secure written approval from the Data Centre Task Force for the proposed development, as well as a commercial approval letter from Tenaga confirming power arrangements relating to the land.\n\nIn April, Crescendo disclosed the plans to sell the freehold land that spans 49.72 acres in Kota Tinggi, Johor, to Digital Edge for RM346.53 million cash.\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828218"
-    },
-    {
-      "id": "2026-12-02-a8ed52",
-      "title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs",
-      "summary": "China's three largest cloud companies are reallocating portions of their 2027 capital expenditure away from Nvidia products toward domestic semiconductor suppliers, responding to expanded US export controls on advanced AI chips.",
-      "why_it_matters": "The budget reallocation validates Beijing's multi-year push for chip self-sufficiency while eroding Nvidia's dominant position in China's AI training market. Domestic GPU makers like Huawei's Ascend line gain critical revenue scale, though performance gaps in high-end training could slow Chinese foundation model development relative to Western counterparts.",
-      "score": 90,
-      "heat": 1,
-      "regions": [
-        "china",
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "ai",
-        "hyperscale",
-        "regulation"
-      ],
-      "published_at": "2026-12-02T04:23:08Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828196",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Tencent",
-        "Alibaba",
-        "ByteDance",
-        "NVIDIA"
-      ],
-      "title_zh": "Tencent、Alibaba和ByteDance在US curbs后将NVIDIA预算转向domestic chips",
-      "summary_zh": "中国三大云厂商正将2027年部分资本支出从Nvidia产品转向国内半导体供应商，以应对美国扩大先进AI芯片出口管制。",
-      "why_zh": "预算重新配置验证了北京多年来推动芯片自主的努力，同时削弱了Nvidia在中国AI训练市场的主导地位。华为Ascend等国产GPU厂商获得关键的收入规模，尽管高端训练领域的性能差距可能减缓中国基础模型相对于西方同行的发展速度。",
-      "content": "(Dec 2): Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their AI ambitions, according to four people familiar with the matter.\n\nThe companies are revising their spending plans amid heightened US scrutiny of Nvidia's business in the world's second-largest economy, and after the US Commerce Department last month tightened restrictions on Chinese companies' remote access to cutting-edge Nvidia computing at overseas data centres, mostly in Southeast Asia.\n\nRenting overseas computing capacity had become a crucial workaround for Chinese AI developers seeking to train cutting-edge models, even as Washington sought to keep the most advanced chips out of mainland China.\n\nReuters reported last week that the restrictions were already disrupting China's AI startups. Z.AI had fallen behind schedule on its next flagship model, while Moonshot AI warned that losing overseas computing access could stretch major release cycles from six months to more than a year.\n\nThe spending rethink highlights how Washington's latest export-control measures are reshaping China's AI industry beyond startups, reaching the country's biggest technology groups and potentially redirecting billions of dollars toward domestic chipmakers.\n\nWhile the shift could advance Beijing's drive for technological self-sufficiency, industry executives and analysts say relying on Chinese alternatives could slow AI model development, with no assurance domestic technology can narrow the gap with Nvidia over time.\n\nTencent is considering moving as much as half of its budget for renting and buying Nvidia chips and related hardware to domestic suppliers, two sources said. If it loses access to Nvidia chips altogether, most of that spending would shift locally, they added.\n\nTencent had originally planned to spend at least 30 billion yuan (US$4.2 billion) on Nvidia chips next year, one source said.\n\nAlibaba, whose planned overseas spending on Nvidia chips and related hardware exceeds Tencent's, is also redirecting part of its budget to domestic chips, two sources said. ByteDance is making a similar shift, they said.\n\nThe companies have yet to decide how much spending to reallocate as they await clarity on how aggressively Washington will enforce the new rules, the sources said.\n\nTencent, Alibaba, ByteDance, did not respond to requests for comment. Nvidia declined to comment.\n\nTencent may direct more spending to Enflame, a chipmaker it backs, two people familiar with the matter said. Huawei is expected to remain Tencent's largest domestic chip supplier in 2027, as it was this year, one source said.\n\nAlibaba plans to increase spending on T-Head, its in-house AI chip unit, two sources said.\n\nByteDance plans to spend more on its own AI chips while continuing to buy from long-standing suppliers Huawei and Cambricon688256.SS, two sources said.\n\nEnflame, Huawei, and Cambricon did not respond to requests for comment.\n\nThe shift may be difficult to execute because domestic production capacity cannot keep pace with demand, the sources said.\n\nChinese AI chip designers also face tougher restrictions under the US rules on using overseas manufacturers Samsung Electronics and TSMC, while China's top foundry, SMIC, has faced limits on expanding output.\n\n*Reuters* reported last month that TSMC had suspended some advanced chip orders from Chinese designers and was generally steering them towards older 28-nanometre and 40-nanometre processes after the rules closed a compliance pathway that had allowed some firms to access advanced manufacturing without individual export licences.\n\nTotal AI investment by Chinese cloud providers is expected to slow, three sources said. Tencent's overall spending next year is expected to fall from this year's level, one source said.\n\nOn November 19, Alibaba CEO Eddie Wu told analysts and investors that the company could lower its long-term target of 20 gigawatts of data-centre capacity, reducing its overall capital expenditure plan.\n\nA day earlier, Tencent president Martin Lau said of the US rule: \"It sets everyone back in China.\"\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828196"
-    },
-    {
-      "id": "2026-12-02-4922a3",
-      "title": "Tech, data centre-linked stocks buck broader market decline on Bursa as Wall Street extends AI rebound",
-      "summary": "KUALA LUMPUR (Dec 2): Technology and data centre-related stocks bucked the broader market decline on Bursa Malaysia on Wednesday, tracking overnight gains in their US peers as artificial intelligence (AI)-linked stocks continued to recover following last month's sell-off.",
-      "why_it_matters": "",
-      "score": 65,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "data-center",
-        "ai",
-        "investment",
-        "market"
-      ],
-      "published_at": "2026-12-02T02:45:04Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828179",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "Tech和data centre相关股票在Bursa逆势上涨，因Wall Street延续AI反弹",
-      "content": "KUALA LUMPUR (Dec 2): Technology and data centre-related stocks bucked the broader market decline on Bursa Malaysia on Wednesday, tracking overnight gains in their US peers as artificial intelligence (AI)-linked stocks continued to recover following last month's sell-off.\n\nBursa Malaysia's Technology Index rose as much as 2.31% paring some gains to still close 1.35% higher, outperforming the benchmark FBM KLCI, which fell 0.35% to 1,602.7 points.\n\nBuying interest was seen in AI server manufacturer NationGate Holdings Bhd (KL:NATGATE) and data centre electrical infrastructure specialist CBH Engineering Holding Bhd (KL:CBHB), which were among the most actively traded counters on the local bourse.\n\nNationGate rose as much as 7.4% to RM1.74 before settling at RM1.71 with over 34.75 million shares traded, while CBH Engineering gained as much as 14.15% and settled up 9.4% with a volume of nearly 31.09 million shares.\n\nMalaysia Pacific Industries Bhd (KL:MPI) was Bursa Malaysia's biggest gainer, rising 3.51% or RM1.26 to close at RM37.20 per share.\n\nOther gainers among data centre construction and engineering stocks included Kee Ming Group Bhd (KL:KEEMING), which closed 2.35% higher at RM2.18. MN Holdings Bhd (KL:MNHLDG) however closed the day in the red with 4.87% in losses.\n\nAmong semiconductor-related counters, UWC Bhd (KL:UWC) settled 1.17% higher at RM6.05, followed by Kelington Group Bhd (KL:KGB), up 2.3% at RM7.55, and Mi Technovation Bhd (KL:MI), which rose 1.08% to RM5.64.\n\nOvernight, Wall Street's three major stock indices closed higher on Tuesday as AI-related stocks continued to recoup losses following a steep sell-off in November, *Reuters* reported.\n\nThe technology-heavy Nasdaq Composite gained 1.31%, while the S&P 500 rose 0.81% to register its third consecutive session of gains and the Dow Jones Industrial Average advanced 0.22%.\n\nThe Philadelphia Semiconductor Index surged 4.7%, while shares in US chip giant Nvidia Corp climbed 2.8%.\n\nConcerns over the sustainability of AI investments and circular financing arrangements among AI companies have weighed on investor sentiment in recent weeks, while tighter US export controls on advanced computing chips have added to selling pressure on Malaysian data centre-related stocks.\n\nLast Thursday (Nov 26), shares of companies across Malaysia's data centre development value chain suffered sharp losses after the *Financial Times* reported that Nvidia had instructed its manufacturing partners to halt shipments of servers containing its chips to Malaysia, Singapore, Thailand and Indonesia.\n\nThe sell-off extended beyond technology counters to construction and utility stocks on concerns that restrictions on access to advanced AI chips could delay planned data centre projects.\n\nThe US export restrictions are aimed at preventing Chinese companies from circumventing existing controls by accessing computing capacity through overseas data centres.\n\nOn Tuesday (Dec 1), Investment, Trade and Industry Minister Datuk Seri Johari Abdul Ghani told the Dewan Rakyat that Malaysia had asked the US to provide a list of companies and data centre operators importing the affected Nvidia chips to help local authorities monitor their movement and enforce the export restrictions.\n\nJohari stressed that the restrictions target only Nvidia's high-end graphics processing units (GPUs), and that data centre operators in Malaysia could continue operating using chips not covered by the restrictions.\n\nEdited ByEmir Zainul\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828179"
-    },
-    {
-      "id": "2026-12-02-a318a8",
-      "title": "Anwar says govt mulling multi-tier electricity rates for data centres, no hike for domestic users",
-      "summary": "The government will study a multi-tier tariff policy for water and electricity for data centres, multinational corporations, and high-profit companies, without increasing rates for domestic consumers, said Prime Minister Datuk Seri Anwar Ibrahim.",
-      "why_it_matters": "",
-      "score": 75,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "power",
-        "regulation",
-        "investment",
-        "data centre"
-      ],
-      "published_at": "2026-12-02T02:27:45Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828174",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "安瓦尔称政府正考虑对数据中心实行多级电价，不上调居民用电价格",
-      "content": "KUALA LUMPUR (Dec 1): The government will study a multi-tier tariff policy for water and electricity for data centres, multinational corporations, and high-profit companies, without increasing rates for domestic consumers, said Prime Minister Datuk Seri Anwar Ibrahim.\n\nHe said this approach is essential to balance the need for substantial investment in the country’s energy infrastructure with efforts to keep electricity tariffs for the public low and affordable.\n\n“We are discussing this, and certainly, the electricity tariffs for data centre investors need to be revised. Their profit margins are substantial; meanwhile, we do not want to see a hike in electricity tariffs for the general public.\n\n“So, we need to strike a balance. We should look at a multi-tier tariff policy. For instance, companies that record large profits could be subject to different tariffs, as the water requirements and tariffs for such companies differ from those of the general public,” said Anwar during a question-and-answer session at the ‘Temu Anwar’ (Meet Anwar) event with Tenaga Nasional Bhd (KL:TENAGA) staff here on Tuesday.\n\nHe was replying to a question on how the government ensures a balance between the need for substantial investment in the nation’s energy infrastructure and keeping electricity tariffs affordable for the public.\n\nAnwar, also the finance minister, said the government has no intention of raising electricity tariffs for the public at this time; however, it needs to ensure that companies recording large profits are subject to different tariff rates than domestic consumers.\n\nHe said Tenaga has also been asked to carefully examine the mechanism to ensure its implementation remains fair and does not burden service providers.\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828174"
-    },
-    {
-      "id": "2026-12-02-624b81",
-      "title": "BIMB downgrades Tenaga to hold amid data centre, tariff risks",
-      "summary": "Uncertainty over data centre demand and the future automatic fuel adjustment (AFA) framework has prompted BIMB Securities Research's downgrade on Tenaga Nasional Bhd's (KL:TENAGA) outlook.",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "power",
-        "investment",
-        "data centre"
-      ],
-      "published_at": "2026-12-02T02:17:25Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828170",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Tenaga Nasional Bhd",
-        "BIMB Securities Research"
-      ],
-      "title_zh": "BIMB因数据中心及电价风险将Tenaga评级下调至持有",
-      "content": "KUALA LUMPUR (Dec 2): Uncertainty over data centre demand and the future automatic fuel adjustment (AFA) framework has prompted BIMB Securities Research's downgrade on Tenaga Nasional Bhd's (KL:TENAGA) outlook.\n\nSubsequently, the research firm cut its recommendation on the stock to 'hold' and slashed its target price to RM13.85 from RM16.77 earlier.\n\nBIMB noted that data centre demand remains a structural growth driver, with electricity consumption from data centres more than doubling year-on-year to 7.3TWh in 9M2026, accounting for 6.8% of total electricity sales.\n\nTenaga's secured pipeline has expanded to 73 projects representing 9.7GW, yet the operational data centre portfolio is consuming only about 1.5GW against its eventual 6.1GW commitment.\n\n\"While TNB’s secured DC (data centre) contracts provide meaningful demand visibility and mitigate cancellation risks, slower ramp-up could defer incremental demand and earnings conversion,\" said the house in a note on Wednesday.\n\nBIMB noted that existing data centre agreements are structured on 10-year take-or-pay arrangements, with bank guarantees covering 12 months of committed revenue and corporate guarantees for the remaining contractual period.\n\nOn tariffs, Tenaga reiterated its RM120 million-RM150 million estimated AFA-related electricity bill relief absorption for September-December 2026, although actual absorption for September-October was guided at RM30 million, supported by cooler weather and higher hydro generation.\n\nNevertheless, uncertainty remains over the extent to which fuel-cost pass-through will be preserved and whether Tenaga may be required to shoulder additional costs in future, with the current 800kWh protection threshold expected to revert to 600kWh under existing policy.\n\nRegulated capex is expected to reach RM13 billion in 2027 versus RM12.5 billion in 2026, while the initial RP5 (2028-2030) proposal is targeted for submission to the Energy Commission in December 2026, with the final determination by December 2027.\n\nTenaga is also expanding its generation portfolio, with more than 12GW of projects under construction or in the pipeline through 2033 to partly replace about 7.3GW of existing capacity scheduled for retirement by 2030.\n\nBIMB cut its earnings forecasts by 15.4%/12.2%/0.8% respectively for the financial year ending Dec 31, 2026 (FY2026) to FY2028, on weaker-than-expected third-quarter earnings, as higher non-fuel operating expenditure (opex) outpaced revenue growth despite resilient electricity demand.\n\nNet profit is now forecast at RM3.93 billion in FY2026, RM4.14 billion in FY2027 and RM4.76 billion in FY2028, all of which are currently below the consensus.\n\nEven so, dividends remain a key investment attraction, with yields of 3.4% to 4.1% over FY2026-FY2028 on an assumed payout ratio of about 65%.\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828170"
-    },
-    {
-      "id": "2026-12-02-f33443",
-      "title": "Australia's economy unexpectedly slows, reinforcing view rates have peaked",
-      "summary": "SYDNEY (Dec 2): Australia's economy unexpectedly slowed in the third quarter as a surge in technology imports offset the lift from a data centre investment boom, with the weakness in the data reinforcing market bets that interest rates have peaked.",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "investment",
-        "economy",
-        "data centre",
-        "capacity"
-      ],
-      "published_at": "2026-12-02T01:55:28Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828165",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "澳大利亚经济意外放缓，强化利率已见顶观点",
-      "content": "SYDNEY (Dec 2): Australia's economy unexpectedly slowed in the third quarter as a surge in technology imports offset the lift from a data centre investment boom, with the weakness in the data reinforcing market bets that interest rates have peaked.\n\nReal gross domestic product rose 0.3% in the July to September period, Australian Bureau of Statistics (ABS) data showed on Wednesday, slower than the 0.5% pace in the previous quarter and falling short of market forecasts for growth to remain at that level.\n\nAnnual growth eased to 1.9% from 2.0% previously, and missed forecasts for a 2.1% expansion.\n\nThe data also pointed to easing inflationary pressures in the economy, with the business investment boom helping to lift productivity by the most in three years, while unit labour costs sank sharply after five rate rises from the Reserve Bank of Australia (RBA) this year.\n\nThe weak result sent the Australian dollar0.1% lower to US$0.6616. Markets expect the RBA to keep rates steady until the middle of next year, with the chance of a cut in June currently priced at 60%.\n\n\"Today's data should give the RBA some comfort that capacity constraints are starting to ease, reinforcing our view that the bank's tightening cycle is at an end,\" said Abhijit Surya, a senior economist at Capital Economics.\n\nThe RBA has raised the key rate by 125 basis points to 4.85% this year in an attempt to curb inflation, but with limited success. Consumer inflation accelerated to 4.9% in October while the central bank's preferred trimmed mean measure picked up to 3.8%, both well above the target band of 2% to 3%.\n\nRBA governor Michele Bullock said on Tuesday that inflation was still too high and the economy needed to slow further to help cool price pressures, without ruling out a further rise in interest rates.\n\nWednesday's report showed a sharp lift of 0.9% in productivity, measured by GDP per hour, as well as a big fall of 1.2% in unit labour costs.\n\nThat would be welcome news to the central bank, which has blamed weak productivity for persistent inflation, and pointed to elevated unit labour costs as evidence that the labour market remained tight.\n\nNominal GDP rose 2.1%, its fastest quarterly pace since the June quarter of 2022, providing a boost to tax receipts. Total GDP for the year reached A$2.96 trillion (US$1.97 trillion).\n\nFor the quarter, the economy was propped up by a boom in data centre investment, one that rivals the scale of the mining boom of the early 2010s. Private investment rose 3.9% and added 0.8 percentage point to GDP growth.\n\nHowever, that was offset by a jump in imports of data equipment, with net shipments subtracting 0.9 ppt from growth. Public demand added 0.2 ppt, while household consumption contributed 0.3 ppt, driven mostly by spending on essentials.\n\nThe economic outlook has worsened in the fourth quarter, with consumer spending stalling, house prices tumbling at the fastest pace in 40 years and unemployment rising to a five-year high of 4.9% in October.\n\nThe property downturn is biting beyond prices, with ownership transfer costs — largely composed of stamp duty receipts and real estate commissions — plunging 10.1% from the second quarter and subtracting 0.2 ppt from growth.\n\n\"The economy will slow further,\" said Harry Murphy Cruise, head of economic research for Oxford Economics Australia.\n\n\"Strong data centre, utility and broader non-residential investment will help us avoid an outright recession next year, but it will still feel like one for many households and businesses.\"\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828165"
-    },
-    {
       "id": "2026-12-02-333d38",
       "title": "APAC digital infrastructure leaders examine capital and AI investment constraints",
       "summary": "Senior executives at a Singapore industry summit identified capital competition, grid connection delays, and community resistance as converging constraints that could disperse APAC digital infrastructure investment across secondary markets rather than concentrating in established hubs.",
@@ -921,6 +621,37 @@
       "content_url": "https://w.media/vts-subsea-cable-moves-into-construction-phase/"
     },
     {
+      "id": "2026-12-02-ef49f1",
+      "title": "Solarvest JV inks 20-year deal to supply solar power to US tech firm via 114MW project",
+      "summary": "Solarvest Holdings Bhd (KL:SLVEST) has secured a 20-year deal to supply renewable electricity to a US-based multinational technology company through a 114-megawatt (MW) solar farm equipped with a battery energy storage system in Negeri Sembilan.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "renewable-energy",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-02T10:05:59Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828246",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Solarvest Holdings"
+      ],
+      "title_zh": "Solarvest合资企业签署20年协议，通过114MW项目向US tech firm供应太阳能电力",
+      "content": "KUALA LUMPUR (Dec 2): Solarvest Holdings Bhd (KL:SLVEST) has secured a 20-year deal to supply renewable electricity to a US-based multinational technology company through a 114-megawatt (MW) solar farm equipped with a battery energy storage system in Negeri Sembilan.\n\nIts indirect 51% owned subsidiary Vesfiel Angelim Sdn Bhd on Wednesday (Dec 2) signed a power purchase agreement (PPA) with the technology company under the Corporate Renewable Energy Supply Scheme (CRESS), the renewable energy group said in a filing with Bursa Malaysia.\n\nSolarvest did not identify the customer or disclose the value of the agreement, the electricity tariff or the estimated development cost of the project.\n\nUnder the agreement, Vesfiel Angelim will design, construct, own, operate and maintain the integrated solar and battery energy storage facility, which is expected to commence commercial operations by end-2029.\n\nThe agreement covers the sale of electricity generated by the facility and its associated environmental attributes for 20 years while the customer has the option to extend the agreement for two additional five-year periods.\n\nVesfiel Angelim is wholly-owned by Vesfiel Renewables Sdn Bhd, a joint venture in which Solarvest holds a 51% stake while Brookfield CTF Vesfiel Holdings Pte Ltd, an investment vehicle of Canadian asset management giant Brookfield, owns the remaining 49%.\n\nThe agreement is subject to several conditions precedent, including the execution of grid access and electricity supply agreements prescribed under CRESS as well as approval for the project's participation in the scheme.\n\nIn September last year, Solarvest entered into a joint investment framework agreement with Brookfield to jointly develop, construct and operate at least 1.5 gigawatts (GW) of utility-scale solar and battery energy storage projects in Malaysia over three to five years.\n\nUnder the partnership, Solarvest is responsible for developing and deploying the projects while Brookfield assists in securing corporate customers and financing.\n\nIntroduced in September 2024, CRESS allows businesses to purchase renewable electricity directly from independent power producers using the national grid operated by Tenaga Nasional Bhd (KL:TENAGA), subject to grid access charges.\n\nThe scheme is expected to benefit from growing demand for renewable electricity among data centre operators, particularly as the government has approved a requirement for data centres in Malaysia to source at least 30% of their electricity from renewable energy.\n\nThe Energy Commission is currently developing the framework and guidelines for the requirement, Deputy Prime Minister and Energy Transition and Water Transformation Minister Datuk Seri Fadillah Yusof told Parliament in October.\n\nSolarvest reported record quarterly earnings for the second quarter ended Sept 30, 2026 (2QFY2027), as higher income from its energy farms and profit contributions from associates lifted net profit by 35% year-on-year to RM25.25 million.\n\nQuarterly revenue surged 51% year-on-year to RM255.16 million.\n\nAs at its latest results announcement on Nov 17, Solarvest had an outstanding order book of RM2.18 billion.\n\nFor the first half of FY2027, Solarvest's net profit rose 28% year-on-year to RM44.27 million while revenue climbed 34% to RM411.09 million.\n\nShares in Solarvest closed up 10 sen, or 2.8%, at RM3.66 on Wednesday, valuing the group at RM3.59 billion.\n\nEdited ByEmir Zainul\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828246"
+    },
+    {
       "id": "2026-12-02-a74ae4",
       "title": "Upgrade or retire? Singapore's ageing data centres face reckoning under new efficiency rules",
       "summary": "Singapore's Digital Infrastructure Act will impose mandatory efficiency standards on approximately 70 existing data centers starting in 2027, forcing operators to choose between costly retrofits and decommissioning aging facilities.",
@@ -955,6 +686,66 @@
       "why_zh": "合规截止日期为设施所有者提供了两年的资本筹措或谈判退出窗口，可能加速小型colocation玩家的整合。银行和基础设施基金面临 legacy assets 的重新定价风险，而高效运营商则在供应受限的市场中获得竞争优势。",
       "content": "About 70 facilities will have to comply with the Digital Infrastructure Act, which will take effect in 2027\n\n\\[SINGAPORE\\] Singtel plans to retire one of its three Singapore data centres and upgrade another, as owners of older facilities weigh the costs of meeting new energy-efficiency requirements.\n\nSingtel’s KC2 facility in the Tai Seng area is slated for “end of life in a few years”, said Bill Chang, CEO of Singtel’s Digital InfraCo at its first-half results briefing on Nov 13.\n\nWhile Singtel said its plans were commercially driven and predated the new legislation, analysts and industry players warned that the cost of complying with the Digital Infrastructure Act could make some older facilities uneconomical to retrofit.\n\nThere are “a lot of smaller scale, older data centres” whose owners must now decide whether to upgrade or tear down and rebuild, said Serene Nah, managing director and head of Asia Pacific at Digital Realty.\n\n“I think that is going to be a debate that is bound to happen,” she said.\n\nThe Digital Infrastructure Act requires existing and new data centres of at least 3 megawatts (MW) to hold a licence and meet minimum energy efficiency requirements.\n\nAbout 70 data centres will have to meet the rules, with the Act expected to take effect in 2027.\n\nThrough this new Act, existing facilities should have pathways to “upgrade, redevelop or where commercially appropriate, retire over time”, said Senior Minister of State for Digital Development and Information Tan Kiat How.\n\nData centres that are 15 to 20 years old tend to be smaller and were built for low power density, said Nah.\n\n“Those might be the ones where you really get challenged.”\n\nAbout 90 per cent of Singapore’s operational data centre capacity were built before the government lifted its three-year moratorium on new developments in 2022 and introduced stricter energy efficiency criteria, according to estimates by Cushman & Wakefield (C&W). Data centre research house DC Byte puts the proportion at around 87 per cent.\n\n“This does not necessarily mean that all these facilities will require extensive upgrades,” said Vivian Wong, lead analyst for the Asia-Pacific at DC Byte.\n\n“The extent of upgrades required will depend on each facility’s existing energy efficiency, infrastructure specifications and ability to meet the new regulatory requirements.”\n\nThe constraints, however, could be structural.\n\nRetrofitting cooling and electrical systems “may be technically complex or costly, particularly where the building’s original design limits its ability to accommodate higher-density workloads”, said Wong.\n\nMany Singapore facilities were designed for 10 to 30 kilowatts (kW) per rack, and some for even less, said Pritesh Swamy, head of research and consulting for the Asia-Pacific data centre group at C&W.\n\nAccording to DC Byte, typical racks densities are well above the 40 kW range in Apac.\n\n## More than just efficiency\n\nThe new law will measure efficiency through power usage effectiveness (PUE), with a score closer to 1 indicating better power efficiency.\n\nSingtel’s DC West facility has a PUE of about 1.4, which the telco could bring down to 1.3 or lower with further upgrades, said Chang.\n\nHowever, he argued that “it is not just a PUE game”. Instead, the upgrades need to address power density concerns.\n\n“You have to move the… power density up,” he said, noting that older halls cannot handle the power density required by artificial intelligence chips.\n\nSingtel has already been consolidating its data centre footprint in Singapore.\n\nSince 2023, Singtel has shut down some of its older data centres and consolidated them into its new facility, DC Tuas.\n\nThis has freed up 10.5 hectares (ha) of land. DC Tuas sits on 1.1 ha and gets more computing output using the same amount of power, added Chang.\n\n## Changing wheels in the middle of a flight\n\nFor operators who are unable or choose not to tear down and rebuild their data centres, the challenge is to upgrade facilities without customer disruption.\n\nLeong Yee May, managing director of Equinix Singapore, likened upgrading a live data centre to “changing the wheels of the plane as you are flying”.\n\n“It is not a straightforward exercise, as you can imagine,” she said.\n\nSome of Equinix’s older sites “will need more investments to bring (them) up closer” to government requirements, she told *The Business Times* in September.\n\nSuch investments include improving the cooling systems, refurbishing older buildings as well as installing sensors to monitor and get better energy efficiency across all data centres, Leong said.\n\n“Those are things that we are willing to stretch ourselves on because that also helps our own targets,” she added.\n\nEquinix – which has six operational data centres in Singapore, with another one in the pipeline – aims to achieve 100 per cent renewable energy across its global operations by 2030.\n\nDigital Realty is doing the same at its oldest Singapore facility SIN10.\n\n“We will just do enhancements,” said Nah, adding that there is no need to tear down and rebuild the whole facility.\n\nIts newer data centres in Singapore do not need any other upgrades to meet PUE needs.\n\nBut other operators are more sanguine about the potential cost of upgrades, saying such improvements are already part of the normal life-cycle of their assets.\n\n“Data centre upgrade is a solved problem,” said Mayank Srivastava, CEO of BDx Data Centers, which operates a 12 MW data centre in Paya Lebar.\n\nThe upgrading of legacy data centres involves “only incremental cost” as the majority of the investment has already been made, he told BT.\n\nSuch upgrades include converting air-cooled facilities to liquid cooling as well as adapting data centres to accept high-voltage direct current power, he said.\n\nSwamy from C&W concurred, noting that periodic upgrades are already part of the normal data centre life-cycle.\n\nSrivastava said that such upgrades “does not and will not impact operations”.\n\n## Who bears the cost?\n\nHowever, it is still “premature” to conclude that the cost impact will be marginal across the market, as many implementation details such as technical standards and compliance requirements have yet to be finalised, said analysts.\n\n“Newer facilities and institutionally managed assets may require only incremental enhancements, while some older facilities could face more substantial upgrade costs,” Swamy noted.\n\nOwners are unlikely to raise rents immediately, he said. Instead, they are more likely to recover cost through lease renewals or pricing for new customers.\n\nEven as AI drives demand for higher-density infrastructure, older facilities are not necessarily becoming obsolete.\n\n“Singapore continues to see demand from a diverse range of enterprise, financial services, cloud and connectivity-related workloads,” said Wong from DC Byte.\n\nMost facilities built before 2022 still maintain “high occupancy levels”, added Swamy.\n\nNevertheless, once the regulatory requirements are known, compliance costs “will likely become an increasingly important consideration in asset valuation and due diligence”, he said.",
       "content_url": "https://www.businesstimes.com.sg/companies-markets/upgrade-or-retire-singapores-ageing-data-centres-face-reckoning-under-new-efficiency-rules"
+    },
+    {
+      "id": "2026-12-02-8a5bbb",
+      "title": "EcoWorld teams up with Ditrolic Energy to supply renewable power to industrial park clients",
+      "summary": "Eco World Development Group Bhd (KL:ECOWLD) has signed a collaboration agreement with Ditrolic Energy Holdings Sdn Bhd to explore supplying renewable electricity to corporate customers across its industrial parks, including data centre operators and multinational manufacturers.",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "renewable-energy",
+        "industrial-park"
+      ],
+      "published_at": "2026-12-02T08:55:53Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828233",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "EcoWorld",
+        "Ditrolic Energy"
+      ],
+      "title_zh": "EcoWorld与Ditrolic Energy合作，向industrial park客户供应renewable power",
+      "content": "KUALA LUMPUR (Dec 2): Eco World Development Group Bhd (KL:ECOWLD) has signed a collaboration agreement with Ditrolic Energy Holdings Sdn Bhd to explore supplying renewable electricity to corporate customers across its industrial parks, including data centre operators and multinational manufacturers.\n\n\"This agreement marks an important step forward in our efforts to support the continued growth of our Eco Business Parks and QUANTUM industrial pillars while assisting our data centre customers to fulfil the government's requirement that they source at least 30% of their power from renewable sources,\" said EcoWorld deputy chief executive officer Liew Tian Xiong, who added that the collaboration is part of a bigger comprehensive digital physical ecosystem for the group to expand its operations.\n\nUnder the agreement, EcoWorld will promote Ditrolic Energy's renewable electricity capacity to existing and prospective customers within its QUANTUM and Eco Business Parks developments, while sharing relevant customer demand profiles subject to consent.\n\nDitrolic Energy in turn will reserve and allocate part of its renewable energy supply capacity to approved EcoWorld customers, while both parties will keep each other updated on regulatory approvals and ongoing off-taker negotiations.\n\nThe initiative targets corporate clients qualifying as \"Green Consumers\" under the Corporate Renewable Energy Supply Scheme (CRESS) guidelines, alongside other potential off-takers seeking green power for their operational and sustainability targets.\n\nDitrolic Energy is the master developer of the Southern Johor Renewable Energy Corridor (SJREC), a US$6 billion (RM24.39 billion) solar and battery storage project in Johor co-developed with the Johor government's strategic investment arm, Permodalan Darul Ta'zim.\n\nDitrolic Energy group CEO Tham Chee Aun said: \"We are pleased to collaborate with EcoWorld to facilitate the supply of green electricity from our solar farm developments under the Southern Johor Renewable Energy Corridor (SJREC) to its data centre parks.\"\n\n\"As demand for reliable and sustainable energy continues to grow, particularly within the data centre sector, this collaboration represents an important step in connecting large-scale renewable energy generation with the evolving energy needs of Malaysia's digital infrastructure,\" Tham added.\n\nEdited ByWong King Wai\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828233"
+    },
+    {
+      "id": "2026-12-02-aa3883",
+      "title": "South Korea to boost record budget, cut bond sales on chip boom",
+      "summary": "South Korea will expand its already record budget for next year, directing spending toward semiconductors, energy and defence while tapping a chip-driven tax windfall to finance additional outlays and reduce bond issuance.",
+      "why_it_matters": "",
+      "score": 50,
+      "heat": 1,
+      "regions": [
+        "korea"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "government"
+      ],
+      "published_at": "2026-12-02T08:46:23Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828232",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "South Korea将扩大创纪录预算，因chip boom削减债券发行",
+      "content": "(Dec 2): South Korea will expand its already record budget for next year, directing spending toward semiconductors, energy and defence while tapping a chip-driven tax windfall to finance additional outlays and reduce bond issuance.\n\nThe ruling and opposition parties agreed to set total spending for next year at KRW825 trillion (RM2.59 trillion), up KRW4.1 trillion from the government’s initial proposal, according to a statement Wednesday (Dec 2). The National Assembly is scheduled to convene a plenary session at 6pm local time (5pm Malaysia) to pass the budget and related legislation.\n\nThe agreement also calls for an additional KRW5 trillion reduction in net government bond issuance next year, bringing the total planned reduction to KRW17.5 trillion from the KRW12.5 trillion outlined in the original proposal.\n\nThe move paves the way for South Korea’s largest-ever annual budget, underscoring how a semiconductor-led tax windfall is allowing the government to boost spending while reducing its borrowing needs.\n\nBooming demand for artificial intelligence chips has boosted corporate profits and tax receipts, allowing the government to channel more resources into investments aimed at sustaining the economy’s growth momentum.\n\nUnder the original proposal, South Korea planned to nearly double spending on its massive chip investment project, known as the mega project, and a broader AI push to KRW21.3 trillion. The initiatives cover semiconductors, physical AI and data centres, along with the power and industrial infrastructure needed to support them.\n\nSpending on defence is also set to increase 8.2% to KRW73.3 trillion from a year earlier while allocating KRW43.3 trillion to support young people through education, employment, housing, marriage and childcare, an increase of more than 50%.\n\nThe nation’s three-year and 10-year bond yields pared earlier gains each by about 1 basis point following the news before rising back up to 3.76% and 3.94% respectively.\n\nThe additional spending will be financed through the newly proposed Future Response Fund without extra bond issuance. The parties agreed to establish a legal basis for using the fund’s surplus resources to repay government debt.\n\nAt the centre of the government’s original proposal was the creation of the fund to set aside tax revenue exceeding its long-term trend, largely reflecting a surge in receipts generated by the semiconductor boom. The government had projected KRW162.3 trillion would be transferred into the fund.\n\nThe bipartisan agreement also lowers the cap on how much the government can adjust the fund’s spending plan without parliamentary approval to 20%, down from 30% in the initial proposal.\n\nThe parties agreed to provide KRW15.8 trillion in support for local government finances, including an additional KRW10.8 trillion drawn from this year’s excess tax revenue. Funding for childcare and education will also be increased.\n\nKorea had initially planned KRW96.3 trillion of net bond issuance for 2027 in its budget proposal. The additional reduction in the new budget would bring net issuance to about KRW91.3 trillion, according to *Bloomberg* calculations.\n\n*Uploaded by Arion Yeow*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828232"
     },
     {
       "id": "2026-12-02-1ab48c",
@@ -1015,6 +806,40 @@
       "content_url": "https://www.businesstimes.com.sg/international/asean/ringgit-slides-one-year-low-trumps-ai-chip-backlash"
     },
     {
+      "id": "2026-12-02-62adcd",
+      "title": "Crescendo delays Johor land sale to Digital Edge over power supply, task force approvals",
+      "summary": "Crescendo Corporation Bhd (KL:CRESNDO) said its proposed Johor land disposal to Digital Edge Data Centers (Malaysia) Sdn Bhd has been delayed by another six months, as it needs more time to satisfy several conditions — including power supply clearance from Tenaga Nasional Bhd (KL:TENAGA).",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data-center",
+        "investment",
+        "power",
+        "land"
+      ],
+      "published_at": "2026-12-02T06:56:39Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828218",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Crescendo Corporation",
+        "Digital Edge",
+        "Tenaga Nasional"
+      ],
+      "title_zh": "Crescendo因power supply和task force审批延迟向Digital Edge出售Johor土地",
+      "content": "KUALA LUMPUR (Dec 2): Crescendo Corporation Bhd (KL:CRESNDO) said its proposed Johor land disposal to Digital Edge Data Centers (Malaysia) Sdn Bhd has been delayed by another six months, as it needs more time to satisfy several conditions — including power supply clearance from Tenaga Nasional Bhd (KL:TENAGA).\n\nIn a Bursa filing on Wednesday, the company noted that its subsidiary Crescendo Development Sdn Bhd and Digital Edge have entered into an addendum to the sale and purchase agreement (SPA) on Tuesday, Dec 1.\n\nThis extends the SPA conditional period from Dec 10, 2026 to June 9, 2027.\n\nThe extension gives the parties more time to secure written approval from the Data Centre Task Force for the proposed development, as well as a commercial approval letter from Tenaga confirming power arrangements relating to the land.\n\nIn April, Crescendo disclosed the plans to sell the freehold land that spans 49.72 acres in Kota Tinggi, Johor, to Digital Edge for RM346.53 million cash.\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828218"
+    },
+    {
       "id": "2026-12-02-53fd2c",
       "title": "OpenAI talks with SB Energy for 300 MW data center lease",
       "summary": "OpenAI is in negotiations to lease a 300MW facility from SB Energy, a SoftBank-backed renewable power developer, to deploy custom Jalapeno AI accelerators, with SB Energy reportedly seeking expensive debt financing to complete construction.",
@@ -1048,6 +873,163 @@
       "why_zh": "这一交易结构——AI实验室向能源开发商租赁而非自建——反映了hyperscale层面的资本效率压力和电力采购复杂性。若达成，将为AI模型公司与可再生能源开发商之间的垂直合作建立模板，可能取代传统colocation关系，并重塑data centre容量进入市场的模式。",
       "content": "OpenAI is in talks to lease a data center facility from SB Energy to support the deployment of 300 megawatts of its Jalapeno AI chips.The Jalapeno chip was unveiled by OpenAI in June and is specifically designed to handle AI-based inference tasks. SB Energy is seeking substantial loans with rumored interest rates in the high teens to fund the facility construction.Neither party has released official statements regarding the lease negotiations or financing arrangements.\n\n- AI & Compute Infrastructure\n- 1 min Read\n\n# OpenAI talks with SB Energy for 300 MW data center lease\n\nOpenAI is reportedly negotiating to lease a data center from SB Energy to deploy 300 megawatts of Jalapeno AI chips. SB Energy is seeking high-interest loans to finance construction as neither party has issued formal statements.\n\n- Published On Dec 02, 2026 at 10:20 AM IST\n\n## Highlights\n\n- OpenAI is negotiating to lease a data center from SB Energy.\n- The deployment targets 300 megawatts of Jalapeno AI chips for inference tasks.\n- SB Energy is seeking high-interest loans in the high teens to fund construction.\n- Neither company has released official statements confirming the ongoing discussions.\n\n## Comments\n\nWhat are your thoughts?",
       "content_url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/openai-talks-with-sb-energy-for-300-mw-data-center-lease/136359286"
+    },
+    {
+      "id": "2026-12-02-a8ed52",
+      "title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs",
+      "summary": "China's three largest cloud companies are reallocating portions of their 2027 capital expenditure away from Nvidia products toward domestic semiconductor suppliers, responding to expanded US export controls on advanced AI chips.",
+      "why_it_matters": "The budget reallocation validates Beijing's multi-year push for chip self-sufficiency while eroding Nvidia's dominant position in China's AI training market. Domestic GPU makers like Huawei's Ascend line gain critical revenue scale, though performance gaps in high-end training could slow Chinese foundation model development relative to Western counterparts.",
+      "score": 90,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "hyperscale",
+        "regulation"
+      ],
+      "published_at": "2026-12-02T04:23:08Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828196",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Tencent",
+        "Alibaba",
+        "ByteDance",
+        "NVIDIA"
+      ],
+      "title_zh": "Tencent、Alibaba和ByteDance在US curbs后将NVIDIA预算转向domestic chips",
+      "summary_zh": "中国三大云厂商正将2027年部分资本支出从Nvidia产品转向国内半导体供应商，以应对美国扩大先进AI芯片出口管制。",
+      "why_zh": "预算重新配置验证了北京多年来推动芯片自主的努力，同时削弱了Nvidia在中国AI训练市场的主导地位。华为Ascend等国产GPU厂商获得关键的收入规模，尽管高端训练领域的性能差距可能减缓中国基础模型相对于西方同行的发展速度。",
+      "content": "(Dec 2): Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their AI ambitions, according to four people familiar with the matter.\n\nThe companies are revising their spending plans amid heightened US scrutiny of Nvidia's business in the world's second-largest economy, and after the US Commerce Department last month tightened restrictions on Chinese companies' remote access to cutting-edge Nvidia computing at overseas data centres, mostly in Southeast Asia.\n\nRenting overseas computing capacity had become a crucial workaround for Chinese AI developers seeking to train cutting-edge models, even as Washington sought to keep the most advanced chips out of mainland China.\n\nReuters reported last week that the restrictions were already disrupting China's AI startups. Z.AI had fallen behind schedule on its next flagship model, while Moonshot AI warned that losing overseas computing access could stretch major release cycles from six months to more than a year.\n\nThe spending rethink highlights how Washington's latest export-control measures are reshaping China's AI industry beyond startups, reaching the country's biggest technology groups and potentially redirecting billions of dollars toward domestic chipmakers.\n\nWhile the shift could advance Beijing's drive for technological self-sufficiency, industry executives and analysts say relying on Chinese alternatives could slow AI model development, with no assurance domestic technology can narrow the gap with Nvidia over time.\n\nTencent is considering moving as much as half of its budget for renting and buying Nvidia chips and related hardware to domestic suppliers, two sources said. If it loses access to Nvidia chips altogether, most of that spending would shift locally, they added.\n\nTencent had originally planned to spend at least 30 billion yuan (US$4.2 billion) on Nvidia chips next year, one source said.\n\nAlibaba, whose planned overseas spending on Nvidia chips and related hardware exceeds Tencent's, is also redirecting part of its budget to domestic chips, two sources said. ByteDance is making a similar shift, they said.\n\nThe companies have yet to decide how much spending to reallocate as they await clarity on how aggressively Washington will enforce the new rules, the sources said.\n\nTencent, Alibaba, ByteDance, did not respond to requests for comment. Nvidia declined to comment.\n\nTencent may direct more spending to Enflame, a chipmaker it backs, two people familiar with the matter said. Huawei is expected to remain Tencent's largest domestic chip supplier in 2027, as it was this year, one source said.\n\nAlibaba plans to increase spending on T-Head, its in-house AI chip unit, two sources said.\n\nByteDance plans to spend more on its own AI chips while continuing to buy from long-standing suppliers Huawei and Cambricon688256.SS, two sources said.\n\nEnflame, Huawei, and Cambricon did not respond to requests for comment.\n\nThe shift may be difficult to execute because domestic production capacity cannot keep pace with demand, the sources said.\n\nChinese AI chip designers also face tougher restrictions under the US rules on using overseas manufacturers Samsung Electronics and TSMC, while China's top foundry, SMIC, has faced limits on expanding output.\n\n*Reuters* reported last month that TSMC had suspended some advanced chip orders from Chinese designers and was generally steering them towards older 28-nanometre and 40-nanometre processes after the rules closed a compliance pathway that had allowed some firms to access advanced manufacturing without individual export licences.\n\nTotal AI investment by Chinese cloud providers is expected to slow, three sources said. Tencent's overall spending next year is expected to fall from this year's level, one source said.\n\nOn November 19, Alibaba CEO Eddie Wu told analysts and investors that the company could lower its long-term target of 20 gigawatts of data-centre capacity, reducing its overall capital expenditure plan.\n\nA day earlier, Tencent president Martin Lau said of the US rule: \"It sets everyone back in China.\"\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828196"
+    },
+    {
+      "id": "2026-12-02-915f9d",
+      "title": "Melbourne twins make millions in data centre software buyout",
+      "summary": "Melbourne identical twin entrepreneurs Iain and Tim Stewart are set for a multimillion-dollar payday after a Swedish-listed industrial cooling firm bought their seven-year-old software company…",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "software",
+        "investment",
+        "acquisition"
+      ],
+      "published_at": "2026-12-02T04:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/technology/melbourne-twins-make-millions-in-data-centre-software-buyout-20261202-p61iin",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "墨尔本双胞胎在data centre software buyout中赚取数百万",
+      "content": "Melbourne identical twin entrepreneurs Iain and Tim Stewart are set for a multimillion-dollar payday after a Swedish-listed industrial cooling firm bought their seven-year-old software company Exergenics, in an effort to win more business from data centre operators.\n\nExergenics, an artificial intelligence-powered software company that assesses air conditioning and water cooling, was sold to Munters for $25 million in a deal that values the business at a revenue multiple of 16.6 times.\n\nLoading...",
+      "content_url": "https://www.afr.com/technology/melbourne-twins-make-millions-in-data-centre-software-buyout-20261202-p61iin",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-02-4922a3",
+      "title": "Tech, data centre-linked stocks buck broader market decline on Bursa as Wall Street extends AI rebound",
+      "summary": "KUALA LUMPUR (Dec 2): Technology and data centre-related stocks bucked the broader market decline on Bursa Malaysia on Wednesday, tracking overnight gains in their US peers as artificial intelligence (AI)-linked stocks continued to recover following last month's sell-off.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data-center",
+        "ai",
+        "investment",
+        "market"
+      ],
+      "published_at": "2026-12-02T02:45:04Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828179",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "Tech和data centre相关股票在Bursa逆势上涨，因Wall Street延续AI反弹",
+      "content": "KUALA LUMPUR (Dec 2): Technology and data centre-related stocks bucked the broader market decline on Bursa Malaysia on Wednesday, tracking overnight gains in their US peers as artificial intelligence (AI)-linked stocks continued to recover following last month's sell-off.\n\nBursa Malaysia's Technology Index rose as much as 2.31% paring some gains to still close 1.35% higher, outperforming the benchmark FBM KLCI, which fell 0.35% to 1,602.7 points.\n\nBuying interest was seen in AI server manufacturer NationGate Holdings Bhd (KL:NATGATE) and data centre electrical infrastructure specialist CBH Engineering Holding Bhd (KL:CBHB), which were among the most actively traded counters on the local bourse.\n\nNationGate rose as much as 7.4% to RM1.74 before settling at RM1.71 with over 34.75 million shares traded, while CBH Engineering gained as much as 14.15% and settled up 9.4% with a volume of nearly 31.09 million shares.\n\nMalaysia Pacific Industries Bhd (KL:MPI) was Bursa Malaysia's biggest gainer, rising 3.51% or RM1.26 to close at RM37.20 per share.\n\nOther gainers among data centre construction and engineering stocks included Kee Ming Group Bhd (KL:KEEMING), which closed 2.35% higher at RM2.18. MN Holdings Bhd (KL:MNHLDG) however closed the day in the red with 4.87% in losses.\n\nAmong semiconductor-related counters, UWC Bhd (KL:UWC) settled 1.17% higher at RM6.05, followed by Kelington Group Bhd (KL:KGB), up 2.3% at RM7.55, and Mi Technovation Bhd (KL:MI), which rose 1.08% to RM5.64.\n\nOvernight, Wall Street's three major stock indices closed higher on Tuesday as AI-related stocks continued to recoup losses following a steep sell-off in November, *Reuters* reported.\n\nThe technology-heavy Nasdaq Composite gained 1.31%, while the S&P 500 rose 0.81% to register its third consecutive session of gains and the Dow Jones Industrial Average advanced 0.22%.\n\nThe Philadelphia Semiconductor Index surged 4.7%, while shares in US chip giant Nvidia Corp climbed 2.8%.\n\nConcerns over the sustainability of AI investments and circular financing arrangements among AI companies have weighed on investor sentiment in recent weeks, while tighter US export controls on advanced computing chips have added to selling pressure on Malaysian data centre-related stocks.\n\nLast Thursday (Nov 26), shares of companies across Malaysia's data centre development value chain suffered sharp losses after the *Financial Times* reported that Nvidia had instructed its manufacturing partners to halt shipments of servers containing its chips to Malaysia, Singapore, Thailand and Indonesia.\n\nThe sell-off extended beyond technology counters to construction and utility stocks on concerns that restrictions on access to advanced AI chips could delay planned data centre projects.\n\nThe US export restrictions are aimed at preventing Chinese companies from circumventing existing controls by accessing computing capacity through overseas data centres.\n\nOn Tuesday (Dec 1), Investment, Trade and Industry Minister Datuk Seri Johari Abdul Ghani told the Dewan Rakyat that Malaysia had asked the US to provide a list of companies and data centre operators importing the affected Nvidia chips to help local authorities monitor their movement and enforce the export restrictions.\n\nJohari stressed that the restrictions target only Nvidia's high-end graphics processing units (GPUs), and that data centre operators in Malaysia could continue operating using chips not covered by the restrictions.\n\nEdited ByEmir Zainul\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828179"
+    },
+    {
+      "id": "2026-12-02-a318a8",
+      "title": "Anwar says govt mulling multi-tier electricity rates for data centres, no hike for domestic users",
+      "summary": "The government will study a multi-tier tariff policy for water and electricity for data centres, multinational corporations, and high-profit companies, without increasing rates for domestic consumers, said Prime Minister Datuk Seri Anwar Ibrahim.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "regulation",
+        "investment",
+        "data centre"
+      ],
+      "published_at": "2026-12-02T02:27:45Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828174",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "安瓦尔称政府正考虑对数据中心实行多级电价，不上调居民用电价格",
+      "content": "KUALA LUMPUR (Dec 1): The government will study a multi-tier tariff policy for water and electricity for data centres, multinational corporations, and high-profit companies, without increasing rates for domestic consumers, said Prime Minister Datuk Seri Anwar Ibrahim.\n\nHe said this approach is essential to balance the need for substantial investment in the country’s energy infrastructure with efforts to keep electricity tariffs for the public low and affordable.\n\n“We are discussing this, and certainly, the electricity tariffs for data centre investors need to be revised. Their profit margins are substantial; meanwhile, we do not want to see a hike in electricity tariffs for the general public.\n\n“So, we need to strike a balance. We should look at a multi-tier tariff policy. For instance, companies that record large profits could be subject to different tariffs, as the water requirements and tariffs for such companies differ from those of the general public,” said Anwar during a question-and-answer session at the ‘Temu Anwar’ (Meet Anwar) event with Tenaga Nasional Bhd (KL:TENAGA) staff here on Tuesday.\n\nHe was replying to a question on how the government ensures a balance between the need for substantial investment in the nation’s energy infrastructure and keeping electricity tariffs affordable for the public.\n\nAnwar, also the finance minister, said the government has no intention of raising electricity tariffs for the public at this time; however, it needs to ensure that companies recording large profits are subject to different tariff rates than domestic consumers.\n\nHe said Tenaga has also been asked to carefully examine the mechanism to ensure its implementation remains fair and does not burden service providers.\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828174"
+    },
+    {
+      "id": "2026-12-02-624b81",
+      "title": "BIMB downgrades Tenaga to hold amid data centre, tariff risks",
+      "summary": "Uncertainty over data centre demand and the future automatic fuel adjustment (AFA) framework has prompted BIMB Securities Research's downgrade on Tenaga Nasional Bhd's (KL:TENAGA) outlook.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "investment",
+        "data centre"
+      ],
+      "published_at": "2026-12-02T02:17:25Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828170",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Tenaga Nasional Bhd",
+        "BIMB Securities Research"
+      ],
+      "title_zh": "BIMB因数据中心及电价风险将Tenaga评级下调至持有",
+      "content": "KUALA LUMPUR (Dec 2): Uncertainty over data centre demand and the future automatic fuel adjustment (AFA) framework has prompted BIMB Securities Research's downgrade on Tenaga Nasional Bhd's (KL:TENAGA) outlook.\n\nSubsequently, the research firm cut its recommendation on the stock to 'hold' and slashed its target price to RM13.85 from RM16.77 earlier.\n\nBIMB noted that data centre demand remains a structural growth driver, with electricity consumption from data centres more than doubling year-on-year to 7.3TWh in 9M2026, accounting for 6.8% of total electricity sales.\n\nTenaga's secured pipeline has expanded to 73 projects representing 9.7GW, yet the operational data centre portfolio is consuming only about 1.5GW against its eventual 6.1GW commitment.\n\n\"While TNB’s secured DC (data centre) contracts provide meaningful demand visibility and mitigate cancellation risks, slower ramp-up could defer incremental demand and earnings conversion,\" said the house in a note on Wednesday.\n\nBIMB noted that existing data centre agreements are structured on 10-year take-or-pay arrangements, with bank guarantees covering 12 months of committed revenue and corporate guarantees for the remaining contractual period.\n\nOn tariffs, Tenaga reiterated its RM120 million-RM150 million estimated AFA-related electricity bill relief absorption for September-December 2026, although actual absorption for September-October was guided at RM30 million, supported by cooler weather and higher hydro generation.\n\nNevertheless, uncertainty remains over the extent to which fuel-cost pass-through will be preserved and whether Tenaga may be required to shoulder additional costs in future, with the current 800kWh protection threshold expected to revert to 600kWh under existing policy.\n\nRegulated capex is expected to reach RM13 billion in 2027 versus RM12.5 billion in 2026, while the initial RP5 (2028-2030) proposal is targeted for submission to the Energy Commission in December 2026, with the final determination by December 2027.\n\nTenaga is also expanding its generation portfolio, with more than 12GW of projects under construction or in the pipeline through 2033 to partly replace about 7.3GW of existing capacity scheduled for retirement by 2030.\n\nBIMB cut its earnings forecasts by 15.4%/12.2%/0.8% respectively for the financial year ending Dec 31, 2026 (FY2026) to FY2028, on weaker-than-expected third-quarter earnings, as higher non-fuel operating expenditure (opex) outpaced revenue growth despite resilient electricity demand.\n\nNet profit is now forecast at RM3.93 billion in FY2026, RM4.14 billion in FY2027 and RM4.76 billion in FY2028, all of which are currently below the consensus.\n\nEven so, dividends remain a key investment attraction, with yields of 3.4% to 4.1% over FY2026-FY2028 on an assumed payout ratio of about 65%.\n\nEdited ByIsabelle Francis\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828170"
     },
     {
       "id": "2026-12-02-cc3416",
@@ -1142,6 +1124,35 @@
       "title_zh": "AI推动data center高密度电力市场到2030年达420亿美元",
       "content": "AI buildouts are accelerating demand for high-density power in data centers, breaking previous assumptions about power availability.Dell'Oro Group forecasts that the worldwide market for high-density power infrastructure will exceed $42 billion by 2030. This projected growth reflects a shift from 50 V racks to 400/800 Vdc architectures designed to support megawatt-class AI racks.Two competing approaches are emerging in this shift. Nvidia is pushing a monopolar 800 Vdc design, while the Open Compute Project's +/-400 Vdc Mt. Diablo specification, authored by Microsoft, Meta, and Google, offers an alternate path.Power shelves remain the market’s largest segment as designs move into 72 kW, 110 kW, and 180 kW classes. Capacitor backup units are the fastest-growing rack-level product, Dell'Oro Group reported.By 2030, Dell’Oro expects full DC power distribution through transformer-rectifier units and solid-state transformers to become the leading 400/800 Vdc topology. The solid-state transformers segment alone is expected to approach $6 billion.The stress on power availability is already visible in several major markets. Alex Cordovil, research director at Dell’Oro Group, told Data Center Knowledge that the assumption of readily available power is “already broken in several key markets”.Cordovil stated that the pressure is most acute among hyperscalers and large colocation providers. These entities are securing hundreds of megawatts for AI buildouts, pushing utility interconnection timelines from months to years in markets like Northern Virginia, Dublin, Singapore, and parts of the Nordics.Enterprises are unlikely to remain insulated for long. As the largest buyers consume a growing share of available utility capacity, enterprise teams can face longer lead times for on-premises expansions. They may also see reduced availability at preferred colocation sites and weaker commercial terms.Dell'Oro expects racks fed at 400/800 Vdc to account for more than one-third of the IT capacity added in 2030. This category includes Nvidia’s 800 Vdc approach, OCP’s +/-400 Vdc architecture, and China’s 240/336 Vdc designs.Adoption is expected to be led by US hyperscalers and neoclouds building large AI training sites. Even so, 50 V racks are still projected to remain the dominant architecture overall. The transition to AI-scale power is also changing the physical design of the data center.By the end of the decade, Dell’Oro expects AC-to-DC conversion to shift toward the medium-voltage entrance. In the meantime, power sidecars will carry virtually all 400/800 Vdc capacity, converting facility AC to 400/800 Vdc adjacent to the IT racks.Server trays are lagging the rest of the power chain. Dell’Oro said every AI tray shipping in 2026 will still take 50 V from the rack busbar, including Nvidia’s Vera Rubin NVL72 and AMD’s Helios. Native 800 Vdc trays are not expected to ship in volume until late 2028.Until then, DC-DC power shelves that step 800 Vdc down to 50 V will remain the primary path to the GPU through 2030. Solid-state transformers represent the next upstream shift, built on silicon carbide power devices. They are expected to progress from hyperscaler pilots in 2026 to commercial scale starting in 2028.Each unit can replace the transformer, switchgear, and UPS in a single block. Dual-port, medium-voltage-fed units fit homogeneous AI factories, while multi-port units can serve AC, 50 V, and 800 Vdc loads from a single platform.This shift is changing how enterprises should evaluate colocation or cloud providers. Cordovil argues that buyers need to look beyond baseline efficiency and pricing metrics. They should focus more closely on power-path resilience, future-proofing, and operational flexibility.He advised asking harder questions, such as how much utility capacity is contracted versus energized. Buyers should also enquire about headroom for density growth at facility, row, and rack levels. Cordovil also suggested asking about the provider’s strategy for on-site generation, grid interactivity, or demand-response participation. He recommended understanding if infrastructure can adapt incrementally or requires forklift upgrades, and what the power roadmap looks like over five years.\n\n- Energy, Cooling & Sustainability\n- 3 min Read\n\n# AI drives data center high-density power market to $42 billion by 2030\n\nAI buildouts are accelerating demand for high-density power in data centers. This is breaking previous assumptions about power availability and pushing constraints from hyperscalers to enterprises.\n\n- Published On Dec 02, 2026 at 07:35 AM IST\n\n## Highlights\n\n- AI buildouts are driving a worldwide high-density power infrastructure market to exceed $42 billion by 2030.\n- Data center power architectures are shifting from 50 V racks to 400/800 Vdc for megawatt-class AI racks.\n- Hyperscalers currently face acute power constraints, extending utility interconnection timelines from months to years.\n- Enterprises will face longer lead times for expansions, reduced colocation availability, and weaker contract terms.\n\n## Comments\n\nWhat are your thoughts?",
       "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/ai-drives-data-center-high-density-power-market-to-42-billion-by-2030/136354612"
+    },
+    {
+      "id": "2026-12-02-f33443",
+      "title": "Australia's economy unexpectedly slows, reinforcing view rates have peaked",
+      "summary": "SYDNEY (Dec 2): Australia's economy unexpectedly slowed in the third quarter as a surge in technology imports offset the lift from a data centre investment boom, with the weakness in the data reinforcing market bets that interest rates have peaked.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "investment",
+        "economy",
+        "data centre",
+        "capacity"
+      ],
+      "published_at": "2026-12-02T01:55:28Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828165",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "澳大利亚经济意外放缓，强化利率已见顶观点",
+      "content": "SYDNEY (Dec 2): Australia's economy unexpectedly slowed in the third quarter as a surge in technology imports offset the lift from a data centre investment boom, with the weakness in the data reinforcing market bets that interest rates have peaked.\n\nReal gross domestic product rose 0.3% in the July to September period, Australian Bureau of Statistics (ABS) data showed on Wednesday, slower than the 0.5% pace in the previous quarter and falling short of market forecasts for growth to remain at that level.\n\nAnnual growth eased to 1.9% from 2.0% previously, and missed forecasts for a 2.1% expansion.\n\nThe data also pointed to easing inflationary pressures in the economy, with the business investment boom helping to lift productivity by the most in three years, while unit labour costs sank sharply after five rate rises from the Reserve Bank of Australia (RBA) this year.\n\nThe weak result sent the Australian dollar0.1% lower to US$0.6616. Markets expect the RBA to keep rates steady until the middle of next year, with the chance of a cut in June currently priced at 60%.\n\n\"Today's data should give the RBA some comfort that capacity constraints are starting to ease, reinforcing our view that the bank's tightening cycle is at an end,\" said Abhijit Surya, a senior economist at Capital Economics.\n\nThe RBA has raised the key rate by 125 basis points to 4.85% this year in an attempt to curb inflation, but with limited success. Consumer inflation accelerated to 4.9% in October while the central bank's preferred trimmed mean measure picked up to 3.8%, both well above the target band of 2% to 3%.\n\nRBA governor Michele Bullock said on Tuesday that inflation was still too high and the economy needed to slow further to help cool price pressures, without ruling out a further rise in interest rates.\n\nWednesday's report showed a sharp lift of 0.9% in productivity, measured by GDP per hour, as well as a big fall of 1.2% in unit labour costs.\n\nThat would be welcome news to the central bank, which has blamed weak productivity for persistent inflation, and pointed to elevated unit labour costs as evidence that the labour market remained tight.\n\nNominal GDP rose 2.1%, its fastest quarterly pace since the June quarter of 2022, providing a boost to tax receipts. Total GDP for the year reached A$2.96 trillion (US$1.97 trillion).\n\nFor the quarter, the economy was propped up by a boom in data centre investment, one that rivals the scale of the mining boom of the early 2010s. Private investment rose 3.9% and added 0.8 percentage point to GDP growth.\n\nHowever, that was offset by a jump in imports of data equipment, with net shipments subtracting 0.9 ppt from growth. Public demand added 0.2 ppt, while household consumption contributed 0.3 ppt, driven mostly by spending on essentials.\n\nThe economic outlook has worsened in the fourth quarter, with consumer spending stalling, house prices tumbling at the fastest pace in 40 years and unemployment rising to a five-year high of 4.9% in October.\n\nThe property downturn is biting beyond prices, with ownership transfer costs — largely composed of stamp duty receipts and real estate commissions — plunging 10.1% from the second quarter and subtracting 0.2 ppt from growth.\n\n\"The economy will slow further,\" said Harry Murphy Cruise, head of economic research for Oxford Economics Australia.\n\n\"Strong data centre, utility and broader non-residential investment will help us avoid an outright recession next year, but it will still feel like one for many households and businesses.\"\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828165"
     },
     {
       "id": "2026-12-02-52e7fc",

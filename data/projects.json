@@ -7487,7 +7487,7 @@
       "status": "announced",
       "developer": null,
       "investor": null,
-      "investment": null,
+      "investment": "$20 billion",
       "phases": null,
       "anchor_tenants": [],
       "power": null,
@@ -7495,10 +7495,12 @@
       "construction_start": null,
       "rfs": null,
       "status_history": [],
-      "story_ids": [],
+      "story_ids": [
+        "2026-12-04-159639"
+      ],
       "first_seen": "2026-08-17",
-      "last_updated": null,
-      "seed": true,
+      "last_updated": "2026-12-04",
+      "seed": false,
       "capacity_note": "total power per Baxtel",
       "source": "baxtel",
       "lat": 34.6829,
@@ -81239,22 +81241,24 @@
       "region": "australia",
       "country": "Australia",
       "city": "Ballarat",
-      "capacity_mw": null,
+      "capacity_mw": 1200,
       "status": "operational",
       "developer": null,
       "investor": null,
       "investment": null,
       "phases": null,
       "anchor_tenants": [],
-      "power": null,
+      "power": "up to 840MW gas-fired generation; 400MW battery",
       "announced": null,
       "construction_start": null,
       "rfs": null,
       "status_history": [],
-      "story_ids": [],
+      "story_ids": [
+        "2026-12-04-d90edd"
+      ],
       "first_seen": "2026-08-17",
-      "last_updated": "2026-08-25",
-      "seed": true,
+      "last_updated": "2026-12-04",
+      "seed": false,
       "source": "datacentermap",
       "lat": -37.56506,
       "lon": 143.85819,
@@ -81266,7 +81270,8 @@
         "category": "Colocation"
       },
       "dcm_detail_at": "2026-08-25",
-      "category": "Colocation"
+      "category": "Colocation",
+      "capacity_note": "revised total"
     },
     {
       "id": "ballarat-eureka-dc-alfredton",
@@ -105625,7 +105630,173 @@
       "first_seen": "2026-12-02",
       "last_updated": "2026-12-02",
       "seed": false
+    },
+    {
+      "id": "bridge-data-centres-johor-campuses",
+      "name": "Bridge Data Centres Johor Campuses",
+      "operator": "Bridge Data Centres",
+      "region": "southeast-asia",
+      "country": "Malaysia",
+      "city": "Johor",
+      "capacity_mw": null,
+      "status": "operational",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": "long-term renewable power supply agreement",
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "operational",
+          "date": "2026-12-04",
+          "story_id": "2026-12-04-73141f"
+        }
+      ],
+      "story_ids": [
+        "2026-12-04-73141f"
+      ],
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "seed": false
+    },
+    {
+      "id": "cdc-hazelmere-data-centre",
+      "name": "CDC Hazelmere Data Centre",
+      "operator": "CDC Data Centres",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Hazelmere",
+      "capacity_mw": null,
+      "status": "cancelled",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "cancelled",
+          "date": "2026-12-04",
+          "story_id": "2026-12-04-99bdf0"
+        }
+      ],
+      "story_ids": [
+        "2026-12-04-99bdf0"
+      ],
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "seed": false
+    },
+    {
+      "id": "anthropic-brisbane-data-center",
+      "name": "Anthropic Brisbane Data Center",
+      "operator": "Anthropic",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Brisbane",
+      "capacity_mw": 1400,
+      "status": "on_hold",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "on_hold",
+          "date": "2026-12-04",
+          "story_id": "2026-12-04-c74c3b"
+        }
+      ],
+      "story_ids": [
+        "2026-12-04-c74c3b"
+      ],
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "seed": false
+    },
+    {
+      "id": "ho-chi-minh-city-starmason-saigon-hi-tech-park-campus",
+      "name": "StarMason Saigon Hi-Tech Park Campus",
+      "operator": "StarMason",
+      "region": "southeast-asia",
+      "country": "Vietnam",
+      "city": "Ho Chi Minh City",
+      "capacity_mw": 60,
+      "status": "under_construction",
+      "developer": "Sembcorp Development",
+      "investor": null,
+      "investment": "US$480 million",
+      "phases": "Phase 1: 60MW (H1 2029)",
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": "H1 2029",
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "under_construction",
+          "date": "2026-12-04",
+          "story_id": "2026-12-04-23090a"
+        }
+      ],
+      "story_ids": [
+        "2026-12-04-23090a",
+        "2026-12-04-69761d"
+      ],
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "seed": false,
+      "capacity_note": "phase 1"
     }
   ],
-  "updated_at": "2026-12-02T23:00:17Z"
+  "updated_at": "2026-12-04T02:22:21Z"
 }
