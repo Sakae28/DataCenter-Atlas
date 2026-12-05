@@ -1,0 +1,949 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T09:13:59Z",
+  "hot": [
+    "2026-12-05-154d43",
+    "2026-12-05-55e992",
+    "2026-12-05-47e12c",
+    "2026-12-05-48c557",
+    "2026-12-05-b12409"
+  ],
+  "stories": [
+    {
+      "id": "2026-12-05-47e12c",
+      "title": "Nvidia probes Taiwan shipments, delays earnings filing",
+      "summary": "Nvidia disclosed material weaknesses in financial reporting controls related to Taiwan shipment documentation, forcing a postponement of its quarterly SEC filing. The internal control lapse emerges amid intensifying regulatory scrutiny of the company's supply chain compliance practices.",
+      "why_it_matters": "The filing delay amplifies governance risk for Nvidia at a moment when its chips are already under congressional and export-control microscope, potentially accelerating institutional investor pressure for board-level oversight reforms. For APAC data center operators dependent on Nvidia supply allocations, the documentation weaknesses suggest that fulfillment transparency and shipment tracking may deteriorate just as demand visibility becomes critical for construction timing and tenant commitments.",
+      "score": 80,
+      "heat": 2,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "supply-chain",
+        "regulation",
+        "earnings"
+      ],
+      "published_at": "2026-12-05T12:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
+          "type": "rss"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828579",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "NVIDIA调查台湾出货情况，推迟财报提交",
+      "summary_zh": "Nvidia披露了与台湾出货文件相关的财务报告控制中的material weaknesses，迫使其推迟季度SEC文件提交。这一内部控制失误出现在对公司供应链合规实践监管审查加剧之际。",
+      "why_zh": "文件提交延迟放大了Nvidia的治理风险，正值其芯片已处于国会和出口管制显微镜下之际，可能加速机构投资者对董事会层面监督改革的压力。对于依赖Nvidia供应分配的APAC数据中心运营商，文件弱点表明，就在需求可见性对建设时机和租户承诺至关重要之时，履行透明度和出货跟踪可能恶化。",
+      "published_precision": "day",
+      "content": "PHOENIX, Arizona -- Nvidia is \"re-evaluating\" certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, the artificial intelligence chipmaker said in a filing Friday.\n\nArtificial intelligence\n# Nvidia probes Taiwan shipments, delays earnings filing\n\nMove comes day after US senators grill Jensen Huang over potential chip smuggling\n\nNvidia says it is probing shipments in Taiwan as the company comes under scrutiny over its compliance with U.S. export controls on advanced chips. (Photo by Ken Kobayashi)",
+      "content_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
+    },
+    {
+      "id": "2026-12-05-6d3c1c",
+      "title": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+      "summary": "US president touts American chip renaissance as top chipmaker to build five plants at once",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "geopolitics",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-05T09:13:59Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "title_zh": "TSMC在特朗普支持下加速2650亿美元美国扩建计划",
+      "content": "Semiconductors\n# TSMC to accelerate US expansion at $265bn site with Trump's backing\n\nUS president touts American chip renaissance as top chipmaker to build five plants at once\n\nU.S. President Donald Trump, left, greets Taiwan Semiconductor Manufacturing Co. Chairman and CEO C.C. Wei at the company's $265 billion facility in Phoenix, Arizona, on Dec. 4. (Photo by Cheng Ting-Fang)\n\nCHENG TING-FANG and YIFAN YU\n\nDecember 4, 2026 23:01 JST\n\nUpdated on December 5, 2026 07:14 JST\n\nPHOENIX, Arizona -- Taiwan Semiconductor Manufacturing Co. is accelerating its U.S. expansion with simultaneous construction of five plants, as the world's top chipmaker races to complete its largest production campus outside Taiwan to meet soaring AI demand.",
+      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
+    },
+    {
+      "id": "2026-12-05-8e246d",
+      "title": "China AI companies scramble for domestic chips as US clamps down",
+      "summary": "Chinese AI firms are accelerating procurement of domestically produced semiconductors from Huawei and other local suppliers as expanded US export controls sever access to Nvidia's latest GPUs. The shift encompasses both training and inference workloads previously dependent on foreign silicon.",
+      "why_it_matters": "The forced decoupling is catalyzing a bifurcated global AI compute landscape where Chinese data center operators optimize for domestic chip architectures while Western facilities standardize around Nvidia-CUDA ecosystems. This divergence will increase software portability costs for multinational AI deployments and may ultimately produce incompatible model training infrastructures, fragmenting the global cloud market into geopolitically aligned supply blocs.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "supply-chain",
+        "data-center"
+      ],
+      "published_at": "2026-12-05T09:13:59Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "中国AI公司在美国打压下紧急寻求国产芯片",
+      "summary_zh": "随着扩大后的美国出口管制切断对Nvidia最新GPU的获取，中国AI公司正在加速从华为及其他本土供应商采购国产半导体。这一转变涵盖了此前依赖外国芯片的训练和推理工作负载。",
+      "why_zh": "这种被迫脱钩正在催化一个分裂的全球AI计算格局：中国数据中心运营商针对本土芯片架构进行优化，而西方设施则围绕Nvidia-CUDA生态系统标准化。这种分化将增加跨国AI部署的软件可移植性成本，并可能最终产生不兼容的模型训练基础设施，将全球云市场分裂为地缘政治对齐的供应集团。",
+      "content": "GUANGZHOU -- Chinese artificial intelligence companies are accelerating their shift to chips made at home as the U.S. steps up efforts to block access to American technology, redirecting money intended for Nvidia products to domestic chipmakers.\n\nSemiconductors\n# China AI companies scramble for domestic chips as US clamps down\n\nAlibaba, Tencent redirect money from Nvidia products to local alternatives\n\nAI chip production bottlenecks are forcing some Chinese developers to delay new models. (Source photos by Nikkei)",
+      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
+    },
+    {
+      "id": "2026-12-05-85e12d",
+      "title": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+      "summary": "TOKYO -- The scandal surrounding Nvidia CEO Jensen Huang and Singapore-based Megaspeed has turned a spotlight on how Chinese tech giants like Alibaba and Tencent rely on access to advanced American…",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "data-center",
+        "chips",
+        "investment"
+      ],
+      "published_at": "2026-12-05T09:13:59Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "中国科技股下跌，Nvidia丑闻凸显AI data center风险",
+      "content": "TOKYO -- The scandal surrounding Nvidia CEO Jensen Huang and Singapore-based Megaspeed has turned a spotlight on how Chinese tech giants like Alibaba and Tencent rely on access to advanced American AI semiconductors through Southeast Asian data centers.",
+      "content_url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall"
+    },
+    {
+      "id": "2026-12-05-f72de2",
+      "title": "Re:Invent 2026: How AWS plans to win the AI race",
+      "summary": "Chips, networks, capacity, construction. Everything matters",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "capacity",
+        "construction"
+      ],
+      "published_at": "2026-12-04T17:00:40Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "AWS"
+      ],
+      "title_zh": "Re:Invent 2026: AWS如何计划赢得AI race",
+      "content": "How fast should you go?\n\nAs fast as possible seems to be the answer, at least when it comes to AI infrastructure.\n\nThe Amazon Web Services (AWS) Re:Invent 2026 event in Las Vegas has drawn to a close, and with that comes the time for *DCD* to reflect.\n\nIf I were to assign one word to the week and its learnings, it would be pace.\n\nDuring the keynotes, delegates heard multiple times about the terrifying speed with which data center capacity is being deployed. This shouldn’t really be a surprise - we’ve heard in earnings calls from Amazon CEO Andy Jassy that the company has been bringing online in excess of 1GW of capacity each quarter, but in an era of big numbers in headlines, it can sometimes be hard to grasp that kind of scale in any tangible way.\n\nIf 1GW every few months is hard to visualize, how about 20 data center rooms a week, with tens of thousands of AI accelerators, tens of thousands of servers, and hundreds of thousands of optical components?\n\nPrasad Kalyanaraman, VP of AWS infrastructure services, acknowledged to *DCD* that this is quite a dramatic cadence of deployment. “The rate at which we’ve been able to land capacity has increased exponentially in the last year. Our footprint at the end of 2026 will be double the size it was at the end of 2024,” he says, noting that prior to 2024, the company was building out capacity for some 18 years.\n\nDr Matt Wood, chief AI and technology officer at AWS, spoke about how the company is achieving this during the Thursday innovation keynote. (On a separate note, it was Wood’s debut after CTO Werner Vogels decided to step down from the slot last year. Wood did a great job.)\n\nAccording to Wood, AWS has had to rethink the process of getting data centers online - opting to improve the “capacity flow,” as he puts it, and smoothing out the process of actually building it out.\n\n“The first thing that we do is we try and anticipate the constraints that are going to hold back our infrastructure development longer term, and we start to look for land and other long lead work and try and front load that as much as possible. When the demand means we need to build more facilities, it's already there. We don't have to wait and go and find it,” he says, adding that beyond that, the company has taken the approach of actually simultaneously manufacturing servers and building out energy systems elsewhere while the data center is actually under construction.\n\n“This means that we can actually pull forward millions of dollars and millions of hours of engineering work that are happening in parallel to the data centers, and about 50 percent of our electrical and mechanical work is now happening in factories at the same time as our data center facilities are being built.”\n\nKalyanaraman reiterated this to *DCD* later that day, explaining that part of what has enabled this is that the company proactively plans capacity ahead of time - buying land ahead of time, and choosing locations where there is already excess power.\n\n“We’ve been investing in renewable sources for a long period of time, since earlier than 2018, or 2019, and those renewable sources are coming online for us now, which is helping with power and generation,” he explains, adding that the company is also reducing its use of water.\n\nAnother aspect is the standardization and modularized approach AWS takes. This is nothing new: that AWS likes to make things unbelievably repeatable has long been known. But Wood shared during the keynote that there are efforts to actually shrink the size of these “units.”\n\nKalyanaraman gave *DCD* a bit more insight into this strategy.\n\n“A data center for us is typically around 60-70MW of capacity, and we split that up into rooms, each of which has around 5MW. Within those rooms are two ‘lineups,’ each with 2.5 to 3MW of capacity.\n\n“What we used to do is build a rack system as one module. Now we are trying to shrink that system into something which is a lot more modular, and for instance, our electrical distribution comes in fully scaled.\n\n“There are physical limitations because, if you take a regular truck, you can’t actually increase the size because the world’s transportation has been built a certain way, and so we have to conform to the container sizes. But we are trying to make it fit inside a container so that we can ship it around.\n\n“The better we are at creating smaller modules, the more it allows us to put it in places and, like Lego blocks, actually plug them together,” he says.\n\nOverall, Dr Wood estimated that the company is getting sites ready in around 12 months instead of 30 through these solutions.\n\nOn the manufacturing side, AWS is also turning to the world of robotics to build its servers. According to Wood, this is enabling them to “significantly increase the number of servers that we build per hour, and it increases the first-time pass rate. So we're not only just creating more servers per hour that we can rack and stack; they are more successful, less rework, and faster for customers as we go.”\n\nProduction of the company's Trainium3 custom chip is being ramped up around 30 percent faster than its predecessor, Trainium2, was able to, and customer switchgear is being manufactured 44 percent faster with a lower link failure probability.\n\nEfficiency is great, but this isn’t just efficiency for efficiency’s sake. The reason AWS is building out with such rapidity is that demand is still outpacing it.\n\nBeyond bringing online more capacity, the company is also intensifying efforts to get more out of its existing data centers - and has managed to squeeze out a further 750MW of capacity annually through power routing optimization and increasing the number of instances that can be deployed on a server.\n\nThis is not actually increasing the capacity of the server, but more like playing the game of Tetris more effectively.\n\n“We have 1,300 different instance types running across millions of servers, and what this can mean is that there are opportunities to optimize how we place those instances on the physical hardware that we call droplets, and what we want to try and do here is get as much utilization of the underlying resources as possible,” Wood explains.\n\nThat optimization, in a physical sense, comes from figuring out what set of servers to put into a particular lineup. As Kalyanaraman puts it, “Power is by far the most expensive resource in a data center, and you don’t want to be constrained on other things like space, networking, or cooling.”\n\n“We try and design our data centers and lineups in such a way that we have extra space and the capacity to burst into more cooling if we needed to use up all that power.” He notes, however, that the various instances and servers all have dramatically different power draws, and that “you’re not getting all these servers at the same time. As a supply chain is building the servers, you have to look at the rate things are coming in, where you can slot them, and how you can maximize that use of power.”\n\nOn the cooling side of things, AWS plans for “bursts” where increased cooling is needed for short amounts of time. Kalyanaram says: “If you look at some of the ML workloads, they all have bursts, and so do you plan for the peak or do you plan for something below the peak? And how long can you accept the peak for?\n\n“We can burst the rate at which we run our fans in the data halls, such that we can increase the cooling capacity of that particular lineup, and that allows us to actually deal with the peaks. If you're able to deal with the peaks a certain way, and the peaks are very short-lived, then you can raise the average.”\n\nThrough this, they have been able to see a 15 percent reduction in EC2 instance placement fragmentation. Dr Wood said in the keynote: “That means more efficient use of that capacity without having to even build any more servers.”\n\n## Infrastructure drops\n\nAlongside the insight into some of the “behind the scenes” goings on at AWS, this week’s Re:Invent has seen some key hardware and infrastructure “drops” announced.\n\nA new generation of AWS Nitro was released - Nitro v7 - which the company says can support up to 1.6Tbps of bandwidth, four times more than v6. Matt Garman, CEO of AWS, said during the Monday keynote: \"We've also improved performance in areas that are critical to modern ML networks, like a 50 percent higher packet-per-second performance rate and ten times higher message rate.\"\n\nNew Graviton5 instances were also introduced, but by far the most intriguing is the X9gdz, which has been designed to be the fastest AWS instance for electronic design automation workloads and is the highest-frequency Graviton-based instance available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5 processors and are purpose-built for workloads that demand high per-core performance, including EDA, relational databases, real-time analytics, and simulation modeling.\n\nThe X9gdz offers a 1:16 vCPU to memory ratio with up to 96 vCPUs, 1.5TiB of memory, and 11.4TB of local NVMe SSD storage.\n\nGarman said that the X9gdZ was actually built for the company's internal chip team, which \"wanted to go even faster with their silicon designs.\"\n\nRon Diamant, VP and chief Trainium architect at Amazon, later added some color to this, telling the audience that “just recently, we used a swarm of agents to help with one of the most delicate tasks in chip design: optimizing a compute circuit for energy efficiency.”\n\n“To do that, you need to understand the arithmetic that the circuit computes. As well as every transistor and how it is wired. This kind of tuning used to take us months, but recently we did it in just under a week. Agents ran hundreds of power optimization experiments in parallel. Formal methods rejected anything functionally incorrect, and EDA tools simulated performance and power to select the best candidate, and every round built on what the previous ones learned. The result of this agentic optimization loop was a key training circuit that became 30 percent more energy efficient.”\n\nTrainium4 is expected to ship in the second half of 2027.\n\nAccording to Diamant, AWS is seeing “the compute needed for pre-training is growing by more than four times per year. That's about a million times in a single decade.”\n\nHe adds: “Growth like that puts pressure on every part of the system: the compute engine, the memory subsystem, the interconnect between the chips, and even how numbers are represented,” and thus Trainium4 is being designed with this in mind.\n\nAWS has upped its expectations for Trainium4. Garman said in the opening keynote that it is demonstrating “chip-level performance\" that is \"actually higher than we projected last year. Compared to Trainium3, Trainium4 will deliver ten times higher FP4 compute, five times more memory bandwidth, and twice as much memory capacity, all while being twice as power-efficient as Trainium3.\"\n\nDiamant noted as a strength of Trainium that the chip performs well at both training and inference workloads. “You don't have to guess how big each pool should be. The same chip does both, so you can shift capacity whenever the balance moves.”\n\nDespite this, one of the bigger launches of the week was Trainium3SR, which is designed specifically for inference and features an SRAM-based chip working alongside Trainium3.\n\nSRAM is on-chip memory - static random-access memory - and enables the faster movement of data. When it comes to the decode phase of AI inference, the chip has to read the model's weights from memory for every new token that is generated; thus, its speed depends on how fast data can be moved\n\nAmazon previously had a family of AI chips dedicated to inference known as “Inferentia,” but it has been left relatively unmentioned during the past couple of Re:Invents.\n\nKalyanaraman did not comment if Inferentia was on its way out, but said: “If you think about Inferentia, a lot of the concepts of it were actually borne out of Trainium. Obviously, it's a different server type, but it's not like one of those things where we had a parallel, completely different effort.”\n\nAWS says that Inferentia remains a part of the portfolio for inference for small language models.\n\n*DCD* has requested confirmation whether Inferentia is still being manufactured, and if future generations are being worked on.\n\nAlongside the new chip, AWS has released its Ergo model. While not really within *DCD*’s remit, it deserves a mention, with the company claiming that the open-weight 1.1 trillion parameter agentic reasoning model built for coding and software engineering, able to run on Trainium3 alone at more than 400 output tokens per second - itself double that of other models with similar capabilities - and with Trainium3 and Trainium3SR together, Ergo reaches up to 2,200 output tokens per second.\n\nWhile it is easy to get focused on AWS’ proprietary chips offering, the company remains a major buyer of Nvidia chips and has pledged to bring another two million online during the next two years.\n\n## AI agents have everything in knots\n\nAI agents were all the rage throughout the conference, but what was interesting was that AWS addressed the impact these agents are actually having on how infrastructure is being architected.\n\nColm MacCárthaigh, VP and distinguished engineer at AWS, got onstage during the technical innovations keynote to share how AWS’ network is being adapted to meet these requirements.\n\n“Agents start with context and intent; that is their natural starting point, and every decision and action that they are carrying out happens in that context is a fundamentally better, more scalable, stable way to build systems. I'm personally very, very excited that this is what the world is moving to. This approach also means we have much more information flying around in real time. All of that context is bits and bytes that the network has to be able to scale for, and that we have to be able to store,” MacCárthaigh says.\n\nPart of this has seen AWS embracing a new way of looking at networking topology - saying goodbye to fat-tree and COLS networking, which is “not the best topology for a lot of chatty, intercommunicating agents, like we see now,” and embracing a new approach. “It's best to look elsewhere in nature for inspiration, and there's nowhere better to look than our organic brains.”\n\nMacCárthaigh suggests that a degree of “randomness” needed to be introduced to the network, and through a new network design called resilient network graphs, “we're interconnecting our routers and switches together very densely and with some controlled, intentional randomness that get us some really really desirable properties.”\n\nKalyanaraman tells *DCD* that AWS looked at the problem and said: “Well, what's the best way for us to actually solve the cabling issue, and then what's the best way for us to solve the routing issue.”\n\nThe routing issue is being addressed by Spray Point-based routing.\n\nMacCárthaigh explains that Spray Point works by taking traffic at its source and dividing it up, and “sprays that traffic in those controlled random directions, and then after that, other points in the network, other routers and switches take over and perform the same thing while getting it closer and closer to our destination. And that approach, in harmony with our other protocols like Elastic fabric adapter which takes large amounts of data and divides it up into many many small connections that we call flowlets, avoids the congestion and bottlenecks that other network designs can become prone to.”\n\nAs for the cabling issue, AWS has developed what it is calling shuffle boxes, which are 100 percent passive, using no power. “We've taken that controlled, precise amount of randomness that we need in the network and put it directly in this box as to how the fiber optic cables and connectors are configured,” MacCárthaigh says.\n\nKalyanaraman later added to *DCD* that the purpose of the shuffle box is that it moves the cabling mess out of the data hall into a single location. The servers all connect to the box, rather than having a spiderweb of cables crossing the room.\n\nThe shuffle box, while embracing randomness to an extent, does have some method to the madness. “It cannot be truly random, because then you don’t know what the performance looks like. People sometimes look at it and say, ‘How can randomness create better performance and do more things?’ It’s not intuitive, but it does. If you go through the math and run the simulations, it turns out that network traffic is never static; it has a bunch of random paths, and so the randomness does indeed help with creating the network itself.”\n\nAll of this - the speed of deployment, data center construction and installation strategy overhaul, the all-new networks - it barely scratches the surface of this year's Re:Invent.\n\nWhat it does do is elucidate the fact that AI has fundamentally changed the way this industry works. The blueprint has been well and truly ripped up, and what it will look like in the years to come is very hard to predict.\n\nRegardless, the pace will not be slowing down. As Kalyanaraman says: “Do we plan to keep doing this? \\[Building out at this speed\\] All I can tell you is our pace is not stopping. Do I think we will be at this pace 10 years from now? It’s hard to predict. But for the next couple of years? Probably.”",
+      "content_url": "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/"
+    },
+    {
+      "id": "2026-12-05-b69f40",
+      "title": "SK Hynix drops plans for US$45 billion NAND factory plan in upstate New York: sources",
+      "summary": "A spokesperson for New York Governor Kathy Hochul said it respects the company’s decision",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "manufacturing"
+      ],
+      "published_at": "2026-12-04T13:22:10Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-drops-plans-us45-billion-nand-factory-plan-upstate-new-york-sources",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "SK Hynix"
+      ],
+      "title_zh": "SK Hynix 放弃在纽约州北部建设450亿美元 NAND 工厂的计划：消息人士",
+      "content": "A spokesperson for New York Governor Kathy Hochul said it respects the company’s decision\n\n\\[SEOUL/NEW YORK\\] Chipmaker SK Hynix’s US subsidiary Solidigm has dropped a plan to build a Nand flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday (Dec 4).\n\nA spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying, “While we are disappointed that Solidigm will not pursue New York State to expand its operations, we respect the company’s decision.”\n\n“It is unfortunate the Trump administration could not clear a path to support this investment and the thousands of good paying jobs that would follow,” the spokesperson said in a statement to Reuters.\n\nSK Hynix was not immediately available for comments. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-drops-plans-us45-billion-nand-factory-plan-upstate-new-york-sources"
+    },
+    {
+      "id": "2026-12-05-7736f2",
+      "title": "Banks reassessing US$1.2 billion loan for ByteDance data center in Brazil",
+      "summary": "A loan tied to a 300 MW data center for ByteDance in the Pecém Industrial and Port Complex in Brazil has encountered a hurdle as banks reassess the US$ 1.2 billion loan after the US implemented new export controls for advanced semiconductors last month. According to people familiar with the matter who spoke with Bloomberg, […]",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 2,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "investment",
+        "regulation",
+        "chips",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-04T12:02:50Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/banks-reassessing-us-1-2-billion-loan-for-bytedance-data-center-in-brazil/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/banks-reassess-1-2-billion-dollar-loan-for-bytedance-data-center-in-brazil/136459539",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "ByteDance"
+      ],
+      "title_zh": "银行重新评估ByteDance巴西数据中心12亿美元贷款",
+      "content": "A loan tied to a 300 MW data center for ByteDance in the Pecém Industrial and Port Complex in Brazil has encountered a hurdle as banks reassess the US$ 1.2 billion loan after the US implemented new export controls for advanced semiconductors last month.\n\nAccording to people familiar with the matter who spoke with Bloomberg, BNP Paribas, Bank of China, Citigroup, Industrial and Commercial Bank of China, and Santander began syndicating the loan across Asia and Brazil in September. The process was reportedly at the finish line before the US announced its new controls last month. No banks have pulled out of the deal to date, and delays are not uncommon in loan syndication. The loan has not been formally underwritten.\n\nThe borrower is Omnia, a data center developer and operator in Brazil, and ByteDance is said to be the customer for what will become its largest data center outside of China. The TikTok owner is also eyeing an expansion in Ceará, the state where the Pecém project is located, and is seeking a developer for an even larger project and is in talks about another project outside the port.\n\nAs w.media reported last month, the US Department of Commerce’s Bureau of Industry and Security’s (BIS) new rule doesn’t apply to “commercial recommender systems, such as those used by online retailers or social media companies, as these functions do not pose the same national security threat.” It’s not clear whether ByteDance’s use of the facility would fall under that exemption.\n\nBloomberg reports that banks that had previously secured credit approvals for the loan to Omnia have now withheld their commitments and will need to restart internal processes to assess regulatory and customer risks.\n\nLast month, w.media reported that ByteDance faced two financing setbacks in Malaysia: financing for a data center it plans to use was delayed, and a loan to fund the purchase of Nvidia chips was frozen. In that matter, a US$ 480 million loan meant to fund the purchase of AI chips for a Malaysian data center being developed by Aolani Cloud Pte, a Singapore-based neocloud serving ByteDance, has been frozen. The other project was delayed after a presentation to banks and a site tour linked to the syndication of a US$ 488 million loan were missed.",
+      "content_url": "https://w.media/banks-reassessing-us-1-2-billion-loan-for-bytedance-data-center-in-brazil/"
+    },
+    {
+      "id": "2026-12-05-14f21b",
+      "title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
+      "summary": "Amazon has signed a 20-year Power Purchase Agreement (PPA) for power from a 114MWac solar farm and battery energy storage project in Negeri Sembilan, Malaysia, being developed by a joint venture (JV)…",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 2,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "solar",
+        "ppa",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-04T12:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+          "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Amazon",
+        "Solarvest",
+        "Brookfield"
+      ],
+      "title_zh": "Amazon与Solarvest和Brookfield签署20年马来西亚太阳能及储能PPA",
+      "published_precision": "day",
+      "content": "Amazon has signed a 20-year Power Purchase Agreement (PPA) for power from a 114MWac solar farm and battery energy storage project in Negeri Sembilan, Malaysia, being developed by a joint venture (JV) between Solarvest and Brookfield.\n\nThe PPA, signed by Amazon Data Services, is expected to start at the end of 2029 in line with the project's commercial operations. It has two additional five-year extension options and was signed under Malaysia’s Corporate Renewable Energy Supply Scheme (CRESS).\n\nIntroduced in September 2024, CRESS is a Malaysian government-led initiative that allows businesses to purchase renewable energy directly from independent power producers via the country’s grid. As part of the mechanism, developers and corporate offtakers negotiate bilateral PPA’s while paying system access charges to use the existing electricity network.\n\nThe PPAs value and exact capacity have not been disclosed. Negotiations over the engineering, procurement, construction, and commissioning contract are ongoing.\n\nBrookfield and Solarvest first partnered in September 2025 to develop and operate at least 1.5GW of utility-scale solar and battery energy storage projects in Malaysia over three to five years, primarily targeting opportunities under CRESS. The JV is called Vesfiel Angelim Sdn. Bhd: Solarvest holds a 51 percent stake in the JV, with Brookfield holding the remaining 49 percent.\n\nNegeri Sembilan is located on the west coast of Peninsular Malaysia and has a population of around 1.2 million people. According to construction records, Amazon Data Services Malaysia has a two-building data center campus in development in the region.\n\nAmazon Web Services (AWS) has operated a cloud region in Malaysia since August 2024, comprising three availability zones. In October, *DCD* reported that Amazon Data Services Malaysia acquired 2 million sq ft (183,975 sqm) of land outside Kuala Lumpur for a new data center development.\n\nFounded in 2012, Solarvest is a solar developer based out of Petaling Jaya, Selangor. It operates across eight countries in the Asia Pacific region. In December of last year, Google signed a PPA tied to a 29.99MW solar project in Gurun, Kedah, being developed by a consortium comprising Shizen Energy (49 percent), Solarvest (33 percent), and HSS (18 percent).\n\n## More in Sustainability\n\n- # Sponsored Data centers don't operate in isolation",
+      "content_url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/"
+    },
+    {
+      "id": "2026-12-05-b12409",
+      "title": "AWS reduces data center development timeline to 12 months",
+      "summary": "Amazon Web Services (AWS) claims to have reduced its time to build and get data center capacity online from 30 months to 12 months.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 2,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "construction",
+        "capacity",
+        "hyperscale",
+        "timeline"
+      ],
+      "published_at": "2026-12-04T12:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
+          "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "AWS"
+      ],
+      "title_zh": "AWS将data center开发周期缩短至12个月",
+      "published_precision": "day",
+      "content": "Amazon Web Services (AWS) claims to have reduced its time to build and get data center capacity online from 30 months to 12 months.\n\nIn addition, through optimization efforts, AWS said it has been able to squeeze out a further 750MW of capacity from its existing data centers and servers.\n\nSpeaking during the technical innovations keynote at AWS Re:Invent 2026, AWS chief AI and technology officer, Dr Matt Wood, revealed how this has been achieved.\n\nHe noted that traditionally, when you build a data center, its timeline has several steps: \"You buy some land, put some concrete down, you build a building, you fill that building full of HVAC. You connect it to some power. More time goes on. You put some servers in there. You put in networking. You put more cooling. Some more time goes on. And then eventually, when you're ready, you test it. You put some software on there. More time goes on. And eventually, you turn it on for customers.\"\n\nHe describes this as \"step function increases in capacity that only get switched on and made available to customers when you flip the switch.\"\n\nInstead, AWS is trying to \"smooth\" the process out, through a combination of techniques.\n\nFirst, AWS is attempting to \"anticipate the constraints that are going to hold back our infrastructure development longer term, and we start to look for land and other long lead work and try and front load that as much as possible.\"\n\nThen, work is being parallelized. As the data center is being built, the hardware and infrastructure are being manufactured simultaneously. \"This means that we can actually pull forward millions of dollars and millions of hours of engineering work that are happening in parallel to the data centers, and about 50 percent of our electrical and mechanical work is now happening in factories at the same time as our data center facilities are being built,\" explains Dr. Wood.\n\nIn addition, the company is looking to reduce the scale of the 'modules' it develops off-site. \"Just like with software, we create smaller, releasable units. You've all tried to build big monolithic systems that you push out once a year. It's kind of a nightmare. Instead, it's much easier to put out point releases for a data center, a data center room. It's kind of like a point release.\"\n\nNaturally, these modules are all standardized, and robotic manufacturing systems are being used that help to increase the number of servers built per hour and their first-time pass rate.\n\nPrasad Kalyanaraman, VP of AWS infrastructure services, later told *DCD* that: “The rate at which we’ve been able to land capacity has increased exponentially in the last year. Our footprint at the end of 2026 will be double the size it was at the end of 2024,” noting that prior to 2024, the company was building out capacity for some 18 years.\n\nOverall, AWS claims that in \"any given week in 2026,\" the company brought online 20 data center rooms a week, with tens of thousands of AI accelerators, tens of thousands of servers, and hundreds of thousands of optical components.\n\nBeyond bringing online more capacity, the company is also intensifying efforts to get more out of its existing data centers - and has managed to squeeze out a further 750MW of capacity annually through power routing optimization and increasing the number of instances that can be deployed on a server.\n\n“We have 1,300 different instance types running across millions of servers, and what this can mean is that there are opportunities to optimize how we place those instances on the physical hardware that we call droplets, and what we want to try and do here is get as much utilization of the underlying resources as possible,” Wood explained.\n\nAWS' Kalyanaraman told *DCD:* “We try and design our data centers and lineups in such a way that we have extra space and the capacity to burst into more cooling if we needed to use up all that power.” He noted, however, that the various instances and servers all have dramatically different power draws, and that “you’re not getting all these servers at the same time. As a supply chain is building the servers, you have to look at the rate things are coming in, where you can slot them, and how you can maximize that use of power.”\n\nAWS was able to achieve a 15 percent reduction in EC2 instance placement fragmentation. Dr Wood said in the keynote: “That means more efficient use of that capacity without having to even build any more servers.”",
+      "content_url": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/"
+    },
+    {
+      "id": "2026-12-05-14c932",
+      "title": "AMD appoints Ampere's Jeff Wittich to lead its data center GPU Business",
+      "summary": "AMD has appointed former Ampere co-CEO Jeff Wittich as SVP and GM of its data center GPU Business.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 2,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "gpu",
+        "leadership",
+        "data center"
+      ],
+      "published_at": "2026-12-04T12:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/amd-appoints-amperes-jeff-wittich-to-lead-its-data-center-gpu-business/",
+          "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/amd-appoints-amperes-jeff-wittich-to-lead-its-data-center-gpu-business/",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "AMD",
+        "Ampere"
+      ],
+      "title_zh": "AMD任命Ampere的Jeff Wittich领导其data center GPU业务",
+      "published_precision": "day",
+      "content": "AMD has appointed former Ampere co-CEO Jeff Wittich as SVP and GM of its data center GPU Business.\n\nWittich will join the AMD executive team and report to Vamsi Boppana, SVP of the company’s AI Group.\n\nPrior to leading Ampere – a SoftBank-owned chip company that develops high-performance Arm CPUs, primarily for the data center market – Wittich was chief product officer at the firm for almost six years. Before that, he had a 15-year stint at Intel, which saw him hold senior positions across Xeon processor, custom silicon, and cloud platform divisions.\n\nAnnouncing his appointment, AMD said that in his new role, Wittich will work closely with engineering teams, customers, and ecosystem partners to drive roadmap execution and accelerate adoption of AMD Instinct solutions.\n\n“Our data center AI business has strong momentum as customers rapidly expand Instinct and Helios deployments,” said Dr. Lisa Su, chair and CEO, AMD. “Jeff brings deep experience building and scaling compute platforms for some of the world’s largest cloud and data center customers. His leadership will help us deliver our roadmap and accelerate adoption of AMD AI solutions as demand continues to grow.”",
+      "content_url": "https://www.datacenterdynamics.com/en/news/amd-appoints-amperes-jeff-wittich-to-lead-its-data-center-gpu-business/"
+    },
+    {
+      "id": "2026-12-05-a6a93b",
+      "title": "Vocus-occupied data center in Sydney sold to Australian real estate investor",
+      "summary": "An office and data center occupied by Australian telco Vocus has been sold in Sydney.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "investment",
+        "colocation",
+        "real estate"
+      ],
+      "published_at": "2026-12-04T12:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/vocus-occupied-data-center-in-sydney-sold-to-australian-real-estate-investor/",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Vocus"
+      ],
+      "title_zh": "Vocus占用的悉尼数据中心出售给澳大利亚房地产投资者",
+      "published_precision": "day",
+      "content": "An office and data center occupied by Australian telco Vocus has been sold in Sydney.\n\n“Colliers is pleased to announce the sale of 74 Mentmore Avenue, Rosebery for AU$19.7 million (US$12.9m),” Colliers directors Justin Rosenberg and Michael Crombie both posted to LinkedIn this week.\n\nReal Estate Source reports that the buyer was the Australian investment firm Arcana Capital, which bought the property from Australian real estate company Centennial.\n\nArcana now lists the property on its website, describing it as a “fully leased boutique commercial asset combining secure data center and office income with embedded reversion and data center expansion upside, in Sydney’s tightly held Rosebery precinct.”\n\nThe property totals 3,210 sqm (34,552 sq ft) of office and data center space on a 1,515 sqm (16,307 sq ft) site. The data center reportedly occupies the ground floor of the four-story building. The sales listing for the facility suggests it has 2.25MW of installed transformer capacity.\n\nThe property is fully leased to Vocus, Wild & Free, By Charlotte, JD Sports, and Banter. The site has a weighted average lease (WALE) of 4.22 years by income and net passing income of AU$1.7m (US$1.11m) annually.\n\nRosebery is a suburb of Sydney, New South Wales, some six kilometers (3.7 miles) south of the city’s central business district.\n\nThe site was previously owned by the Australian real estate firm Centennial, which acquired it in 2018. The property was also known as Battery 74, referencing its former life as a manufacturing facility for battery maker Eveready.\n\nThe data center at the property was originally launched by Metronode as its Sydney 1 site. Equinix acquired the company in 2018, rebranding the Rosebery facility to SY8. Vocus then took over operations around 2022, and today the 74 Mentmore site is operated as the telco’s SYD04 facility.\n\nColliers noted it had secured a tenant to lease one floor of office space at the property over the summer. The property was put up for sale in August 2025, with Crombie saying it “presents a remarkable opportunity for investors and occupiers seeking scale, strategic positioning, and proximity to key transport infrastructure.”\n\nFounded in 2008, Vocus operates more than a dozen data centers across Australia. Online listings suggest the company has at least four other sites across New South Wales.\n\nA Vocus-occupied data center outside Perth was sold in July for AU$13.13m (US$9.1m). The facility was sold to an unnamed investment group based in the UK. Launched in 2011, Vocus took over the site in 2014.",
+      "content_url": "https://www.datacenterdynamics.com/en/news/vocus-occupied-data-center-in-sydney-sold-to-australian-real-estate-investor/"
+    },
+    {
+      "id": "2026-12-05-268006",
+      "title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
+      "summary": "South Korean video game publisher Krafton is expanding into the world of data center development.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "korea"
+      ],
+      "topics": [
+        "ai",
+        "investment",
+        "capacity"
+      ],
+      "published_at": "2026-12-04T12:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Krafton"
+      ],
+      "title_zh": "PUBG和Subnautica背后的韩国游戏出版商瞄准AI数据中心开发",
+      "published_precision": "day",
+      "content": "South Korean video game publisher Krafton is expanding into the world of data center development.\n\nThe KRX-listed company, best known as the studio behind the battle royale game *PlayerUnknown's: Battlegrounds* (PUBG), this week announced the establishment of its AI data center subsidiary, Krafton Grid, and plans to develop its own AI infrastructure.\n\nThe company aims to invest 250 billion won ($189.2m) to secure mid-to-long-term AI infrastructure, and 277 billion won ($209.7m) to secure GPU clusters for AI R&D and services.\n\n*“*The newly acquired GPUs will be utilized for the development and commercialization of Krafton's proprietary AI models,” the company said.\n\nFull details of any planned data center projects and the GPU hardware the company aims to procure weren’t shared.\n\nIn a subsequent stock exchange announcement, however, Krafton noted it was working with NHN Cloud and Elice Group on the acquisition of GPU clusters, expecting the deal to close by July 2027.\n\nKrafton’s full data center footprint is unclear. The company was already known to work with NHN, and is a current/previously customer of Microsoft Azure, Amazon Web Services, and Tencent Cloud.\n\nKrafton first announced a shift to 'AI First' in October 2025, introducing an Nvidia B300 GPU cluster worth approximately 100 billion won ($88m), expanding its scope of application to AI research and development, in-game AI services, and business automation.\n\nKrafton CEO Kim Chang-han said: \"We decided on this investment to secure the computing infrastructure necessary for expanding new AI businesses in a stable and cost-effective manner.”\n\nChan-han continued: “In the short term, we will accelerate AI research and development by securing GPUs, and in the mid-to-long term, we will solidify the foundation for AI competitiveness by building our own data center.\"\n\nKrafton was founded in 2018 by video game developer Bluehole to act as a holding company for its video game properties. The company has secured investment from Chinese tech giant Tencent and the Korean National Pension Service and went public in 2021.\n\nKrafton’s most famous release is PUBG, but the company has also developed and/or published the likes of *Hi-Fi Rush*, *Subnautica*, *The Ascent*, and *Tera*.",
+      "content_url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/"
+    },
+    {
+      "id": "2026-12-05-262744",
+      "title": "Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters",
+      "summary": "The Nasdaq fell on Friday, led by a slide in Nvidia after a report that the chipmaker was delaying its quarterly filing, while a weak November jobs report eased some concerns about future interest rate hikes.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 2,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "investment"
+      ],
+      "published_at": "2026-12-04T16:42:59Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/nasdaq-slides-nvidia-openai-fuel-fresh-ai-jitters-wall-street",
+          "type": "rss"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828563",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA",
+        "OpenAI"
+      ],
+      "title_zh": "纳斯达克下跌，Nvidia 和 OpenAI 引发新一轮 AI 担忧",
+      "content": "Chipmakers, neoclouds and artificial intelligence beneficiaries are down\n\n\\[BENGALURU\\] The Nasdaq fell on Friday (Dec 4), led by a slide in Nvidia after a report that the chipmaker was delaying its quarterly filing, while a weak November jobs report eased some concerns about future interest rate hikes.\n\nShares of the chip giant fell 7.7 per cent and were set to lose more than US$280 billion in market value after Semafor reporter Rohan Goswami said in a post on X that the company was expected to delay its 10-Q filing.\n\nThe drop came a day after CEO Jensen Huang testified before Congress, where Republicans and Democrats alike excoriated him over his affair with a woman US officials have accused of ties to Chinese intelligence.\n\nArtificial intelligence stocks more broadly were weaker after the *Wall Street Journal*, citing people familiar with the matter, reported that OpenAI was falling behind its internal targets for fourth-quarter revenue.\n\nThe AI trade has been rattled lately on fears of rising development costs with limited visibility on returns and possible political pushback against data centre construction.\n\nChipmakers were broadly lower with the Philadelphia chips index sliding 6 per cent, while neocloud firms CoreWeave, Nebius and IREN were down sharply. Data storage firm Sandisk and AI server makers Super Micro and Dell also traded lower.\n\nDespite Friday’s losses, the three main US stock indices were on track for a second straight weekly gain, helped by an AI-powered rally and some rotation away from tech stocks earlier in the week.\n\nAt 10.01 am ET, the Dow Jones Industrial Average rose 37.97 points or 0.07 per cent to 51,194.84; the S&P 500 lost 73.46 points or 0.99 per cent to 7,332.52; and the Nasdaq Composite lost 513.35 points or 2.07 per cent to 24,259.67.\n\nSix of the 11 S&P 500 sectors were trading higher, with consumer staples and healthcare leading gains.\n\nInvestors also digested data showing the US economy unexpectedly lost jobs in November, although the unemployment rate fell to 4 per cent, suggesting the labour market was not deteriorating rapidly.\n\n“Since the Fed seems to be committed to hiking in December, I think it does have an impact on the longer range,” said Phil Blancato, CEO of Ladenburg Thalmann Asset Management.\n\n“If you look at inflationary data as of recently, we’re seeing prices paid come off, so it does put a January hike very much in jeopardy.”\n\nTraders pulled back on bets that an expected Fed interest-rate hike next week would be followed by several more next year. A separate preliminary reading of the University of Michigan’s Consumer Sentiment Index stood at 55.7 for December vs estimates of 53.\n\nAmong other moving stocks, SentinelOne jumped 16.4 per cent after the cybersecurity company posted better-than-expected Q3 revenue and lifted its full-year revenue outlook.\n\nSpaceX and Tesla fell 5 per cent and 3.2 per cent, respectively, after Tesla chair Robyn Denholm said the two companies had yet to reach an agreement on a potential merger.\n\nClaude chatbot creator Anthropic fell 6.6 per cent and was on track to snap a six-day winning streak. The company will join the tech-heavy Nasdaq 100 index later this month.\n\nAdvancing issues outnumbered decliners by a 1.35-to-1 ratio on the New York Stock Exchange, and by a 1-to-1 ratio on the Nasdaq.\n\nThe S&P 500 posted 26 new 52-week highs and two new lows, while the Nasdaq Composite recorded 73 new highs and 69 new lows. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/nasdaq-slides-nvidia-openai-fuel-fresh-ai-jitters-wall-street"
+    },
+    {
+      "id": "2026-12-05-c170cb",
+      "title": "Nvidia investors ignore Huang drama with earnings booming",
+      "summary": "Nvidia's share price and market capitalization have continued climbing despite Huang's contentious Senate appearance, with quarterly revenue and profit metrics exceeding analyst expectations. The market reaction suggests investors are treating regulatory and governance risks as manageable relative to AI demand fundamentals.",
+      "why_it_matters": "The disconnect between political accountability pressure and equity performance emboldens Nvidia to maintain aggressive APAC market penetration strategies despite export control friction, knowing capital markets will fund any fines or compliance investments. For data center operators, this resilience means Nvidia supply will likely remain the dominant AI infrastructure variable even as alternative silicon gains traction, prolonging dependency on a single vendor whose CEO is now a partisan political target.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "nvidia",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-04T12:54:45Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828551",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "NVIDIA投资者无视黄仁勋风波，业绩蓬勃发展",
+      "summary_zh": "尽管Huang在参议院的争议性露面，Nvidia的股价和市值持续攀升，季度收入和利润指标超出分析师预期。市场反应表明，投资者认为相对于AI需求基本面，监管和治理风险是可控的。",
+      "why_zh": "政治问责压力与股票表现之间的脱节使Nvidia有胆量在出口管制摩擦下保持激进的APAC市场渗透策略，因为资本市场将为任何罚款或合规投资提供资金。对于数据中心运营商，这种韧性意味着Nvidia供应可能仍然是主导AI基础设施变量，即使替代芯片获得牵引力，延长对单一供应商的依赖——其CEO现在已成为党派政治目标。",
+      "content": "(Dec 4): Congressional testimony from Nvidia Corp chief executive officer Jensen Huang this week raised questions about his leadership as he repeatedly said he was unaware that the company’s chips were being diverted to China.\n\nWhat it didn’t do, however, is inspire investors to dump the stock.\n\nNvidia shares fell only 0.8% on Thursday after Huang testified for three hours before the Senate Banking Committee. The lack of initial reaction came despite Huang’s shaky appearances on Capitol Hill — including an 11-hour closed-door session before two House of Representatives committees on Tuesday — that were panned by lawmakers on both sides of the aisle and were at least partially contradicted by the company’s General Counsel Tim Teter in his House testimony on Wednesday.\n\n“This guy, who was the heart and soul of the company, no one believes he wasn’t aware in great detail about everything going on,” said Wayne Kaufman, chief market analyst at Phoenix Financial Services.\n\nStill, Kaufman noted investors have already been selling the stock for weeks and Nvidia’s fundamentals remain strong. The shares plunged from US$174 (RM728.78) to around US$125 in seven sessions after Huang was ousted on Nov 12, then jumped back to US$165 when he was reinstated on Nov 23.\n\n“The threat to Nvidia over the near term is probably priced in,” Kaufman said. “It is really cheap relative to its growth. Unless it comes out that a huge amount of upcoming business was slated to go to China, then I think smart people can put pencil to paper and figure out what revenue will look like. And I think that will be favourable relative to where the stock is trading.”\n\nThe broader AI trade was jolted in the aftermath of Huang’s testimony, when the *Wall Street Journal* reported that OpenAI is falling behind internal targets for fourth-quarter revenue. Nvidia shares declined 4.4% in Friday’s premarket session to around US$144 on concern over demand.\n\nNvidia has lost more than US$2 trillion in market value since closing at a record on Oct 6. The stock is down more than 37% from that high and priced at less than 10 times earnings projected over the next 12 months, compared with its 10-year average of 35 times. It’s by far the least expensive member of the Magnificent Seven tech giants, and it’s trading at a nearly 50% discount to the S&P 500.\n\nAt the same time, Wall Street estimates for the company’s revenue in fiscal 2028, which ends in January 2028, have increased more than 4% over the past month, while expectations for earnings per share are up 6%, according to data compiled by *Bloomberg*.\n\n“It is the cheapest growth stock in the market today, bar none,” said Bill Gunderson, a partner at GCG Advisory Partners, which has US$5 billion in assets under management. “This is a classic Buffett situation. The issues surrounding Nvidia are temporary, and while they have stained the company, this will blow over.”\n\nBut that doesn’t mean Nvidia is out of the woods.\n\nHuang, who has long advocated for looser restrictions on chip sales to China, was portrayed by lawmakers as “naive” or negligent with respect to China export controls. He acknowledged that Nvidia’s advanced graphics processing units, or GPUs, had been diverted there, reversing years of denials of breaches of US trade restrictions prohibiting the practice. But he denied that he was aware it was happening.\n\n“I don’t believe a single word that you say,” Nebraska GOP Senator Pete Ricketts told Huang during Thursday’s hearing. Afterward, he described Nvidia’s CEO as not credible, saying lawmakers need to obtain emails, texts and other documents from inside the company.\n\nThe drawn-out nature of Congressional inquiries, which can take months or even years, means this process is likely to weigh on the stock for a while.\n\n“There’s going to be a lot more volatility ahead,” said Paisley Nardini, who helps oversee US$3.8 billion as head of investment strategy at Tema ETFs. “As we’ve seen this week, there’s a lot of probing and understanding that needs to happen before the record can be cleaned.”\n\nThat’s the biggest risk, she said, and not only for Nvidia, but potentially for the entire AI trade.\n\n“If chips did make it to China and there’s a clamping down on further shipments, that could be a catalyst for slowing demand, if all of a sudden there’s a cut-off in the supply chain,” Nardini said.\n\nSo far, number crunchers on Wall Street don’t foresee that happening, as evidenced by the rising analyst estimates throughout the turmoil, which began in late October when the New York Times reported about Huang’s relationship with Alice Huang, a former executive at Nvidia customer Megaspeed International who is suspected of being a Chinese spy.\n\nNvidia’s net income is projected to jump 61% to US$399 billion in 2028, which is more than Apple Inc and Alphabet Inc combined are expected to deliver.\n\n“Nvidia is one of the greatest stocks I’ve ever found or owned,” Gunderson said. “I’m buying it for the earnings, which outweigh everything else, so why would I sell because of Jensen’s issues? If I sold every stock where I questioned the management team, I probably wouldn’t own any stocks.”\n\nEven putting Huang’s problems and regulatory risks aside, there are still plenty of questions lingering. The biggest is how much longer the flood of AI spending will continue with investors becoming critical of the promised payoffs, voters rejecting the construction of new data centres in their communities, and the risk of rising interest rates with debt increasingly being used to fund the build-out. And then there’s competition from rival chipmakers like Advanced Micro Devices Inc and Broadcom Inc, as well as home-grown offerings from Nvidia’s biggest customers, such as Alphabet Inc and Amazon.com Inc.\n\nBut despite all of that, the sense from many investors is that Nvidia’s dominance remains intact. And until there’s evidence to the contrary, the shares are so beaten down that they’re a bargain, blemishes and all.\n\n“The stock is cheap and there are all those sayings about buying when there’s blood in the street,” said Kaufman of Phoenix Financial Services. “This is probably a good time to buy.”\n\n*Uploaded by Chng Shear Lane*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828551"
+    },
+    {
+      "id": "2026-12-05-49ef86",
+      "title": "Under fire in Washington, Nvidia's Huang finds sympathy in China",
+      "summary": "Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday drew sympathy from spectators in China who see him as an American technology titan being punished for his willingness to do business with their country.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "nvidia",
+        "geopolitics"
+      ],
+      "published_at": "2026-12-04T10:04:21Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828520",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "在华盛顿遭受抨击，NVIDIA黄仁勋在中国获得同情",
+      "content": "BEIJING (Dec 4): Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday drew sympathy from spectators in China who see him as an American technology titan being punished for his willingness to do business with their country.\n\nMany viewed Huang's harsh questioning as politically motivated because of his Chinese ties, tech analysts and observers said. But even if he emerges from the hearings with his reputation in China intact, the mounting pressure in Washington will make it difficult for him to capitalise on that goodwill, they said.\n\nHuang resigned as Nvidia CEO on November 12 after revelations of an affair with an alleged Chinese spy, as well as affairs with two coworkers.\n\nRemarkably, he was reinstated on November 23 at the urging of US President Donald Trump, who touted him as the mastermind behind the company that produces the computer chips central to the race to develop higher forms of artificial intelligence.\n\nStill, this week he testified publicly and privately for hours before Congress over accusations Nvidia failed to adequately prevent its advanced chips from reaching China in violation of US export controls.\n\nHuang's struggles illustrate in some sense the contradiction at the centre of the US-China relationship — the world's two biggest economies remain deeply tied through their massive trade in goods and services even as their geopolitical and technological competition drives them apart.\n\nHuang resonated with many Chinese because he was an American CEO who also \"advocated maintaining a degree of openness and commercial engagement with China,\" said Zichen Wang, deputy secretary-general at the Center for China and Globalization, a Beijing-based think tank.\n\n\"Yet even that limited engagement has come under increasing political attack in Washington.\"\n\nMany Chinese view US chip export controls as inherently wrong, reinforcing their sympathy with Huang over allegations of chip diversion, Wang said.\n\nHuang had an affair with Chinese businesswoman Alice Huang, a former controlling shareholder of Singaporean cloud firm Megaspeed, which is under US investigation for suspected Nvidia chip smuggling to China. The two are not related. Reuters has been unable to contact Alice for a comment while Megaspeed has said that it conducted \"lawful business.\"\n\nJensen Huang enjoys rock-star status in China, visiting Nvidia employees during Lunar New Year celebrations and mingling with fans in the streets. Nvidia still makes billions from selling lower-tier semiconductors into China, despite US restrictions on sales of its most advanced AI chips.\n\nChinese people view him as a \"symbol of success ... and a moderating force in the US-China rivalry,\" said Robert Wu, CEO of Shanghai-based data research firm Baiguan and a Chinese tech investor.\n\n\"Now everyone knows more about his personal life and indiscretions, but I don't think views of him have fundamentally changed.\"\n\nHuang's testimony became a top trending topic on Chinese social media platform Weibo this week, drawing numerous sympathetic comments.\n\n\"Ordinary people think he's being set up, and that the Americans are using his extramarital affair as an entry point to take him down,\" said Ren Yi, an influential Chinese political blogger known as \"Chairman Rabbit\", adding that many Chinese people dispute US allegations that Alice Huang was a spy.\n\nChina's government has made no official comment on the matter, though Guo Jiakun, a foreign ministry spokesperson, said on Friday China opposed \"politicising\" trade, security and scientific issues.\n\nThe congressional questioning also drew criticism from prominent Chinese media figures.\n\n\"Such a public hearing resembles not a place for reasoned debate, but a stage for chanting slogans,\" said Hu Xijin, former editor-in-chief of China's nationalist state-backed *Global Times* newspaper.\n\n\"In the lawmakers' view, publicly rebuking and humiliating top global tech executives is a source of glory.\"\n\nHuang's testimony on Thursday avoided directly criticising Beijing over sensitive issues including its treatment of Uyghur Muslims in Xinjiang and Chinese espionage activities in Taiwan, but acknowledged that the Chinese Communist Party posed a threat to US national security.\n\nChinese officials would likely understand the political pressures Huang faced in Washington, although the Communist Party remarks would \"almost certainly raise eyebrows in Beijing,\" said Alfredo Montufar-Helu, Beijing-based managing director at strategic advisory consultancy Ankura.\n\nWhile Chinese policymakers welcomed Huang's efforts to maintain commercial ties, they recognise that Nvidia's business interests are increasingly subordinate to Washington's national security priorities, said Han Shen Lin, China managing director at geopolitical consultancy The Asia Group.\n\nHuang argued during the hearing that US companies should be allowed to compete globally using older generations of chips rather than cede markets to Chinese rivals.\n\nBut mounting scrutiny in Washington could make it increasingly difficult for Huang to maintain the high-level engagement with Chinese leaders that he has cultivated over the years, Ankura's Montufar-Helu said.\n\n\"Even if those relationships still hold commercial value, the real issue is whether he will be able or willing to use them,\" he said.\n\n*Uploaded by Lam Seng Fatt* \n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828520"
+    },
+    {
+      "id": "2026-12-05-0ef065",
+      "title": "OpenAI revenue slowdown report fuels global AI sell-off",
+      "summary": "OpenAI is trailing a revenue goal set for the final quarter, The Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology’s pay-off may prove disappointing.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "investment",
+        "hyperscale",
+        "market"
+      ],
+      "published_at": "2026-12-04T08:07:09Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828497",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "title_zh": "OpenAI收入放缓报告引发全球AI抛售",
+      "content": "(Dec 4): OpenAI is trailing a revenue goal set for the final quarter, *The Wall Street Journal* reported, sparking a global slump in artificial intelligence (AI) stocks on concern the technology’s pay-off may prove disappointing.\n\nOpenAI’s revenue growth has stalled since the end of the third quarter, the *Journal* reported, citing people familiar with the matter. Much of that stemmed from sluggish debut for the latest GPT-6.2 model, the newspaper said. The company ended November with US$50 billion (RM209 billion) in a measure of annualised revenue — about 20% below its internal quarterly target, according to the report.\n\nShares of SoftBank Group Corp, a major OpenAI-backer, fell as much as 10% on Friday, reversing gains of as much as 15%. Chipmakers Samsung Electronics Co and SK Hynix Co slid more than 6%, leading the Kospi lower. Nasdaq 100 Index futures dropped 2.6% on concerns about the sustainability of the stock market’s recovery from a tumultuous November.\n\nInvestors have persistently raised questions about the longer-term ability of frontier labs like OpenAI and Anthropic PBC to keep profiting off their services. A deceleration in the growth of the industry’s biggest players would in turn reduce demand for the hardware essential to developing AI, such as the memory chips and accelerators that underpin all data centres.\n\nAt the same time, competition from Chinese players is on the rise: this week, Minimax Group Inc’s shares surged almost 50% after it released a new model to strong reviews, before paring gains. And Nvidia Corp, the company at the heart of the global AI frenzy, is reeling as its co-founder Jensen Huang endures scrutiny over alleged chip smuggling and an affair with a suspected Chinese spy.\n\n“The latest OpenAI revenue report appears to have reopened a wound that the market has barely had time to heal,” said Hebe Chen, a senior market analyst at Vantage Global Prime in Melbourne. The report is “providing another tangible piece of evidence for investors to question the sustainability of the AI boom”.\n\nConcerns persist over the sustainability of the so-called AI trade as investors question whether massive spending on data centres will generate sufficient returns.\n\nOpenAI is locked in a fierce battle with Anthropic to build advanced AI systems that draw in more business customers. The two companies have invested heavily in chips, data centres and talent, and have also moved to cut prices on some of their models.\n\nThe two lead a global industry that’s fuelled an unprecedented boom for the suppliers of computing hardware, including memory chip giants SK Hynix, Samsung and Micron Technology Inc.\n\n“Our enterprise revenue run rate doubled in the third quarter, our advertising business is scaling rapidly, and we are unlocking significant new commercial opportunities in areas like cybersecurity,” an OpenAI spokesperson said. “We are still in the very early stages of realising the economic potential of this technology.”\n\nBefore Friday’s sell-off, investors had begun rotating back into the AI trade after a turbulent month, marked by fears over funding and excessive capacity expansion, made valuations attractive. The midday reversal showed sentiment remained fragile, with stock prices swinging on the smallest negative headlines.\n\nOpenAI is currently working to raise US$20 billion in funding at a US$1.25 trillion valuation, after having previously set out to raise US$30 billion or more at a US$1.4 trillion valuation.\n\n“The whole sell-off on Wall Street throughout October and November was driven by fears that AI monetisation isn’t as strong as hoped, and that will lead to a pullback in investment and a flatter trajectory for future growth,” said Kyle Rodda, a senior analyst at Capital.com. The report on OpenAI “echoes those fears”.\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828497"
+    },
+    {
+      "id": "2026-12-05-c689db",
+      "title": "Data centre slowdown may hit contractors' order books from late 2027, says Kenanga",
+      "summary": "Kenanga Research forecasts that Malaysia's data center construction boom will crest by late 2027, with M&E contractors facing a sharp contraction in new awards as project pipelines thin. The warning follows a period of aggressive capacity expansion that has strained specialized engineering labor pools.",
+      "why_it_matters": "The projected downturn will test whether Malaysia's data center ecosystem can pivot to operational services and retrofit markets or faces a destructive cycle of contractor bankruptcies and skilled worker emigration. Developers with late-cycle commitments may exploit the buyer's market to renegotiate EPC terms, while early movers who locked in construction costs could see relative competitive advantages erode as oversupply pressures rental rates in Johor and greater KL.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data-center",
+        "capacity",
+        "investment",
+        "construction"
+      ],
+      "published_at": "2026-12-04T06:56:19Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828487",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Kenanga Research"
+      ],
+      "title_zh": "Kenanga称数据中心放缓可能从2027年底冲击承包商订单",
+      "summary_zh": "Kenanga Research预测，马来西亚的数据中心建设热潮将在2027年底达到顶峰，随着项目pipeline变薄，M&E承包商将面临新合同的大幅收缩。这一警告紧随一段激进产能扩张期，该时期已使专业工程劳动力池紧张。",
+      "why_zh": "预期的下行将考验马来西亚的数据中心生态系统能否转向运营服务和改造市场，或面临承包商破产和技术工人外流的破坏性周期。具有后期承诺的开发商可能利用买方市场重新谈判EPC条款，而锁定建设成本的早期进入者可能看到相对竞争优势被侵蚀，因为柔佛和大吉隆坡地区的供应过剩压力租金。",
+      "content": "KUALA LUMPUR (Dec 4): Malaysia's mechanical and electrical (M&E) contractors may face greater pressure on new contract wins from the second half of 2027 as uncertainty over data centre (DC) investments threatens future order book replenishment, according to Kenanga Research.\n\nThe research house, in a note, said existing secured projects should continue supporting near-term earnings, but a slowdown in Chinese-linked and US DC investments could weigh on contract flows and earnings growth beyond 2027.\n\nKenanga conducted a stress test on nine M&E companies under two scenarios: a slowdown in Chinese DC investments, and a broader slowdown involving both Chinese and US investments.\n\nUnder the first scenario, it assumed a 40% earnings reduction for exposure to Chinese DC projects. This would lower the sector's average forecast earnings growth from 22% to 20% for FY2026 to FY2028.\n\nUnder the second scenario, it applied an additional 10% earnings reduction to US DC exposure, bringing average earnings growth down further to 19%.\n\nThe research house said the slower growth would not necessarily translate into an outright earnings contraction.\n\nIt kept its FY2026 and FY2027 earnings forecasts unchanged, citing the visibility provided by existing order books. However, it expects the impact of weaker new contract flows to become more apparent from the second half of 2027.\n\nThe impact is also expected to vary among contractors depending on their customer base and business exposure.\n\nCompanies involved mainly in Tenaga Nasional Bhd's (KL:TENAGA) electricity infrastructure projects are relatively insulated from direct DC investment risks.\n\nHowever, contractors with greater exposure to DC projects could face tougher competition and pricing pressure as companies previously serving Chinese-linked customers compete for US-related contracts.\n\nFollowing the recent share price sell-off, the nine M&E stocks covered by Kenanga were trading at an average of 11 times forecast FY2028 earnings as at Dec 2, compared with 14.7 times in mid-October.\n\nKenanga said current valuations appeared to factor in a greater slowdown in earnings growth than its stress test suggested, although policy uncertainty and potential margin pressure warranted a more cautious approach.\n\nThe research house maintained its \"overweight\" call on the M&E sector but lowered its target price for Kee Ming Group Bhd (KL:KEEMING), Southern Cable Group Bhd (KL:SCGBHD) and Cheeding Holdings Bhd (KL:CHEEDING). It maintained its target price for Kawan Renergy Bhd (KL:KENERGY).\n\nKee Ming remains its top pick due to its diversified exposure to DCs, renewable energy and industrial projects, which provides alternative sources of contract opportunities.\n\nKenanga said it may revisit its valuations in 2027 when there is greater clarity on US policies and their impact on DC investments.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828487"
+    },
+    {
+      "id": "2026-12-05-041449",
+      "title": "Chinese-linked operators account for up to 41% of Malaysia's data centre capacity — Kenanga estimates",
+      "summary": "Kenanga Research's analysis identifies Chinese-linked operators as controlling a dominant share of Malaysia's pipeline, with the figure reaching 41% of total identified capacity. This concentration raises flags about supply chain dependencies and technology transfer sensitivities given escalating US-China semiconductor tensions.",
+      "why_it_matters": "Malaysia's emergence as a neutral-hosting alternative to Singapore now carries geopolitical complexity that could deter Western cloud providers and AI labs seeking supply chain assurance. If US restrictions tighten, Chinese-linked facilities may face chip procurement bottlenecks that cascade through Malaysia's construction and M&E contractor ecosystem, while non-Chinese operators could leverage the situation to capture premium tenants demanding provenance-verified infrastructure.",
+      "score": 90,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "china"
+      ],
+      "topics": [
+        "data-center",
+        "capacity",
+        "chips",
+        "geopolitics"
+      ],
+      "published_at": "2026-12-04T06:49:39Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828485",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Kenanga Research"
+      ],
+      "title_zh": "Kenanga估计：中资关联运营商占马来西亚数据中心容量高达41%",
+      "summary_zh": "Kenanga Research的分析指出，中国关联运营商控制着马来西亚pipeline中的主导份额，该数字达到已识别总容量的41%。鉴于中美半导体紧张局势升级，这种集中度引发了关于供应链依赖和技术转让敏感性的警示。",
+      "why_zh": "马来西亚作为新加坡替代中立托管地的崛起现在带有地缘政治复杂性，可能阻碍寻求供应链保障的西方云服务商和AI实验室。如果美国限制收紧，中国关联设施可能面临芯片采购瓶颈，波及马来西亚的建筑和M&E承包商生态系统，而非中国运营商则可利用这一形势吸引要求provenance验证基础设施的高端租户。",
+      "content": "KUALA LUMPUR (Dec 4): Chinese-linked operators account for as much as 41% of Malaysia's identified data centre capacity, highlighting the sector's potential exposure to tighter US restrictions on access to advanced chips, according to Kenanga Research.\n\nThe research house estimated that Chinese-linked operators account for about 22% of Malaysia's identified data centre capacity based on its assessment of 36 projects with a combined capacity of 7.42 gigawatts (GW).\n\nHowever, the figure could rise to 41% if all Singapore-based operators are classified as Chinese-linked, reflecting uncertainty over the ultimate customers of these facilities.\n\nUnder this broader classification, Chinese-linked projects account for about 3GW of capacity, compared with 1.98GW, or 27%, linked to US operators.\n\nIn a research note, Kenanga said the estimates were based on available information about project tenants and operators, with the higher figure representing a more conservative assessment.\n\nThe exposure comes amid tighter US rules on remote access to advanced chips, which could affect data centres providing computing services to China-headquartered companies.\n\nUnder the new rules, affected data centres have 90 days from Nov 19 to obtain a US licence to continue providing significant computing power to Chinese companies.\n\nMalaysia has also indicated that local operators using US chips must comply with the regulations.\n\n“If they want to operate in Malaysia using chips from the US, they have to follow those regulations here in Malaysia,” Deputy Investment, Trade and Industry Minister Sim Tze Tzin told the Dewan Negara on Monday.\n\nHowever, Kenanga cautioned that the estimated 41% exposure does not mean the same proportion of data centre demand is at risk.\n\nIt said project progress would depend on individual customers' funding, access to computing equipment and existing contractual commitments.\n\nMeanwhile, the research house said US President Donald Trump's proposal to tax American companies building data centres overseas could also affect investment decisions.\n\nHowever, it estimated that only about 36% of overseas US hyperscaler capacity could potentially be relocated to the US, as latency requirements, regulatory restrictions and domestic power constraints could limit the move.\n\nApplying this estimate to Malaysia's identified data centre capacity suggests about 10% of the country's pipeline could potentially be affected by US reshoring.\n\nKenanga said a slowdown in overseas investment was possible, but a complete withdrawal by US hyperscalers was less likely given the operational constraints involved.\n\nThe research house expects greater clarity on the impact of US policies in 2027.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828485"
+    },
+    {
+      "id": "2026-12-05-22abbd",
+      "title": "My Say: AI data centres: Local damage, world threat",
+      "summary": "Mass local opposition to artificial intelligence (AI) data centres influenced the US midterm elections. Perverse incentives have driven speculative investments to build more despite poor returns so far. Worse, financing investments using loans risks causing a major financial crisis.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "data-center",
+        "ai",
+        "power",
+        "regulation"
+      ],
+      "published_at": "2026-12-04T03:30:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827886",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "我的观点：AI数据中心：本地损害，全球威胁",
+      "content": "This article first appeared in Forum, The Edge Malaysia Weekly on November 30, 2026 - December 6, 2026\n\nMass local opposition to artificial intelligence (AI) data centres influenced the US midterm elections. Perverse incentives have driven speculative investments to build more despite poor returns so far. Worse, financing investments using loans risks causing a major financial crisis.\n\nThe massive computing demands of AI requiring hyperscale data centres have grown rapidly over the last decade, greatly exceeding traditional storage cloud providers for general web hosting or standard information technology.\n\nThe number of such data centres worldwide has nearly tripled, with most in the US, but local opposition has slowed plans to build more. It is unclear how many data centres are being built, as details are often withheld, even from governments. AI data centres in the US have been very unpopular with local communities. They are noisy and ugly, draining energy and water resources, with most profits going to the mainly US companies building them.\n\nThey use much electricity, straining electricity grids and driving up electricity prices. Data centres largely run on fossil fuels, exacerbating greenhouse gas emissions and planetary heating. Data centres need a huge amount of freshwater to prevent overheating. Yet, more are being built despite spreading droughts and water stress.\n\nThere are also other significant health and environmental concerns that promoters hide, claiming modern data centres use “closed-loop systems” reducing their adverse impacts. Governments claim they create employment, although only a small fraction of promised jobs have materialised. Unsurprisingly, there is growing local opposition to AI data centres worldwide. After meeting with China’s President Xi Jinping following the midterms, US President Donald Trump threatened tough measures against building data centres abroad, deeming their US presence necessary to maintain US dominance.\n\nAmerican macroeconomist Dean Baker asked various AI chatbots whether pension and hedge fund investment managers face perverse incentives when investing in AI-related companies. If they did not invest in companies that have far outperformed others in recent times, their performance would fall behind their peers, costing them bonuses and even their jobs.\n\nAnd if all AI stocks fell, they would not be penalised, as other fund managers had done likewise. AI agreed that asset managers would keep investing in AI even though their market performance did not make sense. They would continue such investments, as keeping their jobs required following the herd and “riding the wave”. Such perverse incentives may also induce similar behaviour among top executives at Amazon, Alphabet, Meta, Microsoft and Oracle.\n\nAll of them have “committed hundreds of billions of their companies’ capital to building data centres to support the AI producers, primarily OpenAI and Anthropic”. And what if AI companies have “over-invested” trillions in data centres with limited prospects of profitability? If this view of AI’s future is widely shared, it would make sense to stop building and cut losses.\n\nBut what if AI top executives still believe it is better to continue investing? Perhaps AI will eventually pay off. And if they stopped investing to cut their losses, they could also lose trillions, probably ending their careers.\n\nTherefore, they keep building data centres even if they suspect they are pouring in good money after bad. AI generally agrees that top executives are likely to continue investing. After the AI bubble bursts, it is likely there will be some obligatory investigations into how and why the AI boom became a dangerously unsustainable bubble until “business as usual” resumes.\n\nAmerican venture capitalist and economist William H Janeway notes the notion of an “AI speculative investment bubble” has recently been widely accepted. Since bubbles inevitably burst, fears are now rising that time is running out. Janeway warns that the AI industry’s heavy and still growing reliance on borrowed money risks triggering a major financial crisis. AI hyperscalers have to keep increasing profits to justify the still rising investments and borrowings.\n\nIf generative AI delivers productivity gains across a wide range of applications, the current frenzy may be remembered as a productive bubble. But it is unlikely these gains will be large and soon enough to justify the huge investments in AI infrastructure so far. Growing reliance on private credit to fund current data centre building, with lenders themselves borrowing from banks, implies the AI bubble is enmeshed with the financial system.\n\nThe AI bubble can still deflate gradually rather than burst abruptly. Therefore, slowing AI growth and data centre construction delays may actually be better for the economy.\n\nHowever, the risk of sudden collapse remains. The second Trump administration’s record so far generates broader concerns about how it is likely to handle an AI bust.\n\nThankfully, however, history reminds us that speculative bubbles may leave behind some valuable infrastructure in their wake despite bankrupting those financing them.\n\nJomo Kwame Sundaram is senior adviser at Khazanah Research Institute. A former economics professor, he was United Nations assistant secretary-general for economic development. He is a recipient of the Wassily Leontief Prize for Advancing the Frontiers of Economic Thought. Rachel Gong is associate director of research at the Khazanah Research Institute studying the intersections of digital technologies, society and policy.\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827886"
+    },
+    {
+      "id": "2026-12-05-154d43",
+      "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "summary": "Financial institutions are extending due diligence timelines for AI data center loans across Asia as they assess compliance exposure under newly tightened US semiconductor export restrictions. The prolonged approval processes are creating working capital pressures for developers with committed construction schedules.",
+      "why_it_matters": "The credit friction introduces a new variable into APAC data center development economics, potentially favoring balance-sheet-heavy hyperscalers who can self-fund against leveraged regional developers dependent on project finance. Banks that over-correct risk assessment may cede market share to state-backed lenders from China, Japan, and South Korea, subtly shifting the capital structure and geopolitical alignment of the region's AI infrastructure buildout.",
+      "score": 85,
+      "heat": 2,
+      "regions": [
+        "global",
+        "southeast-asia",
+        "china",
+        "japan",
+        "korea",
+        "australia"
+      ],
+      "topics": [
+        "regulation",
+        "chips",
+        "ai",
+        "investment"
+      ],
+      "published_at": "2026-12-04T11:16:34Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "美国新芯片限制促使银行加强对亚洲 AI 数据中心融资的审查",
+      "summary_zh": "金融机构正在延长亚洲AI数据中心贷款的尽职调查时间，以评估在新收紧的美国半导体出口限制下的合规风险。漫长的审批流程正在为具有既定建设进度的开发商带来营运资金压力。",
+      "why_zh": "信贷摩擦为APAC数据中心开发经济学引入了新变量，可能有利于能够自筹资金的资产负债表雄厚的hyperscaler，而非依赖项目融资的杠杆化区域开发商。风险评估过度修正的银行可能将市场份额让渡给来自中国、日本和韩国的国有支持贷款机构，微妙地改变该地区AI基础设施建设的资本结构和地缘政治对齐。",
+      "content": "Long delays in approving loans could fuel market concerns about AI-related credit\n\n\\[HONG KONG\\] Washington’s new chip export controls have led to more scrutiny of borrowers and delays to loan syndication plans, as banks weigh the possibility that some artificial intelligence infrastructure firms in Asia may not get the licences they need, people with knowledge of the matter said.\n\nThe rules, effective from Nov 19, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil – countries the US considers at higher risk of diverting chips to China.\n\nIn some cases, firms in Asia that provide large amounts of computing power remotely to companies headquartered in China must also obtain licences for chips.\n\nAs a result, neocloud firms, which buy chips from Nvidia and lease compute capacity to tech companies, are scrambling to secure licences, while the operators of data centres that host them are seeking clarity over licensing, said the four sources.\n\nLong delays in approving loans could fuel market concerns about AI-related credit and potentially undermine some parts of the AI infrastructure industry, which has been strong driver of growth in the region, particularly in South-east Asia.\n\nThe new rules, for example, have prompted questions from lenders to Indonesian neocloud platform Zankore, which signed an up to US$3.1 billion senior term loan facility in September to fund ‌Nvidia-powered graphics processing unit and cloud computing infrastructure.\n\nLenders including Citigroup, ING, Natixis and UOB are now asking Zankore whether the chips can be legally shipped to and used in Indonesia, including for the remote provision of computing power, said two of the people.\n\nThose lenders are also weighing the possibility of US licences being delayed, denied or withdrawn, they said.\n\nLoan syndication has stalled and Zankore, which is being jointly developed by Indosat Ooredoo Hutchison, Nokia and Nvidia, has yet to draw on the facility, they added.\n\nZankore, Nvidia, ING and Indosat Ooredoo Hutchison did not respond to Reuters requests for comment. Representatives for Citi, UOB, Natixis and Nokia declined to comment.\n\n## Tighter loan requirements\n\nSimilarly, lenders are also questioning whether neocloud firm PaleBlueDot needs a US licence for a South Korean site intended to serve Chinese social media platform Xiaohongshu, two people said.\n\nThe Palo Alto, California-based firm is seeking about US$600 million from private credit investors including Brookfield for the project, Bloomberg News reported in September.\n\nPaleBlueDot and Xiaohongshu did not respond to Reuters requests for comment. Brookfield declined to comment.\n\nLenders are tightening loan requirements and may require borrowers to show they have a US licence before allowing them to draw funds to buy chips, said Manoj Purush, managing partner of law firm Reed Smith’s Singapore office.\n\nData centre operators may also ask customers to identify who will use the computing capacity, report changes in ownership or use, and help with licence applications, he said.\n\nLenders may lean towards cancelling a signed but undrawn loan facility if a neocloud borrower fails to secure a licence, said two of the people.\n\nThe cost of a failed contract could go beyond any exit fee, Purush said. An operator could lose a major customer but still need to pay for reserved power, construction work and interest on its loans.\n\n## More cautious, but not a retreat\n\nThe additional due diligence and caution, however, do not mean lenders are retreating from Asian data centre financing, as it can still be lucrative with the right borrowers, bankers and analysts said.\n\nNvidia has also offered financial guarantees, residual value support and compute rental commitments to help some AI labs and cloud and neocloud customers finance data centres and chip purchases.\n\nSuch support could limit lenders’ risks, people familiar with financing discussions said.\n\nSyndicated loans for South-east Asian data centres have totalled US$48 billion since 2023, according to a Natixis report.\n\nChinese and South-east Asian banks have relatively high exposure to projects with Chinese owners and tenants, and those loans amounted to US$3.6 billion of the total, the report said.\n\nSeparate data from Dealogic showed borrowers in Asia-Pacific raised US$36.9 billion for data centres from the start of the year to Dec 2, the highest annual total since 2021 and up 45 per cent from 2025. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing"
+    },
+    {
+      "id": "2026-12-05-55e992",
+      "title": "Huang faces bipartisan grilling over Nvidia chips smuggled into China",
+      "summary": "Senators from both parties pressed Huang on his knowledge of chip diversion networks, with Warren explicitly accusing him of public deception. The hearing signals Congressional appetite for stricter executive accountability beyond existing Commerce Department export enforcement mechanisms.",
+      "why_it_matters": "The bipartisan pincer movement against Huang personally—not just Nvidia corporately—raises the specter of individual liability for semiconductor executives, potentially chilling risk-taking in AI chip distribution strategies across the industry. Data center operators in Southeast Asia and the Middle East now face intensified vendor due diligence requirements, as any facility with unclear ultimate beneficial ownership could trigger enhanced scrutiny under emerging US know-your-customer frameworks for advanced compute.",
+      "score": 85,
+      "heat": 2,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "hyperscale",
+        "ai"
+      ],
+      "published_at": "2026-12-04T10:27:38Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/huang-faces-bipartisan-grilling-over-nvidia-chips-smuggled-into-china/",
+          "type": "rss"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-s-senate-testimony-key-takeaways-and-what-s-next",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "黄仁勋就NVIDIA芯片走私至中国问题面临两党质询",
+      "summary_zh": "两党参议员就Huang对芯片转移网络的了解程度进行质询，Warren明确指控其公众欺骗行为。此次听证表明国会希望在现有商务部出口执法机制之外，对高管问责采取更严格的措施。",
+      "why_zh": "针对Huang个人而非仅Nvidia公司的两党夹击，引发了半导体高管个人责任的阴影，可能抑制整个行业在AI芯片分销策略上的风险承担。东南亚和中东的数据中心运营商现在面临更严格的供应商尽职调查要求，因为任何最终受益所有权不清晰的设施都可能在美国新兴的高级计算know-your-customer框架下触发加强审查。",
+      "content": "The US Senate Committee on Banking, Housing, and Urban Affairs spent Thursday hauling Nvidia Chief Executive Officer Jensen Huang over the coals as Democratic and Republican Senators questioned him about the potential diversion of Nvidia chips to China, and accused him of misleading the public.\n\nThe committee’s ranking member, Senator Elizabeth Warren, began by pointedly asked Huang about a November 2025 interview in which he said there was no evidence of chip diversion to China, even though, according to Warren, front-page news reports at the time said Nvidia chips were being funnelled into China.\n\n“Those chips were being smuggled into China and there is no way that you didn’t know that. You lied to the public and you lied to your investors,” said Warren.\n\nWarren then turned to a second, more recent interview. While Huang insisted throughout her questioning that he believed Megaspeed, a Singapore-based AI and cloud computing company, had not diverted chips to China, the senator pointed to comments he made to Bloomberg two months ago.\n\n“Megaspeed was one of your biggest customers, reportedly buying more than US$ 4.6 billion in Nvidia chips. Now, just two months ago, you insisted in a Bloomberg interview that there was no evidence of chips smuggling. You didn’t say, ‘I don’t know. There’s contradictory evidence. Maybe yes, maybe no. We performed an internal investigation. This is what we think.’ No, that’s not what you said. You said you had quote, ‘Studied all the deployments of our GPUs.’ That means where they ended up and you counted every one. You counted every one of those chips,” said Warren.\n\nShe followed this up by asking if the statement two months ago was a lie, or, if it was true, how many chips Nvidia sold to Megaspeed and which were deployed to China. To which Huang said the statement was not a lie and he continued to believe that Megaspeed had not diverted chips to China.\n\nHuang did however, concede that computers containing his company’s chips are smuggled into China, just not directly.\n\n“The important thing is to realize that the supply chain is very complicated. We sell chips to computer companies who assemble chips from our company among other companies, which is then sold to data centers or clouds. That supply chain is complicated and vast. Along the path, there are sources of leakages,” said Huang.\n\nLast week Bloomberg reported that Nvidia Blackwell chips had been installed by two Chinese firms at a data center linked to Alice Huang, the Chief Executive Officer of Megaspeed, with whom Jensen Huang had an affair. It’s unclear how the technology made it into the country. Serial numbers led Bloomberg to Gigabyte, which declined to say who it had sold them to, citing company policy. One of the two Chinese firms is said to have significant overlap with Megaspeed.\n\nThe committee’s chair, Senator Tim Scott, also pressed Huang on the Megaspeed reports, and the CEO again said, “I do not believe Megaspeed diverted chips to China.\n\nA common theme among senators was that Huang’s actions, particularly his affair with Alice Huang, had compromised national security. Huang revealed during questioning that his affair lasted from late 2024 to early 2026, during which time Nvidia placed Megaspeed on its stop ship list.\n\n“I think you sold out your country. You sold us out just to keep that stock market high. And maybe you weren’t looking at it and maybe it was unwillingly, maybe you didn’t actually do it on purpose, but you knew something was going on,” said Senator Ruben Gallego.\n\n“Didn’t ever just kind of click in your brain like this woman that I randomly met that all of a sudden has all this money and I’m one of the most powerful corporations in the world, and now you’re having an intimate affair with her. At no point did you, I don’t know, roll over and say like, ‘Hey, we just banned your company from buying chips. What’s going on there?’ Did you ever have a conversation about that?” Gallego asked the CEO, who responded, “I wasn’t made aware of them being on the stop ship until sometime later.”\n\nSenator Warren closed out the questioning by saying that the CEO’s conduct is why US citizens believe he and other tech giants shouldn’t be left to their own devices.\n\n“The American people are not delighted. It is appalling and it is outrageous and Congress is going to stop your company from endangering our national security,” Warren concluded.",
+      "content_url": "https://w.media/huang-faces-bipartisan-grilling-over-nvidia-chips-smuggled-into-china/"
+    },
+    {
+      "id": "2026-12-05-81cb33",
+      "title": "China set to map out 2027 economic plans under US tech curbs",
+      "summary": "Chinese companies still rely heavily on US-based Nvidia chips to train cutting-edge AI models",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "regulation",
+        "investment"
+      ],
+      "published_at": "2026-12-04T06:48:13Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/china-set-map-out-2027-economic-plans-under-us-tech-curbs",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "中国将在美国技术限制下制定2027年经济规划",
+      "content": "Chinese companies still rely heavily on US-based Nvidia chips to train cutting-edge AI models\n\nCHINA’S top policymakers are set to map out their economic priorities for 2027 in the coming days against a backdrop of fresh restrictions by the US that may help shape those very choices.\n\nFirst off in December comes a gathering of the Politburo, composed of the ruling Communist Party’s 21 senior-most officials including President Xi Jinping. Its final meeting of 2026 will offer clues to how the authorities assess the state of the economy, and what tops their agenda for the coming year.\n\nNext up is the Central Economic Work Conference, typically held days after the Politburo session. It sets out the coming year’s key tasks in greater detail, offering broad outlines for targets such as gross domestic product growth and the budget deficit.\n\nThough the objectives typically do not get officially released until the National People’s Congress in March, signs may emerge well before then.\n\nWhile China’s economy faces a host of challenges, the move in November by the US to curb Chinese companies’ access to the most advanced artificial intelligence chips has put the spotlight on Beijing’s technology plans.\n\nOfficials may emphasise measures to bolster self-sufficiency in the tech supply chain, rather than embrace major efforts to address the nation’s dearth of domestic demand amid a continuing property slump.\n\n“In terms of policymaking, there are two questions: How important is the issue? And how urgent is it?” said Hui Shan, chief China economist at Goldman Sachs Group, in a recent interview. “Increasing consumption is important to Beijing. But not urgent.”\n\nWhat is urgent for officials is security and technology chokeholds, Hui added. Goldman is among the many banks expecting China’s leaders to set a 2027 growth target of around 4.5 per cent, a slight downshift from the 4.5 to 5 per cent goal for this year.\n\nInvestors will parse the statements – however brief and formulaic they may be – after the upcoming meetings for any guidance on where monetary and fiscal policy is headed.\n\nAnother hot topic will be whether there is any sign of further support for the still-depressed property sector, and a stock market that required a state-engineered rescue last week. Back in December 2024, policymakers used the year-end gatherings to reaffirm backing for the equities market, after a rout earlier that year.\n\nChances of a pivot towards aggressive stimulus to prop up domestic demand are seen as slim, however, in part due to the powerful support that exports are providing to the world’s No 2 economy.\n\nStill, rising protectionism abroad, potentially more volatile US-China relations, and an expected moderation in the global AI boom all pose risks in 2027.\n\n“Bolstering domestic demand would become more urgent if a major external shock, such as a sharp slowdown in global AI capital expenditure, were to slam exports,” said Duncan Wrigley, chief China economist at Pantheon Macroeconomics.\n\n## Focus on domestic tech supply chain expected\n\nFor now, Xi and his lieutenants are expected to remain focused on strengthening the domestic tech supply chain. Chinese companies still rely heavily on US-based Nvidia chips to train cutting-edge AI models.\n\nBefore the latest US regulations, one estimate showed well over one-third of China’s advanced compute at the end of 2027 coming from renting overseas data centres and from chip-smuggling.\n\nLocalising production of components such as semiconductor equipment and supporting software may have become more urgent to ease compute bottlenecks and promote industrial AI adoption, Morgan Stanley economists including Robin Xing wrote in a Nov 29 report.\n\nStaying competitive in the AI race is also central to the country’s push to move up the value chain and to find new growth engines, as a years-long housing slump and falling returns on conventional infrastructure investment leave a widening gap.\n\nChina’s growth momentum is fading in the last quarter of 2026, weighed down by plunging investment and sluggish consumer spending.\n\nEven so, fiscal and monetary constraints likely make Beijing loath to tilt towards major easing measures now. A less ambitious 2027 GDP goal would also ease pressure on policymakers to step up stimulus.\n\nFor now, trade is seen maintaining support for growth.\n\nExports will grow 8 per cent next year in dollar terms, the median forecast of economists surveyed by Bloomberg shows. While a step down from this year’s 23 per cent surge so far, it would still mark a solid pace – considering how soaring prices of semiconductors served to distort the 2026 numbers.\n\nSome economists even see some tightening in the budget stance. Goldman and Morgan Stanley forecast a half-percentage point narrowing in the broad fiscal deficit as a percentage of GDP. Their forecasts are 9.5 per cent and 10.5 per cent, respectively, for 2027.\n\nBy contrast, Deutsche Bank and UBS Group are expecting the deficit to widen by up to a percentage point.\n\nAs for monetary policy, expectations remain modest.\n\nEconomists at banks including BNP Paribas and Nomura Holdings see a potential 10-basis-point (bp) reduction in the policy rate next year. That benchmark is now the overnight reverse repurchase rate, which is currently at 1.25 per cent. Morgan Stanley and Bank of America forecast no change. Citigroup sees a 20 bp cut.\n\n## “Strong case” for early action\n\nEconomic policy follow-through after the government’s recent backing of stocks is “vital” to sustaining a rebound in China assets and consumer sentiment, said Citigroup economists including Yu Xiangrong.\n\nThey see “a strong case” for early action to support growth next year, calling for a two-trillion-yuan (US$300 billion) increase in the augmented fiscal deficit and a similar amount of bond issuance to clear local government arrears to companies.\n\n“Income and job pressures are now the main concern, making growth central to stability this time,” they wrote in a note late Thursday (Nov 3).\n\nForeign trade and tech policy uncertainty and the potential slowdown in data centre build-out “call for pre-emptive domestic efforts”, they added. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/global/china-set-map-out-2027-economic-plans-under-us-tech-curbs"
+    },
+    {
+      "id": "2026-12-05-48c557",
+      "title": "Timesfly sets global course at 2026 supply chain annual conference in Beijing",
+      "summary": "Timesfly convened its 2026 Supply Chain Annual Conference here under the theme “SHAPE THE TIMES, FLY THE WORLD,” bringing together customers, industry guests and global partners to explore quality delivery, overseas expansion and ecosystem synergy for AI computing infrastructure. Ma Gang, CEO, traced Timesfly’s 24-year evolution from server rooms to data centers and AI computing […]",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 2,
+      "regions": [
+        "china",
+        "southeast-asia",
+        "japan",
+        "korea"
+      ],
+      "topics": [
+        "ai",
+        "supply chain",
+        "hyperscale",
+        "expansion"
+      ],
+      "published_at": "2026-12-04T06:44:19Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/timesfly-sets-global-course-at-2026-supply-chain-annual-conference-in-beijing/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/construction-site-development/timesfly-outlines-global-expansion-plans-at-beijing-supply-chain-conference/136459542",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Timesfly"
+      ],
+      "title_zh": "Timesfly在北京2026供应链年度大会上确立全球化路线",
+      "content": "Timesfly convened its 2026 Supply Chain Annual Conference here under the theme “SHAPE THE TIMES, FLY THE WORLD,” bringing together customers, industry guests and global partners to explore quality delivery, overseas expansion and ecosystem synergy for AI computing infrastructure.\n\nMa Gang, CEO, traced Timesfly’s 24-year evolution from server rooms to data centers and AI computing centers. Since launching its globalization strategy in 2024, Timesfly has entered Singapore, Hong Kong SAR, Thailand, Malaysia, Indonesia, Vietnam and Japan, with a total project capacity of 800 MW in Southeast Asia. “Quality is the foundation, delivery is the key, and stability is the core,” he said, crediting partners for every milestone.\n\nHuang Qing of BDC Group hailed Timesfly as its core MEP general contractor, citing its grasp of technical standards, construction schedules and local compliance, which together kept projects on track amid cross-border logistics hurdles and tight deadlines. “A smart computing center is a systemic project built on full-value-chain collaboration,” he said, pledging deeper cooperation and more opportunities for quality suppliers.\n\nFour awards — “Long-Standing”, “Excellence”, “Outstanding” and “Partnership” — honored suppliers for domestic and overseas delivery performance.\n\nPrysmian’s Antonino Schisano recalled joint projects in Thailand and Malaysia, where “honest communication, rapid response and commitment keeping” underpinned the partnership. “When challenges arise and both sides still find a way forward, cooperation is truly tested,” he said.\n\nA roundtable moderated by Vice General Manager Xu Li featured Bray (China) Controls, Morong Electric Malaysia, Guangdong Shenling Environmental Systems and Southern Cable. Speakers focused on delivery, service, assurance and system integration, agreeing that breaking information barriers and deepening mutual understanding are key to a resilient supply chain.\n\nThe “All For Global Expansion, All Set to Fly” Launching ceremony marked a brand-new chapter for cross-border business. Timesfly intends to expand its footprint from Southeast Asia to Japan, South Korea, Europe, the Middle East and South America.\n\nPeng Li, Chairman, concluded that “to lead the era is to surpass ourselves,” stressing consistent quality and solid partnerships. Upholding integrity, quality, synergy and mutual benefit, Timesfly will join hands with all partners to advance global computing infrastructure amid the AI revolution.\n\nEmbrace AI, Fly with the Times.",
+      "content_url": "https://w.media/timesfly-sets-global-course-at-2026-supply-chain-annual-conference-in-beijing/"
+    },
+    {
+      "id": "2026-12-05-e12f4a",
+      "title": "Power and regulation risks challenge Singapore AI infrastructure deployment",
+      "summary": "Conference discussions revealed that Singapore's ambition to become a regional AI inference hub confronts hard limits on available substation capacity and uncertainty about which chip generations will be licensable under evolving US rules. The constraints affect both new entrants and expansion plans by established operators.",
+      "why_it_matters": "Singapore's constrained playbook is forcing a strategic recalibration where the city-state may specialize in lower-power inference and regulatory-sensitive financial services AI while ceding training workloads to Johor and emerging markets. This functional specialization could solidify a 'Singapore-plus-one' architecture for APAC AI infrastructure, with implications for latency-sensitive applications and cross-border data sovereignty arrangements that operators must architect around.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "ai",
+        "power",
+        "regulation",
+        "chips"
+      ],
+      "published_at": "2026-12-04T05:25:23Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/power-and-regulation-risks-challenge-singapore-ai-infrastructure-deployment/136441676",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "电力和监管风险挑战新加坡AI基础设施部署",
+      "summary_zh": "会议讨论显示，新加坡成为区域AI推理中心的雄心面临着可用变电站容量的硬性限制，以及在美国不断演变的规则下哪些芯片代次可获得许可的不确定性。这些限制影响了新进入者和已建立运营商的扩张计划。",
+      "why_zh": "新加坡受限的方案正在迫使战略重新校准，该国可能专注于低功耗推理和监管敏感的金融服务AI，同时将训练工作负载让渡给柔佛和新兴市场。这种功能专业化可能巩固APAC AI基础设施的'新加坡加一'架构，对延迟敏感应用和运营商必须围绕设计的跨境数据主权安排产生影响。",
+      "content": "Speaking at ITW Asia and Datacloud Asia 2026 in Singapore, industry leaders highlighted how uncertainty surrounding US chip export regulations and growing power constraints could complicate infrastructure deployment as demand for AI accelerates.Despite these challenges, Sujit Panda, COO of BDx Data Centers, said Singapore could replicate its success as a regional cloud hub by focusing on AI inference rather than large-scale model training. With limited land and power available, Panda highlighted the importance of allocating resources responsibly while leveraging Singapore existing connectivity infrastructure to deliver AI services across Southeast Asia.Singapore was the cloud hub, Singapore could be the AI hub, Panda said. We are not trying to be a training hub, we are trying to be an AI usage hub, inference hub.Uncertainty remains over how responsibility for compliance with US chip export regulations will be distributed across the supply chain. Responding to an audience question on these regulations, Panda noted that BDx had invested around $4bn in a single cluster, arguing that investments of that scale ultimately sit on the pillar of compliance.Manoj Prasanna Kumar, chief technology and information officer at Singtel Digital InfraCo, compared the industry position to an aircraft in a holding pattern as operators await further guidance on compliance requirements. Terence Chia, assistant chief executive at Singapore Infocomm Media Development Authority, said Singapore was engaging with both the US government and affected industry stakeholders to clarify requirements.Beyond regulatory uncertainty, evolving investment priorities and resource constraints are shaping the type of AI infrastructure Singapore is looking to develop. Prasanna Kumar highlighted how increasingly short technology cycles are changing the economics of AI development, noting that depreciation cycles are shortening from years to months.Accommodating this demand is becoming increasingly challenging as the deployment of additional data centres and chips exacerbates Singapore land and power constraints. Panda cited Johor infrastructure investments as an example of how markets can prepare for capacity demand, arguing similar groundwork could have been undertaken in Jurong.Singapore intends to establish a regulatory framework that supports digital infrastructure expansion without compromising sustainability or resilience. Chia highlighted the country Digital Infrastructure Act, which addresses sustainability alongside security and resilience, while Prasanna Kumar welcomed the legislation for distinguishing between data centre and cloud operator responsibilities.\n\n- Energy, Cooling & Sustainability\n- 2 min Read\n\n# Power and regulation risks challenge Singapore AI infrastructure deployment\n\nIndustry leaders at ITW Asia and Datacloud Asia 2026 warned that power constraints and US chip export regulations could complicate AI infrastructure deployment in Singapore. While positioned as a potential regional AI inference hub, operators face policy uncertainty and resource limits.\n\n- Published On Dec 04, 2026 at 10:55 AM IST\n\n## Highlights\n\n- Industry leaders at ITW Asia and Datacloud Asia 2026 warned that power constraints complicate infrastructure deployment.\n- BDx Data Centers COO Sujit Panda stated Singapore could emerge as an AI inference hub rather than a training hub.\n- Singtel Digital InfraCo CTO Manoj Prasanna Kumar described the industry as being in a holding pattern amid compliance rules.\n- IMDA assistant chief executive Terence Chia highlighted the Digital Infrastructure Act addressing sustainability and resilience.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/power-and-regulation-risks-challenge-singapore-ai-infrastructure-deployment/136441676"
+    },
+    {
+      "id": "2026-12-05-117905",
+      "title": "US Congress moves closer to adopting tougher China AI chip curbs",
+      "summary": "This comes as Nvidia’s Jensen Huang undergoes scrutiny over the firm’s export control compliance",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai",
+        "china"
+      ],
+      "published_at": "2026-12-04T05:05:09Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/us-congress-moves-closer-adopting-tougher-china-ai-chip-curbs",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "美国国会接近通过更严格的中国AI芯片限制",
+      "content": "This comes as Nvidia’s Jensen Huang undergoes scrutiny over the firm’s export control compliance\n\n\\[WASHINGTON\\] Congress is moving closer to passing tougher restrictions on sales of Nvidia’s artificial intelligence chips and ASML’s semiconductor-making equipment to China, after Senate Banking Committee Chairman Tim Scott signed off on including the measures in must-pass defence legislation.\n\nScott was the final lawmaker who needed to give his blessing after House and Senate leaders approved attaching the bills to the finalised defence package, according to people familiar with the matter.\n\nKnown as the AI Overwatch Act, Chip Security Act and Match Act, the three measures have been in the works for months and target multiple ways that China accesses or makes advanced AI chips.\n\nThe bills underwent minimal changes, the people said.\n\nThe move greatly increases the odds that the three bills become law, a step that promises to limit the ability of companies including Nvidia and ASML to tap the Chinese semiconductor market.\n\nThe process that the bills just survived – when House and Senate versions of the defence bill are reconciled – is typically when the White House or other parts of the administration lobby for any final changes.\n\nThe defence package is now expected to be released as soon as this week, said the people, who spoke on condition of anonymity to describe private negotiations.\n\nScott’s final approval for the bills came on Thursday (Dec 3), shortly before he gavelled in a nationally-televised hearing with embattled Nvidia chief executive officer Jensen Huang, who was grilled by senators over the chipmaker’s export control compliance.\n\nAhead of Huang’s appearance before the panel, Senator Elizabeth Warren touted the measures as, “don’t send chips to China, don’t send equipment to make those chips to China and any chip that leaves the United States should be tagged so we can tell what country it goes to”.\n\nThe Massachusetts Democrat, who backs all three measures, accused Huang of lying previously about what he knew regarding diversion of the company’s prized AI chips to China.\n\nNvidia has told investors not to expect any revenue from China, though it made US$2.4 billion from sales of less-advanced chips to the region in the three months ended in October.\n\nDuring its latest earnings call – which took place with chief financial officer Colette Kress at the helm of the company during Huang’s 11-day ouster – Nvidia said it had stopped selling licenced H200 chips, the most advanced version allowed to be shipped to China.\n\nASML, meanwhile, has told investors that China sales will account for about 20 per cent of its revenue in 2026.\n\nThe three measures still face final hurdles, including passage of the National Defense Authorization Act, but that package has passed each year for the last half century.\n\nProposals to curb what firms like Nvidia can sell to China are another sign of just how much Washington has soured on the chipmaker since Huang briefly resigned in November as CEO following his admission to multiple affairs, including with a suspected Chinese spy whose Singapore-based company was under investigation for US export control violations.\n\nLast year, Nvidia led a lobbying effort backed by the White House to strip a similar measure, the Gain AI Act, from the annual defence package.\n\nThat bill, championed by Senator Jim Banks, an Indiana Republican, was designed to give US companies first dibs over AI chips before they could be sent to China. Banks pressed Huang about that bill on Thursday after the CEO said the highest end chips should go to US companies.\n\n“Nvidia spent US$5 million dollars, hired dozens of lobbyists in this town to lobby against my bill and pressure me to abandon it, and now you’re saying you’re for it?” Banks said.\n\n“You said my bill was ‘detrimental’ to the United States.” Huang said he did not recall making the comment – which he made to reporters during a visit to Capitol Hill at the end of 2025 – and that he did not know the details of the Gain AI bill.\n\nBanks’ latest effort – now known as the AI Overwatch Act – aims to block Nvidia and other AI chipmakers from selling Blackwell-calibre chips to China and other countries of concern for at least 18 months.\n\nBlackwells are one generation more advanced than the H200 processors that the Trump administration has allowed to be sold to Chinese customers on a case-by-case basis.\n\nUS President Donald Trump, a close ally of Huang who helped engineer his return as CEO, has repeatedly voiced support for preventing China from buying Blackwell chips, and the more-advanced Vera Rubins the company is now selling.\n\nThe AI Overwatch Act also includes provisions aimed at preventing Chinese AI firms from remotely accessing advanced AI chips in overseas data centres – language backed by Republican Senator Dave McCormick.\n\nA rule enacted in November by the US Commerce Department, at the direction of the Treasury Department and National Security Council, has already taken the first step towards blocking Chinese firms from accessing clusters of chips that could be used to train advanced AI models.\n\nThe Match Act, which would further restrict the tools that companies like the Dutch firm ASML and Japanese toolmaker Tokyo Electron can sell to China, has also undergone one change that is a small win for chip equipment makers.\n\nThe bill’s implementation involves a period of US officials negotiating with key allies then directs the administration to impose controls extra territorially.\n\nProvisions of the bill that were once set to block firms like ASML from having their employees service and do maintenance on existing scanners – tools that print tiny images into materials on silicon wafers – has been softened.\n\nThose companies will now have to get US permission to service restricted tools, but will not be outright banned from doing so.\n\nThe Chip Security Act is set to direct the Commerce Department to require that advanced AI chips sent abroad have a location tracking or inventory monitoring mechanism that can prevent diversion to countries of concern like China.\n\nNvidia and other companies in an industry group had previously said that tracking chips was untested and possibly technically infeasible.\n\nOn Monday, Nvidia announced it would require neocloud customers outside the US to adopt its Fleet Intelligence software, which can track the location of processors for US government audits. The company touted the “new piece of technology” in a statement after Huang’s public hearing. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/us-congress-moves-closer-adopting-tougher-china-ai-chip-curbs"
+    },
+    {
+      "id": "2026-12-05-501b1b",
+      "title": "Arvica plans liquid-cooled AI data centre in Swanbank",
+      "summary": "The proposed site would give enterprises and GPU operators dedicated space for high-density AI systems, with operations targeted for early 2028.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "ai",
+        "liquid-cooling",
+        "capacity",
+        "colocation"
+      ],
+      "published_at": "2026-12-04T05:01:07Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "DataCenterNews Asia",
+          "url": "https://datacenternews.asia/story/arvica-plans-liquid-cooled-ai-data-centre-in-swanbank",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Arvica"
+      ],
+      "title_zh": "Arvica计划在Swanbank建设液冷AI数据中心",
+      "content": "Fri, 4th Dec 2026 (Today)\nArvica Cloud is advancing plans for a liquid-cooled AI data centre in Swanbank, in South East Queensland, with a current planning target of about 2.2 megawatts of IT capacity.\n\nThe Australian AI infrastructure company has progressed power connection planning and completed a pre-lodgement meeting with Ipswich City Council. It is now undertaking technical work for a development application while opening discussions with GPU cloud operators, enterprises and infrastructure customers.\n\nThe proposed site, near Ipswich and Brisbane, is aimed at organisations seeking dedicated computing environments or facilities to house their own AI hardware. The 2.2 MW figure refers to planned IT load rather than total grid demand, which would also cover cooling and other supporting systems.\n\nFormal approvals and grid connection arrangements remain subject to regulatory and utility processes. The current target for operations is early 2028, subject to site readiness, engineering, approvals, construction and commissioning.\n\n### Planning Progress\n\nPreliminary feedback from the council on the planning pathway was constructive. The project remains a proposed development, and Arvica's latest planning target replaces the phased-capacity description outlined earlier.\n\nThe facility is being designed around the electrical and thermal demands of newer AI infrastructure. High-density GPU systems require design work across electrical input, cooling interfaces, equipment dimensions, weight, networking and maintenance access, rather than being treated like standard server deployments.\n\nDirect-to-chip liquid cooling is central to the design. In this setup, cooling liquid removes heat from cold plates attached to components, while coolant distribution equipment links the technology cooling system to the site's heat rejection system.\n\nAir cooling would still be needed for equipment and components that do not move all heat through the liquid circuit. Supported rack densities, cooling conditions and electrical configurations would be determined by actual equipment requirements rather than assumptions based on a single GPU model or reference design.\n\n### Customer Models\n\nThe project is intended to serve two markets: enterprises seeking dedicated GPU computing capacity, and organisations that own or procure their own GPU systems but need a facility to house and operate them.\n\nUnder a colocation model, customers would retain ownership of their equipment, while the facility would provide the electrical, cooling, connectivity and physical infrastructure agreed in the deployment design. Commercial arrangements would depend on the system involved, its power requirements, operational responsibilities, support needs and the service term.\n\nAlongside the Swanbank proposal, Arvica is developing an enterprise GPU cloud business around dedicated nodes and multi-node clusters. NVIDIA Blackwell-generation B300 systems form part of its enterprise enquiry offering, with exact configurations, delivery windows, deployment locations, network designs and commercial terms to be confirmed through individual written proposals.\n\n### Hardware Demands\n\nArvica is also assessing infrastructure needs for later generations of AI hardware, including rack-scale systems and Rubin-generation platforms. The shift towards more integrated GPU systems means equipment procurement and facility design need closer coordination.\n\nCustomers considering future integrated racks should establish the original equipment manufacturer configuration, power and coolant requirements, network interfaces, installation arrangements and acceptance criteria before making binding commitments. Support for any specific equipment at Swanbank would still depend on engineering verification.\n\nJim Wang, of Arvica Cloud, said customer discussions need to start early because infrastructure planning for AI deployments spans several technical areas. \"Customers looking at high-density AI infrastructure need to plan their power, cooling, networking and deployment requirements together. Our objective is to make those discussions possible early, so that the facility design can respond to the needs of the systems customers actually intend to deploy,\" Wang said.\n\nExpressions of interest are open to enterprises, GPU cloud operators and infrastructure customers, but enquiries are non-binding and do not guarantee hardware allocation or reserved operating capacity.",
+      "content_url": "https://datacenternews.asia/story/arvica-plans-liquid-cooled-ai-data-centre-in-swanbank"
+    },
+    {
+      "id": "2026-12-05-a92631",
+      "title": "As Nvidia slips, US and Singapore chip stocks make a comeback",
+      "summary": "Investors back other semiconductor counters even as scrutiny of the company’s dealings with China intensifies",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "china",
+        "regulation"
+      ],
+      "published_at": "2026-12-04T03:27:58Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/nvidia-slips-us-and-singapore-chip-stocks-make-comeback",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "随着NVIDIA下跌，美国和新加坡芯片股迎来反弹",
+      "content": "Investors back other semiconductor counters even as scrutiny of the company’s dealings with China intensifies\n\n\\[SINGAPORE\\] Semiconductor stocks in the US and Singapore staged a comeback even as shares of artificial-intelligence chip giant Nvidia remain under pressure amid mounting scrutiny from US lawmakers.\n\nThe Philadelphia Semiconductor Index, which tracks 30 major US-listed semiconductor companies, rebounded 3.9 per cent on Thursday (Dec 3), reversing its 2.6 per cent decline in the previous session.\n\nThe recovery came even as Nvidia shares continued their losses, following chief executive Jensen Huang’s grilling by congressmen over the company’s compliance with US curbs on sales of its advanced AI chips to China.\n\nWall Street has partially recovered in recent sessions following sharp losses in November related to worries that a rally in AI-related stocks in recent years may be ending. Some have attributed the latest chip rebound to dip-buying by investors and rotation out of Nvidia into its peers.\n\nAnalysts noted that headwinds towards the AI trade have arisen amid Nvidia’s weakness and increasing scrutiny by Democratic lawmakers on regulation of chips and data centres, but the fundamentals of the theme remain sound.\n\nShares of Advanced Micro Devices led the recovery, jumping 7.1 per cent on Thursday to close at US$490.43. The counter gained 5.8 per cent over the last two trading sessions.\n\nMarvell Technology climbed 5.1 per cent over the same period to US$161.45, and Intel inched up 0.8 per cent to US$63.06.\n\nShares of chip powerhouse Taiwan Semiconductor Manufacturing Company rebounded 1.5 per cent on Thursday to US$376.05, paring their losses over the two sessions to 0.6 per cent.\n\nIn contrast, Nvidia slid about 0.8 per cent to close at US$150.57 after US senators grilled Huang, slipping 3.9 per cent over the two sessions.\n\n## Singapore tech counters pare gains\n\nOn the local bourse, semiconductor and electronics counters gained on Thursday, though some pared their advances on Friday morning.\n\nShares of  AEM  climbed 4.5 per cent on Thursday, before gaining a further 2.2 per cent to S$6.11 as at 11 am on Friday. The counter closed 1.2 per cent lower at S$5.91.\n\nOther semiconductor-themed counters made modest pullbacks in morning trading on Friday.\n\nUMS Integration , which rose 3.5 per cent on Thursday, slipped 1.1 per cent to S$1.77. It sank further and ended the day down almost 3 per cent at S$1.74.\n\nedged down 0.3 per cent to S$14.05 after gaining 2.1 per cent in the previous session. It declined further and finished 0.7 per cent lower at S$13.99.\n\nMeanwhile,  Frencken Group,  which was initially trading flat at S$1.72, dropped 1.7 per cent to finish the week at S$1.69.\n\n“The move looks driven by the region,” said Jaycee Lai, head of clients at IG, on Thursday.\n\nHe pointed to investors rotating back into AI and chip-related stocks following a sell-off for most of November, lifting tech stocks in Japan, South Korea and Taiwan.\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nCopyright SPH Media. All rights reserved.",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/nvidia-slips-us-and-singapore-chip-stocks-make-comeback"
+    }
+  ]
+}

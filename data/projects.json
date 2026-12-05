@@ -105796,7 +105796,48 @@
       "last_updated": "2026-12-04",
       "seed": false,
       "capacity_note": "phase 1"
+    },
+    {
+      "id": "arvica-swanbank-swanbank-data-centre",
+      "name": "Swanbank data centre",
+      "operator": "Arvica",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Swanbank",
+      "capacity_mw": null,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": "early 2028",
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-05",
+          "story_id": "2026-12-05-501b1b"
+        }
+      ],
+      "story_ids": [
+        "2026-12-05-501b1b"
+      ],
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "seed": false
     }
   ],
-  "updated_at": "2026-12-04T02:22:21Z"
+  "updated_at": "2026-12-05T09:27:05Z"
 }
