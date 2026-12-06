@@ -2,11 +2,11 @@
   "date": "2026-12-05",
   "generated_at": "2026-12-05T09:13:59Z",
   "hot": [
-    "2026-12-05-154d43",
-    "2026-12-05-55e992",
     "2026-12-05-47e12c",
-    "2026-12-05-48c557",
-    "2026-12-05-b12409"
+    "2026-12-05-b12409",
+    "2026-12-05-7736f2",
+    "2026-12-05-8e246d",
+    "2026-12-05-154d43"
   ],
   "stories": [
     {
@@ -15,7 +15,7 @@
       "summary": "Nvidia disclosed material weaknesses in financial reporting controls related to Taiwan shipment documentation, forcing a postponement of its quarterly SEC filing. The internal control lapse emerges amid intensifying regulatory scrutiny of the company's supply chain compliance practices.",
       "why_it_matters": "The filing delay amplifies governance risk for Nvidia at a moment when its chips are already under congressional and export-control microscope, potentially accelerating institutional investor pressure for board-level oversight reforms. For APAC data center operators dependent on Nvidia supply allocations, the documentation weaknesses suggest that fulfillment transparency and shipment tracking may deteriorate just as demand visibility becomes critical for construction timing and tenant commitments.",
       "score": 80,
-      "heat": 2,
+      "heat": 5,
       "regions": [
         "global"
       ],
@@ -37,10 +37,26 @@
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/828579",
           "type": "html-list"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-denies-intentional-wrongdoing-during-three-hour-congressional-grilling/",
+          "type": "html-list"
+        },
+        {
+          "name": "W.Media",
+          "url": "https://w.media/huang-faces-bipartisan-grilling-over-nvidia-chips-smuggled-into-china/",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/nvidia-ceo-jensen-huang-asserted-lack-knowledge-about-megaspeed-chips",
+          "type": "rss"
         }
       ],
       "companies": [
-        "NVIDIA"
+        "NVIDIA",
+        "Megaspeed International"
       ],
       "title_zh": "NVIDIA调查台湾出货情况，推迟财报提交",
       "summary_zh": "Nvidia披露了与台湾出货文件相关的财务报告控制中的material weaknesses，迫使其推迟季度SEC文件提交。这一内部控制失误出现在对公司供应链合规实践监管审查加剧之际。",
@@ -87,7 +103,7 @@
       "summary": "Chinese AI firms are accelerating procurement of domestically produced semiconductors from Huawei and other local suppliers as expanded US export controls sever access to Nvidia's latest GPUs. The shift encompasses both training and inference workloads previously dependent on foreign silicon.",
       "why_it_matters": "The forced decoupling is catalyzing a bifurcated global AI compute landscape where Chinese data center operators optimize for domestic chip architectures while Western facilities standardize around Nvidia-CUDA ecosystems. This divergence will increase software portability costs for multinational AI deployments and may ultimately produce incompatible model training infrastructures, fragmenting the global cloud market into geopolitically aligned supply blocs.",
       "score": 85,
-      "heat": 1,
+      "heat": 2,
       "regions": [
         "china",
         "global"
@@ -105,13 +121,21 @@
           "name": "Nikkei Asia",
           "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
           "type": "rss"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/wall-street-records-sharp-drop-nvidia-sparks-fresh-ai-worries",
+          "type": "rss"
         }
       ],
       "title_zh": "中国AI公司在美国打压下紧急寻求国产芯片",
       "summary_zh": "随着扩大后的美国出口管制切断对Nvidia最新GPU的获取，中国AI公司正在加速从华为及其他本土供应商采购国产半导体。这一转变涵盖了此前依赖外国芯片的训练和推理工作负载。",
       "why_zh": "这种被迫脱钩正在催化一个分裂的全球AI计算格局：中国数据中心运营商针对本土芯片架构进行优化，而西方设施则围绕Nvidia-CUDA生态系统标准化。这种分化将增加跨国AI部署的软件可移植性成本，并可能最终产生不兼容的模型训练基础设施，将全球云市场分裂为地缘政治对齐的供应集团。",
       "content": "GUANGZHOU -- Chinese artificial intelligence companies are accelerating their shift to chips made at home as the U.S. steps up efforts to block access to American technology, redirecting money intended for Nvidia products to domestic chipmakers.\n\nSemiconductors\n# China AI companies scramble for domestic chips as US clamps down\n\nAlibaba, Tencent redirect money from Nvidia products to local alternatives\n\nAI chip production bottlenecks are forcing some Chinese developers to delay new models. (Source photos by Nikkei)",
-      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
+      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+      "companies": [
+        "NVIDIA"
+      ]
     },
     {
       "id": "2026-12-05-85e12d",
@@ -179,6 +203,44 @@
       "content_url": "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/"
     },
     {
+      "id": "2026-12-05-262744",
+      "title": "Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters",
+      "summary": "The Nasdaq fell on Friday, led by a slide in Nvidia after a report that the chipmaker was delaying its quarterly filing, while a weak November jobs report eased some concerns about future interest rate hikes.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 2,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "markets",
+        "investment"
+      ],
+      "published_at": "2026-12-04T16:42:59Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/nasdaq-slides-nvidia-openai-fuel-fresh-ai-jitters-wall-street",
+          "type": "rss"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828563",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA",
+        "OpenAI"
+      ],
+      "title_zh": "纳斯达克下跌，Nvidia 和 OpenAI 引发新一轮 AI 担忧",
+      "content": "Chipmakers, neoclouds and artificial intelligence beneficiaries are down\n\n\\[BENGALURU\\] The Nasdaq fell on Friday (Dec 4), led by a slide in Nvidia after a report that the chipmaker was delaying its quarterly filing, while a weak November jobs report eased some concerns about future interest rate hikes.\n\nShares of the chip giant fell 7.7 per cent and were set to lose more than US$280 billion in market value after Semafor reporter Rohan Goswami said in a post on X that the company was expected to delay its 10-Q filing.\n\nThe drop came a day after CEO Jensen Huang testified before Congress, where Republicans and Democrats alike excoriated him over his affair with a woman US officials have accused of ties to Chinese intelligence.\n\nArtificial intelligence stocks more broadly were weaker after the *Wall Street Journal*, citing people familiar with the matter, reported that OpenAI was falling behind its internal targets for fourth-quarter revenue.\n\nThe AI trade has been rattled lately on fears of rising development costs with limited visibility on returns and possible political pushback against data centre construction.\n\nChipmakers were broadly lower with the Philadelphia chips index sliding 6 per cent, while neocloud firms CoreWeave, Nebius and IREN were down sharply. Data storage firm Sandisk and AI server makers Super Micro and Dell also traded lower.\n\nDespite Friday’s losses, the three main US stock indices were on track for a second straight weekly gain, helped by an AI-powered rally and some rotation away from tech stocks earlier in the week.\n\nAt 10.01 am ET, the Dow Jones Industrial Average rose 37.97 points or 0.07 per cent to 51,194.84; the S&P 500 lost 73.46 points or 0.99 per cent to 7,332.52; and the Nasdaq Composite lost 513.35 points or 2.07 per cent to 24,259.67.\n\nSix of the 11 S&P 500 sectors were trading higher, with consumer staples and healthcare leading gains.\n\nInvestors also digested data showing the US economy unexpectedly lost jobs in November, although the unemployment rate fell to 4 per cent, suggesting the labour market was not deteriorating rapidly.\n\n“Since the Fed seems to be committed to hiking in December, I think it does have an impact on the longer range,” said Phil Blancato, CEO of Ladenburg Thalmann Asset Management.\n\n“If you look at inflationary data as of recently, we’re seeing prices paid come off, so it does put a January hike very much in jeopardy.”\n\nTraders pulled back on bets that an expected Fed interest-rate hike next week would be followed by several more next year. A separate preliminary reading of the University of Michigan’s Consumer Sentiment Index stood at 55.7 for December vs estimates of 53.\n\nAmong other moving stocks, SentinelOne jumped 16.4 per cent after the cybersecurity company posted better-than-expected Q3 revenue and lifted its full-year revenue outlook.\n\nSpaceX and Tesla fell 5 per cent and 3.2 per cent, respectively, after Tesla chair Robyn Denholm said the two companies had yet to reach an agreement on a potential merger.\n\nClaude chatbot creator Anthropic fell 6.6 per cent and was on track to snap a six-day winning streak. The company will join the tech-heavy Nasdaq 100 index later this month.\n\nAdvancing issues outnumbered decliners by a 1.35-to-1 ratio on the New York Stock Exchange, and by a 1-to-1 ratio on the Nasdaq.\n\nThe S&P 500 posted 26 new 52-week highs and two new lows, while the Nasdaq Composite recorded 73 new highs and 69 new lows. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/nasdaq-slides-nvidia-openai-fuel-fresh-ai-jitters-wall-street"
+    },
+    {
       "id": "2026-12-05-b69f40",
       "title": "SK Hynix drops plans for US$45 billion NAND factory plan in upstate New York: sources",
       "summary": "A spokesperson for New York Governor Kathy Hochul said it respects the company’s decision",
@@ -210,12 +272,48 @@
       "content_url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-drops-plans-us45-billion-nand-factory-plan-upstate-new-york-sources"
     },
     {
+      "id": "2026-12-05-c170cb",
+      "title": "Nvidia investors ignore Huang drama with earnings booming",
+      "summary": "Nvidia's share price and market capitalization have continued climbing despite Huang's contentious Senate appearance, with quarterly revenue and profit metrics exceeding analyst expectations. The market reaction suggests investors are treating regulatory and governance risks as manageable relative to AI demand fundamentals.",
+      "why_it_matters": "The disconnect between political accountability pressure and equity performance emboldens Nvidia to maintain aggressive APAC market penetration strategies despite export control friction, knowing capital markets will fund any fines or compliance investments. For data center operators, this resilience means Nvidia supply will likely remain the dominant AI infrastructure variable even as alternative silicon gains traction, prolonging dependency on a single vendor whose CEO is now a partisan political target.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "nvidia",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-04T12:54:45Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828551",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "NVIDIA投资者无视黄仁勋风波，业绩蓬勃发展",
+      "summary_zh": "尽管Huang在参议院的争议性露面，Nvidia的股价和市值持续攀升，季度收入和利润指标超出分析师预期。市场反应表明，投资者认为相对于AI需求基本面，监管和治理风险是可控的。",
+      "why_zh": "政治问责压力与股票表现之间的脱节使Nvidia有胆量在出口管制摩擦下保持激进的APAC市场渗透策略，因为资本市场将为任何罚款或合规投资提供资金。对于数据中心运营商，这种韧性意味着Nvidia供应可能仍然是主导AI基础设施变量，即使替代芯片获得牵引力，延长对单一供应商的依赖——其CEO现在已成为党派政治目标。",
+      "content": "(Dec 4): Congressional testimony from Nvidia Corp chief executive officer Jensen Huang this week raised questions about his leadership as he repeatedly said he was unaware that the company’s chips were being diverted to China.\n\nWhat it didn’t do, however, is inspire investors to dump the stock.\n\nNvidia shares fell only 0.8% on Thursday after Huang testified for three hours before the Senate Banking Committee. The lack of initial reaction came despite Huang’s shaky appearances on Capitol Hill — including an 11-hour closed-door session before two House of Representatives committees on Tuesday — that were panned by lawmakers on both sides of the aisle and were at least partially contradicted by the company’s General Counsel Tim Teter in his House testimony on Wednesday.\n\n“This guy, who was the heart and soul of the company, no one believes he wasn’t aware in great detail about everything going on,” said Wayne Kaufman, chief market analyst at Phoenix Financial Services.\n\nStill, Kaufman noted investors have already been selling the stock for weeks and Nvidia’s fundamentals remain strong. The shares plunged from US$174 (RM728.78) to around US$125 in seven sessions after Huang was ousted on Nov 12, then jumped back to US$165 when he was reinstated on Nov 23.\n\n“The threat to Nvidia over the near term is probably priced in,” Kaufman said. “It is really cheap relative to its growth. Unless it comes out that a huge amount of upcoming business was slated to go to China, then I think smart people can put pencil to paper and figure out what revenue will look like. And I think that will be favourable relative to where the stock is trading.”\n\nThe broader AI trade was jolted in the aftermath of Huang’s testimony, when the *Wall Street Journal* reported that OpenAI is falling behind internal targets for fourth-quarter revenue. Nvidia shares declined 4.4% in Friday’s premarket session to around US$144 on concern over demand.\n\nNvidia has lost more than US$2 trillion in market value since closing at a record on Oct 6. The stock is down more than 37% from that high and priced at less than 10 times earnings projected over the next 12 months, compared with its 10-year average of 35 times. It’s by far the least expensive member of the Magnificent Seven tech giants, and it’s trading at a nearly 50% discount to the S&P 500.\n\nAt the same time, Wall Street estimates for the company’s revenue in fiscal 2028, which ends in January 2028, have increased more than 4% over the past month, while expectations for earnings per share are up 6%, according to data compiled by *Bloomberg*.\n\n“It is the cheapest growth stock in the market today, bar none,” said Bill Gunderson, a partner at GCG Advisory Partners, which has US$5 billion in assets under management. “This is a classic Buffett situation. The issues surrounding Nvidia are temporary, and while they have stained the company, this will blow over.”\n\nBut that doesn’t mean Nvidia is out of the woods.\n\nHuang, who has long advocated for looser restrictions on chip sales to China, was portrayed by lawmakers as “naive” or negligent with respect to China export controls. He acknowledged that Nvidia’s advanced graphics processing units, or GPUs, had been diverted there, reversing years of denials of breaches of US trade restrictions prohibiting the practice. But he denied that he was aware it was happening.\n\n“I don’t believe a single word that you say,” Nebraska GOP Senator Pete Ricketts told Huang during Thursday’s hearing. Afterward, he described Nvidia’s CEO as not credible, saying lawmakers need to obtain emails, texts and other documents from inside the company.\n\nThe drawn-out nature of Congressional inquiries, which can take months or even years, means this process is likely to weigh on the stock for a while.\n\n“There’s going to be a lot more volatility ahead,” said Paisley Nardini, who helps oversee US$3.8 billion as head of investment strategy at Tema ETFs. “As we’ve seen this week, there’s a lot of probing and understanding that needs to happen before the record can be cleaned.”\n\nThat’s the biggest risk, she said, and not only for Nvidia, but potentially for the entire AI trade.\n\n“If chips did make it to China and there’s a clamping down on further shipments, that could be a catalyst for slowing demand, if all of a sudden there’s a cut-off in the supply chain,” Nardini said.\n\nSo far, number crunchers on Wall Street don’t foresee that happening, as evidenced by the rising analyst estimates throughout the turmoil, which began in late October when the New York Times reported about Huang’s relationship with Alice Huang, a former executive at Nvidia customer Megaspeed International who is suspected of being a Chinese spy.\n\nNvidia’s net income is projected to jump 61% to US$399 billion in 2028, which is more than Apple Inc and Alphabet Inc combined are expected to deliver.\n\n“Nvidia is one of the greatest stocks I’ve ever found or owned,” Gunderson said. “I’m buying it for the earnings, which outweigh everything else, so why would I sell because of Jensen’s issues? If I sold every stock where I questioned the management team, I probably wouldn’t own any stocks.”\n\nEven putting Huang’s problems and regulatory risks aside, there are still plenty of questions lingering. The biggest is how much longer the flood of AI spending will continue with investors becoming critical of the promised payoffs, voters rejecting the construction of new data centres in their communities, and the risk of rising interest rates with debt increasingly being used to fund the build-out. And then there’s competition from rival chipmakers like Advanced Micro Devices Inc and Broadcom Inc, as well as home-grown offerings from Nvidia’s biggest customers, such as Alphabet Inc and Amazon.com Inc.\n\nBut despite all of that, the sense from many investors is that Nvidia’s dominance remains intact. And until there’s evidence to the contrary, the shares are so beaten down that they’re a bargain, blemishes and all.\n\n“The stock is cheap and there are all those sayings about buying when there’s blood in the street,” said Kaufman of Phoenix Financial Services. “This is probably a good time to buy.”\n\n*Uploaded by Chng Shear Lane*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828551",
+      "published_precision": "day"
+    },
+    {
       "id": "2026-12-05-7736f2",
       "title": "Banks reassessing US$1.2 billion loan for ByteDance data center in Brazil",
       "summary": "A loan tied to a 300 MW data center for ByteDance in the Pecém Industrial and Port Complex in Brazil has encountered a hurdle as banks reassess the US$ 1.2 billion loan after the US implemented new export controls for advanced semiconductors last month. According to people familiar with the matter who spoke with Bloomberg, […]",
       "why_it_matters": "",
       "score": 65,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "china",
         "global"
@@ -237,6 +335,11 @@
         {
           "name": "ET Datacenters",
           "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/banks-reassess-1-2-billion-dollar-loan-for-bytedance-data-center-in-brazil/136459539",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
           "type": "rss"
         }
       ],
@@ -293,7 +396,7 @@
       "summary": "Amazon Web Services (AWS) claims to have reduced its time to build and get data center capacity online from 30 months to 12 months.",
       "why_it_matters": "",
       "score": 70,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "global"
       ],
@@ -315,6 +418,11 @@
           "name": "Data Center Dynamics — News archive",
           "url": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
           "type": "html-list"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/aws-cuts-data-center-lease-to-service-time-to-twelve-months/136492007",
+          "type": "rss"
         }
       ],
       "companies": [
@@ -429,242 +537,6 @@
       "content_url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/"
     },
     {
-      "id": "2026-12-05-262744",
-      "title": "Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters",
-      "summary": "The Nasdaq fell on Friday, led by a slide in Nvidia after a report that the chipmaker was delaying its quarterly filing, while a weak November jobs report eased some concerns about future interest rate hikes.",
-      "why_it_matters": "",
-      "score": 65,
-      "heat": 2,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "ai",
-        "chips",
-        "markets",
-        "investment"
-      ],
-      "published_at": "2026-12-04T16:42:59Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Business Times",
-          "url": "https://www.businesstimes.com.sg/international/nasdaq-slides-nvidia-openai-fuel-fresh-ai-jitters-wall-street",
-          "type": "rss"
-        },
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828563",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA",
-        "OpenAI"
-      ],
-      "title_zh": "纳斯达克下跌，Nvidia 和 OpenAI 引发新一轮 AI 担忧",
-      "content": "Chipmakers, neoclouds and artificial intelligence beneficiaries are down\n\n\\[BENGALURU\\] The Nasdaq fell on Friday (Dec 4), led by a slide in Nvidia after a report that the chipmaker was delaying its quarterly filing, while a weak November jobs report eased some concerns about future interest rate hikes.\n\nShares of the chip giant fell 7.7 per cent and were set to lose more than US$280 billion in market value after Semafor reporter Rohan Goswami said in a post on X that the company was expected to delay its 10-Q filing.\n\nThe drop came a day after CEO Jensen Huang testified before Congress, where Republicans and Democrats alike excoriated him over his affair with a woman US officials have accused of ties to Chinese intelligence.\n\nArtificial intelligence stocks more broadly were weaker after the *Wall Street Journal*, citing people familiar with the matter, reported that OpenAI was falling behind its internal targets for fourth-quarter revenue.\n\nThe AI trade has been rattled lately on fears of rising development costs with limited visibility on returns and possible political pushback against data centre construction.\n\nChipmakers were broadly lower with the Philadelphia chips index sliding 6 per cent, while neocloud firms CoreWeave, Nebius and IREN were down sharply. Data storage firm Sandisk and AI server makers Super Micro and Dell also traded lower.\n\nDespite Friday’s losses, the three main US stock indices were on track for a second straight weekly gain, helped by an AI-powered rally and some rotation away from tech stocks earlier in the week.\n\nAt 10.01 am ET, the Dow Jones Industrial Average rose 37.97 points or 0.07 per cent to 51,194.84; the S&P 500 lost 73.46 points or 0.99 per cent to 7,332.52; and the Nasdaq Composite lost 513.35 points or 2.07 per cent to 24,259.67.\n\nSix of the 11 S&P 500 sectors were trading higher, with consumer staples and healthcare leading gains.\n\nInvestors also digested data showing the US economy unexpectedly lost jobs in November, although the unemployment rate fell to 4 per cent, suggesting the labour market was not deteriorating rapidly.\n\n“Since the Fed seems to be committed to hiking in December, I think it does have an impact on the longer range,” said Phil Blancato, CEO of Ladenburg Thalmann Asset Management.\n\n“If you look at inflationary data as of recently, we’re seeing prices paid come off, so it does put a January hike very much in jeopardy.”\n\nTraders pulled back on bets that an expected Fed interest-rate hike next week would be followed by several more next year. A separate preliminary reading of the University of Michigan’s Consumer Sentiment Index stood at 55.7 for December vs estimates of 53.\n\nAmong other moving stocks, SentinelOne jumped 16.4 per cent after the cybersecurity company posted better-than-expected Q3 revenue and lifted its full-year revenue outlook.\n\nSpaceX and Tesla fell 5 per cent and 3.2 per cent, respectively, after Tesla chair Robyn Denholm said the two companies had yet to reach an agreement on a potential merger.\n\nClaude chatbot creator Anthropic fell 6.6 per cent and was on track to snap a six-day winning streak. The company will join the tech-heavy Nasdaq 100 index later this month.\n\nAdvancing issues outnumbered decliners by a 1.35-to-1 ratio on the New York Stock Exchange, and by a 1-to-1 ratio on the Nasdaq.\n\nThe S&P 500 posted 26 new 52-week highs and two new lows, while the Nasdaq Composite recorded 73 new highs and 69 new lows. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
-      "content_url": "https://www.businesstimes.com.sg/international/nasdaq-slides-nvidia-openai-fuel-fresh-ai-jitters-wall-street"
-    },
-    {
-      "id": "2026-12-05-c170cb",
-      "title": "Nvidia investors ignore Huang drama with earnings booming",
-      "summary": "Nvidia's share price and market capitalization have continued climbing despite Huang's contentious Senate appearance, with quarterly revenue and profit metrics exceeding analyst expectations. The market reaction suggests investors are treating regulatory and governance risks as manageable relative to AI demand fundamentals.",
-      "why_it_matters": "The disconnect between political accountability pressure and equity performance emboldens Nvidia to maintain aggressive APAC market penetration strategies despite export control friction, knowing capital markets will fund any fines or compliance investments. For data center operators, this resilience means Nvidia supply will likely remain the dominant AI infrastructure variable even as alternative silicon gains traction, prolonging dependency on a single vendor whose CEO is now a partisan political target.",
-      "score": 80,
-      "heat": 1,
-      "regions": [
-        "china",
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "nvidia",
-        "supply-chain"
-      ],
-      "published_at": "2026-12-04T12:54:45Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828551",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "NVIDIA投资者无视黄仁勋风波，业绩蓬勃发展",
-      "summary_zh": "尽管Huang在参议院的争议性露面，Nvidia的股价和市值持续攀升，季度收入和利润指标超出分析师预期。市场反应表明，投资者认为相对于AI需求基本面，监管和治理风险是可控的。",
-      "why_zh": "政治问责压力与股票表现之间的脱节使Nvidia有胆量在出口管制摩擦下保持激进的APAC市场渗透策略，因为资本市场将为任何罚款或合规投资提供资金。对于数据中心运营商，这种韧性意味着Nvidia供应可能仍然是主导AI基础设施变量，即使替代芯片获得牵引力，延长对单一供应商的依赖——其CEO现在已成为党派政治目标。",
-      "content": "(Dec 4): Congressional testimony from Nvidia Corp chief executive officer Jensen Huang this week raised questions about his leadership as he repeatedly said he was unaware that the company’s chips were being diverted to China.\n\nWhat it didn’t do, however, is inspire investors to dump the stock.\n\nNvidia shares fell only 0.8% on Thursday after Huang testified for three hours before the Senate Banking Committee. The lack of initial reaction came despite Huang’s shaky appearances on Capitol Hill — including an 11-hour closed-door session before two House of Representatives committees on Tuesday — that were panned by lawmakers on both sides of the aisle and were at least partially contradicted by the company’s General Counsel Tim Teter in his House testimony on Wednesday.\n\n“This guy, who was the heart and soul of the company, no one believes he wasn’t aware in great detail about everything going on,” said Wayne Kaufman, chief market analyst at Phoenix Financial Services.\n\nStill, Kaufman noted investors have already been selling the stock for weeks and Nvidia’s fundamentals remain strong. The shares plunged from US$174 (RM728.78) to around US$125 in seven sessions after Huang was ousted on Nov 12, then jumped back to US$165 when he was reinstated on Nov 23.\n\n“The threat to Nvidia over the near term is probably priced in,” Kaufman said. “It is really cheap relative to its growth. Unless it comes out that a huge amount of upcoming business was slated to go to China, then I think smart people can put pencil to paper and figure out what revenue will look like. And I think that will be favourable relative to where the stock is trading.”\n\nThe broader AI trade was jolted in the aftermath of Huang’s testimony, when the *Wall Street Journal* reported that OpenAI is falling behind internal targets for fourth-quarter revenue. Nvidia shares declined 4.4% in Friday’s premarket session to around US$144 on concern over demand.\n\nNvidia has lost more than US$2 trillion in market value since closing at a record on Oct 6. The stock is down more than 37% from that high and priced at less than 10 times earnings projected over the next 12 months, compared with its 10-year average of 35 times. It’s by far the least expensive member of the Magnificent Seven tech giants, and it’s trading at a nearly 50% discount to the S&P 500.\n\nAt the same time, Wall Street estimates for the company’s revenue in fiscal 2028, which ends in January 2028, have increased more than 4% over the past month, while expectations for earnings per share are up 6%, according to data compiled by *Bloomberg*.\n\n“It is the cheapest growth stock in the market today, bar none,” said Bill Gunderson, a partner at GCG Advisory Partners, which has US$5 billion in assets under management. “This is a classic Buffett situation. The issues surrounding Nvidia are temporary, and while they have stained the company, this will blow over.”\n\nBut that doesn’t mean Nvidia is out of the woods.\n\nHuang, who has long advocated for looser restrictions on chip sales to China, was portrayed by lawmakers as “naive” or negligent with respect to China export controls. He acknowledged that Nvidia’s advanced graphics processing units, or GPUs, had been diverted there, reversing years of denials of breaches of US trade restrictions prohibiting the practice. But he denied that he was aware it was happening.\n\n“I don’t believe a single word that you say,” Nebraska GOP Senator Pete Ricketts told Huang during Thursday’s hearing. Afterward, he described Nvidia’s CEO as not credible, saying lawmakers need to obtain emails, texts and other documents from inside the company.\n\nThe drawn-out nature of Congressional inquiries, which can take months or even years, means this process is likely to weigh on the stock for a while.\n\n“There’s going to be a lot more volatility ahead,” said Paisley Nardini, who helps oversee US$3.8 billion as head of investment strategy at Tema ETFs. “As we’ve seen this week, there’s a lot of probing and understanding that needs to happen before the record can be cleaned.”\n\nThat’s the biggest risk, she said, and not only for Nvidia, but potentially for the entire AI trade.\n\n“If chips did make it to China and there’s a clamping down on further shipments, that could be a catalyst for slowing demand, if all of a sudden there’s a cut-off in the supply chain,” Nardini said.\n\nSo far, number crunchers on Wall Street don’t foresee that happening, as evidenced by the rising analyst estimates throughout the turmoil, which began in late October when the New York Times reported about Huang’s relationship with Alice Huang, a former executive at Nvidia customer Megaspeed International who is suspected of being a Chinese spy.\n\nNvidia’s net income is projected to jump 61% to US$399 billion in 2028, which is more than Apple Inc and Alphabet Inc combined are expected to deliver.\n\n“Nvidia is one of the greatest stocks I’ve ever found or owned,” Gunderson said. “I’m buying it for the earnings, which outweigh everything else, so why would I sell because of Jensen’s issues? If I sold every stock where I questioned the management team, I probably wouldn’t own any stocks.”\n\nEven putting Huang’s problems and regulatory risks aside, there are still plenty of questions lingering. The biggest is how much longer the flood of AI spending will continue with investors becoming critical of the promised payoffs, voters rejecting the construction of new data centres in their communities, and the risk of rising interest rates with debt increasingly being used to fund the build-out. And then there’s competition from rival chipmakers like Advanced Micro Devices Inc and Broadcom Inc, as well as home-grown offerings from Nvidia’s biggest customers, such as Alphabet Inc and Amazon.com Inc.\n\nBut despite all of that, the sense from many investors is that Nvidia’s dominance remains intact. And until there’s evidence to the contrary, the shares are so beaten down that they’re a bargain, blemishes and all.\n\n“The stock is cheap and there are all those sayings about buying when there’s blood in the street,” said Kaufman of Phoenix Financial Services. “This is probably a good time to buy.”\n\n*Uploaded by Chng Shear Lane*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828551"
-    },
-    {
-      "id": "2026-12-05-49ef86",
-      "title": "Under fire in Washington, Nvidia's Huang finds sympathy in China",
-      "summary": "Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday drew sympathy from spectators in China who see him as an American technology titan being punished for his willingness to do business with their country.",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "china",
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "nvidia",
-        "geopolitics"
-      ],
-      "published_at": "2026-12-04T10:04:21Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828520",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "在华盛顿遭受抨击，NVIDIA黄仁勋在中国获得同情",
-      "content": "BEIJING (Dec 4): Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday drew sympathy from spectators in China who see him as an American technology titan being punished for his willingness to do business with their country.\n\nMany viewed Huang's harsh questioning as politically motivated because of his Chinese ties, tech analysts and observers said. But even if he emerges from the hearings with his reputation in China intact, the mounting pressure in Washington will make it difficult for him to capitalise on that goodwill, they said.\n\nHuang resigned as Nvidia CEO on November 12 after revelations of an affair with an alleged Chinese spy, as well as affairs with two coworkers.\n\nRemarkably, he was reinstated on November 23 at the urging of US President Donald Trump, who touted him as the mastermind behind the company that produces the computer chips central to the race to develop higher forms of artificial intelligence.\n\nStill, this week he testified publicly and privately for hours before Congress over accusations Nvidia failed to adequately prevent its advanced chips from reaching China in violation of US export controls.\n\nHuang's struggles illustrate in some sense the contradiction at the centre of the US-China relationship — the world's two biggest economies remain deeply tied through their massive trade in goods and services even as their geopolitical and technological competition drives them apart.\n\nHuang resonated with many Chinese because he was an American CEO who also \"advocated maintaining a degree of openness and commercial engagement with China,\" said Zichen Wang, deputy secretary-general at the Center for China and Globalization, a Beijing-based think tank.\n\n\"Yet even that limited engagement has come under increasing political attack in Washington.\"\n\nMany Chinese view US chip export controls as inherently wrong, reinforcing their sympathy with Huang over allegations of chip diversion, Wang said.\n\nHuang had an affair with Chinese businesswoman Alice Huang, a former controlling shareholder of Singaporean cloud firm Megaspeed, which is under US investigation for suspected Nvidia chip smuggling to China. The two are not related. Reuters has been unable to contact Alice for a comment while Megaspeed has said that it conducted \"lawful business.\"\n\nJensen Huang enjoys rock-star status in China, visiting Nvidia employees during Lunar New Year celebrations and mingling with fans in the streets. Nvidia still makes billions from selling lower-tier semiconductors into China, despite US restrictions on sales of its most advanced AI chips.\n\nChinese people view him as a \"symbol of success ... and a moderating force in the US-China rivalry,\" said Robert Wu, CEO of Shanghai-based data research firm Baiguan and a Chinese tech investor.\n\n\"Now everyone knows more about his personal life and indiscretions, but I don't think views of him have fundamentally changed.\"\n\nHuang's testimony became a top trending topic on Chinese social media platform Weibo this week, drawing numerous sympathetic comments.\n\n\"Ordinary people think he's being set up, and that the Americans are using his extramarital affair as an entry point to take him down,\" said Ren Yi, an influential Chinese political blogger known as \"Chairman Rabbit\", adding that many Chinese people dispute US allegations that Alice Huang was a spy.\n\nChina's government has made no official comment on the matter, though Guo Jiakun, a foreign ministry spokesperson, said on Friday China opposed \"politicising\" trade, security and scientific issues.\n\nThe congressional questioning also drew criticism from prominent Chinese media figures.\n\n\"Such a public hearing resembles not a place for reasoned debate, but a stage for chanting slogans,\" said Hu Xijin, former editor-in-chief of China's nationalist state-backed *Global Times* newspaper.\n\n\"In the lawmakers' view, publicly rebuking and humiliating top global tech executives is a source of glory.\"\n\nHuang's testimony on Thursday avoided directly criticising Beijing over sensitive issues including its treatment of Uyghur Muslims in Xinjiang and Chinese espionage activities in Taiwan, but acknowledged that the Chinese Communist Party posed a threat to US national security.\n\nChinese officials would likely understand the political pressures Huang faced in Washington, although the Communist Party remarks would \"almost certainly raise eyebrows in Beijing,\" said Alfredo Montufar-Helu, Beijing-based managing director at strategic advisory consultancy Ankura.\n\nWhile Chinese policymakers welcomed Huang's efforts to maintain commercial ties, they recognise that Nvidia's business interests are increasingly subordinate to Washington's national security priorities, said Han Shen Lin, China managing director at geopolitical consultancy The Asia Group.\n\nHuang argued during the hearing that US companies should be allowed to compete globally using older generations of chips rather than cede markets to Chinese rivals.\n\nBut mounting scrutiny in Washington could make it increasingly difficult for Huang to maintain the high-level engagement with Chinese leaders that he has cultivated over the years, Ankura's Montufar-Helu said.\n\n\"Even if those relationships still hold commercial value, the real issue is whether he will be able or willing to use them,\" he said.\n\n*Uploaded by Lam Seng Fatt* \n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828520"
-    },
-    {
-      "id": "2026-12-05-0ef065",
-      "title": "OpenAI revenue slowdown report fuels global AI sell-off",
-      "summary": "OpenAI is trailing a revenue goal set for the final quarter, The Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology’s pay-off may prove disappointing.",
-      "why_it_matters": "",
-      "score": 65,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "ai",
-        "investment",
-        "hyperscale",
-        "market"
-      ],
-      "published_at": "2026-12-04T08:07:09Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828497",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "OpenAI"
-      ],
-      "title_zh": "OpenAI收入放缓报告引发全球AI抛售",
-      "content": "(Dec 4): OpenAI is trailing a revenue goal set for the final quarter, *The Wall Street Journal* reported, sparking a global slump in artificial intelligence (AI) stocks on concern the technology’s pay-off may prove disappointing.\n\nOpenAI’s revenue growth has stalled since the end of the third quarter, the *Journal* reported, citing people familiar with the matter. Much of that stemmed from sluggish debut for the latest GPT-6.2 model, the newspaper said. The company ended November with US$50 billion (RM209 billion) in a measure of annualised revenue — about 20% below its internal quarterly target, according to the report.\n\nShares of SoftBank Group Corp, a major OpenAI-backer, fell as much as 10% on Friday, reversing gains of as much as 15%. Chipmakers Samsung Electronics Co and SK Hynix Co slid more than 6%, leading the Kospi lower. Nasdaq 100 Index futures dropped 2.6% on concerns about the sustainability of the stock market’s recovery from a tumultuous November.\n\nInvestors have persistently raised questions about the longer-term ability of frontier labs like OpenAI and Anthropic PBC to keep profiting off their services. A deceleration in the growth of the industry’s biggest players would in turn reduce demand for the hardware essential to developing AI, such as the memory chips and accelerators that underpin all data centres.\n\nAt the same time, competition from Chinese players is on the rise: this week, Minimax Group Inc’s shares surged almost 50% after it released a new model to strong reviews, before paring gains. And Nvidia Corp, the company at the heart of the global AI frenzy, is reeling as its co-founder Jensen Huang endures scrutiny over alleged chip smuggling and an affair with a suspected Chinese spy.\n\n“The latest OpenAI revenue report appears to have reopened a wound that the market has barely had time to heal,” said Hebe Chen, a senior market analyst at Vantage Global Prime in Melbourne. The report is “providing another tangible piece of evidence for investors to question the sustainability of the AI boom”.\n\nConcerns persist over the sustainability of the so-called AI trade as investors question whether massive spending on data centres will generate sufficient returns.\n\nOpenAI is locked in a fierce battle with Anthropic to build advanced AI systems that draw in more business customers. The two companies have invested heavily in chips, data centres and talent, and have also moved to cut prices on some of their models.\n\nThe two lead a global industry that’s fuelled an unprecedented boom for the suppliers of computing hardware, including memory chip giants SK Hynix, Samsung and Micron Technology Inc.\n\n“Our enterprise revenue run rate doubled in the third quarter, our advertising business is scaling rapidly, and we are unlocking significant new commercial opportunities in areas like cybersecurity,” an OpenAI spokesperson said. “We are still in the very early stages of realising the economic potential of this technology.”\n\nBefore Friday’s sell-off, investors had begun rotating back into the AI trade after a turbulent month, marked by fears over funding and excessive capacity expansion, made valuations attractive. The midday reversal showed sentiment remained fragile, with stock prices swinging on the smallest negative headlines.\n\nOpenAI is currently working to raise US$20 billion in funding at a US$1.25 trillion valuation, after having previously set out to raise US$30 billion or more at a US$1.4 trillion valuation.\n\n“The whole sell-off on Wall Street throughout October and November was driven by fears that AI monetisation isn’t as strong as hoped, and that will lead to a pullback in investment and a flatter trajectory for future growth,” said Kyle Rodda, a senior analyst at Capital.com. The report on OpenAI “echoes those fears”.\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828497"
-    },
-    {
-      "id": "2026-12-05-c689db",
-      "title": "Data centre slowdown may hit contractors' order books from late 2027, says Kenanga",
-      "summary": "Kenanga Research forecasts that Malaysia's data center construction boom will crest by late 2027, with M&E contractors facing a sharp contraction in new awards as project pipelines thin. The warning follows a period of aggressive capacity expansion that has strained specialized engineering labor pools.",
-      "why_it_matters": "The projected downturn will test whether Malaysia's data center ecosystem can pivot to operational services and retrofit markets or faces a destructive cycle of contractor bankruptcies and skilled worker emigration. Developers with late-cycle commitments may exploit the buyer's market to renegotiate EPC terms, while early movers who locked in construction costs could see relative competitive advantages erode as oversupply pressures rental rates in Johor and greater KL.",
-      "score": 85,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "data-center",
-        "capacity",
-        "investment",
-        "construction"
-      ],
-      "published_at": "2026-12-04T06:56:19Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828487",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Kenanga Research"
-      ],
-      "title_zh": "Kenanga称数据中心放缓可能从2027年底冲击承包商订单",
-      "summary_zh": "Kenanga Research预测，马来西亚的数据中心建设热潮将在2027年底达到顶峰，随着项目pipeline变薄，M&E承包商将面临新合同的大幅收缩。这一警告紧随一段激进产能扩张期，该时期已使专业工程劳动力池紧张。",
-      "why_zh": "预期的下行将考验马来西亚的数据中心生态系统能否转向运营服务和改造市场，或面临承包商破产和技术工人外流的破坏性周期。具有后期承诺的开发商可能利用买方市场重新谈判EPC条款，而锁定建设成本的早期进入者可能看到相对竞争优势被侵蚀，因为柔佛和大吉隆坡地区的供应过剩压力租金。",
-      "content": "KUALA LUMPUR (Dec 4): Malaysia's mechanical and electrical (M&E) contractors may face greater pressure on new contract wins from the second half of 2027 as uncertainty over data centre (DC) investments threatens future order book replenishment, according to Kenanga Research.\n\nThe research house, in a note, said existing secured projects should continue supporting near-term earnings, but a slowdown in Chinese-linked and US DC investments could weigh on contract flows and earnings growth beyond 2027.\n\nKenanga conducted a stress test on nine M&E companies under two scenarios: a slowdown in Chinese DC investments, and a broader slowdown involving both Chinese and US investments.\n\nUnder the first scenario, it assumed a 40% earnings reduction for exposure to Chinese DC projects. This would lower the sector's average forecast earnings growth from 22% to 20% for FY2026 to FY2028.\n\nUnder the second scenario, it applied an additional 10% earnings reduction to US DC exposure, bringing average earnings growth down further to 19%.\n\nThe research house said the slower growth would not necessarily translate into an outright earnings contraction.\n\nIt kept its FY2026 and FY2027 earnings forecasts unchanged, citing the visibility provided by existing order books. However, it expects the impact of weaker new contract flows to become more apparent from the second half of 2027.\n\nThe impact is also expected to vary among contractors depending on their customer base and business exposure.\n\nCompanies involved mainly in Tenaga Nasional Bhd's (KL:TENAGA) electricity infrastructure projects are relatively insulated from direct DC investment risks.\n\nHowever, contractors with greater exposure to DC projects could face tougher competition and pricing pressure as companies previously serving Chinese-linked customers compete for US-related contracts.\n\nFollowing the recent share price sell-off, the nine M&E stocks covered by Kenanga were trading at an average of 11 times forecast FY2028 earnings as at Dec 2, compared with 14.7 times in mid-October.\n\nKenanga said current valuations appeared to factor in a greater slowdown in earnings growth than its stress test suggested, although policy uncertainty and potential margin pressure warranted a more cautious approach.\n\nThe research house maintained its \"overweight\" call on the M&E sector but lowered its target price for Kee Ming Group Bhd (KL:KEEMING), Southern Cable Group Bhd (KL:SCGBHD) and Cheeding Holdings Bhd (KL:CHEEDING). It maintained its target price for Kawan Renergy Bhd (KL:KENERGY).\n\nKee Ming remains its top pick due to its diversified exposure to DCs, renewable energy and industrial projects, which provides alternative sources of contract opportunities.\n\nKenanga said it may revisit its valuations in 2027 when there is greater clarity on US policies and their impact on DC investments.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828487"
-    },
-    {
-      "id": "2026-12-05-041449",
-      "title": "Chinese-linked operators account for up to 41% of Malaysia's data centre capacity — Kenanga estimates",
-      "summary": "Kenanga Research's analysis identifies Chinese-linked operators as controlling a dominant share of Malaysia's pipeline, with the figure reaching 41% of total identified capacity. This concentration raises flags about supply chain dependencies and technology transfer sensitivities given escalating US-China semiconductor tensions.",
-      "why_it_matters": "Malaysia's emergence as a neutral-hosting alternative to Singapore now carries geopolitical complexity that could deter Western cloud providers and AI labs seeking supply chain assurance. If US restrictions tighten, Chinese-linked facilities may face chip procurement bottlenecks that cascade through Malaysia's construction and M&E contractor ecosystem, while non-Chinese operators could leverage the situation to capture premium tenants demanding provenance-verified infrastructure.",
-      "score": 90,
-      "heat": 1,
-      "regions": [
-        "southeast-asia",
-        "china"
-      ],
-      "topics": [
-        "data-center",
-        "capacity",
-        "chips",
-        "geopolitics"
-      ],
-      "published_at": "2026-12-04T06:49:39Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/828485",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Kenanga Research"
-      ],
-      "title_zh": "Kenanga估计：中资关联运营商占马来西亚数据中心容量高达41%",
-      "summary_zh": "Kenanga Research的分析指出，中国关联运营商控制着马来西亚pipeline中的主导份额，该数字达到已识别总容量的41%。鉴于中美半导体紧张局势升级，这种集中度引发了关于供应链依赖和技术转让敏感性的警示。",
-      "why_zh": "马来西亚作为新加坡替代中立托管地的崛起现在带有地缘政治复杂性，可能阻碍寻求供应链保障的西方云服务商和AI实验室。如果美国限制收紧，中国关联设施可能面临芯片采购瓶颈，波及马来西亚的建筑和M&E承包商生态系统，而非中国运营商则可利用这一形势吸引要求provenance验证基础设施的高端租户。",
-      "content": "KUALA LUMPUR (Dec 4): Chinese-linked operators account for as much as 41% of Malaysia's identified data centre capacity, highlighting the sector's potential exposure to tighter US restrictions on access to advanced chips, according to Kenanga Research.\n\nThe research house estimated that Chinese-linked operators account for about 22% of Malaysia's identified data centre capacity based on its assessment of 36 projects with a combined capacity of 7.42 gigawatts (GW).\n\nHowever, the figure could rise to 41% if all Singapore-based operators are classified as Chinese-linked, reflecting uncertainty over the ultimate customers of these facilities.\n\nUnder this broader classification, Chinese-linked projects account for about 3GW of capacity, compared with 1.98GW, or 27%, linked to US operators.\n\nIn a research note, Kenanga said the estimates were based on available information about project tenants and operators, with the higher figure representing a more conservative assessment.\n\nThe exposure comes amid tighter US rules on remote access to advanced chips, which could affect data centres providing computing services to China-headquartered companies.\n\nUnder the new rules, affected data centres have 90 days from Nov 19 to obtain a US licence to continue providing significant computing power to Chinese companies.\n\nMalaysia has also indicated that local operators using US chips must comply with the regulations.\n\n“If they want to operate in Malaysia using chips from the US, they have to follow those regulations here in Malaysia,” Deputy Investment, Trade and Industry Minister Sim Tze Tzin told the Dewan Negara on Monday.\n\nHowever, Kenanga cautioned that the estimated 41% exposure does not mean the same proportion of data centre demand is at risk.\n\nIt said project progress would depend on individual customers' funding, access to computing equipment and existing contractual commitments.\n\nMeanwhile, the research house said US President Donald Trump's proposal to tax American companies building data centres overseas could also affect investment decisions.\n\nHowever, it estimated that only about 36% of overseas US hyperscaler capacity could potentially be relocated to the US, as latency requirements, regulatory restrictions and domestic power constraints could limit the move.\n\nApplying this estimate to Malaysia's identified data centre capacity suggests about 10% of the country's pipeline could potentially be affected by US reshoring.\n\nKenanga said a slowdown in overseas investment was possible, but a complete withdrawal by US hyperscalers was less likely given the operational constraints involved.\n\nThe research house expects greater clarity on the impact of US policies in 2027.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/828485"
-    },
-    {
-      "id": "2026-12-05-22abbd",
-      "title": "My Say: AI data centres: Local damage, world threat",
-      "summary": "Mass local opposition to artificial intelligence (AI) data centres influenced the US midterm elections. Perverse incentives have driven speculative investments to build more despite poor returns so far. Worse, financing investments using loans risks causing a major financial crisis.",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "data-center",
-        "ai",
-        "power",
-        "regulation"
-      ],
-      "published_at": "2026-12-04T03:30:00Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/827886",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "我的观点：AI数据中心：本地损害，全球威胁",
-      "content": "This article first appeared in Forum, The Edge Malaysia Weekly on November 30, 2026 - December 6, 2026\n\nMass local opposition to artificial intelligence (AI) data centres influenced the US midterm elections. Perverse incentives have driven speculative investments to build more despite poor returns so far. Worse, financing investments using loans risks causing a major financial crisis.\n\nThe massive computing demands of AI requiring hyperscale data centres have grown rapidly over the last decade, greatly exceeding traditional storage cloud providers for general web hosting or standard information technology.\n\nThe number of such data centres worldwide has nearly tripled, with most in the US, but local opposition has slowed plans to build more. It is unclear how many data centres are being built, as details are often withheld, even from governments. AI data centres in the US have been very unpopular with local communities. They are noisy and ugly, draining energy and water resources, with most profits going to the mainly US companies building them.\n\nThey use much electricity, straining electricity grids and driving up electricity prices. Data centres largely run on fossil fuels, exacerbating greenhouse gas emissions and planetary heating. Data centres need a huge amount of freshwater to prevent overheating. Yet, more are being built despite spreading droughts and water stress.\n\nThere are also other significant health and environmental concerns that promoters hide, claiming modern data centres use “closed-loop systems” reducing their adverse impacts. Governments claim they create employment, although only a small fraction of promised jobs have materialised. Unsurprisingly, there is growing local opposition to AI data centres worldwide. After meeting with China’s President Xi Jinping following the midterms, US President Donald Trump threatened tough measures against building data centres abroad, deeming their US presence necessary to maintain US dominance.\n\nAmerican macroeconomist Dean Baker asked various AI chatbots whether pension and hedge fund investment managers face perverse incentives when investing in AI-related companies. If they did not invest in companies that have far outperformed others in recent times, their performance would fall behind their peers, costing them bonuses and even their jobs.\n\nAnd if all AI stocks fell, they would not be penalised, as other fund managers had done likewise. AI agreed that asset managers would keep investing in AI even though their market performance did not make sense. They would continue such investments, as keeping their jobs required following the herd and “riding the wave”. Such perverse incentives may also induce similar behaviour among top executives at Amazon, Alphabet, Meta, Microsoft and Oracle.\n\nAll of them have “committed hundreds of billions of their companies’ capital to building data centres to support the AI producers, primarily OpenAI and Anthropic”. And what if AI companies have “over-invested” trillions in data centres with limited prospects of profitability? If this view of AI’s future is widely shared, it would make sense to stop building and cut losses.\n\nBut what if AI top executives still believe it is better to continue investing? Perhaps AI will eventually pay off. And if they stopped investing to cut their losses, they could also lose trillions, probably ending their careers.\n\nTherefore, they keep building data centres even if they suspect they are pouring in good money after bad. AI generally agrees that top executives are likely to continue investing. After the AI bubble bursts, it is likely there will be some obligatory investigations into how and why the AI boom became a dangerously unsustainable bubble until “business as usual” resumes.\n\nAmerican venture capitalist and economist William H Janeway notes the notion of an “AI speculative investment bubble” has recently been widely accepted. Since bubbles inevitably burst, fears are now rising that time is running out. Janeway warns that the AI industry’s heavy and still growing reliance on borrowed money risks triggering a major financial crisis. AI hyperscalers have to keep increasing profits to justify the still rising investments and borrowings.\n\nIf generative AI delivers productivity gains across a wide range of applications, the current frenzy may be remembered as a productive bubble. But it is unlikely these gains will be large and soon enough to justify the huge investments in AI infrastructure so far. Growing reliance on private credit to fund current data centre building, with lenders themselves borrowing from banks, implies the AI bubble is enmeshed with the financial system.\n\nThe AI bubble can still deflate gradually rather than burst abruptly. Therefore, slowing AI growth and data centre construction delays may actually be better for the economy.\n\nHowever, the risk of sudden collapse remains. The second Trump administration’s record so far generates broader concerns about how it is likely to handle an AI bust.\n\nThankfully, however, history reminds us that speculative bubbles may leave behind some valuable infrastructure in their wake despite bankrupting those financing them.\n\nJomo Kwame Sundaram is senior adviser at Khazanah Research Institute. A former economics professor, he was United Nations assistant secretary-general for economic development. He is a recipient of the Wassily Leontief Prize for Advancing the Frontiers of Economic Thought. Rachel Gong is associate director of research at the Khazanah Research Institute studying the intersections of digital technologies, society and policy.\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/827886"
-    },
-    {
       "id": "2026-12-05-154d43",
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "summary": "Financial institutions are extending due diligence timelines for AI data center loans across Asia as they assess compliance exposure under newly tightened US semiconductor export restrictions. The prolonged approval processes are creating working capital pressures for developers with committed construction schedules.",
@@ -744,6 +616,145 @@
       "why_zh": "针对Huang个人而非仅Nvidia公司的两党夹击，引发了半导体高管个人责任的阴影，可能抑制整个行业在AI芯片分销策略上的风险承担。东南亚和中东的数据中心运营商现在面临更严格的供应商尽职调查要求，因为任何最终受益所有权不清晰的设施都可能在美国新兴的高级计算know-your-customer框架下触发加强审查。",
       "content": "The US Senate Committee on Banking, Housing, and Urban Affairs spent Thursday hauling Nvidia Chief Executive Officer Jensen Huang over the coals as Democratic and Republican Senators questioned him about the potential diversion of Nvidia chips to China, and accused him of misleading the public.\n\nThe committee’s ranking member, Senator Elizabeth Warren, began by pointedly asked Huang about a November 2025 interview in which he said there was no evidence of chip diversion to China, even though, according to Warren, front-page news reports at the time said Nvidia chips were being funnelled into China.\n\n“Those chips were being smuggled into China and there is no way that you didn’t know that. You lied to the public and you lied to your investors,” said Warren.\n\nWarren then turned to a second, more recent interview. While Huang insisted throughout her questioning that he believed Megaspeed, a Singapore-based AI and cloud computing company, had not diverted chips to China, the senator pointed to comments he made to Bloomberg two months ago.\n\n“Megaspeed was one of your biggest customers, reportedly buying more than US$ 4.6 billion in Nvidia chips. Now, just two months ago, you insisted in a Bloomberg interview that there was no evidence of chips smuggling. You didn’t say, ‘I don’t know. There’s contradictory evidence. Maybe yes, maybe no. We performed an internal investigation. This is what we think.’ No, that’s not what you said. You said you had quote, ‘Studied all the deployments of our GPUs.’ That means where they ended up and you counted every one. You counted every one of those chips,” said Warren.\n\nShe followed this up by asking if the statement two months ago was a lie, or, if it was true, how many chips Nvidia sold to Megaspeed and which were deployed to China. To which Huang said the statement was not a lie and he continued to believe that Megaspeed had not diverted chips to China.\n\nHuang did however, concede that computers containing his company’s chips are smuggled into China, just not directly.\n\n“The important thing is to realize that the supply chain is very complicated. We sell chips to computer companies who assemble chips from our company among other companies, which is then sold to data centers or clouds. That supply chain is complicated and vast. Along the path, there are sources of leakages,” said Huang.\n\nLast week Bloomberg reported that Nvidia Blackwell chips had been installed by two Chinese firms at a data center linked to Alice Huang, the Chief Executive Officer of Megaspeed, with whom Jensen Huang had an affair. It’s unclear how the technology made it into the country. Serial numbers led Bloomberg to Gigabyte, which declined to say who it had sold them to, citing company policy. One of the two Chinese firms is said to have significant overlap with Megaspeed.\n\nThe committee’s chair, Senator Tim Scott, also pressed Huang on the Megaspeed reports, and the CEO again said, “I do not believe Megaspeed diverted chips to China.\n\nA common theme among senators was that Huang’s actions, particularly his affair with Alice Huang, had compromised national security. Huang revealed during questioning that his affair lasted from late 2024 to early 2026, during which time Nvidia placed Megaspeed on its stop ship list.\n\n“I think you sold out your country. You sold us out just to keep that stock market high. And maybe you weren’t looking at it and maybe it was unwillingly, maybe you didn’t actually do it on purpose, but you knew something was going on,” said Senator Ruben Gallego.\n\n“Didn’t ever just kind of click in your brain like this woman that I randomly met that all of a sudden has all this money and I’m one of the most powerful corporations in the world, and now you’re having an intimate affair with her. At no point did you, I don’t know, roll over and say like, ‘Hey, we just banned your company from buying chips. What’s going on there?’ Did you ever have a conversation about that?” Gallego asked the CEO, who responded, “I wasn’t made aware of them being on the stop ship until sometime later.”\n\nSenator Warren closed out the questioning by saying that the CEO’s conduct is why US citizens believe he and other tech giants shouldn’t be left to their own devices.\n\n“The American people are not delighted. It is appalling and it is outrageous and Congress is going to stop your company from endangering our national security,” Warren concluded.",
       "content_url": "https://w.media/huang-faces-bipartisan-grilling-over-nvidia-chips-smuggled-into-china/"
+    },
+    {
+      "id": "2026-12-05-49ef86",
+      "title": "Under fire in Washington, Nvidia's Huang finds sympathy in China",
+      "summary": "Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday drew sympathy from spectators in China who see him as an American technology titan being punished for his willingness to do business with their country.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "nvidia",
+        "geopolitics"
+      ],
+      "published_at": "2026-12-04T10:04:21Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828520",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "在华盛顿遭受抨击，NVIDIA黄仁勋在中国获得同情",
+      "content": "BEIJING (Dec 4): Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday drew sympathy from spectators in China who see him as an American technology titan being punished for his willingness to do business with their country.\n\nMany viewed Huang's harsh questioning as politically motivated because of his Chinese ties, tech analysts and observers said. But even if he emerges from the hearings with his reputation in China intact, the mounting pressure in Washington will make it difficult for him to capitalise on that goodwill, they said.\n\nHuang resigned as Nvidia CEO on November 12 after revelations of an affair with an alleged Chinese spy, as well as affairs with two coworkers.\n\nRemarkably, he was reinstated on November 23 at the urging of US President Donald Trump, who touted him as the mastermind behind the company that produces the computer chips central to the race to develop higher forms of artificial intelligence.\n\nStill, this week he testified publicly and privately for hours before Congress over accusations Nvidia failed to adequately prevent its advanced chips from reaching China in violation of US export controls.\n\nHuang's struggles illustrate in some sense the contradiction at the centre of the US-China relationship — the world's two biggest economies remain deeply tied through their massive trade in goods and services even as their geopolitical and technological competition drives them apart.\n\nHuang resonated with many Chinese because he was an American CEO who also \"advocated maintaining a degree of openness and commercial engagement with China,\" said Zichen Wang, deputy secretary-general at the Center for China and Globalization, a Beijing-based think tank.\n\n\"Yet even that limited engagement has come under increasing political attack in Washington.\"\n\nMany Chinese view US chip export controls as inherently wrong, reinforcing their sympathy with Huang over allegations of chip diversion, Wang said.\n\nHuang had an affair with Chinese businesswoman Alice Huang, a former controlling shareholder of Singaporean cloud firm Megaspeed, which is under US investigation for suspected Nvidia chip smuggling to China. The two are not related. Reuters has been unable to contact Alice for a comment while Megaspeed has said that it conducted \"lawful business.\"\n\nJensen Huang enjoys rock-star status in China, visiting Nvidia employees during Lunar New Year celebrations and mingling with fans in the streets. Nvidia still makes billions from selling lower-tier semiconductors into China, despite US restrictions on sales of its most advanced AI chips.\n\nChinese people view him as a \"symbol of success ... and a moderating force in the US-China rivalry,\" said Robert Wu, CEO of Shanghai-based data research firm Baiguan and a Chinese tech investor.\n\n\"Now everyone knows more about his personal life and indiscretions, but I don't think views of him have fundamentally changed.\"\n\nHuang's testimony became a top trending topic on Chinese social media platform Weibo this week, drawing numerous sympathetic comments.\n\n\"Ordinary people think he's being set up, and that the Americans are using his extramarital affair as an entry point to take him down,\" said Ren Yi, an influential Chinese political blogger known as \"Chairman Rabbit\", adding that many Chinese people dispute US allegations that Alice Huang was a spy.\n\nChina's government has made no official comment on the matter, though Guo Jiakun, a foreign ministry spokesperson, said on Friday China opposed \"politicising\" trade, security and scientific issues.\n\nThe congressional questioning also drew criticism from prominent Chinese media figures.\n\n\"Such a public hearing resembles not a place for reasoned debate, but a stage for chanting slogans,\" said Hu Xijin, former editor-in-chief of China's nationalist state-backed *Global Times* newspaper.\n\n\"In the lawmakers' view, publicly rebuking and humiliating top global tech executives is a source of glory.\"\n\nHuang's testimony on Thursday avoided directly criticising Beijing over sensitive issues including its treatment of Uyghur Muslims in Xinjiang and Chinese espionage activities in Taiwan, but acknowledged that the Chinese Communist Party posed a threat to US national security.\n\nChinese officials would likely understand the political pressures Huang faced in Washington, although the Communist Party remarks would \"almost certainly raise eyebrows in Beijing,\" said Alfredo Montufar-Helu, Beijing-based managing director at strategic advisory consultancy Ankura.\n\nWhile Chinese policymakers welcomed Huang's efforts to maintain commercial ties, they recognise that Nvidia's business interests are increasingly subordinate to Washington's national security priorities, said Han Shen Lin, China managing director at geopolitical consultancy The Asia Group.\n\nHuang argued during the hearing that US companies should be allowed to compete globally using older generations of chips rather than cede markets to Chinese rivals.\n\nBut mounting scrutiny in Washington could make it increasingly difficult for Huang to maintain the high-level engagement with Chinese leaders that he has cultivated over the years, Ankura's Montufar-Helu said.\n\n\"Even if those relationships still hold commercial value, the real issue is whether he will be able or willing to use them,\" he said.\n\n*Uploaded by Lam Seng Fatt* \n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828520"
+    },
+    {
+      "id": "2026-12-05-0ef065",
+      "title": "OpenAI revenue slowdown report fuels global AI sell-off",
+      "summary": "OpenAI is trailing a revenue goal set for the final quarter, The Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology’s pay-off may prove disappointing.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "investment",
+        "hyperscale",
+        "market"
+      ],
+      "published_at": "2026-12-04T08:07:09Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828497",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "title_zh": "OpenAI收入放缓报告引发全球AI抛售",
+      "content": "(Dec 4): OpenAI is trailing a revenue goal set for the final quarter, *The Wall Street Journal* reported, sparking a global slump in artificial intelligence (AI) stocks on concern the technology’s pay-off may prove disappointing.\n\nOpenAI’s revenue growth has stalled since the end of the third quarter, the *Journal* reported, citing people familiar with the matter. Much of that stemmed from sluggish debut for the latest GPT-6.2 model, the newspaper said. The company ended November with US$50 billion (RM209 billion) in a measure of annualised revenue — about 20% below its internal quarterly target, according to the report.\n\nShares of SoftBank Group Corp, a major OpenAI-backer, fell as much as 10% on Friday, reversing gains of as much as 15%. Chipmakers Samsung Electronics Co and SK Hynix Co slid more than 6%, leading the Kospi lower. Nasdaq 100 Index futures dropped 2.6% on concerns about the sustainability of the stock market’s recovery from a tumultuous November.\n\nInvestors have persistently raised questions about the longer-term ability of frontier labs like OpenAI and Anthropic PBC to keep profiting off their services. A deceleration in the growth of the industry’s biggest players would in turn reduce demand for the hardware essential to developing AI, such as the memory chips and accelerators that underpin all data centres.\n\nAt the same time, competition from Chinese players is on the rise: this week, Minimax Group Inc’s shares surged almost 50% after it released a new model to strong reviews, before paring gains. And Nvidia Corp, the company at the heart of the global AI frenzy, is reeling as its co-founder Jensen Huang endures scrutiny over alleged chip smuggling and an affair with a suspected Chinese spy.\n\n“The latest OpenAI revenue report appears to have reopened a wound that the market has barely had time to heal,” said Hebe Chen, a senior market analyst at Vantage Global Prime in Melbourne. The report is “providing another tangible piece of evidence for investors to question the sustainability of the AI boom”.\n\nConcerns persist over the sustainability of the so-called AI trade as investors question whether massive spending on data centres will generate sufficient returns.\n\nOpenAI is locked in a fierce battle with Anthropic to build advanced AI systems that draw in more business customers. The two companies have invested heavily in chips, data centres and talent, and have also moved to cut prices on some of their models.\n\nThe two lead a global industry that’s fuelled an unprecedented boom for the suppliers of computing hardware, including memory chip giants SK Hynix, Samsung and Micron Technology Inc.\n\n“Our enterprise revenue run rate doubled in the third quarter, our advertising business is scaling rapidly, and we are unlocking significant new commercial opportunities in areas like cybersecurity,” an OpenAI spokesperson said. “We are still in the very early stages of realising the economic potential of this technology.”\n\nBefore Friday’s sell-off, investors had begun rotating back into the AI trade after a turbulent month, marked by fears over funding and excessive capacity expansion, made valuations attractive. The midday reversal showed sentiment remained fragile, with stock prices swinging on the smallest negative headlines.\n\nOpenAI is currently working to raise US$20 billion in funding at a US$1.25 trillion valuation, after having previously set out to raise US$30 billion or more at a US$1.4 trillion valuation.\n\n“The whole sell-off on Wall Street throughout October and November was driven by fears that AI monetisation isn’t as strong as hoped, and that will lead to a pullback in investment and a flatter trajectory for future growth,” said Kyle Rodda, a senior analyst at Capital.com. The report on OpenAI “echoes those fears”.\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828497",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-05-c689db",
+      "title": "Data centre slowdown may hit contractors' order books from late 2027, says Kenanga",
+      "summary": "Kenanga Research forecasts that Malaysia's data center construction boom will crest by late 2027, with M&E contractors facing a sharp contraction in new awards as project pipelines thin. The warning follows a period of aggressive capacity expansion that has strained specialized engineering labor pools.",
+      "why_it_matters": "The projected downturn will test whether Malaysia's data center ecosystem can pivot to operational services and retrofit markets or faces a destructive cycle of contractor bankruptcies and skilled worker emigration. Developers with late-cycle commitments may exploit the buyer's market to renegotiate EPC terms, while early movers who locked in construction costs could see relative competitive advantages erode as oversupply pressures rental rates in Johor and greater KL.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data-center",
+        "capacity",
+        "investment",
+        "construction"
+      ],
+      "published_at": "2026-12-04T06:56:19Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828487",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Kenanga Research",
+        "Kenanga"
+      ],
+      "title_zh": "Kenanga称数据中心放缓可能从2027年底冲击承包商订单",
+      "summary_zh": "Kenanga Research预测，马来西亚的数据中心建设热潮将在2027年底达到顶峰，随着项目pipeline变薄，M&E承包商将面临新合同的大幅收缩。这一警告紧随一段激进产能扩张期，该时期已使专业工程劳动力池紧张。",
+      "why_zh": "预期的下行将考验马来西亚的数据中心生态系统能否转向运营服务和改造市场，或面临承包商破产和技术工人外流的破坏性周期。具有后期承诺的开发商可能利用买方市场重新谈判EPC条款，而锁定建设成本的早期进入者可能看到相对竞争优势被侵蚀，因为柔佛和大吉隆坡地区的供应过剩压力租金。",
+      "content": "KUALA LUMPUR (Dec 4): Malaysia's mechanical and electrical (M&E) contractors may face greater pressure on new contract wins from the second half of 2027 as uncertainty over data centre (DC) investments threatens future order book replenishment, according to Kenanga Research.\n\nThe research house, in a note, said existing secured projects should continue supporting near-term earnings, but a slowdown in Chinese-linked and US DC investments could weigh on contract flows and earnings growth beyond 2027.\n\nKenanga conducted a stress test on nine M&E companies under two scenarios: a slowdown in Chinese DC investments, and a broader slowdown involving both Chinese and US investments.\n\nUnder the first scenario, it assumed a 40% earnings reduction for exposure to Chinese DC projects. This would lower the sector's average forecast earnings growth from 22% to 20% for FY2026 to FY2028.\n\nUnder the second scenario, it applied an additional 10% earnings reduction to US DC exposure, bringing average earnings growth down further to 19%.\n\nThe research house said the slower growth would not necessarily translate into an outright earnings contraction.\n\nIt kept its FY2026 and FY2027 earnings forecasts unchanged, citing the visibility provided by existing order books. However, it expects the impact of weaker new contract flows to become more apparent from the second half of 2027.\n\nThe impact is also expected to vary among contractors depending on their customer base and business exposure.\n\nCompanies involved mainly in Tenaga Nasional Bhd's (KL:TENAGA) electricity infrastructure projects are relatively insulated from direct DC investment risks.\n\nHowever, contractors with greater exposure to DC projects could face tougher competition and pricing pressure as companies previously serving Chinese-linked customers compete for US-related contracts.\n\nFollowing the recent share price sell-off, the nine M&E stocks covered by Kenanga were trading at an average of 11 times forecast FY2028 earnings as at Dec 2, compared with 14.7 times in mid-October.\n\nKenanga said current valuations appeared to factor in a greater slowdown in earnings growth than its stress test suggested, although policy uncertainty and potential margin pressure warranted a more cautious approach.\n\nThe research house maintained its \"overweight\" call on the M&E sector but lowered its target price for Kee Ming Group Bhd (KL:KEEMING), Southern Cable Group Bhd (KL:SCGBHD) and Cheeding Holdings Bhd (KL:CHEEDING). It maintained its target price for Kawan Renergy Bhd (KL:KENERGY).\n\nKee Ming remains its top pick due to its diversified exposure to DCs, renewable energy and industrial projects, which provides alternative sources of contract opportunities.\n\nKenanga said it may revisit its valuations in 2027 when there is greater clarity on US policies and their impact on DC investments.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828487",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-05-041449",
+      "title": "Chinese-linked operators account for up to 41% of Malaysia's data centre capacity — Kenanga estimates",
+      "summary": "Kenanga Research's analysis identifies Chinese-linked operators as controlling a dominant share of Malaysia's pipeline, with the figure reaching 41% of total identified capacity. This concentration raises flags about supply chain dependencies and technology transfer sensitivities given escalating US-China semiconductor tensions.",
+      "why_it_matters": "Malaysia's emergence as a neutral-hosting alternative to Singapore now carries geopolitical complexity that could deter Western cloud providers and AI labs seeking supply chain assurance. If US restrictions tighten, Chinese-linked facilities may face chip procurement bottlenecks that cascade through Malaysia's construction and M&E contractor ecosystem, while non-Chinese operators could leverage the situation to capture premium tenants demanding provenance-verified infrastructure.",
+      "score": 90,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "china"
+      ],
+      "topics": [
+        "data-center",
+        "capacity",
+        "chips",
+        "geopolitics"
+      ],
+      "published_at": "2026-12-04T06:49:39Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828485",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Kenanga Research",
+        "Kenanga"
+      ],
+      "title_zh": "Kenanga估计：中资关联运营商占马来西亚数据中心容量高达41%",
+      "summary_zh": "Kenanga Research的分析指出，中国关联运营商控制着马来西亚pipeline中的主导份额，该数字达到已识别总容量的41%。鉴于中美半导体紧张局势升级，这种集中度引发了关于供应链依赖和技术转让敏感性的警示。",
+      "why_zh": "马来西亚作为新加坡替代中立托管地的崛起现在带有地缘政治复杂性，可能阻碍寻求供应链保障的西方云服务商和AI实验室。如果美国限制收紧，中国关联设施可能面临芯片采购瓶颈，波及马来西亚的建筑和M&E承包商生态系统，而非中国运营商则可利用这一形势吸引要求provenance验证基础设施的高端租户。",
+      "content": "KUALA LUMPUR (Dec 4): Chinese-linked operators account for as much as 41% of Malaysia's identified data centre capacity, highlighting the sector's potential exposure to tighter US restrictions on access to advanced chips, according to Kenanga Research.\n\nThe research house estimated that Chinese-linked operators account for about 22% of Malaysia's identified data centre capacity based on its assessment of 36 projects with a combined capacity of 7.42 gigawatts (GW).\n\nHowever, the figure could rise to 41% if all Singapore-based operators are classified as Chinese-linked, reflecting uncertainty over the ultimate customers of these facilities.\n\nUnder this broader classification, Chinese-linked projects account for about 3GW of capacity, compared with 1.98GW, or 27%, linked to US operators.\n\nIn a research note, Kenanga said the estimates were based on available information about project tenants and operators, with the higher figure representing a more conservative assessment.\n\nThe exposure comes amid tighter US rules on remote access to advanced chips, which could affect data centres providing computing services to China-headquartered companies.\n\nUnder the new rules, affected data centres have 90 days from Nov 19 to obtain a US licence to continue providing significant computing power to Chinese companies.\n\nMalaysia has also indicated that local operators using US chips must comply with the regulations.\n\n“If they want to operate in Malaysia using chips from the US, they have to follow those regulations here in Malaysia,” Deputy Investment, Trade and Industry Minister Sim Tze Tzin told the Dewan Negara on Monday.\n\nHowever, Kenanga cautioned that the estimated 41% exposure does not mean the same proportion of data centre demand is at risk.\n\nIt said project progress would depend on individual customers' funding, access to computing equipment and existing contractual commitments.\n\nMeanwhile, the research house said US President Donald Trump's proposal to tax American companies building data centres overseas could also affect investment decisions.\n\nHowever, it estimated that only about 36% of overseas US hyperscaler capacity could potentially be relocated to the US, as latency requirements, regulatory restrictions and domestic power constraints could limit the move.\n\nApplying this estimate to Malaysia's identified data centre capacity suggests about 10% of the country's pipeline could potentially be affected by US reshoring.\n\nKenanga said a slowdown in overseas investment was possible, but a complete withdrawal by US hyperscalers was less likely given the operational constraints involved.\n\nThe research house expects greater clarity on the impact of US policies in 2027.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828485",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-05-81cb33",
@@ -912,6 +923,36 @@
       "title_zh": "Arvica计划在Swanbank建设液冷AI数据中心",
       "content": "Fri, 4th Dec 2026 (Today)\nArvica Cloud is advancing plans for a liquid-cooled AI data centre in Swanbank, in South East Queensland, with a current planning target of about 2.2 megawatts of IT capacity.\n\nThe Australian AI infrastructure company has progressed power connection planning and completed a pre-lodgement meeting with Ipswich City Council. It is now undertaking technical work for a development application while opening discussions with GPU cloud operators, enterprises and infrastructure customers.\n\nThe proposed site, near Ipswich and Brisbane, is aimed at organisations seeking dedicated computing environments or facilities to house their own AI hardware. The 2.2 MW figure refers to planned IT load rather than total grid demand, which would also cover cooling and other supporting systems.\n\nFormal approvals and grid connection arrangements remain subject to regulatory and utility processes. The current target for operations is early 2028, subject to site readiness, engineering, approvals, construction and commissioning.\n\n### Planning Progress\n\nPreliminary feedback from the council on the planning pathway was constructive. The project remains a proposed development, and Arvica's latest planning target replaces the phased-capacity description outlined earlier.\n\nThe facility is being designed around the electrical and thermal demands of newer AI infrastructure. High-density GPU systems require design work across electrical input, cooling interfaces, equipment dimensions, weight, networking and maintenance access, rather than being treated like standard server deployments.\n\nDirect-to-chip liquid cooling is central to the design. In this setup, cooling liquid removes heat from cold plates attached to components, while coolant distribution equipment links the technology cooling system to the site's heat rejection system.\n\nAir cooling would still be needed for equipment and components that do not move all heat through the liquid circuit. Supported rack densities, cooling conditions and electrical configurations would be determined by actual equipment requirements rather than assumptions based on a single GPU model or reference design.\n\n### Customer Models\n\nThe project is intended to serve two markets: enterprises seeking dedicated GPU computing capacity, and organisations that own or procure their own GPU systems but need a facility to house and operate them.\n\nUnder a colocation model, customers would retain ownership of their equipment, while the facility would provide the electrical, cooling, connectivity and physical infrastructure agreed in the deployment design. Commercial arrangements would depend on the system involved, its power requirements, operational responsibilities, support needs and the service term.\n\nAlongside the Swanbank proposal, Arvica is developing an enterprise GPU cloud business around dedicated nodes and multi-node clusters. NVIDIA Blackwell-generation B300 systems form part of its enterprise enquiry offering, with exact configurations, delivery windows, deployment locations, network designs and commercial terms to be confirmed through individual written proposals.\n\n### Hardware Demands\n\nArvica is also assessing infrastructure needs for later generations of AI hardware, including rack-scale systems and Rubin-generation platforms. The shift towards more integrated GPU systems means equipment procurement and facility design need closer coordination.\n\nCustomers considering future integrated racks should establish the original equipment manufacturer configuration, power and coolant requirements, network interfaces, installation arrangements and acceptance criteria before making binding commitments. Support for any specific equipment at Swanbank would still depend on engineering verification.\n\nJim Wang, of Arvica Cloud, said customer discussions need to start early because infrastructure planning for AI deployments spans several technical areas. \"Customers looking at high-density AI infrastructure need to plan their power, cooling, networking and deployment requirements together. Our objective is to make those discussions possible early, so that the facility design can respond to the needs of the systems customers actually intend to deploy,\" Wang said.\n\nExpressions of interest are open to enterprises, GPU cloud operators and infrastructure customers, but enquiries are non-binding and do not guarantee hardware allocation or reserved operating capacity.",
       "content_url": "https://datacenternews.asia/story/arvica-plans-liquid-cooled-ai-data-centre-in-swanbank"
+    },
+    {
+      "id": "2026-12-05-22abbd",
+      "title": "My Say: AI data centres: Local damage, world threat",
+      "summary": "Mass local opposition to artificial intelligence (AI) data centres influenced the US midterm elections. Perverse incentives have driven speculative investments to build more despite poor returns so far. Worse, financing investments using loans risks causing a major financial crisis.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "data-center",
+        "ai",
+        "power",
+        "regulation"
+      ],
+      "published_at": "2026-12-04T03:30:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/827886",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "我的观点：AI数据中心：本地损害，全球威胁",
+      "content": "This article first appeared in Forum, The Edge Malaysia Weekly on November 30, 2026 - December 6, 2026\n\nMass local opposition to artificial intelligence (AI) data centres influenced the US midterm elections. Perverse incentives have driven speculative investments to build more despite poor returns so far. Worse, financing investments using loans risks causing a major financial crisis.\n\nThe massive computing demands of AI requiring hyperscale data centres have grown rapidly over the last decade, greatly exceeding traditional storage cloud providers for general web hosting or standard information technology.\n\nThe number of such data centres worldwide has nearly tripled, with most in the US, but local opposition has slowed plans to build more. It is unclear how many data centres are being built, as details are often withheld, even from governments. AI data centres in the US have been very unpopular with local communities. They are noisy and ugly, draining energy and water resources, with most profits going to the mainly US companies building them.\n\nThey use much electricity, straining electricity grids and driving up electricity prices. Data centres largely run on fossil fuels, exacerbating greenhouse gas emissions and planetary heating. Data centres need a huge amount of freshwater to prevent overheating. Yet, more are being built despite spreading droughts and water stress.\n\nThere are also other significant health and environmental concerns that promoters hide, claiming modern data centres use “closed-loop systems” reducing their adverse impacts. Governments claim they create employment, although only a small fraction of promised jobs have materialised. Unsurprisingly, there is growing local opposition to AI data centres worldwide. After meeting with China’s President Xi Jinping following the midterms, US President Donald Trump threatened tough measures against building data centres abroad, deeming their US presence necessary to maintain US dominance.\n\nAmerican macroeconomist Dean Baker asked various AI chatbots whether pension and hedge fund investment managers face perverse incentives when investing in AI-related companies. If they did not invest in companies that have far outperformed others in recent times, their performance would fall behind their peers, costing them bonuses and even their jobs.\n\nAnd if all AI stocks fell, they would not be penalised, as other fund managers had done likewise. AI agreed that asset managers would keep investing in AI even though their market performance did not make sense. They would continue such investments, as keeping their jobs required following the herd and “riding the wave”. Such perverse incentives may also induce similar behaviour among top executives at Amazon, Alphabet, Meta, Microsoft and Oracle.\n\nAll of them have “committed hundreds of billions of their companies’ capital to building data centres to support the AI producers, primarily OpenAI and Anthropic”. And what if AI companies have “over-invested” trillions in data centres with limited prospects of profitability? If this view of AI’s future is widely shared, it would make sense to stop building and cut losses.\n\nBut what if AI top executives still believe it is better to continue investing? Perhaps AI will eventually pay off. And if they stopped investing to cut their losses, they could also lose trillions, probably ending their careers.\n\nTherefore, they keep building data centres even if they suspect they are pouring in good money after bad. AI generally agrees that top executives are likely to continue investing. After the AI bubble bursts, it is likely there will be some obligatory investigations into how and why the AI boom became a dangerously unsustainable bubble until “business as usual” resumes.\n\nAmerican venture capitalist and economist William H Janeway notes the notion of an “AI speculative investment bubble” has recently been widely accepted. Since bubbles inevitably burst, fears are now rising that time is running out. Janeway warns that the AI industry’s heavy and still growing reliance on borrowed money risks triggering a major financial crisis. AI hyperscalers have to keep increasing profits to justify the still rising investments and borrowings.\n\nIf generative AI delivers productivity gains across a wide range of applications, the current frenzy may be remembered as a productive bubble. But it is unlikely these gains will be large and soon enough to justify the huge investments in AI infrastructure so far. Growing reliance on private credit to fund current data centre building, with lenders themselves borrowing from banks, implies the AI bubble is enmeshed with the financial system.\n\nThe AI bubble can still deflate gradually rather than burst abruptly. Therefore, slowing AI growth and data centre construction delays may actually be better for the economy.\n\nHowever, the risk of sudden collapse remains. The second Trump administration’s record so far generates broader concerns about how it is likely to handle an AI bust.\n\nThankfully, however, history reminds us that speculative bubbles may leave behind some valuable infrastructure in their wake despite bankrupting those financing them.\n\nJomo Kwame Sundaram is senior adviser at Khazanah Research Institute. A former economics professor, he was United Nations assistant secretary-general for economic development. He is a recipient of the Wassily Leontief Prize for Advancing the Frontiers of Economic Thought. Rachel Gong is associate director of research at the Khazanah Research Institute studying the intersections of digital technologies, society and policy.\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/827886",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-05-a92631",
