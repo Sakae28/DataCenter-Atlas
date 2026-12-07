@@ -1,0 +1,206 @@
+{
+  "type": "weekly",
+  "period": "2026-W49",
+  "date_range": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "generated_at": "2026-12-07T10:06:22Z",
+  "complete": false,
+  "stats": {
+    "stories": 164,
+    "sources": 13,
+    "days": 7,
+    "read_minutes": 3
+  },
+  "title": "Export controls reshape APAC data center build-out",
+  "lede": "US semiconductor export restrictions dominated the APAC data center landscape this week, triggering financing tightening, supply chain realignments, and intensified congressional scrutiny of Nvidia. Malaysia moved to formally enforce American rules on chip usage in its data centers while Chinese cloud giants redirected capital toward domestic semiconductors. The regulatory pressure compounded existing power constraints across the region, with Japan steering development toward surplus-generation zones, Thailand facing a 10GW shortfall pushing projects off-grid, and Singapore's aging facilities confronting mandatory efficiency upgrades. Despite the friction, expansion continued: AirTrunk unveiled a $20 billion Japan roadmap beyond Tokyo and Osaka, GS Group broke ground on a 2.4 GW Korean AI complex, and Vietnam saw two hyperscale groundbreakings in Ho Chi Minh City.",
+  "themes": [
+    {
+      "heading": "US export controls tighten across Asia",
+      "narrative": "Washington's expanded semiconductor restrictions rippled through APAC financing and operations this week. Malaysia formally committed to enforcing US rules on advanced chips in data centers, while regional banks began applying stricter underwriting standards to AI infrastructure loans due to compliance uncertainty. Nvidia faced subpoenas from the US Department of Justice regarding alleged chip smuggling through distributor Megaspeed, and CEO Jensen Huang endured extensive congressional testimony over diversion allegations.",
+      "story_ids": [
+        "2026-12-04-ed1b47",
+        "2026-11-30-77b7ea",
+        "2026-12-02-29aef0",
+        "2026-12-02-f15c8c",
+        "2026-12-05-55e992",
+        "2026-12-05-154d43",
+        "2026-11-30-9d679f"
+      ],
+      "heading_zh": "美国出口管制在亚洲收紧",
+      "narrative_zh": "华盛顿扩大半导体限制的影响本周波及亚太地区的融资和运营。马来西亚正式承诺在数据中心执行美国先进芯片规则，而地区银行因合规不确定性开始对AI基础设施贷款采用更严格的承销标准。Nvidia因被指控通过分销商Megaspeed走私芯片而收到美国司法部的传票，CEO Jensen Huang就芯片转移指控接受了长时间的国会质询。"
+    },
+    {
+      "heading": "China pivots to domestic AI silicon",
+      "narrative": "Chinese technology firms accelerated their shift away from Nvidia hardware as US curbs hardened. Tencent, Alibaba, and ByteDance reallocated portions of their 2027 capital expenditure toward domestic chip suppliers. Huawei Cloud began globally renting its Ascend 950 GPU clusters as an alternative to restricted Nvidia products, while Chinese AI companies broadly scrambled to secure local semiconductors for both training and inference workloads.",
+      "story_ids": [
+        "2026-12-02-a8ed52",
+        "2026-12-04-746d63",
+        "2026-12-05-8e246d"
+      ],
+      "heading_zh": "中国转向国产AI芯片",
+      "narrative_zh": "随着美国限制收紧，中国科技企业加速摆脱Nvidia硬件。腾讯、阿里巴巴和字节跳动将部分2027年资本支出重新分配给国内芯片供应商。华为云开始在全球出租其Ascend 950 GPU集群，作为受限Nvidia产品的替代方案，而中国AI企业则普遍争相为训练和推理工作负载 securing 本地半导体。"
+    },
+    {
+      "heading": "Power constraints reshape deployment geography",
+      "narrative": "Electricity availability emerged as the decisive factor in APAC data center siting decisions. Japan's government explicitly directed new facilities toward power-rich regions rather than constrained urban centers. Thailand's approximately 10GW grid shortfall forced developers toward off-grid generation. Australia saw multiple proposals integrating dedicated power plants with compute infrastructure, including Skylab's revised 1.2GW project with up to 840MW of gas-fired backup.",
+      "story_ids": [
+        "2026-12-02-90943d",
+        "2026-12-04-2573eb",
+        "2026-12-04-d90edd",
+        "2026-12-01-35d503"
+      ],
+      "heading_zh": "电力限制重塑部署地理格局",
+      "narrative_zh": "电力可用性成为亚太地区数据中心选址的决定性因素。日本政府明确指示新设施向电力充裕地区而非受限城市中心布局。泰国约10GW的电网缺口迫使开发商转向离网发电。澳大利亚出现多个将专用电厂与计算基础设施整合的提案，包括Skylab修订后的1.2GW项目，配备最高840MW的燃气备用电源。"
+    },
+    {
+      "heading": "Southeast Asia builds despite headwinds",
+      "narrative": "Construction activity persisted across ASEAN markets even as regulatory and power challenges mounted. Vietnam hosted dual groundbreakings for the StarMason hyperscale campus in Ho Chi Minh City. Malaysia raised connection charges more than tenfold and imposed renewable energy mandates on new projects. Singapore's existing facilities faced a 2027 efficiency reckoning under the Digital Infrastructure Act, while the city-state received US praise for its AI governance alignment.",
+      "story_ids": [
+        "2026-12-04-69761d",
+        "2026-12-04-23090a",
+        "2026-12-04-7ec233",
+        "2026-12-02-a74ae4",
+        "2026-12-01-3a67cd"
+      ],
+      "heading_zh": "东南亚在逆风下继续建设",
+      "narrative_zh": "尽管监管和电力挑战加剧，东盟市场的建设活动仍在持续。越南为胡志明市的StarMason hyperscale园区举办了双重奠基仪式。马来西亚将接入费用提高逾十倍，并对新项目施加可再生能源强制要求。新加坡现有设施面临2027年《数字基础设施法》下的效率大考，同时该城邦因AI治理与美国保持一致而获得美方赞赏。"
+    },
+    {
+      "heading": "Korea and Japan advance mega-projects",
+      "narrative": "Northeast Asia saw significant capital commitments to AI infrastructure. GS Group began construction on a 2.4 GW AI data center complex in Donghae, South Korea, with total project costs reaching KRW 30 trillion. Keppel secured kt cloud as anchor tenant for a 60 MW facility in Ansan. AirTrunk announced plans to invest approximately $20 billion in Japanese developments beyond its existing Tokyo and Osaka footprint, representing the majority of its $30 billion expansion roadmap.",
+      "story_ids": [
+        "2026-11-30-3b45fc",
+        "2026-12-01-38abdc",
+        "2026-12-04-159639"
+      ],
+      "heading_zh": "韩国和日本推进mega-projects",
+      "narrative_zh": "东北亚地区对AI基础设施作出重大资本承诺。GS Group开始在韩国东海建设2.4 GW AI数据中心综合体，项目总成本达30万亿韩元。Keppel secured kt cloud作为安山市60 MW设施的锚定租户。AirTrunk宣布计划在日本现有东京和大阪布局之外投资约200亿美元进行开发，这占其300亿美元扩张路线图的大部分。"
+    },
+    {
+      "heading": "Nvidia supply chain under dual pressure",
+      "narrative": "Nvidia and its suppliers navigated simultaneous demand surges and regulatory constraints. AWS committed to deploying two million additional Nvidia GPUs globally over two years, while Nvidia's own suppliers operated at maximum capacity to fulfill orders under new licensing requirements. Japanese substrate manufacturer Ibiden committed $12.5 billion to expand AI chip packaging capacity. MediaTek, backed by Nvidia investment, sought a $1.4 billion loan to fund custom AI chip design expansion.",
+      "story_ids": [
+        "2026-12-02-3d73c6",
+        "2026-12-02-0255bc",
+        "2026-11-30-2acb2f",
+        "2026-11-30-3affde"
+      ],
+      "heading_zh": "Nvidia供应链面临双重压力",
+      "narrative_zh": "Nvidia及其供应商在需求激增和监管限制的双重压力下艰难前行。AWS承诺在两年内全球部署200万颗额外Nvidia GPU，而Nvidia自身供应商则在新的许可要求下以最大产能履行订单。日本基板制造商Ibiden承诺投入125亿美元以扩大AI芯片封装产能。获得Nvidia投资的MediaTek寻求14亿美元贷款，为其定制AI芯片设计扩张提供资金。"
+    }
+  ],
+  "project_milestones": [
+    {
+      "project_id": "firmus-tasmania-tasmanian-data-centre-site",
+      "name": "Tasmanian data centre site",
+      "operator": "Firmus",
+      "date": "2026-11-30",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": null,
+      "change": "First tracked as under construction",
+      "story_id": "2026-11-30-8c9ad5"
+    },
+    {
+      "project_id": "digital-edge-johor-campus",
+      "name": "Digital Edge: Johor Campus",
+      "operator": "Digital Edge",
+      "date": "2026-12-02",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "on_hold",
+      "prev_status": null,
+      "change": "First tracked as on hold",
+      "story_id": "2026-12-02-62adcd"
+    },
+    {
+      "project_id": "satport-infrastructure-dubbo-pivotel-dubbo-teleport-facility",
+      "name": "Pivotel Dubbo Teleport Facility",
+      "operator": "SatPort Infrastructure",
+      "date": "2026-12-02",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-02-93c860"
+    },
+    {
+      "project_id": "sb-energy-300mw-data-center",
+      "name": "SB Energy 300MW Data Center",
+      "operator": "SB Energy",
+      "date": "2026-12-02",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": null,
+      "change": "First tracked as under construction",
+      "story_id": "2026-12-02-53fd2c"
+    },
+    {
+      "project_id": "bridge-data-centres-johor-campuses",
+      "name": "Bridge Data Centres Johor Campuses",
+      "operator": "Bridge Data Centres",
+      "date": "2026-12-04",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-12-04-73141f"
+    },
+    {
+      "project_id": "cdc-hazelmere-data-centre",
+      "name": "CDC Hazelmere Data Centre",
+      "operator": "CDC Data Centres",
+      "date": "2026-12-04",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "cancelled",
+      "prev_status": null,
+      "change": "First tracked as cancelled",
+      "story_id": "2026-12-04-99bdf0"
+    },
+    {
+      "project_id": "anthropic-brisbane-data-center",
+      "name": "Anthropic Brisbane Data Center",
+      "operator": "Anthropic",
+      "date": "2026-12-04",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "on_hold",
+      "prev_status": null,
+      "change": "First tracked as on hold",
+      "story_id": "2026-12-04-c74c3b"
+    },
+    {
+      "project_id": "ho-chi-minh-city-starmason-saigon-hi-tech-park-campus",
+      "name": "StarMason Saigon Hi-Tech Park Campus",
+      "operator": "StarMason",
+      "date": "2026-12-04",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": null,
+      "change": "First tracked as under construction",
+      "story_id": "2026-12-04-23090a"
+    },
+    {
+      "project_id": "arvica-swanbank-swanbank-data-centre",
+      "name": "Swanbank data centre",
+      "operator": "Arvica",
+      "date": "2026-12-05",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-05-501b1b"
+    }
+  ],
+  "title_zh": "出口管制重塑APAC数据中心建设格局",
+  "lede_zh": "本周，美国半导体出口限制主导了亚太数据中心格局，引发融资收紧、供应链重新调整，以及对Nvidia的国会审查加剧。马来西亚正式采取行动，在其数据中心执行美国芯片使用规则，而中国云巨头则将资本转向国内半导体。监管压力加剧了该地区现有的电力限制，日本将开发引向电力盈余区域，泰国面临10GW电力缺口迫使项目脱离电网，新加坡的老旧设施则面临强制性能效升级。尽管存在摩擦，扩张仍在继续：AirTrunk公布了超越东京和大阪的200亿美元日本路线图，GS Group在韩国破土动工一座2.4 GW的AI"
+}

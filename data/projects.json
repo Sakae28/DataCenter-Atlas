@@ -105837,7 +105837,90 @@
       "first_seen": "2026-12-05",
       "last_updated": "2026-12-05",
       "seed": false
+    },
+    {
+      "id": "aws-negeri-sembilan-data-center",
+      "name": "AWS Negeri Sembilan Data Center",
+      "operator": "AWS",
+      "region": "southeast-asia",
+      "country": "Malaysia",
+      "city": "Negeri Sembilan",
+      "capacity_mw": 114,
+      "status": "operational",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": "114 MW solar PPA with Solarvest Holdings; 20-year term; 100% renewable via Malaysia's Corporate Renewable Energy Supply Programme",
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "operational",
+          "date": "2026-12-07",
+          "story_id": "2026-12-07-f1f231"
+        }
+      ],
+      "story_ids": [
+        "2026-12-07-f1f231"
+      ],
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "seed": false,
+      "capacity_note": "power supply capacity via PPA"
+    },
+    {
+      "id": "arvica-cloud-queensland-queensland-ai-hub",
+      "name": "Queensland AI Hub",
+      "operator": "Arvica Cloud",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Queensland",
+      "capacity_mw": null,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": "USD $28m backing",
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-07",
+          "story_id": "2026-12-07-e2e5e7"
+        }
+      ],
+      "story_ids": [
+        "2026-12-07-e2e5e7"
+      ],
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "seed": false
     }
   ],
-  "updated_at": "2026-12-06T09:37:12Z"
+  "updated_at": "2026-12-07T10:05:34Z"
 }

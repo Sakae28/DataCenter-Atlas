@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T09:56:36Z",
+  "hot": [
+    "2026-12-07-2c8d09",
+    "2026-12-07-f1f231",
+    "2026-12-07-a4b95f",
+    "2026-12-07-814ca7",
+    "2026-12-07-cd4a98"
+  ],
+  "stories": [
+    {
+      "id": "2026-12-07-8bd33c",
+      "title": "Failed float doesn't stop Firmus' Beresford Christmas bash",
+      "summary": "As tightening budgets and rolling redundancies drive many corporates to trade open-bar Christmas parties for quiet team lunches, one company isn’t letting a bruising year dampen its holiday spirit.",
+      "why_it_matters": "",
+      "score": 45,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "investment",
+        "valuation",
+        "neocloud"
+      ],
+      "published_at": "2026-12-07T09:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/rear-window/failed-float-doesn-t-stop-firmus-beresford-christmas-bash-20261207-p61kfb",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Firmus"
+      ],
+      "title_zh": "IPO失败未能阻止Firmus举办Beresford圣诞派对",
+      "content": "As tightening budgets and rolling redundancies drive many corporates to trade open-bar Christmas parties for quiet team lunches, one company isn’t letting a bruising year dampen its holiday spirit.\n\nData centre hopeful Firmus held its end-of-year bash on Friday night at The Beresford, **Justin Hemmes**’ pub-slash-nightclub in Sydney’s Surry Hills. We’re told it was a rather large party, and expensive too.\n\nLoading...",
+      "content_url": "https://www.afr.com/rear-window/failed-float-doesn-t-stop-firmus-beresford-christmas-bash-20261207-p61kfb"
+    },
+    {
+      "id": "2026-12-07-2c8d09",
+      "title": "Firmus investors slash neocloud valuation by as much as 60pc",
+      "summary": "Investors in Australian neocloud operator Firmus have dramatically reduced the company's valuation by up to 60%, reflecting broader market skepticism about the sustainability of GPU cloud business models amid tightening chip export controls and competitive pressures.",
+      "why_it_matters": "The valuation collapse signals that capital markets are repricing AI infrastructure exposure, with particular severity for second-tier GPU cloud providers dependent on Nvidia hardware and speculative customer contracts. This tightening of venture and growth equity availability will force neocloud operators toward asset-light models or strategic acquisitions by hyperscalers, consolidating market power among AWS, Microsoft, and Google in APAC's AI compute layer.",
+      "score": 85,
+      "heat": 2,
+      "regions": [
+        "australia",
+        "global"
+      ],
+      "topics": [
+        "investment",
+        "valuation",
+        "neocloud",
+        "financing"
+      ],
+      "published_at": "2026-12-07T05:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/markets/equity-markets/firmus-investors-slash-neocloud-valuation-by-as-much-as-60pc-20261207-p61kb4",
+          "type": "html-list"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828724",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Firmus",
+        "Microsoft",
+        "Meta Platforms",
+        "Anthropic"
+      ],
+      "title_zh": "Firmus投资者将neocloud估值大幅削减60%",
+      "summary_zh": "Australian neocloud运营商Firmus的投资者已将公司估值大幅削减高达60%，反映了在chip export controls收紧和竞争压力之下，市场对GPU cloud商业模式可持续性的更广泛怀疑。",
+      "why_zh": "估值崩溃表明资本市场正在重新定价AI infrastructure敞口，对于依赖Nvidia硬件和投机性客户合同的二线GPU cloud提供商尤为严重。这种venture和growth equity可用性的收紧将迫使neocloud运营商转向asset-light模式或被hyperscalers战略收购，在APAC的AI compute层巩固AWS、Microsoft和Google的市场力量。",
+      "content": "Firmus investors have started to slash the value of their stake in the data centre developer by as much as 60 per cent as fund managers grapple with the fallout from the spectacular collapse of its planned $44 billion listing on the Australian sharemarket.\n\nOne local manager, who spoke on the condition of anonymity, said they now valued Firmus at $6 billion, or $92 a share. The firm previously valued the neocloud at $15 billion, in line with a private funding round in August, when it raised $US2 billion ($3 billion) at about $230 a share.\n\nLoading...",
+      "content_url": "https://www.afr.com/markets/equity-markets/firmus-investors-slash-neocloud-valuation-by-as-much-as-60pc-20261207-p61kb4"
+    },
+    {
+      "id": "2026-12-07-814ca7",
+      "title": "Koc to acquire Güntner in US$1.8 bil data centre cooling bet",
+      "summary": "Turkey's Koc Holding has agreed to acquire a controlling stake in German cooling systems manufacturer Güntner Group GmbH in a transaction valuing the company at €1.69 billion, marking a major strategic bet on thermal management infrastructure for data centers.",
+      "why_it_matters": "The acquisition reflects intensifying industrial consolidation around data center cooling as power densities from AI GPU clusters render traditional air-cooling obsolete. Koc gains a platform to expand Güntner's APAC presence where liquid and immersion cooling demand is growing fastest, while incumbent cooling vendors face pressure to demonstrate AI-era relevance or become acquisition targets for infrastructure funds and industrial conglomerates seeking exposure to data center growth.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "cooling",
+        "investment",
+        "acquisition",
+        "infrastructure"
+      ],
+      "published_at": "2026-12-07T08:13:36Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828746",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Koc Holding",
+        "Güntner Group"
+      ],
+      "title_zh": "Koc收购Güntner，押注18亿美元data centre cooling市场",
+      "summary_zh": "土耳其Koc Holding已同意收购德国cooling systems制造商Güntner Group GmbH的控股权，交易估值为€1.69 billion，标志着对data center thermal management infrastructure的重大战略押注。",
+      "why_zh": "此次收购反映了围绕data center cooling的工业整合加剧，因为AI GPU集群的power density使传统air-cooling变得过时。Koc获得了一个平台来扩大Güntner在APAC的业务，那里的liquid和immersion cooling需求增长最快，而incumbent cooling供应商则面临压力，需要证明其在AI时代的相关性，否则可能成为寻求data center增长敞口的基础设施基金和工业集团的收购目标。",
+      "content": "The Turkish conglomerate reached an agreement with Güntner’s owner, the century-old German engineering group A-HEAT Allied Heat Exchange Technology AG, according to a statement Monday. Koc will own a 75% interest in Güntner after the deal, while A-HEAT will hold the remainder.\n\n*Bloomberg News* reported earlier this month that Koc was in talks on a deal, one of the largest outbound acquisitions on record by a Turkish company. Based in Fürstenfeldbruck near Munich, Güntner makes air coolers and other so-called heat exchange solutions for sectors including digital infrastructure.\n\nDemand for cooling systems is soaring amid the global buildout of data centres, which require the apparatus to ensure that servers and hardware can operate safely. Güntner’s revenue for the 2026 financial year is expected to grow by more than 30% to €920 million, with a substantial portion coming from the Americas, according to the statement.\n\nThe German company operates manufacturing hubs in Brazil, Indonesia, Hungary, Mexico and Romania, employing a total of nearly 7,000 people.\n\nMorgan Stanley, Mitsubishi UFJ Financial Group Inc and ING Group NV are helping to provide a €650 million loan to fund the acquisition, an exchange filing shows. The deal is expected to be completed in the first half of 2027.\n\n*Uploaded by Liza Shireen Koshy*",
+      "content_url": "https://theedgemalaysia.com/node/828746"
+    },
+    {
+      "id": "2026-12-07-cd4a98",
+      "title": "Valuation reset: Defensive stocks and selective bargains in focus",
+      "summary": "Heightened risk aversion across global markets has been amplified by political developments including the US Democratic Party's midterm election gains, with the party's commitment to reviewing national data center expansion plans triggering significant selling pressure across artificial intelligence infrastructure equities.",
+      "why_it_matters": "The market reaction to a non-binding political pledge reveals how sensitive AI infrastructure valuations have become to regulatory uncertainty, with institutional investors now pricing in tail risks of federal moratoriums or environmental restrictions on data center construction. This volatility will increase the cost of equity financing for data center REITs and development platforms, potentially slowing the US expansion that has been absorbing global GPU supply and redirecting investment toward APAC markets with more stable policy environments—if those markets can demonstrate sufficient power and land availability.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "regulation",
+        "investment",
+        "politics",
+        "ai"
+      ],
+      "published_at": "2026-12-07T06:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828027",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "估值重置：防御性股票和精选价值股成为焦点",
+      "summary_zh": "全球市场的risk aversion加剧，因包括美国民主党在中期选举中获胜在内的政治发展而放大，该党承诺审查国家data center expansion计划，引发了AI infrastructure股票的大量抛售压力。",
+      "why_zh": "市场对非约束性政治承诺的反应揭示了AI infrastructure估值对监管不确定性变得多么敏感，机构投资者现在正在定价federal moratoriums或environmental restrictions on data center construction的尾部风险。这种波动性将增加data center REITs和开发平台的股权融资成本，可能减缓一直在吸收全球GPU供应的美国扩张，并将投资重定向向政策环境更稳定的APAC市场——如果这些市场能够证明有足够的电力和土地可用性。",
+      "content": "This article first appeared in Capital, The Edge Malaysia Weekly on November 30, 2026 - December 6, 2026\n\nDAMPENED risk appetite has weighed on global markets amid a series of major developments, including a major setback for President Donald Trump’s party in the US midterm elections. The Democrats’ pledge to review the country’s data centre (DC) expansion plans triggered a sell-off in artificial intelligence (AI)-linked stocks worldwide, as investors grew increasingly concerned over the sustainability of massive AI-related capital expenditure.\n\nThis was followed by the Nvidia fallout, which saw its co-founder and CEO Jensen Huang ousted from the chipmaker’s board over allegations that advanced AI chips had been discreetly diverted to China, adding to investor concerns over the outlook for AI players.\n\nMeanwhile, Washington’s tightening of chip export controls, citing the risk of advanced computing products being diverted to unauthorised end users, and the US Commerce Department’s blacklisting of several firms across Malaysia, Singapore, Indonesia and Thailand have added yet another layer of uncertainty, particularly for the regional semiconductor supply chain.\n\nFurther unsettling markets are reports that the US will move to impose fresh tariffs on goods from 14 major trading partners, including Malaysia, China and the European Union. The development led to another wave of selling across global markets, erasing much of the relief rally that had followed Huang’s surprise return as Nvidia CEO.\n\nThe Trump administration has said the proposed tariffs are aimed at addressing what it describes as structural excess industrial capacity among major trading partners. China is expected to face the highest tariff rate of 20%, with Washington accusing Beijing of flooding global markets with cheap exports.\n\nMalaysia faces a proposed tariff rate of 18%, matching those imposed on neighbouring Cambodia and Indonesia, but slightly below Vietnam’s 20%.\n\nThe US tech-heavy Nasdaq 100 briefly entered bear market territory last week, falling roughly 20% from peaks in early October. Closer to home, the FBM KLCI closed at 1,562.29 points last Wednesday, down 7% year to date and marking its lowest level since August 2025.\n\nAmid the heightened volatility, Fortress Capital founder and CEO Datuk Thomas Yong says the key to distinguishing a market correction from a more prolonged downturn lies in whether the sell-off is driven by valuation de-rating alone or accompanied by downward earnings revisions.\n\nSo far, the pressure has largely been valuation-led, with selling concentrated in heavily crowded AI and DC-related stocks.\n\nYong also cautions that the heavy pipeline of initial public offerings (IPO) and share placements towards year end could further tighten liquidity in the broader market, adding to near-term pressure on equities.\n\nBerjaya Research Sdn Bhd head of research Kenneth Leong expects the current sell-off to persist at least until the end of the year. He cites US interest rate movements as a key factor, noting that markets have priced in more than a 90% probability of a rate hike in December, with expectations of two to three hikes in 2027.\n\nRakuten Trade head of research Kenny Yee has already lowered his year-end FBM KLCI target to 1,670 points from 1,770 points, marking the second consecutive quarterly downward revision. He cautions that three of the four global “bubbles” tracked by the research house — debt, interest rates and equities — are still expanding.\n\nHis revised 2026 target is premised on a price-earnings ratio of 15.5 times, down from 16.5 times previously, reflecting a deterioration in the market’s risk-reward profile.\n\nWith investors navigating an increasingly uncertain environment, attention now turns to several key indicators that could determine whether the current bout of volatility remains a correction or develops into a more prolonged market downturn.\n\n### 1.    Earnings revisions\n\nFor Yong, if earnings downgrades remain confined to AI and DC-linked companies, the weakness would suggest a valuation de-rating concentrated among the immediate beneficiaries of Malaysia’s DC buildout.\n\nHowever, if downgrades spread to sectors such as banking and consumer, it could point to a deeper earnings-led downturn.\n\nCIMB Securities said that as at Nov 19, 52 companies, or 49% of its coverage universe had reported results. Of these, 13% (seven companies) exceeded expectations, 23% (12 companies) fell short, while the remaining 63% (33 companies) met expectations.\n\nThe beat-to-miss ratio of 0.58 times was below the 0.95 times recorded in 2Q2026 and 0.78 times in 3Q2025, indicating a weaker earnings season thus far.\n\nYear-on-year earnings growth was led by glove makers, which benefited from higher average selling prices. Westports Holdings Bhd (KL:WPRTS) improved on stronger cargo volumes, and tech companies were supported by higher sales deliveries and margin expansion, according to the research house.\n\nBerjaya Research’s Leong notes that most companies’ latest quarterly results have been broadly in line with expectations, with no major earnings surprises thus far.\n\n### 2.     US interest rate path\n\nAs the US Federal Reserve resumed hiking interest rates last September — the first in three years — the December Federal Open Market Committee (FOMC) meeting and the November inflation print will be pivotal in providing clues to the direction of monetary policy.\n\nFortress Capital’s Yong says a shift from a “higher-for-longer” stance to a rising-rate environment would pressure emerging-market valuations and currencies, including the ringgit.\n\n“The US rate path is the swing factor we are watching most closely,” he stresses.\n\nMarket expectations of a December rate hike have also increased, with the probability reportedly rising to 90% as investors assess the Fed’s next move amid persistent inflationary pressures.\n\n### 3.     AI capex cycle\n\nSlower growth in hyperscaler spending would be manageable, but outright project cancellations and stresses in DC financing would be more concerning, says Yong.\n\nGrowing concerns over the sustainability of massive AI-related investments have prompted investors to scrutinise hyperscalers’ spending plans more closely, particularly whether the anticipated returns will justify the substantial upfront capital commitments.\n\nAny scaling back of investment plans, delays in project rollouts or difficulties securing financing could have wider implications for companies across the DC value chain, including contractors, power infrastructure providers and technology suppliers.\n\n### 4.     US chip export licensing framework\n\nGreater clarity is still needed on the US licensing framework, particularly the approval timelines for export licences during the 60-day public comment period.\n\nOn Nov 19, the US Bureau of Industry and Security (BIS) issued an interim final rule requiring licences for the export or re-export of advanced AI chips and servers to five countries, including Malaysia. The BIS cited a higher-than-normal risk of these products being diverted to restricted end users in these markets.\n\nThe public comment period for the interim final rule remains open until Jan 19, 2027, with the industry awaiting further clarity on how the licensing process will be implemented and how quickly applications can be approved.\n\n### 5.     Foreign flows and market breadth\n\nAnother important indicator is whether foreign selling broadens beyond thematic names, and whether local institutions can continue absorbing the supply.\n\nYong says the evidence so far points to a valuation reset in crowded trades rather than the start of an earnings-led bear market.\n\nForeign investors have remained net sellers of Malaysian equities, offloading a net RM6.14 billion since the start of the year. In contrast, local institutions have accumulated a net RM5.11 billion, while retail investors have recorded net purchases of about RM1 billion.\n\n### 6.     Fresh US tariffs and trade uncertainty\n\nApex Securities says while near-term market sentiment could weaken because of the proposed tariffs, Malaysia’s relative tariff positioning against regional peers may help preserve its longer-term manufacturing attractiveness.\n\n“For Malaysia, the 18% deal rate provides a degree of tariff protection, although the potential fallback ceiling of 25% remains a key risk should ongoing consultations or existing commitments prove unsatisfactory. This distinction is important, as Malaysia’s tariff exposure is not necessarily capped at 18%.”\n\nThe research house says companies with significant US-bound shipments, concentrated customer exposure and limited pricing power could face near-term margin pressure, particularly those in the electronic manufacturing services and traditional electrical and electronics segments.\n\n“Conversely, multinational corporations’ efforts to diversify supply chains are unlikely to be reversed solely by the latest tariff proposal, as their decisions are also driven by geopolitical considerations, operational resilience and the need to reduce manufacturing concentration.”\n\nFortress Capital’s Yong says investors can no longer rely on falling rates to cushion an equity market sell-off, particularly with the Fed tightening and market expectations pointing towards a normalisation of the overnight policy rate (OPR) in 2027.\n\n“Given that, we would put earnings visibility and balance-sheet strength ahead of the narrative. Companies with net cash or modest gearing and positive free cash flow carry far less refinancing risk when funding costs are rising.\n\n“Second, investors should watch duration risk in their equity holdings. Long-duration growth stocks valued on distant cash flows and high-yielding bond proxies both suffer when discount rates rise.\n\n“Third, spread the sources of risk. Many portfolios became concentrated in a single AI and DC theme over the past two years, and that concentration is now being tested. Domestically-driven earners, supported by a resilient economy and contained inflation, are a useful counterweight.”\n\nOn the geopolitical front, while Brent crude has eased from above US$110 a barrel in late October to the high-US$80s, Middle East supply risks remain unresolved. This leaves fuel-sensitive businesses exposed to potential price volatility.\n\nYong advocates keeping some cash on hand and accumulating positions gradually rather than committing capital all at once. As he notes, “Indiscriminate selling tends to drag down fundamentally sound companies alongside weaker ones.\n\n“To us, that is where the opportunity in volatile markets usually lies.”\n\nLow-beta, high-yield stocks can reduce portfolio volatility, as they are generally less sensitive to broader market changes, thereby helping to cushion against short-term price fluctuations.\n\nTo Yong, there are other considerations too, as much of the high-yield universe — such as real estate investment trusts (REITs), utilities and long-concession infrastructure companies — tend to trade like bonds.\n\nWith the US 10-year Treasury yield near 5% and research houses expecting an OPR hike in early 2027, the yield premium offered by these stocks is narrowing. This could trigger valuation de-rating even if their underlying fundamentals remain intact.\n\nFurthermore, he says the latest sell-off highlights how sectors traditionally regarded as defensive can carry hidden thematic risk. Index-heavyweight utilities with significant DC-linked growth exposure, for instance, were among the sharper decliners.\n\n“We would therefore focus on quality yield rather than headline yield. That means dividends covered by free cash flow, sustainable payout ratios, sound balance sheets, and earnings that do not depend on a single theme. Investors should also be wary of yield traps, where a high trailing yield reflects a falling share price rather than a sustainable dividend.”\n\nOn that basis, Yong believes that banks offer the most compelling defensive profile, given their strong capital positions, steady dividend payouts and stable asset quality underpinned by a resilient domestic economy.\n\nHe also favours consumer staples with real pricing power, although input-cost pressures arising from higher transport costs warrant close monitoring.\n\nMeanwhile, plantation companies with net cash positions could offer a dividend-backed hedge, with palm oil prices potentially supported by elevated energy prices through the biodiesel linkage.\n\nIn the near term, Yong expects domestically anchored sectors to hold up better, including banks, consumer staples and selected retail exposed to resilient household spending. He also favours construction names whose order books are weighted towards public infrastructure or diversified across customers and geographies.\n\nWithin the technology space, however, he stays selective rather than adopting a broadly defensive stance.\n\n“Segments with structural tailwinds independent of Malaysia’s DC buildout, such as test equipment for increasingly complex AI chips and wide-bandgap power semiconductors for next-generation DC power systems, are seeing valuations reset. In our view, that is starting to create entry points for patient investors.”\n\nConversely, he is also more cautious towards DC-concentrated contractors, power infrastructure players and property developers whose valuations rely heavily on DC land sales, until the US licensing framework becomes clearer.\n\nThat said, the impact will vary depending on each company’s end-customer mix. The rules exempt US-headquartered recipients, and a significant portion of the pipeline is destined for these customers.\n\nYong is also wary of highly geared small- and mid-caps, as well as property developers, in a rising-rate environment. Meanwhile, persistent global oversupply is expected to weigh on the petrochemical sector.\n\nBerjaya Research’s Leong prefers a combination of defensive picks and selective bottom fishing in stocks whose valuations have weakened. While REITs offer relatively attractive yields, he says investors should remain mindful of risks posed by higher interest rates. Sunway REIT (KL:SUNREIT) and IGB REIT (KL:IGBREIT) are among his preferred picks for their stable income profiles.\n\nHe also favours tech firms with intact fundamentals and strong orders, including Kelington Group Bhd (KL:KGB) and Mi Technovation Bhd (KL:MI). In the construction sector, Binastra Corp Bhd (KL:BNASTRA) is worth considering given its sizeable order book.\n\nHowever, Leong is less positive on plantation stocks for now, citing their cyclical nature.\n\nRakuten Trade’s Yee favours Malayan Banking Bhd (KL:MAYBANK) and CIMB Group Holdings Bhd (KL:CIMB) for their earnings resilience and dividend prospects.\n\nHe also likes Gamuda Bhd (KL:GAMUDA) for infrastructure opportunities, Tenaga Nasional Bhd (KL:TENAGA) for rising electricity demand, and 99 Speed Mart Retail Holdings Bhd (KL:99SMART) for retail expansion potential.\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828027"
+    },
+    {
+      "id": "2026-12-07-21c51f",
+      "title": "Frankly Speaking: Hextar Capital fails to capitalise on data centre boom",
+      "summary": "On paper, Hextar Capital Bhd (KL:HEXCAP) had the foresight to be in the right place at the right time. In 2023, before Malaysia’s data centre frenzy sparked a massive surge in demand for companies that build electricity infrastructure, the company — formerly Opcom Bhd — made an early bet on power transmission and substation construction.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "infrastructure",
+        "investment",
+        "malaysia"
+      ],
+      "published_at": "2026-12-07T02:00:51Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828665",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Hextar Capital"
+      ],
+      "title_zh": "直言不讳：Hextar Capital未能把握data centre热潮机遇",
+      "content": "This article first appeared in The Edge Malaysia Weekly on December 7, 2026 - December 13, 2026\n\nOn paper, Hextar Capital Bhd (KL:HEXCAP) had the foresight to be in the right place at the right time. In 2023, before Malaysia’s data centre frenzy sparked a massive surge in demand for companies that build electricity infrastructure, the company — formerly Opcom Bhd — made an early bet on power transmission and substation construction.\n\nThree years later, that bet has ended in a steep retreat.\n\nHextar Capital’s entry point into the power transmission and substation business was the acquisition of a 49% stake in Transgrid Ventures Sdn Bhd for RM98 million.\n\nTransgrid Ventures is a seasoned contractor with a track record in building high-tension transmission lines and substations for Tenaga Nasional Bhd (KL:TENAGA). With Hextar Capital shares trading at near 80 sen at the time, the deal was structured through a combination of cash and shares.\n\nThe acquisition was paid for with RM49 million in new Hextar Capital shares issued at 78 sen, and RM49 million in cash, including RM34.3 million contingent on Transgrid Ventures’ performance.\n\nDespite Transgrid Ventures’ pedigree and a sector-wide boom over the last 18 months, Hextar Capital failed to unlock the unit’s potential. The company was not among the winners for the slew of power transmission and sub-station works related to the construction of data centres.\n\nLast week, Hextar Capital threw in the towel, agreeing to sell the 49% stake back to its original vendors, Datuk Seri J O Nantha Kumar and Datin Seri M Saraswathy, for a mere RM11.9 million. The deal is to be completed within 60 days.\n\nThe exit price values Transgrid Ventures at roughly 10% of its 2023 price tag, underscoring just how poorly the diversification has panned out for Hextar Capital.\n\nIts only consolation is that the acquisition was done via shares and cash. Effectively, 50% of the deal was funded with its own stock at 78 sen — shares that have since tumbled to around 14 sen.\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828665"
+    },
+    {
+      "id": "2026-12-07-de33ae",
+      "title": "Danantara courts investors for US$ 20 billion Indonesian digital infrastructure push",
+      "summary": "Indonesia's sovereign wealth fund Danantara is actively engaging investors for approximately US$20 billion in digital infrastructure investments encompassing data centers and their supporting utilities including power generation and water systems.",
+      "why_it_matters": "Danantara's fundraising ambition positions Indonesia as the next major frontier market for APAC data center expansion, with sovereign backing reducing political risk for foreign operators entering a complex regulatory environment. The inclusion of power and water infrastructure in the investment mandate addresses Indonesia's primary data center constraints, but success depends on resolving land acquisition challenges and grid interconnection delays that have stalled previous infrastructure initiatives—potentially creating a template for state-backed digital infrastructure development across Southeast Asia.",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "investment",
+        "digital-infrastructure",
+        "sovereign-wealth",
+        "utilities"
+      ],
+      "published_at": "2026-12-07T08:05:49Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/danantara-courts-investors-for-us-20-billion-indonesian-digital-infrastructure-push/",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Danantara Indonesia"
+      ],
+      "title_zh": "Danantara为200亿美元印尼数字基础设施推进寻求投资者",
+      "summary_zh": "印尼主权财富基金Danantara正积极与投资者接触，寻求约US$20 billion的digital infrastructure投资，涵盖data centers及其支持设施，包括power generation和water systems。",
+      "why_zh": "Danantara的融资雄心将印尼定位为APAC data center扩张的下一个主要前沿市场，主权支持降低了外国运营商进入复杂监管环境的政治风险。投资mandate中包含power和water infrastructure解决了印尼的主要data center限制，但成功取决于解决土地收购挑战和电网互联延迟，这些问题曾阻碍先前的基础设施倡议——可能为整个东南亚的state-backed digital infrastructure development创造模板。",
+      "content": "Badan Pengelola Investasi Daya Anagata Nusantara (Danantara Indonesia), a sovereign wealth fund created to manage, optimize, and invest assets in Indonesia’s state-owned enterprises, is in discussions regarding US$ 20 billion in digital infrastructure projects including the utilities that support those projects.\n\nAs reported by CNBC, the projects include data centers and the power and water infrastructure required to support them. Danantara Indonesia is looking to draw more private capital into sectors it sees as strategic to Indonesia’s growth. The investment push was showcased at the New Asia Forum in Bali, where projects worth more than US$ 194 billion across energy, renewables, critical minerals, and advanced manufacturing were presented.\n\n“Our focus is on encouraging long-term capital to recognize the many investment opportunities across Asian countries, because this is precisely where the center of gravity for growth lies. This will enable growth at scale, anchored by ASEAN and driven by Indonesia as the largest country in ASEAN,” said Pahala Nugraha Mansury, Danantara Indonesia managing director of global relations and communications.\n\nAt the forum, Danantara Indonesia and its investment arm, Danantara Investment Management, signed memoranda of understanding with Stonepeak, the State Oil Fund of the Republic of Azerbaijan, Future of Egypt for Sustainable Development, and 19 institutions to develop the Indonesia Commodities Exchange, which is scheduled to launch on January 1, 2027\n\nMost of Danantara’s data center projects are at the memorandum of understanding stage. Among those projects is a national AI data center hub that will be developed together with Telkom Indonesia and state utility PLN. The fund has also earmarked US$ 1.4 billion for a data center platform it plans to develop with global operators.\n\n“Indonesia has the resources, the ambition and the reforms to become one of the defining investment stories of this century. This week, the world’s investors came to Bali to see it for themselves,” said Rosan Perkasa Roeslani, Indonesia’s minister of investment and downstreaming and Danantara Indonesia chief executive officer. “The investor interest across a US$194 billion project pipeline reflects the growing recognition of the region’s investment potential. Danantara will invest alongside every partner who chooses to build here, and we will report on each agreement as it moves to execution.”\n\nThe sovereign wealth fund didn’t detail which other digital infrastructure projects it will target with partners or when those projects will be announced. According to Mordor Intelligence, the data center market in Indonesia is expected to grow in value from US$ 1.83 billion in 2026 to US$ 4.05 billion by 2032. However, new rules being imposed by the US meant to prevent chip diversion and remote access to US technology are likely to affect buildouts in Indonesia. Last month w.media reported that the Indonesian government officials said last month they are reviewing the rules and engaging with the industry to determine what impact they will have on the sector.",
+      "content_url": "https://w.media/danantara-courts-investors-for-us-20-billion-indonesian-digital-infrastructure-push/"
+    },
+    {
+      "id": "2026-12-07-12339e",
+      "title": "Lam Research & A*STAR team up on silicon photonics",
+      "summary": "The partnership comes as demand for faster, lower-power chip connections intensifies across AI systems, data centres and high-speed communications.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "chips",
+        "silicon-photonics",
+        "ai",
+        "partnership"
+      ],
+      "published_at": "2026-12-07T07:14:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "DataCenterNews Asia",
+          "url": "https://datacenternews.asia/story/lam-research-a-star-team-up-on-silicon-photonics",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Lam Research",
+        "A*STAR"
+      ],
+      "title_zh": "Lam Research与A*STAR在silicon photonics领域展开合作",
+      "content": "Lam Research has signed a Master Research Collaboration Agreement with Singapore's Agency for Science, Technology and Research to study next-generation silicon photonics.\n\nThe collaboration will focus on materials and processing technologies, with initial work centred on photonic integrated circuits and electronic-photonic system integration. The two sides identified low-loss waveguides, modulators and lasers as key areas.\n\nThe agreement was signed in Singapore alongside the opening of Lam's expanded engineering training centre. The facility is designed to increase capacity to train both Lam engineers and customer engineers, while reducing the time needed to qualify on Lam equipment.\n\nSilicon photonics has drawn growing attention from chipmakers and equipment suppliers as demand rises for faster data transfer and lower power consumption in computing and communications systems. Lam and A\\*STAR said their work would target applications in AI, data centres and high-speed communications.\n\nVahid Vahedi, Chief Technology and Sustainability Officer at Lam Research, said the company sees the field as increasingly important as AI systems scale.\n\n\"As AI systems scale, silicon photonics are expected to become increasingly critical to addressing the bandwidth and power constraints that limit performance. By combining Lam's specialized expertise and capabilities with A\\*STAR, we aim to increase the velocity of silicon photonics innovation, from early pathfinding to high-volume manufacturing. Singapore is a key part of our global research ecosystem, and this partnership is intended to help accelerate the development of technologies critical to the future of AI,\" Vahedi said.\n\nThe project is also part of Lam's broader research effort in Singapore, where it has operated for more than three decades. Earlier this year, the company said it planned to add about 200 roles in Singapore in 2026, with almost 90% of them in specialised engineering and technical work.\n\n### Research focus\n\nA\\*STAR said the partnership would build on Singapore's existing semiconductor research base. That includes work in device integration, fabrication and materials development, which will be combined with Lam's process and engineering expertise under the agreement.\n\nAndrew Goh, Corporate Vice President and General Manager, Southeast Asia, at Lam Research, linked the partnership to the semiconductor industry's speed in moving from research to production.\n\n\"In the AI era, the industry's pace is set by how quickly we get from idea to solution. Our agreement with A\\*STAR lays the foundation for leading-edge research and development that can further benefit our customers and Singapore's contributions to the global semiconductor ecosystem,\" Goh said.\n\nHe added: \"As our industry moves toward a future shaped by agentic AI, breakthroughs in process integration, materials discovery and silicon photonics are expected to become even more important in creating the next generation of semiconductors that will enable that future.\"\n\nThe agreement also aligns with Singapore's broader push to strengthen its position in semiconductors through research, manufacturing and workforce development. Officials have sought to deepen links between multinational companies, public research institutes and local universities.\n\nProfessor Yeo Yee Chia, Deputy Chief Executive (Innovation & Enterprise) at A\\*STAR, said the next stage of semiconductor development would increasingly depend on combining materials and technologies in new ways.\n\n\"The next wave of semiconductor innovation will increasingly focus on integrating different materials and technologies to deliver more powerful and energy-efficient systems. SG Semiconductor brings together research expertise from A\\*STAR's research institutes and local universities alongside industry-grade infrastructure to accelerate the translation of emerging technologies into industry applications. Our partnership with Lam Research builds on these strengths to advance silicon photonics, deepen Singapore's research and commercialisation capabilities in this field, and reinforce Singapore's position as a trusted global semiconductor innovation partner,\" Yeo said.\n\n### Training expansion\n\nLam's training centre expansion adds another element to its Singapore presence. The facility uses virtual reality in training for field service engineers and new entrants to the talent pipeline.\n\nSingapore's Economic Development Board said the investment would support the local workforce and the broader semiconductor sector. The agency described the move as part of efforts to build specialised engineering skills in the city-state.\n\n\"We welcome Lam Research's commitment to developing Singapore's next generation of specialised semiconductor equipment talent through its expanded engineering training centre. By investing in our local workforce, Lam is helping to build engineering capabilities to serve its customers and support evolving technology needs from Singapore. Together with its R&D partnership with A\\*STAR, these investments will strengthen Singapore's semiconductor ecosystem and position us to capture new growth opportunities,\" said Cindy Koh, Executive Vice President, Singapore Economic Development Board.",
+      "content_url": "https://datacenternews.asia/story/lam-research-a-star-team-up-on-silicon-photonics"
+    },
+    {
+      "id": "2026-12-07-f1f231",
+      "title": "Amazon secures 114 MW renewable energy supply for Malaysian data centers",
+      "summary": "Amazon's Malaysian subsidiary has executed a 20-year power purchase agreement with Solarvest Holdings for a 114 MW solar project that will supply renewable electricity to AWS's data center facility in Negeri Sembilan, developed under Malaysia's Corporate Renewable Energy Supply Programme framework.",
+      "why_it_matters": "The long-term PPA structure locks in below-grid pricing for AWS while providing Solarvest with bankable revenue to finance additional Malaysian solar capacity, creating a template for data center renewable procurement in Southeast Asian markets with regulated electricity sectors. The deal intensifies competitive pressure on other hyperscalers to secure similar arrangements, potentially exhausting Malaysia's available renewable energy certificate supply and forcing earlier-than-planned investment in new generation capacity.",
+      "score": 75,
+      "heat": 2,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "renewable-energy",
+        "power",
+        "hyperscale",
+        "ppa"
+      ],
+      "published_at": "2026-12-07T04:08:10Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/amazon-secures-114-mw-renewable-energy-supply-for-malaysian-data-centers/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/amazon-secures-114-mw-renewable-power-supply-for-malaysian-data-center/136517431",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Amazon",
+        "AWS",
+        "Solarvest Holdings Berhad"
+      ],
+      "title_zh": "Amazon为其马来西亚数据中心锁定114 MW可再生能源供应",
+      "summary_zh": "Amazon的马来西亚子公司与Solarvest Holdings签署了一份20年的power purchase agreement (PPA)，为一个114 MW的solar project提供电力，该项目将为AWS位于Negeri Sembilan的data center提供renewable electricity，开发依据是马来西亚的Corporate Renewable Energy Supply Programme框架。",
+      "why_zh": "长期PPA结构为AWS锁定了低于电网的价格，同时为Solarvest提供了可融资的收入来资助额外的马来西亚solar capacity，为受监管电力部门的东南亚市场创造了data center renewable procurement的模板。该交易加剧了其他hyperscalers确保类似安排的竞争压力，可能耗尽马来西亚可用的renewable energy certificate供应，并迫使比计划更早投资新的generation capacity。",
+      "content": "Amazon Data Services Malaysia Sdn. Bhd, an Amazon Web Services (AWS) entity in Malaysia, has signed a 20-year power purchase agreement (PPA) with Solarvest Holdings Berhad, a solar energy company, for a 114 MW renewable energy project to supply electricity to Amazon’s data center in Negeri Sembilan, Malaysia.\n\nDeveloped under Malaysia’s Corporate Renewable Energy Supply Scheme (CRESS), the project will integrate solar power generation with battery energy storage and be undertaken through Vesfiel Angelim Sdn. Bhd., a joint venture (JV) between Solarvest and Singapore-incorporated Brookfield CTF Vesfiel Holdings Pte. Ltd.\n\nThe deal marks a shift from land banking to active energy-supply participation, with long term off take agreements to de-risking digital infrastructure. As AI strains grid capacity, companies that secure independent renewable energy assets will be better positioned for long-term growth according to a report by ASEAN Rising.\n\nThe project value has yet to be finalized, as negotiations for the Engineering, Procurement, Construction and Commissioning (EPCC) contract are ongoing and the contract has not yet been awarded. Solarvest has fulfilled one of the project’s conditions precedent by submitting the CRESS application. The company will make a further announcement to Bursa Malaysia Securities once all conditions precedent have been met.\n\nMost of the project costs will be financed through debt at the joint venture level, while Solarvest’s equity contribution will come from a combination of internal funds and debt. The final funding requirements will depend on the award of the EPCC contract.\n\nThe agreement comes as demand for electricity increases alongside the expansion of data centers and artificial intelligence infrastructure. Securing dedicated renewable energy supplies is becoming increasingly important for technology companies seeking to meet their growing power requirements while managing energy costs and sustainability commitments.",
+      "content_url": "https://w.media/amazon-secures-114-mw-renewable-energy-supply-for-malaysian-data-centers/"
+    },
+    {
+      "id": "2026-12-07-e2e5e7",
+      "title": "Arvica Cloud lands USD $28m backing for Queensland AI hub",
+      "summary": "The Queensland AI project is still at an early planning stage, with approvals, grid work and final financing all yet to be locked in.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "ai",
+        "investment",
+        "capacity",
+        "planning"
+      ],
+      "published_at": "2026-12-06T21:15:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "DataCenterNews Asia",
+          "url": "https://datacenternews.asia/story/arvica-cloud-lands-usd-28m-backing-for-queensland-ai-hub",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Arvica Cloud"
+      ],
+      "title_zh": "Arvica Cloud获得2800万美元支持用于Queensland AI hub",
+      "content": "Mon, 7th Dec 2026 (Today)\nArvica Cloud said South Pacific Energy Technology Group has committed to a strategic investment of USD $28 million in the company. The commitment is intended to support a proposed AI data centre in Queensland and Arvica's enterprise compute business.\n\nArvica said the amount announced is a commitment, not cash already received in full. Later funding arrangements remain subject to agreed terms and other conditions.\n\nThe Australian company said initial funding has been secured for land acquisition and early construction for the proposed project at Swanbank in Queensland. The development currently has a planning target of about 2.2 MW of IT capacity.\n\nThat figure refers to IT load planning, not approved grid connection, built capacity or customer reservation. The site, power connection, engineering, regulatory approvals and final delivery remain subject to separate processes.\n\n### Planning steps\n\nArvica said it has completed a development application pre-lodgement meeting with Ipswich City Council and received preliminary feedback. It described the meeting as an early planning step, not a development approval.\n\nPower connection planning and engineering design are continuing, and the final scope of the project will depend on the outcomes of those processes.\n\nThe infrastructure concept under consideration includes modular data centre systems designed for dense GPU deployments. Arvica said the design work covers direct-to-chip liquid cooling, coolant distribution units, supplementary air cooling, and AC electrical distribution with UPS and A/B power paths.\n\nIt said these features remain design intentions, not installed systems. An 800V HVDC architecture is also only an optional future design consideration, subject to final engineering and equipment compatibility.\n\n### Customer routes\n\nArvica said the planned facility is aimed at enterprise demand for dense AI infrastructure. It outlined three customer routes: GPU cloud services using Arvica-supplied compute; dedicated or reserved GPU nodes and clusters under agreed terms; and a planned colocation model for customer-owned hardware.\n\nUnder the colocation proposal, Arvica expects to provide power, cooling, racks, networking and operational services, while customers would supply their own compute hardware. It said expressions of interest for colocation are non-binding and do not reserve capacity or create a payment obligation.\n\nAny service scope, availability, location, delivery date, technical specification and commercial commitment would need to be set out in a written agreement. Arvica added that customers should check current inventory and obtain a formal proposal covering hardware, region, term and price before making a commitment.\n\n### Separate financing talks\n\nArvica also said it is in separate discussions with private equity investors about potential financing for next-generation NVIDIA Vera Rubin compute infrastructure. Those talks do not amount to a completed financing round, and the investment commitment does not confirm any Vera Rubin hardware allocation.\n\nThe company said the Swanbank facility has an early-2028 service target, but described that as conditional on the site, grid connection, final engineering, regulatory approvals, commissioning and customer demand. It said the target is a planning aim, not a guaranteed start date.\n\nArvica drew a distinction between the investment commitment and its planning milestones. It said the investor commitment relates to support for the project and the wider enterprise compute business, while the planning work concerns steps toward a possible Queensland facility.\n\nThe company said neither should be taken as replacing the approvals, contracts or technical checks required for delivery. It added that future updates would distinguish between secured funding and financing discussions, and between planned capacity and operating capacity.",
+      "content_url": "https://datacenternews.asia/story/arvica-cloud-lands-usd-28m-backing-for-queensland-ai-hub"
+    },
+    {
+      "id": "2026-12-07-4657ae",
+      "title": "PM: Ministers Johari, Amir Hamzah to assess impact of US chip export restrictions",
+      "summary": "Malaysian Prime Minister Anwar Ibrahim has directed Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Amir Hamzah Azizan to evaluate how new US semiconductor export restrictions will affect Malaysia's semiconductor sector, reflecting growing government concern over economic spillover effects.",
+      "why_it_matters": "The high-level ministerial assessment signals that Malaysia recognizes its vulnerability as a transshipment and packaging hub caught between US enforcement priorities and Chinese demand for restricted technology. The review's findings will likely shape new compliance requirements for Penang and Kulim facilities, potentially accelerating Malaysia's push up the value chain toward front-end wafer fabrication while discouraging logistics and test operations that carry higher transshipment risk—reshaping the country's decades-long semiconductor industry strategy.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "investment",
+        "trade"
+      ],
+      "published_at": "2026-12-06T05:36:55Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828626",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "总理：Johari和Amir Hamzah部长将评估美国芯片出口限制的影响",
+      "summary_zh": "马来西亚总理Anwar Ibrahim已指示投资、贸易和工业部长Johari Abdul Ghani和财政部长II Amir Hamzah Azizan评估新的美国semiconductor export restrictions将如何影响马来西亚的semiconductor行业，反映出政府对经济溢出效应日益增长的担忧。",
+      "why_zh": "高层部长评估表明，马来西亚认识到其作为transshipment和packaging hub的脆弱性，夹在美国执法优先事项和中国对限制技术的需求之间。审查结果可能为槟城和居林设施制定新的compliance requirements，可能加速马来西亚向价值链上游推进至front-end wafer fabrication，同时劝阻携带更高transshipment风险的物流和测试业务——重塑该国数十年的semiconductor行业战略。",
+      "content": "KUALA LUMPUR (Dec 6): Investment, Trade and Industry Minister Datuk Seri Johari Abdul Ghani and Finance Minister II Datuk Seri Amir Hamzah Azizan have been asked to assess the impact of United States chip export restrictions on Malaysia’s semiconductor industry.\n\nPrime Minister Datuk Seri Anwar Ibrahim said the development was a cause for concern as the semiconductor, data centre, chip manufacturing and artificial intelligence (AI) sectors were among Malaysia’s priorities and had performed well in the region.\n\n“So, it is quite worrying, although the situation remains under control for now. I have asked the Miti Minister and Finance Minister II to engage directly with chipmakers and manufacturers to find out the impact, as tens of thousands of workers could be affected.\n\n“For now, the situation remains under control. We are still negotiating,” he said at the launch of the 2026 National Yakin Madani Programme here on Sunday, which was also attended by Minister in the Prime Minister’s Department (Federal Territories) Hannah Yeoh.\n\nHe said negotiations were also being held with leaders of several Asean member countries to ensure the regional bloc adopted a common position in addressing the trade challenge.\n\nAnwar said he had discussed the issue with Singapore Prime Minister Lawrence Wong, who was also facing the same challenge, and that both countries had begun negotiations on how to address it together.\n\n“During my meeting with Singapore Prime Minister Lawrence Wong, he said Singapore was facing the same problem. So, as friendly countries and partners, we have started discussions on how we can deal with it together.\n\n“In the next few days, Indonesian President Prabowo Subianto may make a brief stopover, although this has yet to be confirmed. I will certainly take the opportunity to discuss the matter with him so that Asean countries can adopt a common position that will strengthen our case when dealing with other countries,” he said.\n\nAnwar said it was important to find common ground with regional countries facing the same issue, as the semiconductor and chip sectors had become priorities for Malaysia, attracting tens of billions of ringgit in investments annually.\n\n“Exports to the US are worth RM100 billion. This is no small matter. Our strength lies in a moderate foreign policy that maintains friendly relations with all countries.\n\n“That is why, despite a busy schedule, I have made efforts to engage with foreign leaders, including United States President Donald Trump, Chinese President Xi Jinping and, yesterday, Prime Minister Lawrence Wong,” he said.\n\nThe US Department of Commerce was recently reported to have introduced new regulations requiring export licences for shipments of advanced semiconductor chips to five countries — Malaysia, Singapore, Indonesia, Thailand and Brazil — to prevent the technology from reaching unauthorised parties.\n\n*Read also: US chip curbs target Nvidia's high-end GPUs, not all chips, says Johari Ghani  Anwar: Malaysia won't accept US curbs on other countries' chip investments  Malaysian firms told to avoid dealing with companies blacklisted by US — Fahmi*\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828626"
+    },
+    {
+      "id": "2026-12-07-9a196f",
+      "title": "Akmal Nasrullah: Investment commitments remain intact amid chip curbs",
+      "summary": "JOHOR BAHRU (Dec 6): Chip supply restrictions have not significantly affected investors’ commitment to continue investing in Malaysia thus far, said Economy Minister Akmal Nasrullah Mohd Nasir.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "regulation"
+      ],
+      "published_at": "2026-12-06T04:36:53Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828623",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "Akmal Nasrullah：芯片限制下投资承诺仍然保持不变",
+      "content": "JOHOR BAHRU (Dec 6): Chip supply restrictions have not significantly affected investors’ commitment to continue investing in Malaysia thus far, said Economy Minister Akmal Nasrullah Mohd Nasir.\n\nHe said Google’s announced investment in the country is an example of investors’ continued commitment, even though the issue is widely discussed in the United States.\n\n“Even when this matter is widely discussed in the US, especially those involving the company, including hearing sessions and so on, we also see that the commitment to continue investing in Malaysia is still intact,” he told reporters following the Johor Bahru Parliament’s “Ceria Ke Sekolah” programme here on Sunday.\n\nAkmal Nasrullah, who is also the member of Parliament for Johor Bahru, said this when asked whether chip supply restrictions could affect investor confidence in Johor’s data centre sector.\n\nGoogle previously announced an investment of US$15 billion (about RM61.1 billion) in Malaysia for 2027 to 2028, including digital infrastructure expansion, data centre development, clean energy initiatives, and water resources management.\n\nAkmal Nasrullah said Malaysia, as a trading country, will continue to prioritise diversifying investment sources, while the Ministry of Investment, Trade and Industry (Miti) is closely monitoring the chip restriction issue.\n\n“While we get good benefits from investments with the US, it does not prevent us from continuing to get investments from other countries,” he said.\n\nThe US, through the Bureau of Industry and Security (BIS), Department of Commerce, announced on Nov 16 new controls on advanced semiconductors to address the circumvention of technology restrictions through remote computing access in third-country data centres.\n\nThe regulation, which took effect on Nov 19, imposes licence requirements for the export, re-export or domestic transfer of certain advanced semiconductors to or within Malaysia, Singapore, Indonesia, Thailand and Brazil.\n\nOn the tariff issue, Akmal Nasrullah said negotiations need to emphasise Malaysia’s contribution to the global value chain, particularly in the electricity and electronics (E&E) and semiconductor sectors, to ensure the country’s interests are preserved.\n\nHe said the role included semiconductor testing and packaging activities at the downstream level, as well as developing advanced packaging in the future.\n\n“This tariff issue is indeed managed by Miti; the negotiations have not actually been finalised yet, which is expected to be in the first quarter of 2027,” he said.\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828623"
+    },
+    {
+      "id": "2026-12-07-a4b95f",
+      "title": "Manila's data centre ambitions have a fossil fuel problem",
+      "summary": "The Philippines possesses sufficient electricity generation to support its data center growth ambitions, but the power mix remains heavily dependent on fossil fuels, creating sustainability challenges for operators and their multinational customers with net-zero commitments.",
+      "why_it_matters": "Manila's fossil fuel dependency forces a strategic choice for hyperscalers and colocation providers: accept higher carbon intensity that conflicts with global sustainability pledges, or pay premium pricing for limited renewable supply that extends project payback periods. The dilemma may slow foreign direct investment into Philippine data centers relative to markets with greener grids, while creating opportunity for developers of domestic solar, geothermal, and offshore wind projects that can offer bundled renewable power purchase agreements to data center tenants.",
+      "score": 75,
+      "heat": 2,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data center",
+        "power",
+        "clean energy",
+        "capacity"
+      ],
+      "published_at": "2026-12-06T11:04:47Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/manilas-data-centre-ambitions-have-fossil-fuel-problem",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/international/asean/manilas-data-centre-ambitions-have-fossil-fuel-problem",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "马尼拉的数据中心雄心面临化石燃料问题",
+      "summary_zh": "菲律宾拥有足够的电力generation来支持其data center增长雄心，但电力结构仍然严重依赖fossil fuels，这为运营商及其有net-zero承诺的跨国客户创造了sustainability挑战。",
+      "why_zh": "马尼拉对fossil fuels的依赖迫使hyperscalers和colocation提供商做出战略选择：接受与全球sustainability承诺冲突的更高carbon intensity，或为有限的renewable supply支付溢价，延长项目回报期。这一困境可能减缓相对于电网更绿色市场的外国直接投资流入菲律宾data center，同时为国内solar、geothermal和offshore wind项目的开发商创造机会，这些项目可以向data center租户提供捆绑的renewable power purchase agreements。",
+      "content": "While the Philippines has power for its data centre goals, clean energy is another story\n\n\\[MANILA\\] Coal, gas and oil could supply 93 per cent of the extra demand for electricity needed for the Philippines’ data-centre expansion by 2030, according to data modelling by UK-based energy think tank Ember.\n\nThe finding exposes the central weakness in Manila’s bid to become South-east Asia’s next data-centre hub: While the country may have enough generation headroom to accommodate the new load, most of it would be met by fossil fuels rather than clean power.\n\n“There is actually enough generation headroom to accommodate even the high-demand scenarios,” said Alnie Demoral, Ember’s Asia energy analyst, during a Nov 25 briefing for Asia Carbon View. “But, unfortunately, this would not be met with clean power.”\n\nIn Ember’s high-growth scenario, Philippine data centres would add 4,238 gigawatt-hours to annual electricity use by 2030. They would also add 514 megawatts (MW) to peak load, equal to 2.9 per cent of the projected peak for the island of Luzon. About 80 per cent of the data-centre capacity identified in the analysis sits in Metro Manila.\n\nCoal would supply half of that additional demand, natural gas 26 per cent and oil 17 per cent, according to Ember’s modelling. With data centres running around the clock, the fossil-fuel share would be far higher than in the wider economy.\n\nThe Philippines can become a contender in the region’s digital economy, which is projected to exceed US$1 trillion by 2030, but its ambitions remain tethered to a grid still heavily reliant on coal and fossil fuel.\n\n## The regional race\n\nThe Philippines, whose own data-centre market is forecast to reach an estimated US$811 million by 2029, is entering a regional race that is already moving quickly.\n\nMalaysia’s southern state of Johor has become a sweet spot as land and power constraints limit expansion in neighbouring Singapore. Thailand, Indonesia and Vietnam are also building out their data-centre capacity.\n\nUnlike Malaysia, which is also benefiting from the spillover of data-centre activity from Singapore and where data centres could take 23 to 28 per cent of national electricity demand by 2030, the Philippines faces a smaller volume shock. Preliminary modelling puts the share at about 3 per cent.\n\nFor the Philippines, the test is whether it can offer investors and cloud customers a credible route to additional hour-matched clean power when its regional peers are already attracting much larger pipelines of capacity and capital.\n\nSome operators selling Manila to climate-conscious cloud customers rely on annual renewable contracts and certificates to back their 100 per cent renewable claims.\n\nBut on an hour-by-hour basis, a site that matches 100 per cent of its annual consumption would be on clean power only about 65 per cent of the time, data models suggest.\n\n“A contractual renewable energy claim is not the same as matching consumption with renewable generation every hour,” Demoral said.\n\nThere will be hours when renewable output exceeds demand and hours when it falls short – conventional plants thus fill the difference.\n\nBecause renewable supply in the country is also tight, certificate purchases risk diverting clean power away from other users rather than adding new generation, Demoral added.\n\n## Capital and grid bottlenecks\n\nPritesh Swamy, head of data centre, research and consulting for Asia-Pacific at Cushman & Wakefield, said the cost of building the region’s planned and under-construction data-centre capacity would be about US$280 billion by 2030.\n\nSwamy noted that 77 per cent of that required capital would be needed in the top five markets: Japan, Malaysia, Australia, India and Indonesia.\n\n“While bankers, investors and financers have the capacity to deploy that capital, access is not for everyone,” he warned, adding that funders favour operators who have already secured “committed demand” and who can run data centres efficiently and deliver returns.\n\nConnecting a new 100 MW site also takes more than two years in most Asia-Pacific markets. Time, he said, is becoming a critical parameter.\n\nPhilippine Energy Secretary Sharon Garin is confident of the country’s ability to meet the rising power demand.\n\n“Whether (it’s for) 50 MW or 100 MW or 5,000 MW, we can supply that,” she said of data-centre plans in New Clark City, a primary hub of the Luzon Economic Corridor, which is being positioned by the Marcos administration as a destination for digital infrastructure investment.\n\nThe government’s aim, Garin added, was to ensure that powering data centres would “not put the rest of the country at a disadvantage”.\n\nTo avoid grid bottlenecks already seen in other countries, she said the Philippines would need dedicated infrastructure for large-scale facilities – self-contained ecosystems with their own power and water supplies.\n\n“If it’s going to be bigger and bigger, I would rather have it on a stand-alone system where it has its own power plant, whether it’s renewable or gas,” she said.\n\n## Data centres in transition\n\nOf about 40 existing data centres in the Philippines, only a handful have announced their shift to 100 per cent renewable power. Most still depend on standard grid electricity.\n\nThrough the state-backed Green Energy Option Program, however, establishments can procure 100 per cent of renewable power directly from licensed suppliers instead of relying on a local utility’s default supply.\n\nDirect supply agreements offer an early sign that the clean-energy transition is taking shape.\n\nPLDT, the country’s largest telecommunications company, said it now uses geothermal energy for one of its data centres, Vitro Davao.\n\nThe company shifted to 100 per cent renewables through a partnership with First Gen, the country’s largest clean and renewable independent power producer, and its geothermal arm, Energy Development Corp.\n\nIn April, ST Telemedia Global Data Centres (STT GDC) Philippines – a Singapore-headquartered data-centre company operating locally through a joint venture with Globe Telecom and Ayala – signed a 10-year deal with Manila Electric’s (Meralco) retail arm MPower for up to 40.5 MW of renewable energy.\n\nCarlo Malana, chief executive of STT GDC Philippines, said sustainable sources now power its “mission-critical platforms”.\n\nMPower supplies retail electricity sourced from a mix of traditional power plants and renewable energy (solar and wind) to large commercial and industrial end-users.\n\nMeanwhile, US digital infrastructure company Equinix said its three Manila data centres are covered by 100 per cent renewable power through a combination of clean-energy procurement and strict efficiency measures on site.\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/asean/manilas-data-centre-ambitions-have-fossil-fuel-problem"
+    },
+    {
+      "id": "2026-12-07-0f1e7d",
+      "title": "Why every CFO in the data center industry is suddenly worried about energy",
+      "summary": "An immense energy challenge",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "power",
+        "energy",
+        "finance",
+        "operations"
+      ],
+      "published_at": "2026-12-06T11:00:36Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "为何数据中心行业每位CFO突然开始担忧能源问题",
+      "content": "Power has become a central concern for every data center CFO because it now creates challenges engineering teams cannot solve alone. As AI accelerates demand for energy, the focus shifts to whether a site can be powered in time to match the pace of market need. CFOs who don’t treat energy as a potential financial risk may struggle to allocate capital efficiently and deliver on their growth plans.\n\nWhile every CFO understands the intrinsic value of energy, few truly understand the immense challenges it creates and how to protect their investments throughout uncertain times.\n\nEvery agreement, growth plan, and strategy is impacted by energy, yet many finance leaders continue to treat it as an add-on, rather than an integral aspect of a modern data center. By adopting financial flexibility and promoting collaboration across the facility, CFOs can better handle uncertainty before it hits and access the resource that will inevitably determine whether a facility can survive this next transition and beyond.\n\n## When data centers are left powerless\n\nLooking across more than 100 markets and working alongside most of the world's largest operators, we see the same pattern everywhere, rather than it only being confined to a single locality. For example, grid interconnection queues are lengthening (often now measured in years rather than months), and that’s true across major markets, not just a handful of regions as before.\n\nThe biggest drivers of pricing uncertainty are average delay durations, the cost of idle capital and utilization shortfalls, all of which are common issues faced by CFOs in the data center industry today. The more challenging part lies in queue timing and regulatory approvals, as they carry a cost of their own that forces more conservative underwriting, and in some cases, changes to site selection altogether.\n\nWhen a site cannot get the power it requires, the impact is both immediate and compounding. At the simplest level, they’ll have capital deployed without corresponding revenue, which is a drag on returns. This is followed by delayed customer contracts, penalties and, in some cases, higher financing costs as builds run past their original timelines, which applies pressure directly on margins.\n\nA delay of six to twelve months in energization can compress returns significantly, particularly in a high-demand environment where pricing assumptions are tied to speed-to-market. In the most constrained markets, we are also seeing partial energization, where assets run below their designed capacity for extended periods of time.\n\nThe effects are felt heavily by CFOs, where the gap between what was projected and what the asset actually delivers starts to add pressure to the financial forecast, which then leads to uncomfortable questions from investors and other executives.\n\n## Funding doesn’t fuel energy access\n\nIn the first quarter of 2026, local opposition blocked or delayed at least 75 data center projects worth around $130 billion, the most in any single quarter on record, according to NBC News. But what that number obscures is where the money already sits. These are not projects that are still hunting for funding. The land has been bought, the capital committed, and construction is well underway. But then the site stalls, held up not by any shortage of demand, but because the right decisions had not been taken beforehand.\n\nIt follows a consistent pattern, where land is secured, construction completed, capital deployed, and yet the facility cannot be brought fully online as it’s missing one input the developer won't be able to provide themselves: a grid connection.\n\nOn-site generation can bridge the gap, but it rarely pays at scale. The costs of a half-powered facility are easy to underestimate because each looks survivable in isolation: capital sitting idle and revenue pushed out a few quarters, while customers with their own deadlines start looking elsewhere. Any one of those can be absorbed. But together, they erode a real share of the return the project was intended to deliver.\n\n## How finance leaders can drive change\n\nEnergy is no longer a mere engineering problem, so CFOs need to step up. Finance leaders need to be monitoring energy usage to truly understand the value and impact it is generating across the data center.\n\nExpansion plans, revenue capacity, and customer acquisition are all now dependent on access to power. By implementing energy into capital allocation planning and prioritizing investments based upon availability, CFOs can make informed decisions that promote reliable energy access in the long run.\n\nAs the need for reliable AI infrastructure increases, so does the demand for grid connection and power. By integrating renewable energy agreements, battery storage frameworks, and on-site energy generation, CFOs can mitigate energy risks by ensuring they have access to energy throughout uncertain times. There is a magnitude of resources CFOs can use to promote this transition.\n\nSecuring power continues to be a key focus; however, it won’t help CFOs avoid the energy crisis. While every data center strives to access the power it needs and waits for ample grid capacity, it is vital to be the CFO who can make informed decisions throughout their facilities by placing energy at the heart of every conversation and process. Energy is already shaping the growth and efficiency of every data center, so it’s time to be the financial leader who can mitigate the challenges energy generates before they hit.",
+      "content_url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/"
+    },
+    {
+      "id": "2026-12-07-46d871",
+      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "summary": "Taiwan is cooperating with US authorities to investigate the rerouting of AI servers through the island to China, with US intelligence chief John Ratcliffe noting the exposure of this channel was fortunate given America's current technological lead over Beijing.",
+      "why_it_matters": "The bilateral investigation signals a new phase of enforcement where Taiwan's critical role in server manufacturing makes it a focal point for US export control compliance, with potential criminal and civil penalties for manufacturers and freight forwarders found negligent. Taiwan-based ODMs face operational disruption as customs procedures tighten, and the scrutiny may accelerate diversification of final assembly to Mexico, Vietnam, or India—reshaping global AI server supply chains and adding cost and complexity for hyperscale procurement teams.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china",
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "servers",
+        "chips",
+        "regulation"
+      ],
+      "published_at": "2026-12-06T07:10:22Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/taiwan-working-us-investigate-transshipment-ai-servers-china",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "台湾正与美国合作调查AI服务器转运至中国一事",
+      "summary_zh": "台湾正与美国当局合作调查通过该岛向中国大陆转运AI servers的情况，美国情报负责人John Ratcliffe指出，鉴于美国目前对北京的技术领先地位，这一渠道的曝光是幸运的。",
+      "why_zh": "双边调查表明执法进入新阶段，台湾在server manufacturing中的关键角色使其成为美国export control compliance的焦点，对被发现疏忽的制造商和货运代理可能面临刑事和民事处罚。台湾ODM面临customs procedures收紧带来的运营中断，审查可能加速final assembly向墨西哥、越南或印度的多元化——重塑全球AI server供应链，并为hyperscale采购团队增加成本和复杂性。",
+      "content": "The Taiwanese economy ministry says it is ‘highly concerned’ about the matter\n\n\\[TAIPEI\\] Taiwan is cooperating with US authorities investigating possible illegal transshipment of artificial intelligence servers to China via third countries, its economy ministry said late on Sunday (Dec 6), adding that they were jointly combating unlawful conduct.\n\nNvidia chief executive officer Jensen Huang faced questioning from US lawmakers last week about the diversion of advanced AI chips to China.\n\nThe company said it was examining possible export control violations and re-evaluating some shipments of controlled products in Taiwan, where most of the chips used in AI applications are made, to comply with US regulations.\n\nThe Taiex Index tumbled on Monday after the announcement, with the local equity benchmark falling as much as 5 per cent and chip foundry Taiwan Semiconductor Manufacturing Company shedding more than 4 per cent.\n\nTaiwan’s economy ministry said it was “highly concerned about the illegal transshipment of high-end AI servers through third countries to mainland China”.\n\nSeveral cases have already entered the judicial investigation process, the ministry added, without giving details.\n\n“The Nvidia saga is moving from being a company-specific governance risk to a broader supply chain risk, and that puts Taiwan particularly in the firing line,” said Charu Chanana, chief strategist at Saxo Markets.\n\n“Investors are having to price in a political and regulatory risk premium on top of the existing concerns around AI valuations and monetisation.”\n\nIn August, Taiwan prosecutors indicted nine people, including employees of Nvidia and Super Micro, over involvement in the illegal export of AI servers to China.\n\nThe ministry reiterated it was studying the expansion of export control measures and communicating with industry.\n\nIt also said it was holding outreach sessions reminding companies to comply with Taiwan’s and other countries’ export control regulations and to fulfil their due diligence obligations.\n\nSo far this year, 18 sessions have been held, the ministry said.\n\nTaiwan has tightened export controls in recent years to keep advanced technology and know-how from reaching China, which claims the democratically-governed island as its own territory despite the strong objections of the island’s government. REUTERS, BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/taiwan-working-us-investigate-transshipment-ai-servers-china"
+    },
+    {
+      "id": "2026-12-07-a1d936",
+      "title": "Thermal triage: Not every watt needs intensive care",
+      "summary": "AI data centers produce varied heat grades. Using one facility water loop and setpoint wastes compressor energy and power, like admitting every ER patient to the ICU wastes critical care",
+      "why_it_matters": "",
+      "score": 50,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "cooling",
+        "thermal-management",
+        "ai",
+        "energy-efficiency"
+      ],
+      "published_at": "2026-12-05T16:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "热力学分诊：并非每瓦功率都需要重症监护",
+      "content": "If you walked into a busy emergency department (provided you could walk), your first point of contact would be a reception desk. Questions on the type of injury or illness would follow. A triage team is there to sort arrivals by severity, directing each person to the specific level of care their condition requires. That crucial sorting process is what keeps the most intensive, costly medical resources free for the severe cases that really need them.\n\nA hospital that admitted every burn, scrape and sprain to the intensive care unit (ICU) would jeopardize critical patients, not to mention blow its financial budget.\n\nHigh-density AI data centers face a similar challenge when it comes to allocating the right thermal capacity. Some facility designs fail to put a technical triage system in place to right-size cooling according to actual need; instead, they serve every load from a single facility water loop at a single setpoint. The potential result is the coldest requirement in the building can dictate the water temperature for the chip loop, the air-side loop and the electrical rooms alike.\n\n## Three grades of heat, three dedicated loops\n\nAny facility running direct-to-chip cooling already separates the technology cooling loop from facility water at the coolant distribution unit (CDU). That separation is a given. The real question is what happens on the facility side: whether that water is produced at one temperature for every load, or at temperatures matched to what each load needs.\n\nMany AI data halls generate several distinct thermal loads that differ significantly in temperature, volume and required precision. For example:\n\n- **High-temperature chip heat (the critical case):** High-density AI accelerators such as GPUs run extremely hot. However, the coolant directly touching them can be significantly warmer than the ambient room air while keeping the silicon within safe operating limits. ASHRAE’s thermal guidelines allow facility water supply temperatures up to 27°C (class W27), 32°C (class W32) and beyond for liquid-cooled equipment. This heat rewards direct capture right at the source, through direct-to-chip liquid cooling served by a CDU.\n- **Residual air-side heat (the routine case):** Ambient thermal loads from servers and general building spaces represent a large volume of heat, but at relatively undemanding temperatures. Air-side cooling and rear-door heat exchangers are usually sufficient in temperate climates; hot or humid sites may need more.\n- **Electrical & support spaces (the precision case):** Uninterruptible Power Supply (UPS) areas, battery rooms and electrical switchgear require tight, stable temperature control to remain within strict equipment tolerances. Here, thermal stability is the priority rather than extreme refrigeration, which makes DX CRAC units a natural fit.\n\nMatching cooling to each heat grade is best done via three dedicated cooling loops: a high-temperature loop, a medium-temperature loop and a low-temperature zone. Each loop is custom-sized to the specific grade of heat it serves, rather than forcing the entire facility to match the single coldest requirement in the building.\n\n## Building an intelligent cooling toolkit\n\nRather than selecting a single technology, this approach assigns each loop the rejection method best matched to its heat grade.\n\n- The high-temperature loop pairs dry coolers with a CDU serving direct-to-chip liquid cooling. Because the coolant returns warm, heat can be rejected to outdoor air with little or no compressor involvement, but only when ambient conditions sit comfortably below the loop’s supply temperature. Hotter or more humid sites need trim chilling or adiabatic assist, which brings back compressor energy and, in the adiabatic case, water use.\n- The medium-temperature loop uses free-cooling chillers for air-side loads and rear-door heat exchangers. How many hours they can run without compressors depends on the local climate.\n- The low-temperature zone uses self-contained DX CRAC units, which sit outside the facility water loops, for power rooms, UPS areas and batteries, where stability matters more than volume.\n\nCompare that spread with a conventional plant, where a single facility water pipe may end up feeding CDU, CRAH and CRAC alike at one temperature. In suitable climates, the three-loop design can remove the largest share of heat from compressor duty altogether.\n\n## Site conditions decide the split\n\nThe three-loop logic holds everywhere, but the loop temperatures and rejection methods may vary. Each setpoint must be set against the site’s design ambient conditions and its local weather data. Dry coolers can carry the high-temperature loop without compressors only for the hours when outdoor conditions sit below the supply temperature minus the heat exchanger’s approach. In cooler climates, that covers a large share of the year. In hot or humid climates, it covers far fewer hours, and the design needs trim chillers or adiabatic assist for the rest.\n\nWater is the other variable. Dry coolers avoid evaporative water use but consume more energy as outdoor temperatures rise. Adiabatic assist recovers some of that energy at the cost of water. In regions where water is scarce or expensive, that trade-off can decide the design, and it should be tested alongside the energy case rather than assumed.\n\nThe same logic applies to the medium-temperature loop, whose free-cooling hours depend on local climate, and to the residual air-side load, which depends on design ambient. A site-specific analysis of hours above each supply setpoint, run against local weather data, is what turns the three-loop architecture from a principle into a design.\n\n## The hidden cost of a single setpoint\n\nWhen a facility produces all its cooling water at one uniform temperature, the most sensitive, cold-dependent requirement in the building dictates the operating point for every megawatt in the facility. Heat that could easily be rejected at warmer temperatures via outdoor air or dry coolers is instead forced through energy-intensive compressors.\n\nThe single-setpoint design also means pumps and distribution equipment draw power continuously regardless of load grade, simply to move water that in many cases never needed chilling. Because compressors are among the most power-hungry components in data center infrastructure, every kilowatt of compressor capacity provisioned to lift heat that never needed lifting is a kilowatt of provisioned power that can’t be allocated to compute.\n\nThat structural trade-off can now be explicitly quantified by a new design metric: Power Compute Effectiveness (PCE).\n\n## Understanding power compute effectiveness (PCE)\n\nWhile PUE measures how efficiently an operating facility uses energy, PCE is a design-stage metric that evaluates what share of a facility’s total provisioned power is provisioned for compute, versus support infrastructure (cooling, electrical losses and auxiliary loads).\n\nExpressed as a value between 0 and 1, PCE is calculated as provisioned compute power divided by total provisioned power.\n\nExample: A facility with 100 MW of total provisioned power and 70 MW provisioned for compute has a PCE of 0.70.\n\nRecognizing its importance for next-generation facilities, the Open Compute Project (OCP) formally accepted a foundational white paper defining the PCE metric in October 2026.\n\nThe paper names cooling architecture comparison as one of the metric’s core applications, and positions PCE to “evaluate infrastructure capacity allocation at the design level” as compute density rises and utility interconnection constraints tighten. Its worked hyperscale example makes the stakes concrete: of 100 MW provisioned, cooling and heat rejection claim 16 MW before electrical losses and auxiliary loads take a further 5 MW, leaving 79 MW for compute and a PCE of 0.790.\n\n## Where design optimization begins\n\nUltimately, an emergency department successfully treats patients and saves lives because of the quality of its doctors, nurses and equipment but also because those resources are allocated deliberately where they are needed most.\n\nAn AI hall’s thermal loads need the same discipline. Chip heat, residual air-side heat and support spaces are three different cases. Serving them all from one loop at one temperature strands power that ultimately could have been directed to compute.\n\n## More from Airsys\n\n- # Sponsored Building a dynamic cooling ecosystem for the AI factory era New era, new strategies\n- # Sponsored The powered and the permitted Two data centers. Same power. Same PUE – very different outcomes\n- # The 2025 End-of-Year Review Supplement AI boom time continues",
+      "content_url": "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/"
+    }
+  ]
+}
