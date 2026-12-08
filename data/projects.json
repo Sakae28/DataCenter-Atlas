@@ -105920,7 +105920,49 @@
       "first_seen": "2026-12-07",
       "last_updated": "2026-12-07",
       "seed": false
+    },
+    {
+      "id": "cdc-data-centres-moorabool-near-geelong-moorabool-data-centre-campus",
+      "name": "Moorabool data centre campus",
+      "operator": "CDC Data Centres",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Moorabool, near Geelong",
+      "capacity_mw": 480,
+      "status": "announced",
+      "developer": "CDC Data Centres",
+      "investor": null,
+      "investment": "AU$60 million community fund",
+      "phases": "two single-storey buildings on 39.8-hectare site",
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-08",
+          "story_id": "2026-12-08-51ec3b"
+        }
+      ],
+      "story_ids": [
+        "2026-12-08-51ec3b"
+      ],
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "seed": false,
+      "capacity_note": "proposed"
     }
   ],
-  "updated_at": "2026-12-07T10:05:34Z"
+  "updated_at": "2026-12-08T12:06:38Z"
 }
