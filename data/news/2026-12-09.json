@@ -1,0 +1,1238 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:55:58Z",
+  "hot": [
+    "2026-12-09-d689ec",
+    "2026-12-09-ec2bf0",
+    "2026-12-09-73ab89",
+    "2026-12-09-b8e169",
+    "2026-12-09-2cec3f"
+  ],
+  "stories": [
+    {
+      "id": "2026-12-09-a888a7",
+      "title": "Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers",
+      "summary": "Google has executed a power purchase agreement with Tokyo Electric Power Company and Sumitomo Corporation securing hydroelectric capacity for its Japanese data centre operations, addressing the critical constraint of renewable energy availability in the country's eastern grid. The arrangement supports Google's 24/7 carbon-free energy commitment while providing baseload-compatible clean power.",
+      "why_it_matters": "The deal establishes a template for how hyperscalers can secure firm clean power in Japan's fragmented and regionally imbalanced electricity market, potentially accelerating similar utility-corporate partnerships. For TEPCO, Google's offtake commitment validates investment in hydro refurbishment and grid modernization, while the arrangement intensifies competitive pressure on other data centre developers unable to match similar sustainability credentials in power-constrained eastern Japan.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "japan"
+      ],
+      "topics": [
+        "power",
+        "renewable energy",
+        "hyperscale",
+        "investment"
+      ],
+      "published_at": "2026-12-09T12:55:58Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Google",
+        "TEPCO",
+        "Sumitomo"
+      ],
+      "title_zh": "Google与TEPCO、Sumitomo达成水电协议用于Japan数据中心",
+      "summary_zh": "Google已与Tokyo Electric Power Company和Sumitomo Corporation签署购电协议，为其日本数据中心运营获取水电容量，解决了该国东部电网可再生能源可用性的关键约束。该安排支持Google的24/7无碳能源承诺，同时提供与基荷兼容的清洁电力。",
+      "why_zh": "该交易建立了一个模板，展示hyperscalers如何在日本碎片化且区域不平衡的电力市场中获得确定的清洁能源，可能加速类似的公用事业-企业合作。对TEPCO而言，Google的购电承诺验证了水电改造和电网现代化的投资，而该安排也加剧了其他无法在日本东部电力紧张地区匹配类似可持续性资质的数据中心开发商的竞争压力。",
+      "content": "TOKYO -- Google has signed a virtual power purchase agreement for hydroelectric power with Sumitomo Corp. and Tokyo Electric Power Co. Holdings to supply its data centers in Japan, sources told Nikkei.\n\nEnergy\n# Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers\n\nVirtual power purchase agreement funds plant refurbishments while tech giant gains green value\n\nA hydroelectric dam managed by TEPCO in Kanagawa prefecture, Japan. The utility plans to invest tens of billions of yen to update hydropower facilities in the country.",
+      "content_url": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers"
+    },
+    {
+      "id": "2026-12-09-a3cca6",
+      "title": "Japan's Rapidus taps Nvidia to speed up chipmaking",
+      "summary": "Rapidus, the Japanese government-backed advanced semiconductor foundry venture, has engaged Nvidia to apply computational lithography and AI-accelerated design tools to expedite its development of 2-nanometer chip manufacturing processes. The collaboration leverages Nvidia's cuLitho platform to reduce the computational burden of simulating complex photomask patterns.",
+      "why_it_matters": "The partnership illustrates how AI computational infrastructure is becoming integral to next-generation semiconductor fabrication itself, blurring the boundary between chip production tools and chip applications. For Rapidus, Nvidia's involvement provides credibility and technical acceleration in its追赶 race against TSMC and Samsung, while reinforcing Japan's strategic bet that sovereign advanced logic capacity requires deep integration with US AI hardware and software ecosystems.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "japan",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "semiconductor",
+        "ai",
+        "manufacturing"
+      ],
+      "published_at": "2026-12-09T12:55:58Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Rapidus",
+        "NVIDIA"
+      ],
+      "title_zh": "Japan的Rapidus携手Nvidia加速芯片制造",
+      "summary_zh": "日本政府支持的先进半导体代工企业Rapidus已与Nvidia合作，应用computational lithography和AI加速设计工具，以加快其2纳米芯片制造工艺的开发。该合作利用Nvidia的cuLitho平台，减少模拟复杂光掩模图案的 computational burden。",
+      "why_zh": "该合作展示了AI计算基础设施如何正成为下一代半导体制造本身的组成部分，模糊了芯片生产工具与芯片应用之间的界限。对Rapidus而言，Nvidia的参与为其追赶TSMC和Samsung的竞赛提供了可信度和技术加速，同时强化了日本的战略赌注——主权先进逻辑产能需要与美国AI硬件和软件生态系统深度整合。",
+      "content": "TOKYO -- Japanese chipmaker Rapidus on Wednesday announced an initiative to use artificial intelligence and virtual replicas of its factories to speed up the development and production of advanced semiconductors, with support from U.S. chip giant Nvidia.",
+      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking"
+    },
+    {
+      "id": "2026-12-09-b8ef6e",
+      "title": "Malaysia's US-backed AI cloud raises tech sovereignty concerns",
+      "summary": "Partnership offers data control but raises questions over reliance on American tech",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "ai",
+        "sovereignty",
+        "hyperscale",
+        "investment"
+      ],
+      "published_at": "2026-12-09T12:55:58Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/malaysia-s-us-backed-ai-cloud-raises-tech-sovereignty-concerns2",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "Malaysia美国支持的AI cloud引发技术主权担忧",
+      "content": "Artificial intelligence\n# Malaysia's US-backed AI cloud raises tech sovereignty concerns\n\nPartnership offers data control but raises questions over reliance on American tech\n\nWorkers at a data center in Johor, Malaysia. The country is seeking greater control over its data while relying on foreign technology to develop its artificial intelligence infrastructure. © Reuters\n\nAMY CHEW\n\nDecember 9, 2026 15:08 JST\n\nKUALA LUMPUR -- Malaysia will work with a U.S. consortium to develop a sovereign artificial intelligence cloud, even as Washington tightens restrictions on exports of advanced American chips to Southeast Asia over concerns that Chinese companies are using the region to access computing power for AI development.",
+      "content_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/malaysia-s-us-backed-ai-cloud-raises-tech-sovereignty-concerns2"
+    },
+    {
+      "id": "2026-12-09-93a5a9",
+      "title": "South Korea calls Trump's chip policy 'contradictory'",
+      "summary": "Trade Minister Park says Seoul expects its 15% tariff deal with Washington to hold",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "korea",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "trade",
+        "policy"
+      ],
+      "published_at": "2026-12-09T12:55:58Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/trade/south-korea-calls-trump-s-chip-policy-contradictory",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "South Korea称Trump的芯片政策\"矛盾\"",
+      "content": "Trade\n# South Korea calls Trump's chip policy 'contradictory'\n\nTrade Minister Park says Seoul expects its 15% tariff deal with Washington to hold\n\nWorkers at a SK Hynix plant in Icheon, South Korea.  © Reuters\n\nKIM JAEWON\n\nDecember 9, 2026 09:02 JST\n\nSEOUL -- South Korea's trade minister accused the U.S. of sending contradictory signals on semiconductors, saying Washington was criticizing Seoul for producing too many chips while threatening tariffs unless South Korean companies build more factories in America.",
+      "content_url": "https://asia.nikkei.com/economy/trade/south-korea-calls-trump-s-chip-policy-contradictory"
+    },
+    {
+      "id": "2026-12-09-b6beb3",
+      "title": "Samsung, Panasonic expand AI server supply chains in Southeast Asia",
+      "summary": "Samsung and Panasonic are separately broadening their supplier networks across Southeast Asia to support growing production of AI servers, diversifying manufacturing away from concentrated bases in China and Northeast Asia. The moves reflect efforts by major electronics conglomerates to build resilient, geographically distributed supply chains for GPU-powered infrastructure.",
+      "why_it_matters": "Southeast Asian economies including Vietnam, Thailand, and Malaysia gain leverage as alternative manufacturing hubs, attracting component-level investment that previously flowed to China. For regional data centre markets, localized server production could reduce equipment lead times and costs, though it also intensifies competition for technical talent and industrial land between electronics manufacturing and facility construction.",
+      "score": 90,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "supply-chain",
+        "hyperscale",
+        "chips"
+      ],
+      "published_at": "2026-12-09T12:55:58Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/supply-chain/samsung-panasonic-expand-ai-server-supply-chains-in-southeast-asia",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Samsung",
+        "Panasonic"
+      ],
+      "title_zh": "Samsung、Panasonic在Southeast Asia扩展AI服务器供应链",
+      "summary_zh": "三星和松下正分别在东南亚扩展其供应商网络，以支持AI服务器产量的增长，将制造业务从中国及东北亚的集中基地多元化。这些举措反映了大型电子企业集团为GPU驱动的infrastructure构建具有韧性的地理分布式供应链的努力。",
+      "why_zh": "包括越南、泰国和马来西亚在内的东南亚经济体作为替代制造中心获得更大影响力，吸引了此前流向中国的零部件级投资。对于区域数据中心市场而言，本地化服务器生产可能缩短设备交货时间并降低成本，但这也加剧了电子制造与设施建设之间对技术人才和工业用地的竞争。",
+      "content": "PHNOM PENH -- South Korea's Samsung Electro-Mechanics and Japan's Panasonic are among the companies building up supply chains for artificial intelligence servers in Southeast Asia, investing in capacity in anticipation of long-term demand.\n\nSupply Chain\n# Samsung, Panasonic expand AI server supply chains in Southeast Asia\n\nParts suppliers build in Cambodia, Thailand and elsewhere to meet hyperscaler demand\n\nMeeting the growing demand for AI servers requires a variety of parts and materials in large quantities. (Photo by Hideaki Ryugen)",
+      "content_url": "https://asia.nikkei.com/spotlight/supply-chain/samsung-panasonic-expand-ai-server-supply-chains-in-southeast-asia"
+    },
+    {
+      "id": "2026-12-09-c9fcd2",
+      "title": "Vertiv design institute technology forum Nanjing: In the GW era, how AI computing infrastructure can 'reconstruct and evolve'",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "ai",
+        "power",
+        "cooling",
+        "infrastructure"
+      ],
+      "published_at": "2026-12-09T12:27:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208755.shtml",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Vertiv"
+      ],
+      "title_zh": "Vertiv设计院技术论坛南京站：GW时代，AI算力基础设施如何\"重构进化\"",
+      "content": "维谛技术（Vertiv）携手中通服咨询设计研究院，共话高密机架下的基础设施架构变革。\n\n随着生成式AI与大模型引发全球算力革命，以GPU集群为核心的智算中心（AIDC）迎来前所未有的建设爆发。从传统数据中心向AIDC演进，高功率密度、高散热需求以及严苛的电能利用效率（PUE）指标，正在重塑关键基础设施的设计逻辑。\n\n2026年11月27日，“思无界，设享未来——维谛技术（Vertiv）设计院技术论坛南京站”在南京举办。本次论坛由维谛技术（Vertiv）、中通服咨询设计研究院联合主办，汇聚江苏省各大设计院的设计精英与工程大师，围绕AI高密算力时代的供电、制冷与预制化架构，共同洞悉AIDC时代的核心命题，研讨技术重构路径。\n\n维谛技术（Vertiv）大中华区销售副总裁 乔锃致辞\n\n中通服咨询设计研究院副总经理 李岑致辞\n\nAI算力的快速增长，正在从交付、冷却、供电、能源和产品服务等多个层面，重新定义数据中心基础设施的建设逻辑。在交付端，建设方式正从“现场建造”转向“复制算力单元”；在冷却端，液冷正从“可选项”走向“必选项”；在供电端，架构正从单一刚性向“弹性、融合”演进；在能源端，算力、电网与能源需要统筹考虑，形成系统解；在能力端，产品、设计与服务需要一体化协同，共同筑牢液冷底座。五个方面环环相扣、相互支撑，共同构成了AI时代基础设施“重构进化”的主线。\n\n### 交付重构：破解GW时代“快不了”的难题\n\n维谛技术（Vertiv）大客户架构解决方案部资深专家王玉国，以《算力竞速进入GW时代：如何最快产出AI Factory的“第一枚Token”》为题作主题演讲。他指出，AI Factory面临“快不了、容不下、等不起”的痛点，破局之道在于由“现场建造”转向“复制算力单元”。维谛技术（Vertiv）“全融合物理基础设施”通过供电、制冷与IT基础设施的集成化设计重构交付模式，相比现场传统建造可缩短约40%～80%工期。\n\n维谛技术（Vertiv）大客户架构解决方案部资深专家王玉国\n\n### 冷却重构：液冷从“可选项”走向“必选项”\n\n中国通信企业协会信息通信工程建设标准技术委员会低碳节能专家郭聪，以《智算中心液冷技术应用与实践》为题，分析了全球智算发展趋势与挑战，并介绍了液冷技术形式及规模化落地的实践路径。他指出，随着智算服务器芯片迭代，液冷系统有望成为智算中心的主要冷却形式。单相冷板是当前主流液冷形式，风液同源是应对液冷系统弹性变化的有效方案之一；同时，冷却液水质管理是液冷系统应用的核心。\n\n中国通信企业协会信息通信工程建设标准技术委员会低碳节能专家郭聪\n\n### 供电重构：“弹性、融合”双轮驱动供配电架构\n\n维谛技术（Vertiv）供配电产品营销部资深专家李旭，以《AI时代数据中心的供电演进之路：弹性、融合、双轮驱动》为题，介绍了AIDC供电架构的演进与适配。他指出，面对AI大模型训练与推理带来的高密、强波动负载，传统供配电架构正面临新的挑战。维谛技术（Vertiv）“从电网到芯片”的全链条能源体系，构建闭环式全链电能管理，实现电力输入、转换、分配至芯片级供电的协同联动，全面适配AI高密算力场景，体现了“一代电力支撑三代算力”的理念。\n\n维谛技术（Vertiv）供配电产品营销部资深专家李旭\n\n### 能源重构：算电协同走向“算力、电网、能源”三侧对齐\n\n中通服咨询设计研究院有限公司双碳创新中心主任丁卫科，以《算力即电力：算电协同对AIDC供电架构的影响与重构》为题作演讲。他深入探讨了算力系统与电力系统协同的矛盾，并分享了算电协同趋势下的能源布局新思路。他强调，算电协同是确定性趋势。解决算电协同落地的核心问题，不能仅依靠算力侧的优化，而应实现算力、电网、能源三方诉求同时成立的系统解。可靠供电、储能重构、感知与预测、跨域调度与智能平台，将成为算电协同的发展方向。\n\n中通服咨询设计研究院有限公司双碳创新中心主任丁卫科\n\n### 能力重构：产品、设计、服务三位一体筑牢液冷底座\n\n维谛技术（Vertiv）热管理产品营销部高级经理姜峰，以《How to Get AI Ready 重构AI算力工程的液冷底座》为题，剖析了液冷架构的选择逻辑与实施关键，分享了从方案选型到工程验证的完整方法论。他指出，客户对液冷应用的核心诉求是快速交付、可靠交付、长期运行保障，因此液冷实施需“产品、设计、服务”缺一不可。他还分享了维谛技术（Vertiv）以28天时间、1:1还原客户现场实景进行液冷验证的典型案例，并介绍了升级后的液冷服务。\n\n维谛技术（Vertiv）热管理产品营销部高级经理姜峰\n\n### 基础设施如何实现“重构进化”\n\n圆桌会议以《重构进化——机架功率密度飙升，基础设施架构变革》为主题，由中通服咨询设计研究院算力中心事业部华东组项目主管徐靖文主持。圆桌嘉宾包括：中通服咨询设计研究院有限公司双碳创新中心主任丁卫科，东南大学建筑设计研究院建筑设计三院电气总工程师范秋杰，维谛技术（Vertiv）中国区售前解决方案部华东片区负责人李时峰，江苏省建筑设计研究院股份有限公司机电事业部部长毛振毅。\n\n圆桌会议留影\n\n嘉宾普遍认为，机架功率密度的飙升不仅是单一技术的挑战，更是对整体架构的系统性考验。从预制化模块的全面应用到全生命周期的数字化贯通，基础设施必须从“被动支撑”走向“主动适配”。只有打通供电、制冷与IT设备的边界，实现架构的弹性重构，才能适配未来算力的代际演进。圆桌讨论围绕机架功率密度飙升下的暖通与电气架构变革展开研判。\n\n从“第一枚Token”的产出速度，到液冷与供电的架构跃迁，再到算电协同的系统思考，南京站论坛勾勒出AI算力时代基础设施的清晰主线：竞争的下半场，胜负不在于单点性能参数，而在于全链路的协同能力与交付速度。面向未来，维谛技术（Vertiv）将以全融合物理基础设施为支撑，与产业链伙伴共同推进GW时代的算力基础设施建设，共启智算新纪元。",
+      "content_url": "https://news.idcquan.com/news/208755.shtml"
+    },
+    {
+      "id": "2026-12-09-368adf",
+      "title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+      "summary": "Vanadium redox flow battery firm TerraFlow Energy has announced plans for an AI Infrastructure Center of Excellence to pilot new power systems and modular data center infrastructure.",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 2,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "power",
+        "ai",
+        "modular",
+        "battery"
+      ],
+      "published_at": "2026-12-09T12:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+          "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "TerraFlow Energy",
+        "Dell",
+        "Nvidia",
+        "WWT",
+        "DG Matrix"
+      ],
+      "title_zh": "TerraFlow Energy 与 Dell、Nvidia、WWT 和 DG Matrix 合作，试点 flow battery 供电和模块化 data center 基础设施用于 AI",
+      "published_precision": "day",
+      "content": "Vanadium redox flow battery firm TerraFlow Energy has announced plans for an AI Infrastructure Center of Excellence to pilot new power systems and modular data center infrastructure.\n\nThe company partnered with several companies on the initiative, including Dell, Nvidia, World Wide Technology, and DG Matrix. According to TerraFlow, the project will integrate the Dell AI Factory infrastructure stack with Nvidia, alongside a 250MWh vanadium redox flow battery system (VRFB), intelligent power management, and modular data center infrastructure, into a unified architecture designed for next-generation AI factories.\n\nThe VRFB system will integrate TerraFlow's proprietary long-duration Uninterruptible Power Supply (LDUPS) technology, which the company said is designed to deliver long-duration energy storage and intelligent power management to support the dynamic power demands of AI infrastructure.\n\nThe integrated system will also include DG Matrix’s Interport Flex solid-state transformer technology, Nvidia accelerated computing and digital twin capabilities, and WWT's systems integration and operational expertise. According to the partners, the capabilities will support the development and validation of integrated AI infrastructure solutions, demonstrating how advanced computing and energy systems can operate together at scale.\n\n“AI is creating unprecedented opportunities across every industry,” said Jon Parrella, founder and CEO of TerraFlow Energy.\n\n“The next generation of AI infrastructure requires a new approach that brings together advanced computing, intelligent power management, and energy infrastructure as a single system. We’re working to demonstrate that data centers and other large power users can be built to strengthen the grid, serve as assets to their communities, and support economic growth without compromising reliability or safety. That’s the right way to build for the future.”\n\nThe project builds on an existing deployment of TerraFlow’s battery with Dell’s AI infrastructure and Nvidia GPUs. The site of the center has not been disclosed.\n\nTerraFlow Energy is a Texas-based energy technology and manufacturing company that builds long-duration flow batteries. Its core product, dubbed LDUPS, is a high-capacity flow battery designed to sit between the electrical grid and the computing facility.",
+      "content_url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/"
+    },
+    {
+      "id": "2026-12-09-9a4bfe",
+      "title": "Goodman consortium lifts NextDC stake to 14.9pc with help of Canadians",
+      "summary": "Australian property developer Goodman Group and New York-listed Digital Realty Trust have raided NextDC’s shares for the second time in a month, lifting their combined stake to 14.9 per cent, helped…",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "investment",
+        "mergers-acquisitions",
+        "colocation"
+      ],
+      "published_at": "2026-12-09T01:14:31Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/companies/infrastructure/goodman-consortium-lifts-nextdc-stake-to-14-9-percent-with-help-of-canadians-20261209-p61kxk",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Goodman Group",
+        "NextDC"
+      ],
+      "title_zh": "Goodman财团在加拿大投资者协助下增持NextDC股份至14.9%",
+      "content": "Australian property developer Goodman Group and New York-listed Digital Realty Trust have raided NextDC’s shares for the second time in a month, lifting their combined stake to 14.9 per cent, helped by the Canada Pension Plan Investment Board with the aim of securing almost 20 per cent.\n\nGoodman and Digital Realty, which initially paid $9.50 a share to take a 9.9 per cent stake in the data centre group in early November, secured an additional 5 per cent stake on Tuesday afternoon.\n\nLoading...",
+      "content_url": "https://www.afr.com/companies/infrastructure/goodman-consortium-lifts-nextdc-stake-to-14-9-percent-with-help-of-canadians-20261209-p61kxk"
+    },
+    {
+      "id": "2026-12-09-672084",
+      "title": "Tech: Can Jensen Huang remake Nvidia and the AI ecosystem?",
+      "summary": "WHAT a difference 11 days make. On Sunday, Nov 8, over 42,000 employees of Nvidia Inc, which just two months ago was a US$5.8 trillion (RM23.9 trillion) company, by far the world’s largest, got an email from their charismatic co-founder-CEO Jensen Huang confessing that he had been unfaithful to h...",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "hyperscale",
+        "leadership"
+      ],
+      "published_at": "2026-12-09T08:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828077",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "科技：Jensen Huang能否重塑NVIDIA和AI生态系统？",
+      "content": "This article first appeared in The Edge Malaysia Weekly on November 30, 2026 - December 6, 2026\n\nWHAT a difference 11 days make. On Sunday, Nov 8, over 42,000 employees of Nvidia Inc, which just two months ago was a US$5.8 trillion (RM23.9 trillion) company, by far the world’s largest, got an email from their charismatic co-founder-CEO Jensen Huang confessing that he had been unfaithful to his wife. Hours later, Nvidia’s board opened an investigation into reports that he had been a target of Chinese intelligence efforts and also had affairs with two of his subordinates in the firm. Three days later, the board met again to consider the fate of its founder. Huang resigned and the board named CFO Collette Kress as interim CEO.\n\nYet, as the world pondered who would helm what is still one of the most consequential tech firms on earth as the designer of graphics processing unit, or GPU, chips that are at the core of the ongoing AI boom powered by nearly US$1 trillion in annual capital expenditure, the disgraced leader of Nvidia was plotting his return. Tech bros from electric vehicle pioneer Elon Musk to Uber founder Travis Kalanick, who himself was ousted from his ride-hailing firm for bad behaviour, pushed for Huang’s immediate return. An online campaign attracted more than 180,000 signatures. Nvidia chairman Harvey Jones insisted that the board would not rehire the co-founder. In the end, US President Donald Trump tipped the scales after personally speaking with the directors. Eleven days after confessing to having an affair with a woman who was reportedly an “asset” of China’s top intelligence agency, Huang walked back into Nvidia’s Santa Clara headquarters, declaring that he was not reinstated because he is a “tech bro” who is “above the law” or was restored due to political pressure from the White House but because the board thought it was the right thing to do.\n\nAmerica is unusual in how readily it gives second chances. Business failure carries less stigma in the US than it does in Asia or Europe. Global Entrepreneurship Monitor surveys consistently find Americans less likely than Europeans or Asians to say fear of failure would stop them starting a business. In Silicon Valley, a failed startup is often seen as a useful experience. Investors regularly back founders whose last company went under, and “fail fast” is close to an official motto. OpenAI’s CEO Sam Altman was fired and reinstated five days later. So, you need to see Huang’s comeback in that context.\n\nHe may have co-founded Nvidia and taken it from a scrappy startup 34 years ago to the world’s largest corporate entity; Huang clearly owes his return to just one man: Donald Trump. He is no longer the self-made billionaire who used to call the shots at one of the world’s most valuable companies but a man who would do anything to please the US president. Trump openly boasted about persuading Nvidia’s board to reverse course on Huang: “Let me put it this way: I convinced them. I made the deal.” Trump called the Nvidia CEO a “national treasure” and a “genius”, insisting that Huang posed no national security threat, contrary to what US intelligence agencies were saying just days earlier. In a Truth Social post, Trump said the reinstatement of Nvidia’s CEO was essential “to ensure the success and prosperity of not only the company but also the American economy”.\n\nTrump argued that Huang’s technical mind was irreplaceable in the global AI race and warned he could be poached by a Chinese firm if left unemployed. “We have to protect our geniuses, and he’s certainly a genius,” the president said. “People are realising the job he’s done ... This is different because \\[of\\] the vast amount of knowledge in his brain,” he told CNBC in an interview. Trump cited a government investigation that had “exonerated” Huang: “People say, is it a threat to have him? No, it’s a threat to lose him”.\n\nSo, if Huang now owes his job to the US president, what will Trump ask for in return? “You know he’ll want his pound of flesh,” Martin Peers, a columnist for tech publication The Information, noted last week. The US government is already pondering taking an equity stake in Nvidia. In an interview with the New York Post on Nov 24, Trump acknowledged that he has considered seeking an ownership stake in the chipmaker. “I thought about it. I said, ‘You know, maybe I should do it’, but I didn’t bring it up at this point. It’s probably not too late.”\n\nThe White House has offered no details on the potential size, price or funding mechanism for the US government stake in Nvidia. Even after the stock’s recent hammering, Nvidia still has a US$3.7 trillion market capitalisation. A 10% stake would cost Washington US$370 billion. Last year, Treasury Secretary Scott Bessent stated that an Nvidia stake was not under consideration because the company — which generates tens of billions of dollars in quarterly free cash flow — does not need financial support.\n\nOne reason Nvidia stock has sold off is because investors fear Nvidia will now be forced to issue shares cheaply to the government and dilute existing shareholders. The chip behemoth is a cash machine. It recently announced an additional US$150 billion of share buybacks, bringing total share repurchase authorisation to US$235 billion. Clearly, it does not need more capital.\n\nState capitalism, long an anathema to the pro-free-market Republican Party, has actually prospered under Trump. In August last year, the US government invested US$8.9 billion for a nearly 9.9% stake in Intel. Republican leaders had asked Trump to fire its Malaysian-born CEO Lip-Bu Tan because of his ties with Chinese startups in which his venture fund had invested. Tan showed up at the White House a week later and agreed to Trump’s offer to convert the grants that the Biden administration had made to Intel into an equity stake.\n\nThe administration has also acquired a “golden share” in US Steel. The US government last year acquired 5% to 10% stakes in a number of firms, including Lithium Americas and Trilogy Metals. It has also made smaller deals in gallium, magnets and nuclear-related firms and has an option on a future 8% stake in Westinghouse, the nuclear power giant. The US Department of Defence purchased US$400 million worth of preferred shares in MP Material, a rare earths firm. Bessent says the government’s goal is to build public “assets for the American people rather than debt”. And oh, by the way, the Trump administration previously negotiated agreements requiring Nvidia to pay the federal government a 15% cut of revenues from H20 AI chips and a 25% cut from more powerful Hopper H200 AI chip sales to China. The revenues were supposed to slash the burgeoning fiscal deficit.\n\nUnfortunately, state intervention in Nvidia is unlikely to end just with the government taking a stake or even claiming a cut of some of its revenues. Seaport Global analyst Jay Goldberg was last week quoted as saying that the White House could use national security as leverage to place a government-backed representative on Nvidia’s board. “The only person who Huang might listen to on the board would be someone appointed to represent Trump’s interests,” Peers wrote in his column.\n\nPut aside growing state intervention in a country built on free market capitalism for a moment. The big issue here is that America cannot afford to have its most important AI company leaderless in the middle of a race with China. If chips are a key part of the national infrastructure, then surely the government has a legitimate interest in who runs the company that makes them.\n\nBut the way I see it, the rise and rise of state capitalism is slowly bulldozing proper corporate governance. Nvidia’s board unanimously said it would not bring back its own founder. Nvidia’s chairman repeatedly said Huang would not be reinstated. Then 10 days later the US president publicly took credit for reversing the board’s decision. That to me indicates that the board now answers to the White House as well as to shareholders. Where do we draw the line? The shareholders elect the directors. Now it seems that the directors will be looking over the shoulders all the time to see if the White House has something to say about the decisions they make. Huang’s reinstatement has dramatically changed the game not just for Nvidia but for all corporates. CEOs will believe that business success depends on political access rather than things like proprietary technology. Moreover, investors will focus more on pricing political risk than merely paying attention to business fundamentals.\n\nNvidia directors, who knew that they had a fiduciary duty, finally gave in because of the perception that the White House could make their job extremely difficult if they did not bring Huang back. That is one harsh lesson boards are likely to absorb quietly. Defying the administration has costs, through export licences, antitrust enforcements, procurement and regulation, even when nobody, including the president, has ever made an explicit threat. Let’s hope the new Democrats-led Congress will move to legislate to prevent future presidents from forcing the hands of the boards the way Trump did with Huang.\n\nOver the past two weeks, Nvidia’s leadership and governance story changed dramatically even though business fundamentals have not changed much. The bigger risk to Nvidia, the AI ecosystem and the markets tied to it was bubbling long before Huang’s relationship with a spy and his infidelity with other women came to light. As I have noted in my Tech piece over the past year, AI spending is now financed more by debt and less from free cash flow generated by Google’s parent Alphabet, software giant Microsoft, cloud infrastructure and e-commerce pioneer Amazon while the return on that spending is still unproven.\n\nWhat has not changed, however, is demand. In its last fiscal quarter ending October, Nvidia had US$115.8 billion in revenue, up annualised 103%. The revenue guidance for the fourth quarter ending in January is US$130 billion. Nvidia’s customers — the hyperscalers, neoclouds and AI frontier labs — are all saying they need more GPUs not less. They are all guiding higher capex for 2027.\n\nWhat has changed is the risk that investors now need to price in. First, there is governance. Even Huang in his more sober moments will concede that is a huge problem. Moreover, the board’s credibility has taken a big hit. I expect that most, if not all, of the current board will eventually step down and a new board will be elected, one with fewer buddies of Huang and more independent members who are willing to question the founder and CEO in board meetings. Secondly, competition is finally on Nvidia’s doorstep. Nvidia’s 90% share of AI chips is falling fast. Hyperscalers like Google with its Tensor Processing Units, or TPUs, Amazon with Trainium and Meta with MTIA as well as efficiency-focused rivals like AMD will take a bigger market share. AMD expects 2027 revenue growth of 80%. Increasingly, GPU buyers want a second supplier. Analysts see Nvidia’s market share falling to 68% by 2030. Investors will price a company with 68% share of the market very differently than one with 90% market share. Then there is China, which will probably not get many AI chips shipped out at least in the foreseeable future. Moreover, the credit markets, which are now the biggest source of AI Capex funding, will be less willing to finance neoclouds such as Coreweave.\n\nFinally, Nvidia had become two companies — a chip powerhouse and a bank which aggressively lent to data centre operators, hardware firms as well as other AI players. The bank part needs to be untangled from the core if the chip business is to thrive.\n\nAs for the overall AI ecosystem, I believe it will chug along just fine, albeit a bit more slowly than before. The ultimate end of the AI boom, now in its fifth year, has been predicted almost every year. The end is coming, but don’t bet it will be in 2027.\n\n*Assif Shameen is a technology and business writer based in North America* \n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828077"
+    },
+    {
+      "id": "2026-12-09-876105",
+      "title": "Data centre operator NEXTDC shares rise on revised Melbourne data centre power plan",
+      "summary": "BENGALURU (Dec 9): Australian power distributor Jemena said on Wednesday that it would replace 57 concrete poles with timber ones under a revised plan to connect NEXTDC's data centre in Melbourne's west.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "power",
+        "data center",
+        "regulation"
+      ],
+      "published_at": "2026-12-09T00:58:48Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828998",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NEXTDC",
+        "Jemena"
+      ],
+      "title_zh": "数据中心运营商NEXTDC股价因墨尔本数据中心电力计划修订而上涨",
+      "content": "BENGALURU (Dec 9): Australian power distributor Jemena said on Wednesday that it would replace 57 concrete poles with timber ones under a revised plan to connect NEXTDC's data centre in Melbourne's west.\n\nShares of Brisbane-headquartered data centre operator NEXTDC rose as much as 10.5% to A$10.54, their highest level in about a month.\n\nThe revised plan follows a pause in September and several months of consultation with residents, community representatives and other local stakeholders after concerns were raised about the infrastructure’s visual impact on residential streets.\n\nJemena said the updated design would route the connection through industrial areas wherever possible, significantly reducing the number of large concrete poles needed in residential areas.\n\nCommunity opposition to data centre-related infrastructure has become increasingly common in Australia.\n\nLast month, a proposed data centre in regional Queensland with Anthropic as its anchor tenant received nearly 600 public submissions, most opposing the project or seeking delays until environmental concerns were addressed.\n\nIn September, Goodman Group shelved a proposed A$1.2 billion data centre in Sydney following opposition from local residents.\n\nJemena said the revised works programme was scheduled to begin in February 2027, while limited early-stage work within the NEXTDC site was planned for mid-December 2026\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/828998"
+    },
+    {
+      "id": "2026-12-09-6b715e",
+      "title": "Lawsuit accuses Jensen Huang and Nvidia board of failing the company",
+      "summary": "Rob Jennis, trustee of Nvidia shareholder The Jennis Trust, has filed a derivative lawsuit in the Delaware Court of Chancery against Nvidia Chief Executive Officer Jensen Huang and the chipmakers 10 other directors, accusing the group of breaching their fiduciary duties to the company. The lawsuit revolves primarily around Huang’s now public affair with Alice […]",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "governance",
+        "legal"
+      ],
+      "published_at": "2026-12-09T11:58:36Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/lawsuit-accuses-jensen-huang-and-nvidia-board-of-failing-the-company/",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "诉讼指控Jensen Huang及NVIDIA董事会失职",
+      "content": "Rob Jennis, trustee of Nvidia shareholder The Jennis Trust, has filed a derivative lawsuit in the Delaware Court of Chancery against Nvidia Chief Executive Officer Jensen Huang and the chipmakers 10 other directors, accusing the group of breaching their fiduciary duties to the company.\n\nThe lawsuit revolves primarily around Huang’s now public affair with Alice Huang, who ran Singapore-based Megaspeed. The affair, which Huang detailed last week, ran from late 2025 to early 2026. The lawsuit alleges that during that time Huang did not step aside from decisions about Megaspeed, as he was obligated to, and denied there was an improper relationship with Alice Huang when asked by directors.\n\n“Jensen’s concealment, and the Board’s decision to return him to office, have harmed NVIDIA in four ways. NVIDIA overpaid for its own stock. It faces a securities class action and several U.S. government investigations arising from Jensen’s statements. Its standing with the regulators who control its access to foreign markets has been damaged, and its ability to sell in Southeast Asia and China has been cut back. And it is again led by a chief executive who remains under congressional and national security scrutiny,” the lawsuit alleges.\n\nThe lawsuit lays out further allegations against Huang including that he directed Nvidia’s general counsel to contact the US Commerce Department after Singapore police questioned Alice Huang, that he denied chip diversion while Nvidia had blocked sales to Megaspeed, and that he did not report the relationship as his security clearance required. The directors, meanwhile, are accused of acting in bad faith by reinstating Huang on November 22, 2026, just 11 days after accepting his resignation over a lack of candor. The board is also accused of relying on input from government officials rather than its own findings.\n\nJennis is asking the court to award damages to Nvidia and order Huang to indemnify the company for the costs that arise from the litigation and investigations. He has also requested that Huang surrender any compensation he received while in breach of his duties. Furthermore, the court has been asked to direct Nvidia to complete an independent investigation into its CEO’s conduct and to establish independent board oversight of export control compliance.\n\nLast week Huang sat before the US Senate Committee on Banking, Housing, and Urban Affairs and faced a lashing over his recent controversies from both Democratic and Republican senators. As w.media reported, the CEO was accused of misleading the public and endangering national security, and was questioned about the diversion of Nvidia chips to China. Huang said on multiple occasions that he didn’t believe chips were being diverted to China despite recent reports highlighting that Nvidia chips have been found in servers in Chinese data centers.\n\nLast month, Nvidia’s AA credit rating was put on CreditWatch with negative implications by S&P Global Rating. The ratings agency said news about the CEO and questions about potential export control violations had exposed vulnerabilities in Nvidia’s management and governance (M&G) framework, and that the long tenure of certain board members may have compromised their independence.\n\n“The CreditWatch placement reflects the evolving nature of recent developments and the potential that we could downgrade NVIDIA over the next 90 days if, after conducting further due diligence, we determine that deficiencies remain in its M&G framework. We expect the potential downgrade to be limited to one notch, unless investigations or disclosures lead us to believe NVIDIA’s reputation or future business prospects have been harmed,” the agency said.",
+      "content_url": "https://w.media/lawsuit-accuses-jensen-huang-and-nvidia-board-of-failing-the-company/"
+    },
+    {
+      "id": "2026-12-09-b24ebd",
+      "title": "The AI buildout needs water, and it can't wait",
+      "summary": "How to ensure water security keeps pace with both construction timelines and future expansion",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "water",
+        "sustainability",
+        "ai",
+        "capacity"
+      ],
+      "published_at": "2026-12-09T11:00:35Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/opinions/the-ai-buildout-needs-water-and-it-cant-wait/",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "AI 建设需要 water，刻不容缓",
+      "content": "Across North America, developers are planning more than 2,000 new data centers alongside new power generation assets to meet soaring demand for artificial intelligence and cloud computing. Much of the industry's attention has focused on power availability, grid capacity, and site selection.\n\nYet an equally important challenge is emerging behind the scenes: ensuring water security keeps pace with both construction timelines and future expansion.\n\nWhile data centers can be built and energized relatively quickly, permanent water infrastructure often takes longer to design, permit and deploy. That timing gap can create risks for developers racing to meet commercial operation dates.\n\nAt the same time, operators face increasing scrutiny around water use, resource stewardship and environmental security. As many campuses expand in modular blocks over time, they need water solutions that can scale just as quickly. The result can be a difficult balancing act: bringing facilities online at speed while maintaining long-term water resilience and sustainability, particularly as community resource concerns grow.\n\nHistorically, mobile water treatment has been primarily viewed as an emergency asset, deployed after equipment failures, extreme weather events, or unplanned disruptions. Today, that role is changing dramatically. Advanced mobile water services are increasingly being used as strategic bridging assets, helping developers navigate the gap between facility completion and permanent water infrastructure readiness. Trailer-mounted systems incorporating technologies such as reverse osmosis, ultrafiltration and demineralization can be deployed rapidly to support commissioning, startup activities and early-stage operations.\n\nThe value is straightforward, with operators testing systems and preparing facilities for operation without waiting for every component of the permanent water treatment infrastructure to be fully commissioned. In an environment where project schedules are measured in weeks rather than months, this level of flexibility is invaluable.\n\nMore importantly, these deployments provide immediate operational resilience. Water quality conditions often fluctuate, and challenges can emerge. For example, treatment requirements can shift unexpectedly. Having mobile treatment assets already integrated into a site creates a built-in capability that can respond in real time, mitigating disruptions before they affect operations.\n\nWhat was once seen as temporary infrastructure has increasingly become a strategic investment essential to project execution and risk management. The bottom line is, as AI-driven growth accelerates, the industry's approach to water must evolve as well.\n\nToo often, water is viewed as a secondary utility requirement rather than a key resource. Yet water availability, treatment performance and operational efficiency can directly influence reliability, sustainability outcomes and long-term operating costs. For example, according to recent estimates, a single large hyperscale data center can consume up to roughly 100 million gallons of water annually, making water reuse, recycling and alternative water sources increasingly critical as AI-driven computing expands.\n\nThat is why right now the most successful data center operators are recognizing that water management should be considered alongside power, cooling, and facility operations from the earliest stages of project development.\n\nThat means thinking beyond simply securing enough water for startup. It means building systems that optimize consumption, improve resilience and reduce environmental impacts throughout the life of the facility.\n\nIn many respects, the industry's future depends on adopting an integrated approach to resource management, one that connects water, energy, waste, cooling and operational performance rather than treating them as separate challenges.\n\nMobile water can help address immediate capacity challenges, but long-term resilience requires smarter water management. For instance, a reclaimed-water cooling system, like the one Veolia is helping Amazon Web Services develop at its data center in Mississippi, can treat wastewater from nearby sources and reuse it for cooling operations.\n\nToday, the AI revolution is driving one of the largest infrastructure buildouts in modern history. But success will depend on more than securing land, power and computing capacity. With water rapidly becoming a defining factor in how quickly facilities can come online, how efficiently they operate will determine how successfully they earn community trust.\n\nAs local stakeholders continue to weigh the community impact of data centers in development, mobile water services offer an effective answer to one of the industry's most immediate challenges by bridging the gap between construction completion and permanent water infrastructure readiness. It is also a sign that water must be treated as essential infrastructure from day one. The projects that embrace this mindset will be best positioned to deploy capacity faster, operate more sustainably and meet the growing demands of today’s tech-driven economy.",
+      "content_url": "https://www.datacenterdynamics.com/en/opinions/the-ai-buildout-needs-water-and-it-cant-wait/"
+    },
+    {
+      "id": "2026-12-09-857428",
+      "title": "CapitaLand Investment commences development of data center in Osaka",
+      "summary": "CapitaLand Investment has broken ground on its inaugural Japanese data centre, a facility in Osaka designated CapitaLand Data Centre Osaka 01, with completion targeted for the second half of 2029. The Singapore-based real asset manager assembled a consortium of global institutional investors to co-fund the development, marking its entry into Japan's competitive digital infrastructure market.",
+      "why_it_matters": "CLI's Japan entry intensifies competition for prime Osaka data centre sites and power allocations, where available capacity is increasingly contested among regional and global developers. The institutional capital consortium structure demonstrates continued appetite from pension funds and sovereign wealth for core digital infrastructure exposure, though the 2029 delivery timeline exposes the project to potential oversupply risk if current investment momentum sustains through the decade.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "japan"
+      ],
+      "topics": [
+        "investment",
+        "development",
+        "hyperscale",
+        "colocation"
+      ],
+      "published_at": "2026-12-09T11:00:33Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/capitaland-investment-commences-development-of-data-center-in-osaka/",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "CapitaLand Investment"
+      ],
+      "title_zh": "CapitaLand Investment启动大阪数据中心开发",
+      "summary_zh": "CapitaLand Investment已为其在日本的首个数据中心破土动工，该设施位于大阪，命名为CapitaLand Data Centre Osaka 01，目标于2029年下半年完工。这家新加坡实物资产管理公司组建了一个全球机构投资者财团共同资助该开发，标志着其进入日本竞争激烈的数字基础设施市场。",
+      "why_zh": "CLI进入日本加剧了优质大阪数据中心选址和电力分配的竞争，可用容量正日益受到区域和全球开发商的争夺。机构投资者财团结构表明养老基金和主权财富对核心数字基础设施敞口的持续兴趣，尽管2029年的交付时间表使该项目面临当前投资势头持续至本十年末可能带来的供应过剩风险。",
+      "content": "CapitaLand Investment Limited (CLI), a global real asset manager, has commenced development of its data center project in Osaka, Japan. Named CapitaLand Data Centre Osaka 01, the project is expected to be completed in 2H 2029.\n\nCLI has partnered a consortium of global institutional capital partners and financial investors on the development of the Osaka 01 facility. These include Tokyo Tatemono Co., Ltd.; SMFL MIRAI Partners Co., Ltd.; Mitsubishi UFJ Trust and Banking Corporation; a prominent Japanese railway company, and a global asset manager.\n\n“CapitaLand Data Centre Osaka 01 is located within a data center cluster in northern Osaka and is well-positioned to capture rising demand from well-known hyperscalers serving Japan’s central and western regions,” Hideto Yamada, CEO, Japan said in a press release. “As we expand our data center platform, we will continue to identify and connect institutional capital with attractive opportunities in Japan and across Asia Pacific.”\n\nThe project has secured 50 MW of power and is designed to achieve LEED green certification. The facility will incorporate advanced hybrid air-liquid cooling technologies, as well as energy-efficient and seismic design measures. Leveraging CLI’s extensive network of hyperscale customers, leasing activities are also underway.\n\nJapan is the world’s second-largest data center market among developed countries, with 90 percent of the country’s data center capacity concentrated in Greater Tokyo and Greater Osaka. According to Mordor Intelligence, Japan data center market size is estimated at 3.57 GW of installed IT load in 2026. It is estimated to grow to 5.35 GW in 2027, and is forecast to reach 11.35 GW by 2032, a 16.23 percent CAGR over 2027-2032.",
+      "content_url": "https://w.media/capitaland-investment-commences-development-of-data-center-in-osaka/"
+    },
+    {
+      "id": "2026-12-09-0b0fb9",
+      "title": "South Korea eases regulations for AI data center, semiconductor, and battery investments",
+      "summary": "South Korea's government announced regulatory easing measures on December 9 designed to unlock 16.4 trillion won in corporate investment across AI data centres, semiconductors, and secondary batteries, alongside new certification frameworks for emerging industries. The package includes streamlined permitting and relaxed rules for used batteries, eco-design, and biopharmaceutical materials.",
+      "why_it_matters": "Korea positions itself competitively against Singapore and Japan for domestic hyperscale and AI R&D investment, with regulatory velocity becoming a deliberate policy differentiator. Domestic chaebols and foreign cloud operators gain faster project realization timelines, though the specific impact on power grid availability and renewable energy matching remains the critical unresolved variable for actual delivery.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "korea"
+      ],
+      "topics": [
+        "regulation",
+        "ai",
+        "investment",
+        "semiconductor"
+      ],
+      "published_at": "2026-12-09T10:50:52Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/45983-2/",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "韩国放宽AI数据中心、半导体和电池投资的监管",
+      "summary_zh": "韩国政府于12月9日宣布监管放松措施，旨在解锁16.4万亿韩元的企业投资，涵盖AI数据中心、半导体和二次电池领域，同时为新兴行业建立新的认证框架。该方案包括简化许可和放宽对used batteries、eco-design及生物医药材料的规则。",
+      "why_zh": "韩国在与新加坡和日本争夺国内hyperscale及AI研发投资方面确立了竞争优势，监管速度成为刻意的政策差异化因素。国内财阀和外国云运营商获得更快的项目实现时间表，尽管电力电网可用性和可再生能源匹配的具体影响仍是实际交付的关键未解决变量。",
+      "content": "The South Korean government plans to introduce new standards and certifications for emerging industries, including used batteries, eco-design and biopharmaceutical materials, while easing regulations to accelerate 16.4 trillion won (US$ 12.4 million) in corporate investment in AI data centers, semiconductors, and secondary batteries.\n\nThese measures were announced on December 9 under the third round of the Field-Centered Corporate Investment and Innovation Support Plan, chaired by Deputy Prime Minister, and Finance Minister Lee Hyoung-il. Other measures include certification standards for domestic biopharmaceutical raw materials and a platform to improve corporate access to medical data held by hospitals according to a report by The Chosun Daily.\n\nAn official from the Ministry of Finance and Economy said, “Our economy needs to accelerate efforts to secure future growth engines by diversifying its growth structure, which is skewed toward specific industries, and by developing new technologies and creating new markets. We devised this plan from that perspective.”\n\nTo support investment, the government intends to revise the industrial complex designation for a 7 trillion won (US$ 5.3 million) AI data center in Dangjin by Q1 2027, allowing occupancy by changing its industry classification to information services and seeking to raise the floor area ratio above the current 250 percent. It will also expedite power system assessments for a separate 7 trillion won AI data center in Ulsan.\n\nFor DB HiTek’s planned 1.5 trillion won (US$ 1.1 million) investment in a next-generation power semiconductor foundry, the government will include industrial water allocation in the national water master plan in the second half of next year. In Gwangyang, it will allow battery recycling businesses to enter the industrial complex and pursue a threefold expansion of wastewater treatment capacity.\n\nThe government will establish a Used Battery Policy Committee next year and unify transport and storage standards across relevant ministries ahead of an expected surge in used EV batteries around 2030. It will also develop eco-design standards for home appliances, tires, textiles, steel and renewable energy equipment, covering durability, repairability and recyclability.",
+      "content_url": "https://w.media/45983-2/"
+    },
+    {
+      "id": "2026-12-09-f1b3c9",
+      "title": "Malaysia's data centres are booming, but are local suppliers benefiting?",
+      "summary": "These projects account for 35.2% of the US$84.4 billion in investments approved from January to September",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 2,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data centre",
+        "investment",
+        "capacity",
+        "supply chain"
+      ],
+      "published_at": "2026-12-09T09:09:03Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/malaysias-data-centres-are-booming-are-local-suppliers-benefiting",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/international/asean/malaysias-data-centres-are-booming-are-local-suppliers-benefiting",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "马来西亚data centre蓬勃发展，但本地供应商是否受益？",
+      "content": "These projects account for 35.2% of the US$84.4 billion in investments approved from January to September\n\n\\[KUALA LUMPUR\\] Over one-third of Malaysia’s approved investments in the first nine months of 2026 went to data centre and cloud projects. AmBank Group chief economist Firdaos Rosli warned this concentration increases the urgency to channel major investments towards local suppliers.\n\nThese projects accounted for 35.2 per cent of the RM350.4 billion (US$84.4 billion) in investments Malaysia approved from January to September, according to data from the Malaysian Investment Development Authority (Mida).\n\nTo gauge what the country truly gains from these inflows, Firdaos called on Malaysia to track domestic economic value alongside headline approval figures.\n\nMeanwhile, he also highlighted that approved investments in Malaysia’s electrical and electronics (E&E) sector have surged significantly, rising 85.3 per cent year on year in the first nine months of 2026 to RM40.8 billion.\n\nLooking at this trend, he suggested that the Malaysian government and businesses rethink the potential of reviving import substitution, but in a selective way that can benefit local manufacturers and suppliers.\n\nCiting Nvidia president and CEO Jensen Huang’s remark that “no single country can produce everything”, he said Malaysian businesses should focus on making goods where they have the skills, technology and commercial case to compete.\n\n“E&E is actually our starting point… think about the entire supply chain that we can create out of it across automotive, consumer goods and other sectors,” he said at the National Investment Summit on Wednesday (Dec 9).\n\nFirdaos sees electronics as a springboard for making more of the machinery and components factories use, noting that Malaysia’s existing strengths in capital goods offer a better guide to what it can produce competitively than the size of its trade deficits.\n\nHe pointed to the country’s widening trade surplus in capital goods, parts and accessories as a sign that local manufacturers could supply more machinery and components across South-east Asia.\n\nThe persistent deficit in transport equipment and parts offered less guidance on where to expand, given the technology and capital needed to make those products competitively, he added.\n\nCiting Penang’s success in training electronics talent through the Penang Skills Development Centre, he said similar institutions could help build the workforce needed in other sectors.\n\n## Faster approvals as capital competition intensifies\n\nWhen vying for investment, Firdaos warned that Malaysia is no longer just up against its South-east Asian peers, but a much wider field of rivals.\n\n“We have traditionally thought of Vietnam, Thailand and other regional economies as our competitors. They are doing many of the same things we are,” he added.\n\nToday, governments, tech giants building AI infrastructure, energy transition projects, and mega-cap companies are all drawing from the same pool of capital.\n\n“The world is competing for capital in a way I haven’t seen before as an economist… Capital today has choices. It does not need Malaysia,” he said.\n\nFaster approvals, continued infrastructure investment and more predictable regulation could make the country more attractive, he said.\n\n## Moving beyond chip assembly\n\nAt a separate session, Mida chairman Tengku Zafrul Aziz pointed to a similar challenge in electronics, urging local businesses to capture more of the value from the AI boom through chip design, intellectual property and advanced packaging.\n\nAccording to the Department of Statistics Malaysia, the country’s E&E exports jumped almost 54 per cent to nearly RM892 billion in the first 10 months of 2026.\n\nWhile acknowledging Malaysia’s strengths in semiconductor assembly, testing and packaging, which supports the E&E shipments, he noted that the “deeper value of AI sits further up the chain” – in chip design, precision components and intellectual property as well as in advanced packaging and ecosystem such as servers, cooling and power systems.\n\n“If we stop at putting the chips together, we become the workshop of the AI economy: paid for our hands and our efficiency, but not for our ideas,” Tengku Zafrul said.\n\nHe pointed to Washington’s decision in April 2025 to require a licence for Nvidia to sell its H20 chip to China. Nvidia had designed the chip to comply with earlier US export controls and recorded a US$4.5 billion charge after the rules changed.\n\nFor Malaysian suppliers, Tengku Zafrul said, the question was how quickly they could adapt when decisions abroad changed the terms of trade.\n\n## Mida unaware of Nvidia allegations\n\nMeanwhile, at a separate doorstop session, Tengku Zafrul said Mida had no knowledge of allegations before the US Congress that Nvidia inspectors were denied access to check US-made shipping crates at a Malaysian facility.\n\nPushing back against claims raised by Nvidia general counsel Tim Teter during closed-door congressional testimony on Dec 2, Tengku Zafrul reiterated that Malaysia remains open to cooperating with foreign authorities.\n\n“As said by the Ministry of Investment, Trade and Industry and the prime minister, we are always working closely with authorities from any country… But, we also have laws of our own, and we don’t act on unilateral laws,” he added.\n\nTengku Zafrul’s remarks followed a newly released transcript of Teter’s interview with two US House committees, in which Teter said Megaspeed International told Nvidia’s team a Malaysian government inspector prevented them from opening shipping crates.\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nCopyright SPH Media. All rights reserved.",
+      "content_url": "https://www.businesstimes.com.sg/international/asean/malaysias-data-centres-are-booming-are-local-suppliers-benefiting"
+    },
+    {
+      "id": "2026-12-09-ec2bf0",
+      "title": "Viettel launches two data centers in Vietnam, signs MoU for sovereign AI deployment",
+      "summary": "Viettel, the Vietnamese state-owned telecommunications, technology, and defense conglomerate, has announced the opening of two data centers, An Khanh Data Center in Hanoi and Hoang Hoa Tham Data Center in Ho Chi Minh City to provide Vietnamese businesses with access to modern digital infrastructure. With the addition of these two facilities, Viettel now operates 17 […]",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 4,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "ai",
+        "sovereign",
+        "investment",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-09T08:32:30Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/",
+          "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/",
+          "type": "html-list"
+        },
+        {
+          "name": "W.Media",
+          "url": "https://w.media/viettel-opens-two-ai-data-centers-in-hanoi-and-ho-chi-minh-city/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/viettel-opens-two-ai-data-centers-in-hanoi-and-ho-chi-minh-city/136591585",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Viettel"
+      ],
+      "title_zh": "Viettel 在越南 launch 两座 data center，签署 sovereign AI 部署谅解备忘录",
+      "content": "The Vietnam Military Telecommunications Group (Viettel) has opened two data centers in Vietnam.\n\nThe new facilities are the An Khanh Data Center (Hanoi) and the Hoang Hoa Tham Data Center (Ho Chi Minh City), and are designed to support AI workloads. This brings Viettel's total footprint in Vietnam to 17 data centers.\n\nConstruction on the data centers began in 2025 with the official groundbreaking held in August that year. The facilities offer a combined 60MW of capacity and can support cabinet densities of up to 60kW.\n\nLieutenant General Nguyen Van Hien, Deputy Minister of National Defense, said: “This event marks a new, strategic step forward for the national digital infrastructure and the military's technology infrastructure. The simultaneous commissioning of two large-scale, state-of-the-art AI data center complexes in the two largest economic and political centers of the country further affirms the courage, determination, and high-tech capabilities of Viettel soldiers in the field of economic development coupled with strengthening national defense and security.”\n\nThe data centers will also offer access to AI infrastructure for Vietnamese businesses, offering Nvidia H200, B200, and B300 GPUs as a cloud service.\n\nAlongside the launch, Viettel revealed that it has signed an agreement with GreenNode Joint Stock Company in which GreenNode will lease 2MW of capacity and will deploy GPU clusters including the Nvidia Blackwell B300s. According to Vietnam.vn, the agreement pertains to the An Khanh Data Center and will be put into operation in 2027, offering sovereign AI infrastructure to customers in the country.\n\nGreenNode previously put a cluster of B300s into operation in Ho Chi Minh City on December 1, 2026, and has other infrastructure clusters in North Vietnam already live.\n\nMr. Vu Thanh Tung, general director of GreenNode, said: \"Developing sovereign AI requires the collaboration of Vietnamese technology companies, from data center infrastructure and computing power to the development of AI products and applications linked to practical needs.\n\n\"Cooperation with Viettel at the An Khanh Data Center is a significant step in GreenNode's strategy to expand its AI Cloud infrastructure network across both the North and South of Vietnam. Besides infrastructure and technology platforms, GreenNode focuses on developing AI solutions at the foundational level, while also collaborating with an ecosystem of technology companies at the application and solution levels that deeply understand the specific problems, business processes, and operational requirements of each industry and sector.\"\n\nViettel's data center network now spans three hubs in Vietnam, with seven data centers in Hanoi, four in Da Nang, and six in Ho Chi Minh City. These combine for a floor space of 112,000 sqm and total power capacity of 141.5MW, which the company claims is almost 40 percent of Vietnam's total data center capacity. By 2030, the company is targeting 20 data centers with a capacity of 350MW.",
+      "content_url": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/"
+    },
+    {
+      "id": "2026-12-09-2cec3f",
+      "title": "Reech Corporations Group signs Heads of Terms for US$ 2.8 billion, 260 MW AI data center in Vietnam",
+      "summary": "Dubai-based Reech Corporations Group, through its Nodelis Global Data Centers platform, has signed Heads of Terms with KN Industrial City for a US$2.8 billion, 260 MW AI data centre in Vietnam. The project represents one of the largest foreign direct investments in Vietnamese digital infrastructure and targets GPU-intensive workloads for regional and global AI customers.",
+      "why_it_matters": "Vietnam's AI data centre pipeline scales dramatically with this commitment, validating international investor confidence in the country's emerging digital infrastructure despite known power and connectivity constraints. The entry of Middle Eastern capital through RCG diversifies funding sources beyond traditional APAC and US investors, while KN Holdings' industrial real estate arm gains anchor tenancy that may catalyze broader ecosystem development around the facility.",
+      "score": 80,
+      "heat": 2,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "investment",
+        "ai",
+        "development",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-09T07:59:22Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/reech-corporations-group-signs-heads-of-terms-for-us-2-8-billion-260-mw-ai-data-center-in-vietnam/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/reech-corporations-group-signs-terms-for-2-8-billion-vietnam-ai-data-center/136591578",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Reech Corporations Group",
+        "Nodelis Global Data Centers",
+        "KN Industrial City"
+      ],
+      "title_zh": "Reech Corporations Group签署越南28亿美元260 MW AI数据中心条款清单",
+      "summary_zh": "总部位于迪拜的Reech Corporations Group通过其Nodelis Global Data Centers平台，与KN Industrial City签署了价值28亿美元、260 MW的越南AI数据中心Heads of Terms。该项目是越南数字基础设施中最大的外国直接投资之一，面向区域和全球AI客户的GPU-intensive工作负载。",
+      "why_zh": "随着这一承诺，越南的AI数据中心pipeline大幅扩展，证实了国际投资者对越南新兴数字基础设施的信心，尽管存在已知的电力和连接性约束。RCG带来的中东资本使资金来源多元化，超越了传统的亚太和美国投资者，而KN Holdings的工业房地产部门获得了anchor tenancy，可能催化设施周边更广泛的生态系统发展。",
+      "content": "Reech Corporations Group (RCG), a Dubai-based multi-sector, technology-enabled investment group, through its dedicated data center investment and development platform Nodelis Global Data Centers, has signed Heads of Terms with KN Industrial City (KNIC), the industrial real estate arm of KN Holdings, for the development of a 260 MW AI data center. The facility will come up at KNIC Nam Long Thanh Industrial City in Dong Nai, Vietnam, with a planned investment of approximately US$ 2.8 billion.\n\nThe Heads of Terms were signed by Christophe Reech, Chairman of Reech Corporations Group, and Ms Lê Nữ Thuỳ Dương, Vice Chairwoman of the Board of KN Holdings, during the inauguration of the main Phase 1 infrastructure at KNIC Nam Long Thanh.\n\nThe agreement sets out the framework for Nodelis and KNIC to work together on a hyperscale-ready AI data center at the site. KNIC Nam Long Thanh offers the reliable power, high-capacity fiber connectivity and space for phased expansion that projects of this scale require, as well as proximity to Long Thanh International Airport.\n\nThe signing marks Nodelis’ first step in Vietnam, one of Asia’s fastest-growing digital economies, and supports its strategy of developing AI data centers across Western Europe, the Middle East and Southeast Asia in partnership with local developers and operators.\n\n“Today marks our first step in Vietnam,” said Christophe Reech, Chairman of Reech Corporations Group. “Demand for AI computing capacity is growing rapidly, and KNIC Nam Long Thanh brings together the power, connectivity and long-term vision needed to meet it. We thank KN Holdings and the KNIC team for their partnership and warm hospitality, and we look forward to building this project together. This is just the beginning.”\n\nThe signing ceremony was part of KN Holdings’ 48th anniversary celebrations, where KNIC also announced a wider US$ 3.85 billion portfolio of investments and partnerships involving nine strategic clients and leading partners, supporting its vision of a green, smart and sustainable industrial ecosystem for global investors. The projects involve companies from the United States, China, South Korea, Japan, the United Arab Emirates and Vietnam.\n\nKNIC is developing its power network in stages to serve industries with high electricity demand, including electronics, semiconductors and hyperscale data centers. Plans call for about 600 MWp of rooftop solar and a 60 MW battery energy storage system. KNIC is working with Viettel Group on solutions for its Intelligent Operations Center and AI data centers. Its partnership with Malaysia’s PMX covers data center consulting, design, construction, training and operations.\n\nKNIC Nam Long Thanh is about 5 kilometers from Long Thanh International Airport and about 20 kilometers from the Cai Mep–Thi Vai deep-water port cluster. Expressway access gives companies more ways to move goods, with a potential rail connection under current plans. Those links help businesses reach regional and global supply chains.",
+      "content_url": "https://w.media/reech-corporations-group-signs-heads-of-terms-for-us-2-8-billion-260-mw-ai-data-center-in-vietnam/"
+    },
+    {
+      "id": "2026-12-09-3db416",
+      "title": "Cracks emerge in memory supercycle after threats to AI demand",
+      "summary": "Investors and market observers bet memory chip prices will flatten out earlier than once thought",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "memory",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-09T06:16:19Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/cracks-emerge-memory-supercycle-after-threats-ai-demand",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "AI需求受威胁后，内存超级周期出现裂痕",
+      "content": "Investors and market observers bet memory chip prices will flatten out earlier than once thought\n\n\\[HONG KONG\\] The artificial intelligence-fuelled memory supercycle that was supposed to extend into the next decade is starting to fray.\n\nIn November, the contract price of a commodity chip used to store data in smartphones fell for the first time in nearly two years.\n\nThat, along with a plateauing in server component prices, is undermining the premise that AI is helping memory escape a decades-old cycle of boom and bust – an assumption that underpinned trillions of dollars in stock market gains and hardware investments across Asia.\n\nThe memory price deceleration comes atop growing concerns about the AI infrastructure build-out and the sustainability of data centre financing.\n\nUS probes into Nvidia have dented the faith in AI spending that the company’s Jensen Huang once tirelessly fostered.\n\nSome investors and market observers are betting memory chip prices will flatten out earlier than once thought.\n\nMemory chip prices could peak within a year, with Nand flash memory prices beginning a decline in six months, according to Bernstein analysts.\n\nThey downgraded Micron while slashing its target price along with those of Samsung Electronics, SK Hynix and flash memory specialist Kioxia Holdings by nearly half.\n\nSince October, the three market leaders Samsung, SK Hynix and Micron have shed close to US$960 billion in combined market capitalisation.\n\n“Folks are realising that the memory supercycle could end sooner than expected,” said Felix Wang, managing director of global technology at Hedgeye Risk Management.\n\n“Demand cuts may be underway if global financing bottlenecks and export control restrictions worsen in 2027.”\n\nAs recently as this summer, chip executives pointed to multi-year contracts as evidence that memory was no longer a commodity, thanks to AI’s ever-growing need for data storage.\n\nBut a series of shocks is calling that premise into question, from an implosion of the AI neocloud sector to Nvidia’s leadership turmoil and tighter US regulations on chip exports.\n\nNow, contract prices of Dram and Nand products are decelerating, levelling off or in some cases declining.\n\nThe average price of a benchmark Nand flash chip used in memory cards and USB flash drives fell about 8 per cent in November, according to market researcher DRAMeXchange.\n\nIn the spot market, Nand prices have been dropping for months, and even those of Dram – the building block of high-bandwidth memory (HBM) in data centres – are beginning to lose ground.\n\nTrendForce expects overall Nand flash contract prices to stay flat or fall as much as 5 per cent in the first three months of 2027, compared with the prior quarter.\n\nDeclines may accelerate as the year progresses, the market research firm said. BNP Paribas has brought forward its forecast for memory supply-demand equilibrium by a full year, from mid-2028 to mid-2027, citing delays in AI investments.\n\nDemand forecasts are clouded by a number of factors. A revolt by US residents is threatening to stall data centre construction in America.\n\nNvidia-backed operators that focus on renting computational resources for AI are also struggling to secure loan financing or public-market debuts.\n\nUS restrictions on Chinese chip designers’ access to advanced foundry services are also weighing on spot prices of memory, according to Gary Tan, a fund manager at Allspring Global Investments.\n\n“This could create a demand shock among Chinese cloud service providers and AI chip developers, which have been important marginal buyers in a tightly supplied memory spot market,” Tan said.\n\nChina’s homegrown Yangtze Memory Technologies is now competing at scale on consumer-electronics Nand and Chinese traders are clearing inventory, according to Anna Wu, an investment strategist at Floodlines Research.\n\nConfident about the strength of AI demand, memory leaders have launched multibillion-dollar capacity expansion projects to catch up to demand.\n\nThey may have to reassess those plans if the AI rush slows further, though the calculus is complicated by a high degree of demand elasticity and the proliferation of long-term supply agreements.\n\nAny respite in memory price surges may bolster chip demand from the smartphone industry, which has been hit hardest by chip shortages, and help support demand.\n\n“Buyers are cutting memory content because of cost, not because they stopped wanting it. So as prices fall, content per server and per device goes back up,” said Dave Mazza, chief executive officer at Roundhill Investments, pointing to the consumer electronics sector.\n\nThe prevalence of long-term supply agreements would also cushion chipmakers from demand fluctuations and keep contract prices up.\n\nSamsung and SK Hynix have both locked up at least 10 multi-year supply contracts, in some cases with stipulations against order reductions or cancellations.\n\nFor the near-term, at least, there is little evidence of an inventory build-up among the biggest buyers of AI memory.\n\nSo-called hyperscalers in the US have just 10 days’ worth of AI memory inventory and less than two weeks’ worth of AI components, according to KB Securities analyst Jeff Kim.\n\nDemand for HBM4 and next-generation HBM4E is running at more than twice initial expectations, he said, while major technology companies are placing additional orders for servers.\n\n“AI demand should remain robust,” Bernstein analysts including Mark Li said in their note even as they cut their target prices for memory chipmakers. “Prices will fall, but gradually.” BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/cracks-emerge-memory-supercycle-after-threats-ai-demand"
+    },
+    {
+      "id": "2026-12-09-e05b44",
+      "title": "Private lenders push neocloud to drop Chinese client Xiaohongshu amid US chip curbs",
+      "summary": "Private credit lenders have pressured neocloud provider DayOne to sever its relationship with Chinese social media platform Xiaohongshu as a condition for continued financing, reflecting heightened sensitivity to US export control compliance in AI infrastructure debt arrangements. The intervention illustrates how financial covenants are being weaponized to enforce geopolitical risk management.",
+      "why_it_matters": "Asia's emerging AI debt financing ecosystem faces a chilling effect as lenders impose customer nationality screens that constrain neocloud business model flexibility and potentially exclude lucrative Chinese AI demand from accessible capital structures. The precedent extends beyond single transactions to reshape underwriting standards across the region, advantaging sovereign-backed or balance-sheet-funded operators over venture-dependent neoclouds seeking growth capital.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "china",
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "regulation",
+        "chips",
+        "debt-financing"
+      ],
+      "published_at": "2026-12-09T05:53:30Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/private-lenders-push-neocloud-drop-chinese-client-xiaohongshu",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Xiaohongshu"
+      ],
+      "title_zh": "美国芯片限制下，私人贷款机构推动neocloud放弃中国客户Xiaohongshu",
+      "summary_zh": "私人信贷贷款方已施压neocloud提供商DayOne，要求其终止与中国社交媒体平台小红书的合作关系，作为继续融资的条件，反映了AI基础设施债务安排中对美国出口管制合规性的高度敏感。这一干预说明了财务契约如何被用作执行地缘政治风险管理的工具。",
+      "why_zh": "亚洲新兴的AI债务融资生态系统面临寒蝉效应，因为贷款方实施客户国籍筛查，限制了neocloud商业模式的灵活性，并可能将有利可图的中国AI需求排除在可获得的资本结构之外。这一先例超越单一交易，重塑整个地区的承销标准，使主权支持或资产负债表资助的运营商相对于寻求增长资本的venture-dependent neoclouds更具优势。",
+      "content": "This comes as the restrictions threaten to upend Asia’s burgeoning AI debt financing market\n\n\\[SINGAPORE\\] PaleBlueDot AI’s lenders are pushing the neocloud startup to replace Chinese customers at some Asia facilities with non-Chinese clients to reduce regulatory risks stemming from recent US chip curbs, people familiar with the matter said.\n\nExisting lenders, including Brookfield Asset Management and Tor Investment Management, are asking PaleBlueDot to replace Xiaohongshu, the popular Chinese lifestyle social media platform also known as RedNote, as a key offtaker at its South Korea and Japan sites, the people said, who asked not to be identified discussing private matters.\n\nThe call for PaleBlueDot to swap out its Chinese clients comes as lenders look for clarity on how the US chip restrictions could affect loans extended to the Silicon Valley-based firm, the people said.\n\nThe company was in talks for a US$600 million financing to purchase chips for Xiaohongshu at a Korean facility, people familiar said in September. Brookfield was set to fund part of the deal, they said.\n\nBrookfield declined to comment. PaleBlueDot did not offer a comment when reached. Tor and Xiaohongshu did not respond to requests for comment.\n\nLenders have hit the brakes on billions of dollars in loans tied to Chinese firms as new US curbs on chip access threaten to upend Asia’s burgeoning AI debt financing market.\n\nThe US regulation announced in November said that companies in Singapore, Malaysia, Indonesia, Thailand and Brazil will need a US government licence to purchase advanced AI chips from American manufacturers.\n\nAlthough Japan and South Korea are not subject to broad US chip export curbs, lenders remain concerned about restrictions on Chinese companies’ access to advanced computing capacity in those markets.\n\nPaleBlueDot is already seeking non-Chinese offtakers for the chips at its sites in those two countries, the people said.\n\nIn July, PaleBlueDot said it closed a US$255 million private loan with Brookfield and Tor.\n\nThe company was earlier seeking a financing of about US$300 million to help fund the purchase of advanced Nvidia chips for use in Japan by Xiaohongshu. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/private-lenders-push-neocloud-drop-chinese-client-xiaohongshu"
+    },
+    {
+      "id": "2026-12-09-2a643c",
+      "title": "SCX.ai to launch second sovereign AI compute node in Melbourne",
+      "summary": "Australian AI infrastructure provider SCX.ai has selected Melbourne for its second compute deployment, with commercial operations expected to begin in early 2027. The company said that Node 2 will be hosted at Equinix’s ME1 data centre, building on its Node 1 deployment at Equinix’s SY5 facility in Sydney and giving it a presence in Australia’s […]",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 2,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "ai",
+        "sovereign",
+        "colocation",
+        "gpu"
+      ],
+      "published_at": "2026-12-09T04:44:01Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/scx-ai-to-launch-second-sovereign-ai-compute-node-in-melbourne/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/scx-ai-to-deploy-second-sovereign-ai-compute-node-in-melbourne/136584746",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "SCX.ai",
+        "Equinix"
+      ],
+      "title_zh": "SCX.ai将在墨尔本推出第二个sovereign AI计算节点",
+      "content": "Australian AI infrastructure provider SCX.ai has selected Melbourne for its second compute deployment, with commercial operations expected to begin in early 2027. The company said that Node 2 will be hosted at Equinix’s ME1 data centre, building on its Node 1 deployment at Equinix’s SY5 facility in Sydney and giving it a presence in Australia’s two largest states.\n\nSCX said the Melbourne deployment was on track and remained within the capex guidance outlined in its IPO prospectus. The project has been fully funded from the proceeds of its initial public offering and is within budget.\n\nSCX co-founder and chief executive David Keane said the second node would give the company a two-city footprint and geographical redundancy. “With Equinix, we will serve sovereign AI from the heart of Australia’s two largest states, and we will keep building where our customers are,” he said.\n\nThe update also outlined a series of commercial and technology partnerships intended to support the company’s sovereign AI inference offering. SCX was selected on 8 December as one of 12 businesses to join the National AI Centre’s Buy Australian AI Partnership Commercial Accelerator. The company was selected from 442 businesses on the initiative’s National Digital Track.\n\nThe accelerator provides an opportunity for SCX to pursue pilot projects with commercial partners including Commonwealth Bank, Westpac, NAB, ANZ, Insurance Australia Group and Cuscal.\n\nSCX said the selection gave it an opportunity to pursue commercial adoption with major financial services businesses, although it did not disclose any pilot contracts or customer commitments arising from its selection.\n\n### Chinese partner\n\nThe company also reiterated its appointment as an inaugural member of Chinese AI developer Z.ai’s Global Launch Partner program and its preferred partner in Australia and New Zealand, announced on 30 November.\n\nThe arrangement gives SCX early access to Z.ai’s open-weight large language models, allowing it to offer new models from their release. SCX said Z.ai’s latest model, GLM-5.4, is now available on its Australian infrastructure.\n\nA further partnership with US application security company F5, announced on 1 December, is intended to provide security and governance capabilities for enterprise and public sector AI inference services.\n\nUnder the agreement, F5’s BIG-IP Next for Kubernetes will be integrated into the foundation of SCX’s platform. SCX said the integration will enable customer traffic to be governed by policy, isolated by tenant and kept onshore.\n\nSCX said the partnership created a sovereign reference architecture for inference providers offering secure, governed AI services to enterprise and government customers. It said SCX customers would be able to move from experimentation to production AI.\n\nKeane said the Z.ai and F5 arrangements were intended to combine access to advanced AI models with local data hosting and security controls. “Keeping data onshore is necessary, but it is not enough. With Z.ai, Australian organisations get GLM-5.4 on Australian soil, under Australian law, from the first hour. With F5, those models will run inside a secure enclave where every interaction can be verified,” he said.\n\nSCX said the developments demonstrated the opportunity for sovereign AI inferencing in Australia and underpinned its progress in remaining on track to deliver on the promises detailed in its IPO prospectus.",
+      "content_url": "https://w.media/scx-ai-to-launch-second-sovereign-ai-compute-node-in-melbourne/"
+    },
+    {
+      "id": "2026-12-09-9e9199",
+      "title": "Centuria commits further AU$80m to ResetData after AU$200m contract",
+      "summary": "Centuria Capital Group will provide an additional AU$80 million to its ResetData AI infrastructure business after the company secured a customer contract worth more than AU$200 million for dedicated GPU capacity hosted at its Australian data centre infrastructure. The circa three-year agreement is with an unnamed, investment-grade South Korean listed multinational and includes minimum take-or-pay […]",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 2,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "investment",
+        "ai",
+        "gpu",
+        "capacity"
+      ],
+      "published_at": "2026-12-09T04:10:30Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/centuria-commits-further-au80m-to-resetdata-after-au200m-contract/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/centuria-commits-further-au80m-to-resetdata-after-au200m-contract/136581136",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Centuria Capital Group",
+        "ResetData"
+      ],
+      "title_zh": "Centuria在2亿澳元合同后向ResetData追加8000万澳元投资",
+      "content": "Centuria Capital Group will provide an additional AU$80 million to its ResetData AI infrastructure business after the company secured a customer contract worth more than AU$200 million for dedicated GPU capacity hosted at its Australian data centre infrastructure. The circa three-year agreement is with an unnamed, investment-grade South Korean listed multinational and includes minimum take-or-pay commitments, providing revenue visibility over the contract term.\n\nThe contract has a value of US$135 million. The initial deployment will comprise approximately 2MW of NVIDIA B300 GPUs at ResetData’s AIF6 facility, with operations expected to begin in February 2027.\n\nCenturia’s additional AU$80m investment will be funded from cash proceeds of its June 2026 equity raising and increase its ownership of ResetData from 50% to approximately 65%.\n\nCenturia chief executive Jason Huljich said the contract marked an important commercial milestone for ResetData. He said the agreement, together with Innovation Victoria’s role, demonstrated growing demand for secure, sovereign AI infrastructure in Australia.\n\n“Centuria and ResetData are executing against our long-stated strategy of creating an ecosystem for sovereign AI compute across power, infrastructure, funding, and matching high-quality customers with GPU demand,” Huljich said.\n\n### Further GPU deployments\n\nThe announcement also outlined further planned GPU deployments. ResetData’s second phase at its AIF1 facility, using NVIDIA H200 GPUs, is expected to become operational in the third quarter of FY27, with multiple customers in active discussions.\n\nSeparately, Innovation Victoria is a foundation partner in ResetData’s Australian AI Growth Program, with a three-year contract value of up to AU$50 million. Under the heads of agreement, eligible Victorian organisations are intended to receive funded access to sovereign AI compute infrastructure, platforms and related services.\n\nResetData and Innovation Victoria entered into a heads of agreement on 1 October to establish the Victorian Foundation Partnership. The announcement does not specify how much of the potential AU$50m value has been committed or allocated to date.\n\nCenturia said it was also exploring opportunities to expand the initiative into other states. The latest contract adds to ResetData’s efforts to commercialise its Australian sovereign compute platform through GPU deployments and customer agreements. The company’s AIF6 deployment is expected to use NVIDIA’s B300 GPUs, while the planned AIF1 expansion will use H200 hardware.\n\nThe announcement formed part of a broader business update from Centuria, which also reported progress in its property funds management and private credit businesses.\n\nIn its Centuria Sydney CBD Prime Office Fund, the group said it had made significant progress with a potential institutional partner considering an equity investment of more than AU$50m. The investment remains subject to final documentation.\n\nCenturia Bass Credit reported more than 55 property settlements at Rouse Hill, NSW, with total consideration exceeding AU$34m. It has also exchanged contracts to sell a site at Deanside, Victoria, for AU$31.5m, with settlement expected on 31 March 2027. Centuria said surplus proceeds would be used to reduce other cross-collateralised loans to the Bathla group.\n\nCenturia expects its FY27 operating earnings to be weighted towards the second half of the financial year, with approximately 40-45 percent generated in the first half and 55-60 percent in the second. It attributed the expected profile to the timing of earnings contributions from deployment of its June equity raising proceeds, funds management activity, Centuria Bass Credit and ResetData deployments.",
+      "content_url": "https://w.media/centuria-commits-further-au80m-to-resetdata-after-au200m-contract/"
+    },
+    {
+      "id": "2026-12-09-016c90",
+      "title": "Asia-Pacific firms expect AI to reshape networks soon",
+      "summary": "Only 13% of Asia-Pacific firms say their infrastructure fully supports AI plans, as security and complexity slow wider rollout across the region.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "network",
+        "infrastructure",
+        "enterprise"
+      ],
+      "published_at": "2026-12-09T04:08:02Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "DataCenterNews Asia",
+          "url": "https://datacenternews.asia/story/asia-pacific-firms-expect-ai-to-reshape-networks-soon",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "亚太企业预期AI将很快重塑网络",
+      "content": "Wed, 9th Dec 2026 (Today)\nEquinix has published research showing that most Asia-Pacific businesses expect artificial intelligence to force changes to their network architecture within three years. It also found that only 13% believe their current infrastructure fully supports their AI plans.\n\nThe findings identify infrastructure, security and operating complexity as central issues for companies moving AI projects from pilot programmes into wider use, particularly in Australia and across Asia-Pacific.\n\nMore than 86% of Asia-Pacific organisations surveyed said they had moved beyond pilot programmes, the highest share of any region. Some 44% said they had already scaled AI across multiple functions or integrated it broadly across business operations.\n\nProgress, however, has not been smooth. Nearly three-quarters of respondents in the region said they had paused, delayed, reduced the scope of or cancelled an AI initiative. The most common reasons were security, control and sovereignty concerns, cited by 48%.\n\nThe results suggest companies are reassessing where AI workloads should run and how they should be connected and governed. Enterprises in Asia-Pacific use an average of 3.5 cloud providers and 4.5 AI model providers, while 81% lack detailed visibility into AI spending by model or workload.\n\nThat combination of broader deployment and limited cost visibility suggests AI roll-outs are becoming harder to manage as organisations spread work across multiple technology providers and environments.\n\n### Hybrid shift\n\nGlobally, the research points to a shift towards hybrid AI infrastructure. The share of enterprises running AI primarily in hybrid environments is expected to rise from 14% to 42% over the next 12 months.\n\nAmong Asia-Pacific organisations moving AI workloads beyond public cloud, 70% said security and control were key factors in that decision. A further 64% pointed to cost optimisation at scale.\n\nThe report also highlighted data movement as an operational issue. In Asia-Pacific, 54% of organisations said they were reducing data movement between AI workloads and enterprise data to improve performance, compared with 45% globally.\n\nYang Song, Senior Vice President and Chief Data Science and AI Officer at Equinix, said the technical debate around AI deployment may be shifting away from processors and models towards connectivity and data flow.\n\n\"The challenge is no longer whether AI can create value, but how organisations scale that value across increasingly complex environments,\" Song said.\n\n\"The industry is fixated on chips and models, but enterprises are telling us the constraint is movement. For many, the next AI bottleneck won't be compute. It will be how quickly data can reach the models, clouds and locations where AI runs,\" he said.\n\n### Australian focus\n\nFor Australian businesses, the findings suggest digital infrastructure is becoming a more immediate boardroom issue as AI spending grows and organisations try to balance performance, sovereignty, governance and cost.\n\nJarrod Nink, Managing Director of Equinix Australia, linked the next phase of adoption to infrastructure choices rather than experimentation alone.\n\n\"2027 will be less about proving what AI can do and more about making it work at scale. For Australian businesses, that means rethinking the underlying digital infrastructure to ensure AI can be deployed without compromising security, data sovereignty, performance or cost. The future of enterprise AI is unlikely to be confined to a single cloud, model or environment. Competitive advantage will increasingly come from the ability to securely connect data, models and computing resources wherever they reside, giving organisations greater control over how and where they deploy AI,\" Nink said.\n\nThe study also included data on regional connectivity patterns. Johor now sits 1.33 milliseconds on average from Singapore through Equinix Fabric, while Mumbai is India's largest and most densely interconnected enterprise ecosystem.\n\nAmong companies that said they had successfully scaled AI, only 17% identified lack of business value as a major barrier. By contrast, 46% pointed to security and control, while 41% cited integration complexity.\n\nThe survey was based on responses from 805 enterprise technology leaders responsible for AI, infrastructure, networking and data centre operations across sectors including financial services, the public sector, high-tech and telecommunications.",
+      "content_url": "https://datacenternews.asia/story/asia-pacific-firms-expect-ai-to-reshape-networks-soon"
+    },
+    {
+      "id": "2026-12-09-b8e169",
+      "title": "New US export controls put on fast track after Nvidia CEO Jensen Huang's hearing",
+      "summary": "Proposed US export controls on AI chips are being expedited through the regulatory process following testimony by Nvidia CEO Jensen Huang before Congress, where lawmakers pressed for faster action. The accelerated timeline compresses the window for industry comment and potential legal challenges to the restrictions.",
+      "why_it_matters": "Cloud providers and data centre operators in targeted markets now face compressed uncertainty about hardware availability, forcing faster contingency planning for alternative chip sourcing or geographic restructuring. The procedural acceleration also signals diminished political appetite for industry lobbying to soften restrictions, suggesting the Biden or incoming Trump administration intends durable, hard-to-reverse controls.",
+      "score": 90,
+      "heat": 2,
+      "regions": [
+        "global",
+        "china"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "nvidia",
+        "export-controls"
+      ],
+      "published_at": "2026-12-09T03:44:29Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/new-us-export-controls-put-fast-track-after-nvidia-ceo-jensen-huangs-hearing",
+          "type": "rss"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829013",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA",
+        "ASML"
+      ],
+      "title_zh": "NVIDIA CEO Jensen Huang听证会后，美国新出口管制措施进入快车道",
+      "summary_zh": "在Nvidia CEO Jensen Huang出席国会听证后，美国拟议的AI芯片出口管制措施正在加快监管流程，议员们敦促采取更快行动。加速的时间表压缩了行业评论和潜在法律挑战的窗口期。",
+      "why_zh": "目标市场的云服务商和数据中心运营商现在面临硬件可用性的压缩不确定性，被迫加快替代芯片采购或地理重组的应急规划。程序加速也表明政治层面对行业游说软化限制的兴趣降低，暗示拜登或即将上任的特朗普政府打算实施持久且难以逆转的管制。",
+      "content": "The proposed measures have been in the works for months\n\nTHE US Congress is on track to pass new export controls in the coming days, as lawmakers in both parties seek to block companies such as Nvidia and ASML from selling advanced artificial intelligence chips and equipment to China.\n\nThree export control Bills – the AI Overwatch Act, the Chip Security Act and the Match Act – are included in the House’s final version of the Pentagon policy bill, the annual measure that sets national security authorities for the government.\n\nBipartisan appetite for stricter export controls escalated after Nvidia CEO Jensen Huang testified in front of lawmakers last week and faced tough questions over whether he knowingly abetted the diversion of advanced semiconductors into China.\n\nLawmakers are trying to understand how his relationship with Alice Huang, who US officials have alleged is a Chinese spy, might have threatened national security.\n\nAlice Huang was an executive of Singapore-based Megaspeed International, a customer of Nvidia. US prosecutors are looking into whether Megaspeed was involved in efforts to smuggle products made by Nvidia to China, Bloomberg News has reported. The company has since denied any wrongdoing.\n\nSenate Banking Committee chairman Tim Scott signed off on the Bills last week before leading the Huang public hearing, allowing lawmakers to include the measures in the National Defense Authorisation Act.\n\nThe Bills have been in the works for months. Fresh bipartisan criticism of Jensen Huang and whether Nvidia’s leadership complied with export control laws propelled lawmakers to back the package.\n\nJensen Huang has long been a proponent of looser export controls. Nvidia led a lobbying effort that was backed by the White House last year to strip a similar measure, the Gain AI Act, from the annual defence package.\n\nThe AI Overwatch Act, led by Republican Senator Jim Banks, aims to block Nvidia and other AI chipmakers from selling Blackwell-calibre chips to China and other countries of concern for at least 18 months.\n\nBlackwells are among Nvidia’s most advanced chips, and are one generation above the H200 processors that the Trump administration previously allowed to be sold to Chinese customers on a case-by-case basis.\n\nThe Bill also includes provisions to prevent Chinese firms from remotely accessing advanced chips in overseas data centres – measures aimed at preventing China from using the semiconductors to train its AI models.\n\nA similar rule was enacted by the US Commerce Department last month after bolstering criticism around whether the agency had done enough to limit the access of advanced semiconductors in China.\n\nThe Match Act would further restrict the tools that companies such as ASML and Japanese toolmaker Tokyo Electron can sell to China. Companies will also have to get US permission to service restricted tools.\n\nThe Chip Security Act directs the Commerce Department to require location tracking or inventory monitoring mechanisms for advanced semiconductors shipped overseas, an effort to help prevent diversion to adversaries.\n\nNvidia announced last week that it would require neocloud customers outside the US to adopt its Fleet Intelligence software, which can track the location of processors for US government audits. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/global/new-us-export-controls-put-fast-track-after-nvidia-ceo-jensen-huangs-hearing"
+    },
+    {
+      "id": "2026-12-09-720c5c",
+      "title": "Compute yield emerges as key metric for AI factory power efficiency",
+      "summary": "Schneider Electric highlights compute yield and 800 VDC architecture to improve power efficiency in AI data centers. As rack densities exceed 400 kW, optimizing the entire electrical chain from grid to chip becomes critical.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "power",
+        "efficiency",
+        "infrastructure"
+      ],
+      "published_at": "2026-12-09T03:25:23Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/compute-yield-emerges-as-key-metric-for-ai-factory-power-efficiency/136579037",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Schneider Electric"
+      ],
+      "title_zh": "计算产出率成为AI工厂能效关键指标",
+      "content": "Artificial intelligence is forcing the data center industry to reevaluate how it measures operational efficiency. While Power Usage Effectiveness has long served as a baseline metric, it fails to account for how much useful computing output is derived from the energy entering a facility. Schneider Electric emphasizes that operators must now focus on compute yield to maximize productive AI compute from every available megawatt.Power constraints are reshaping infrastructure growth as the International Energy Agency projects global electricity consumption by data centers will increase by an average of 15 per cent annually through 2030. To address these limitations, rack densities are advancing toward 400 kW and beyond. Conventional electrical distributions face significant conversion and cabling losses at these high densities.An 800 VDC architecture addresses these challenges by distributing electricity at substantially higher voltage and lower current. This approach reduces electrical losses and simplifies conversion chains between the grid and processors. Optimizing the complete power train as an integrated system allows operators to capture wasted energy and increase AI capacity without drawing additional power from the grid.\n\n- Energy, Cooling & Sustainability\n- 1 min Read\n\n# Compute yield emerges as key metric for AI factory power efficiency\n\nSchneider Electric highlights compute yield and 800 VDC architecture to improve power efficiency in AI data centers. As rack densities exceed 400 kW, optimizing the entire electrical chain from grid to chip becomes critical.\n\n- Published On Dec 09, 2026 at 08:55 AM IST\n\n## Highlights\n\n- Global data center electricity consumption is projected to grow by 15 per cent annually through 2030.\n- Rack densities are increasing toward 400 kW and beyond to support high-performance AI deployments.\n- An 800 VDC architecture reduces distribution losses and simplifies power conversion chains.\n- Compute yield measures useful AI computing output derived from every available megawatt.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/compute-yield-emerges-as-key-metric-for-ai-factory-power-efficiency/136579037"
+    },
+    {
+      "id": "2026-12-09-ae03b5",
+      "title": "Southeast Asia data centres face tighter U.S. export rules",
+      "summary": "A New York Times investigation identified Chinese ownership or customer relationships at 29 of 85 major data centres across Indonesia, Malaysia, Thailand, and Vietnam, with nearly half receiving US investment. The Trump administration has proposed licensing requirements for facilities providing computing capacity to Chinese companies, tightening the nexus between data centre location and national security policy.",
+      "why_it_matters": "Southeast Asia's data centre boom faces a fundamental geopolitical reframing, where facility nationality and customer mix become direct inputs to US regulatory risk rather than purely commercial considerations. Investors with Chinese limited partners or joint venture structures face potential capital structure disruption, while US-funded projects serving Chinese cloud providers confront operational uncertainty that could force customer base restructuring or licensing compliance costs that erode returns.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "regulation",
+        "investment",
+        "hyperscale",
+        "chips"
+      ],
+      "published_at": "2026-12-09T02:31:04Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/southeast-asia-data-centres-face-tighter-u-s-export-rules/136578149",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "东南亚数据中心面临更严格的美国出口规则",
+      "summary_zh": "《纽约时报》调查发现，在印尼、马来西亚、泰国和越南的85座大型数据中心中，有29座存在中国所有权或客户关系，近半数获得美国投资。特朗普政府已提议对向中国公司提供计算能力的设施实施许可要求，收紧了数据中心选址与国家安全政策之间的联系。",
+      "why_zh": "东南亚的数据中心繁荣面临根本性的地缘政治重构，设施国籍和客户构成成为美国监管风险的直接输入因素，而非纯粹的商业考量。拥有中国有限合伙人或合资结构的投资方面临潜在资本结构中断，而服务中国云服务商的美国资助项目则面临运营不确定性，可能被迫进行客户群重组或许可合规成本侵蚀回报。",
+      "content": "A New York Times analysis has revealed that 29 of 85 large-scale data centres in Malaysia, Singapore, Indonesia and Thailand feature Chinese ownership or serve Chinese customers. Nearly half of these projects have secured U.S. investment, with financial firms pouring nearly $7.5 billion into companies linked to China that operate digital infrastructure in the region.Chinese tech giants including ByteDance and Alibaba use remote computing power from these facilities to train artificial intelligence models and circumvent export controls. Wall Street backing involves major institutions such as Bain Capital, JPMorgan and Citigroup, tying Western retirement funds and bank financing to the cross-border compute supply chain.In response, the United States administration has outlined new rules set to take effect in February requiring licenses for data centres using American chips before serving Chinese firms. Nvidia has already halted some regional sales and instituted tracking software as American officials investigate compliance breaches across Southeast Asian operators.\n\n- AI & Compute Infrastructure\n- 1 min Read\n\n# Southeast Asia data centres face tighter U.S. export rules\n\nA New York Times analysis found that 29 of 85 large data centres in four Southeast Asian countries have Chinese ownership or customers, with nearly half receiving U.S. investment. The Trump administration has outlined plans to require licenses for data centers providing computing power to Chinese companies.\n\n- Published On Dec 09, 2026 at 08:01 AM IST\n\n## Highlights\n\n- Twenty-nine of 85 large data centres in four Southeast Asian nations have Chinese links.\n- American financial firms poured nearly $7.5 billion into regional data centre operators.\n- Chinese technology giants remotely harness facility compute power to train artificial intelligence models.\n- New U.S. rules set for February require licenses before supplying compute power to Chinese firms.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/southeast-asia-data-centres-face-tighter-u-s-export-rules/136578149"
+    },
+    {
+      "id": "2026-12-09-52116e",
+      "title": "AI workloads force APAC network operators to re-evaluate infrastructure deployment",
+      "summary": "Rising AI demand is forcing network operators across Asia-Pacific to reconsider capital deployment and long-term asset commitments. Industry executives highlight growing capacity pressures across corridors, with India projected to reach around 6GW of data center capacity by 2029 or 2030.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "capacity",
+        "infrastructure",
+        "network"
+      ],
+      "published_at": "2026-12-09T02:30:57Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/ai-workloads-force-apac-network-operators-to-re-evaluate-infrastructure-deployment/136578144",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "AI工作负载迫使亚太网络运营商重新评估基础设施部署",
+      "content": "Connectivity providers are committing to infrastructure assets with lifespans of 25 years against a demand curve that is difficult to forecast beyond three years, according to Sarah Mills, global digital infrastructure adviser. Chairing a panel at ITW Asia 2026 in Singapore, Mills highlighted the challenges facing operators as AI workloads reshape capacity requirements across subsea, terrestrial and access networks.Abdul Rahman Ansyory, CEO of Telin, identified Southeast Asia-US and intra-Asia corridors as areas facing particular capacity pressures, pointing to hubs such as Johor in Malaysia and Batam in Indonesia. Eric Wong, president of Asia Pacific and global wholesale at Expereo, expects demand to extend further north into Thailand and Vietnam as planned data centre developments come online over the next two to three years.Meanwhile, Santosh Iyer, who leads Airtel Business in APAC, expects India data centre capacity to reach around 6GW by 2029 or 2030, fuelling demand for terrestrial fibre connecting subsea cable landing stations and AI campuses. While enterprises continue to prioritise flexibility through shorter-term agreements, Iyer noted that hyperscalers are increasingly seeking ownership-like economics through indefeasible rights of use spanning 15 to 25 years.For Telin, securing customer commitments remains essential to mitigating investment risk, with Ansyory noting the company generally seeks commitments equivalent to 30 to 40 per cent of available commercial capacity before committing to a new cable project. Steven Dick, technical director at CommScope, highlighted increasing investment in long-haul and metro data centre interconnect infrastructure, noting that neocloud providers are increasingly securing their own connectivity capacity.Vinod Joseph, vice president for AI, data and enterprise architecture at Singtel, challenged views on enterprise-paid resilience, arguing that responsibility should fall primarily on hyperscalers and neocloud providers. Dick cautioned that growing AI demand does not necessarily justify immediate investment across access networks, suggesting operators with quality fibre in place could instead upgrade active equipment.\n\n- Cloud, Colocation & Connectivity\n- 2 min Read\n\n# AI workloads force APAC network operators to re-evaluate infrastructure deployment\n\nRising AI demand is forcing network operators across Asia-Pacific to reconsider capital deployment and long-term asset commitments. Industry executives highlight growing capacity pressures across corridors, with India projected to reach around 6GW of data center capacity by 2029 or 2030.\n\n- Published On Dec 09, 2026 at 08:00 AM IST\n\n## Highlights\n\n- Connectivity providers commit to 25-year infrastructure assets against demand curves difficult to forecast beyond three years.\n- Airtel Business expects India data centre capacity to reach around 6GW by 2029 or 2030.\n- Hyperscalers are increasingly seeking ownership-like economics through indefeasible rights of use spanning 15 to 25 years.\n- Telin seeks customer commitments equivalent to 30 to 40 per cent of available commercial capacity before new cable projects.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/ai-workloads-force-apac-network-operators-to-re-evaluate-infrastructure-deployment/136578144"
+    },
+    {
+      "id": "2026-12-09-93a859",
+      "title": "Power access and regional constraints shape digital infrastructure strategy at ITW Asia",
+      "summary": "Discussions at ITW Asia 2026 highlighted growing competition for power and regional constraints in delivering digital infrastructure across Asia. Access to energy is increasingly determining where operators can build and deploy AI workloads.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "infrastructure",
+        "investment",
+        "regional-strategy"
+      ],
+      "published_at": "2026-12-09T02:30:49Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/market-insights-analysis/power-access-and-regional-constraints-shape-digital-infrastructure-strategy-at-itw-asia/136578142",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "电力获取与区域限制在ITW Asia塑造数字基础设施战略",
+      "content": "Industry discussions at ITW Asia 2026 underscored how power constraints and regional limitations are reshaping digital infrastructure strategies across Asia. Access to energy is increasingly determining where operators can build, shifting focus from raw demand to resource availability.Martijn van Wijngaarden, global director of energy solutions at Iron Mountain Data Centers, warned that operators can no longer take power availability for granted. Johnny Lee, chairman of Hydro Data, highlighted growing competition for energy resources globally as AI demand accelerates.Data centers are also being treated as strategic national infrastructure due to their role in economic competitiveness and technological resilience. Singapore's regulatory approach illustrates growing government involvement in determining digital infrastructure development.Malaysia, Indonesia, and Thailand are attracting increased interest from developers amid land and power constraints in Singapore. This regional shift also strengthens the case for investment in cross-border connectivity and network resilience.\n\n- Market Insights & Analysis\n- 1 min Read\n\n# Power access and regional constraints shape digital infrastructure strategy at ITW Asia\n\nDiscussions at ITW Asia 2026 highlighted growing competition for power and regional constraints in delivering digital infrastructure across Asia. Access to energy is increasingly determining where operators can build and deploy AI workloads.\n\n- Published On Dec 09, 2026 at 08:00 AM IST\n\n## Highlights\n\n- Access to power is increasingly determining where operators can build digital infrastructure.\n- Malaysia, Indonesia, and Thailand are attracting interest amid constraints in Singapore.\n- Network resilience and connectivity are becoming critical commercial differentiators for AI workloads.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/market-insights-analysis/power-access-and-regional-constraints-shape-digital-infrastructure-strategy-at-itw-asia/136578142"
+    },
+    {
+      "id": "2026-12-09-e5fe8e",
+      "title": "Datagrid signs Transpower agreement for 360MVA grid connection",
+      "summary": "AI infrastructure company Datagrid has signed an agreement with New Zealand transmission operator Transpower to build a grid substation for its Makarewa data centre campus. The development provides a 360MVA grid connection under N-1 conditions to support an IT load of approximately 300MW.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "grid-connection",
+        "investment",
+        "capacity"
+      ],
+      "published_at": "2026-12-09T02:30:34Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/datagrid-signs-transpower-agreement-for-360mva-grid-connection/136578123",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Datagrid",
+        "Transpower"
+      ],
+      "title_zh": "Datagrid与Transpower签署360MVA电网连接协议",
+      "content": "AI infrastructure company Datagrid has signed a development agreement with New Zealand transmission operator Transpower to build a new grid substation for its planned 300MW data centre campus at Makarewa, Southland. The agreement provides for a connection to the national grid with a design capacity of 360MVA under N-1 conditions.The substation is expected to supply the campus with up to approximately 350MW of power to support an IT load of around 300MW. Transpower is currently undertaking design work, while construction on site is expected to begin in early 2027.Datagrid paid in full for the substation's major equipment, including four high-voltage transformers, under a pre-purchase agreement signed in July 2026. The 220/33kV substation will be built on Datagrid's site and connect to the existing Invercargill–North Makarewa transmission line.Transpower will own and operate the facility as part of the national grid. Mercury and Meridian Energy each invested US$30 million for minority stakes and signed 15-year option agreements for 140MW of electricity each.HEB Construction has been appointed to undertake site preparation, access road works, earthworks, and substation platform foundations. Transpower's construction work is scheduled to start in early 2027, with full commissioning expected by 2028.\n\n- Energy, Cooling & Sustainability\n- 1 min Read\n\n# Datagrid signs Transpower agreement for 360MVA grid connection\n\nAI infrastructure company Datagrid has signed an agreement with New Zealand transmission operator Transpower to build a grid substation for its Makarewa data centre campus. The development provides a 360MVA grid connection under N-1 conditions to support an IT load of approximately 300MW.\n\n- Published On Dec 09, 2026 at 08:00 AM IST\n\n## Highlights\n\n- Datagrid signed a development agreement with Transpower for a 360MVA grid substation.\n- The substation will support an IT load of around 300MW at the Makarewa campus.\n- Construction on site is expected to begin in early 2027 with full commissioning by 2028.\n- Mercury and Meridian Energy each secured minority stakes and 15-year power purchase options.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/datagrid-signs-transpower-agreement-for-360mva-grid-connection/136578123"
+    },
+    {
+      "id": "2026-12-09-d689ec",
+      "title": "Samsung to pay record-breaking $14.5bn for data center cooling vendor Modexus, previously known as Modine",
+      "summary": "Samsung Electronics has agreed to acquire Modexus, the data centre cooling specialist formerly known as Modine, for US$14.5 billion in what ranks as the largest deal in the thermal management sector's history. The transaction will significantly expand Samsung's capabilities in liquid cooling and precision climate systems essential for high-density AI workloads.",
+      "why_it_matters": "The acquisition accelerates consolidation in the critical cooling layer of the AI infrastructure stack, where thermal design power per rack is climbing past 100 kW. Competitors like Vertiv and Schneider Electric face a substantially strengthened rival with Samsung's manufacturing scale and semiconductor customer relationships, while data centre operators gain a potential integrated supplier of chips plus cooling.",
+      "score": 90,
+      "heat": 7,
+      "regions": [
+        "korea",
+        "global"
+      ],
+      "topics": [
+        "cooling",
+        "acquisition",
+        "investment",
+        "chips"
+      ],
+      "published_at": "2026-12-09T01:25:25Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/samsung-to-pay-record-breaking-145bn-for-cooling-vendor-modexus/",
+          "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/samsung-to-pay-record-breaking-145bn-for-cooling-vendor-modexus/",
+          "type": "html-list"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal",
+          "type": "rss"
+        },
+        {
+          "name": "Nikkei Asia — data center search",
+          "url": "https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal",
+          "type": "html-list"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/samsung-buy-modexus-solutions-us14-5-billion-ai-data-centre-bets",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/samsung-buy-modexus-solutions-us14-5-billion-ai-data-centre-bets",
+          "type": "html-list"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/828999",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Samsung",
+        "Modexus",
+        "Modine",
+        "Samsung Electronics",
+        "Modexus Solutions"
+      ],
+      "title_zh": "Samsung 将以创纪录的 145 亿美元收购 data center cooling 供应商 Modexus（前身为 Modine）",
+      "summary_zh": "三星电子已同意以145亿美元收购数据中心冷却专业公司Modexus（前身为Modine），这是thermal management行业历史上最大的一笔交易。该收购将大幅扩展三星在面向高密度AI工作负载的liquid cooling和精密气候系统方面的能力。",
+      "why_zh": "该收购加速了AI基础设施栈中关键冷却层的整合，机架thermal design power正攀升至100 kW以上。Vertiv和Schneider Electric等竞争对手将面临一个因三星制造规模和半导体客户关系而大幅增强的对手，而数据中心运营商则获得了一个潜在的芯片加冷却集成供应商。",
+      "content": "Samsung is set to pay a record-breaking $14.5 billion for cooling vendor Modexus Solutions.\n\nThe deal will be the largest ever in the cooling space, and the biggest overseas acquisition in Korean firm Samsung’s history. When completed, it will see NYSE-listed Modexus, until recently known as Modine, become a wholly-owned, standalone subsidiary of Samsung.\n\nSamsung said buying Modexus will boost global presence in AI data center cooling and HVAC solutions. Modexus has a portfolio of air and liquid cooling products, and counts US hyperscalers and other major data center firms among its customers.\n\nNeil D. Brinker, Modexus president and CEO, said: \"This transaction delivers substantial and certain value to our shareholders and marks an exciting next chapter for Modexus. We have transformed the company through the consistent execution of our 80/20 operating model and strengthened our focus on data center cooling and commercial HVAC solutions.\n\n“With Samsung's resources and global reach, Modexus will be able to invest further in our capabilities, better serve our customers and create new opportunities for our employees. I am proud of our team and energized to join forces with Samsung.”\n\nLast year, Samsung acquired German air cooling specialist FläktGroup, which serves the European market, and said Modexus will give it greater reach in North America.\n\n“The AI infrastructure segment is poised for sustained expansion, and strengthening our presence in AI data center cooling is essential for driving Samsung’s future growth,” said TM Roh, president and CEO of Samsung Electronics.\n\n“The addition of Modexus complements FläktGroup and marks a significant step toward building a global data center cooling business through synergies with Samsung. By integrating the technology leadership of both companies with our operational excellence, we will transform the HVAC business into a core growth engine.”\n\nThe transaction is expected to close in mid-2027, subject to shareholder approval. Both companies’ boards are recommending the deal proceed.\n\nModexus, based in Wisconsin, was founded in 1916 as Modine Manufacturing, making radiators for tractors and then cars, with its technology featuring in the iconic Model T Ford. After World War Two, it moved into air conditioning, and now has operations in North America, Europe, and Asia, with 29 manufacturing sites across 10 countries. It rebranded as Modexus earlier this year.\n\nThough it does not publicly reveal the identity of its customers, data posted on GitHub appears to show it has multi-billion-dollar supply deals in place with Google and Amazon’s AWS, among others.",
+      "content_url": "https://www.datacenterdynamics.com/en/news/samsung-to-pay-record-breaking-145bn-for-cooling-vendor-modexus/"
+    },
+    {
+      "id": "2026-12-09-0baac0",
+      "title": "Megaport investigates cyber incident affecting five Latitude.sh servers",
+      "summary": "Australian-based global network and cloud services provider Megaport is investigating a cyber security incident involving infrastructure in its Latitude.sh compute technology environment, after identifying five compromised physical servers among 13,000 customer servers analysed so far. In an ASX announcement on 9 December, Megaport said its investigation had identified 20 physical servers that had been accessed, […]",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "australia",
+        "global"
+      ],
+      "topics": [
+        "cybersecurity",
+        "cloud",
+        "incident"
+      ],
+      "published_at": "2026-12-09T00:50:56Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/megaport-investigates-cyber-incident-affecting-five-latitude-sh-servers/",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Megaport"
+      ],
+      "title_zh": "Megaport调查影响五台Latitude.sh服务器的网络安全事件",
+      "content": "Australian-based global network and cloud services provider Megaport is investigating a cyber security incident involving infrastructure in its Latitude.sh compute technology environment, after identifying five compromised physical servers among 13,000 customer servers analysed so far.\n\nIn an ASX announcement on 9 December, Megaport said its investigation had identified 20 physical servers that had been accessed, of which five had been compromised. The company has analysed logs for approximately 13,000 of its more than 16,000 active customer servers, with analysis of the remainder ongoing.\n\nMegaport said a back-office database containing limited customer information also appeared to have been accessed. Customers known to have been affected have been notified and provided with precautionary security recommendations.\n\nThe company said all active bare metal servers remained operational and its core Megaport Network was unaffected, as the network infrastructure and services operate on systems separate from Latitude.sh’s compute technology.\n\nAs a precaution, Megaport isolated elements of the Latitude.sh platform, temporarily restricting customer access to its API and control plane and suspending access to virtual machines. The affected virtual machines represent approximately 0.3 percent of Megaport’s total Compute revenue, based on November 2026 revenue in Australian dollars.\n\nMegaport said it had activated its cybersecurity response protocols after detecting unusual activity, engaged external cybersecurity specialists and undertaken containment measures. These included precautionary resets of authentication keys and credentials, alongside enhanced system monitoring.\n\nThe company has notified the Australian Cyber Security Centre and said it would continue engaging with relevant regulatory authorities and government bodies. Forensic investigations are ongoing.\n\n“Based on preliminary investigations, the company does not anticipate a material impact on its operations or financial performance,” Megaport said. The announcement followed an ASX price query issued on 8 December, after Megaport shares fell from a close of AU$14.08 on 7 December to an intraday low of AU$12.15 the following day, accompanied by an increase in trading volume.\n\nIn its response, Megaport acknowledged that the cyber incident could explain the recent trading activity if known to some investors. It said it had requested a trading halt to disclose the incident and address potential misinformation or speculation. The company said it did not consider the incident to be information that a reasonable person would expect to have a material effect on the price or value of its securities.\n\nMegaport said it would provide further updates as appropriate.",
+      "content_url": "https://w.media/megaport-investigates-cyber-incident-affecting-five-latitude-sh-servers/"
+    },
+    {
+      "id": "2026-12-09-2f16c9",
+      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+      "summary": "US authorities have charged a Chinese technology executive with conspiring with Singapore-based server reseller Megaspeed to unlawfully redirect restricted Nvidia GPUs to Chinese end-users, circumventing export licensing requirements. The case reveals operational details of how prohibited AI chips reached Chinese entities through intermediary networks in third countries.",
+      "why_it_matters": "The indictment exposes concrete vulnerabilities in US enforcement architecture, particularly around transshipment hubs in Southeast Asia, and validates Washington's intensifying scrutiny of data centre financing and equipment flows to the region. For legitimate operators in Singapore and Malaysia, this accelerates compliance burden and reputational risk, potentially triggering bank de-risking that constrains project finance even for non-Chinese customers.",
+      "score": 90,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-08T22:49:04Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/us-alleges-chinese-ceo-worked-megaspeed-divert-nvidia-technology-china",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA",
+        "Megaspeed"
+      ],
+      "title_zh": "美国指控中国CEO与Megaspeed合谋将NVIDIA技术转移至中国",
+      "summary_zh": "美国当局指控一名中国科技公司高管与新加坡服务器经销商Megaspeed合谋，非法将受限的Nvidia GPU转给中国终端用户，规避出口许可要求。该案揭示了被禁AI芯片如何通过第三国的中介网络到达中国实体的操作细节。",
+      "why_zh": "该起诉书暴露了美国执法架构的具体漏洞，特别是围绕东南亚转运枢纽的漏洞，并证实了华盛顿对数据中心融资和设备流向该地区加强审查的合理性。对于新加坡和马来西亚的合法运营商而言，这加速了合规负担和声誉风险，可能引发银行去风险化，从而限制甚至非中国客户的项目融资。",
+      "content": "The scandal has drawn attention to how China obtained restricted AI chips, widely viewed as a linchpin in the US-China AI race\n\nTHE US Justice Department accused a Chinese businessman on Tuesday (Dec 8) of working with Singaporean cloud firm Megaspeed to divert computer servers with Nvidia technology to China in violation of US export laws.\n\nThe federal indictment alleges Megaspeed facilitated the diversion of sensitive artificial intelligence technology to China, despite Nvidia chief executive officer Jensen Huang’s statements to Congress last week that he had seen no evidence of such a diversion.\n\nChina’s access to US AI chips has come under intense scrutiny following revelations that Jensen Huang had an affair with Alice Huang, a former Megaspeed executive whom some US officials have accused of having links to Chinese intelligence, an allegation China denies.\n\nReuters has been unable to reach her for comment.\n\nUS authorities have been investigating Megaspeed since 2024 for potential export control violations, the US Commerce and Justice Departments said in a joint statement in November. Nvidia said on Tuesday that it is cooperating with the US government.\n\nThe new indictment, filed in federal court in Manhattan, alleges that Chinese businessman Shuwei Shao financed the procurement of computer servers with Nvidia technology for Megaspeed and its customers, and coordinated their shipment to China.\n\nShao allegedly conspired with two others who were previously charged in March and had been associated with California-based server manufacturer Super Micro Computer. Reuters could not reach Shao for comment.\n\nThe Jensen Huang scandal has led to intense scrutiny in Washington of how China obtained restricted AI chips, widely viewed as a linchpin in the US-China AI race.\n\nThe case is the most direct link so far tying Megaspeed to the alleged illegal diversion of sensitive US technology to China and could intensify congressional scrutiny of Nvidia’s relationship with Megaspeed.\n\nNvidia notified the US Securities and Exchange Commission last week that it would delay its 10-Q, or quarterly, disclosure.\n\nThe company said it is examining possible export control violations and reviewing its disclosures following recent congressional hearings.\n\n## Company run by indicted Chinese CEO has defence ties\n\nShao is CEO and owner of an unidentified Chinese electronics company affiliated with Megaspeed and the Chinese military, according to the indictment.\n\nChinese corporate records show Shao chairs and controls Shanghai-listed Jiangsu Lettall Electronic, in which he holds a 36.23 per cent stake.\n\nLettall, based in eastern China’s Jiangsu province, owns 80 per cent of Nanjing Jinning Microwave, which makes components used in radar and missile systems.\n\nThe indictment describes an unnamed, Shao-controlled company that has a controlling stake in such a manufacturer, and computing-leasing contracts with Megaspeed affiliates.\n\nLettall operates a Singapore computing business that rents capacity from suppliers and sublets it to customers. The company said in a July 2025 filing that the business helped address chip shortages.\n\nThe indictment does not name Lettall or accuse it of wrongdoing.\n\nLettall also owns AI computing company Century Litong, which was previously owned by relatives and business associates of Alice Huang.\n\nReuters reported in November that Century Litong used up to 512 AI servers valued at US$200 million as collateral for five financing arrangements, with much of the equipment listed at a Shanghai data centre.\n\nIn October 2023, Lettall disclosed that Century Litong had purchased and received servers equipped with Nvidia H800 chips, providing more than 2,000 petaflops of theoretical computing capacity. Washington tightened export restrictions on those chips later that month.\n\nLettall and Nvidia did not immediately respond to requests for comment.\n\n## Probe running for over a year\n\nUS Attorney General Todd Blanche said the investigation related to Tuesday’s indictment had been ongoing for more than a year.\n\n“To protect our national security and critical US technologies, the Department of Justice will investigate and prosecute those who violate our export controls,” Blanche said.\n\nMegaspeed, which was not charged, did not immediately respond to a request for comment. In November, it said it conducts “legitimate and lawful business” and maintains frameworks to comply with US export controls.\n\nShao and co-defendant Yih-Shyan Liaw referenced Alice Huang in messages about the diversion of servers, according to the indictment. Liaw requested a picture of “the beautiful boss”, and Shao sent a group photo including the former Megaspeed executive.\n\nThe indictment does not name Alice Huang, but a person familiar with the matter told Reuters that she is the individual referred to as Megaspeed’s “Owner-1”.\n\n## Shao linked to Super Micro case\n\nShao conspired with Liaw, a co-founder of Super Micro, and Ruei-Tsang Chang, a former sales manager at the firm, in a scheme to illegally divert over US$2.5 billion worth of Super Micro servers containing Nvidia chips to China, according to the indictment.\n\nAll three are charged with conspiring to violate export controls, smuggle goods and defraud the United States.\n\nLiaw and Chang were initially charged in March. Liaw has pleaded not guilty and is awaiting trial. Chang and Shao are not in US custody and are fugitives, according to a Justice Department statement. Lawyers for Liaw declined to comment.\n\nAnother defendant in the initial case, former Super Micro contractor Ting-Wei “Willy” Sun, pleaded guilty in October.\n\nSuper Micro has not been charged in the case. In a statement, the company blamed “three rogue individuals” for subverting its compliance process and said it blocked Megaspeed from its business beginning in February 2025.\n\nSuper Micro is referred to in the indictment as a US manufacturer of high-performance computer servers with chips made by Nvidia.\n\nThe indictment alleges Shao conspired with the other two defendants to deceptively place orders on behalf of Megaspeed and its customers in China.\n\nAccording to the indictment, Shao sought to purchase the servers through various companies but admitted in text messages that Megaspeed was the ultimate purchaser.\n\nSome of the diverted servers went to a Megaspeed customer referred to in the indictment as “Conglomerate-1”.\n\nThe company appears to be Alibaba based on information in the indictment, including a reference to the company as an “anchor customer” for Megaspeed and a description of the company filing a legal challenge to its placement on a Pentagon blacklist in June.\n\nAlibaba did not respond to a request for comment. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/global/us-alleges-chinese-ceo-worked-megaspeed-divert-nvidia-technology-china"
+    },
+    {
+      "id": "2026-12-09-73ab89",
+      "title": "DayOne plans USD 5.42 bn Pego data center campus in Portugal",
+      "summary": "Construction is set to begin in 2027, with the campus expected to start operating in 2029",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 3,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "investment",
+        "hyperscale",
+        "international-expansion",
+        "capacity"
+      ],
+      "published_at": "2026-12-08T12:56:27Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/dayone-plans-usd-5-42-bn-pego-data-center-campus-in-portugal/136567253",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/singapores-dayone-joins-portugals-data-centre-boom-us5-4-billion-project",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/international/asean/singapores-dayone-joins-portugals-data-centre-boom-us5-4-billion-project",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "DayOne Data Centers",
+        "DayOne"
+      ],
+      "title_zh": "DayOne计划投资54.2亿美元在葡萄牙Pego建设数据中心园区",
+      "content": "Singapore-based global digital infrastructure platform DayOne Data Centers has signed an agreement with the Municipality of Abrantes to develop a data center campus in Pego, Portugal, marking its first facility in the country.The project represents a planned investment of 5 billion euros, or approximately USD 5.42 billion, over the course of its development. It will be built in three phases with completion targeted for 2029.The campus will be set on 82 hectares of powered land within an industrial zone offering up to 440 MW of IT capacity. The company said it has secured energy through long-term supply agreements and will adopt waterless cooling technology.Construction is expected to begin in 2027 and will support 2,000 jobs, while the operational campus will create approximately 450 jobs. DayOne will also work with local authorities on traffic management, accommodation, and worker retraining initiatives.\"Great opportunities begin when people share a vision for what comes next,\" said Jamie Khoo, DayOne Chief Executive Officer, adding that the project aims to establish a lasting community partnership.According to Mordor Intelligence research cited in the announcement, Portugal's data center market is expected to grow from 113.10 MW of installed IT load in 2026 to 1.5 GW by 2032.\n\n- Investments & Deals\n- 1 min Read\n\n# DayOne plans USD 5.42 bn Pego data center campus in Portugal\n\nSingapore-based DayOne Data Centers has signed an agreement with the Municipality of Abrantes to develop a campus in Pego, Portugal. The project represents a planned investment of 5 billion euros to deliver up to 440 MW of IT capacity.\n\n- Published On Dec 08, 2026 at 09:30 PM IST\n\n## Highlights\n\n- DayOne Data Centers signed an agreement with the Municipality of Abrantes to develop a campus in Pego.\n- The planned investment totals 5 billion euros, delivering up to 440 MW of IT capacity across 82 hectares.\n- Construction is targeted to begin in 2027, with the three-phase development slated for completion by 2029.\n- The facility will use waterless cooling technology and energy secured through long-term supply agreements.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/dayone-plans-usd-5-42-bn-pego-data-center-campus-in-portugal/136567253"
+    },
+    {
+      "id": "2026-12-09-b7d9f4",
+      "title": "China's share of global chip FDI plunges from 43% to 3%: OECD",
+      "summary": "Its share has also fallen substantially in batteries and EVs, alongside sizeable gains in the US",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "regulation"
+      ],
+      "published_at": "2026-12-08T12:18:23Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/singapore/economy-policy/chinas-share-global-chip-fdi-plunges-43-3-oecd",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "中国占全球chip FDI份额从43%暴跌至3%：OECD",
+      "content": "Its share has also fallen substantially in batteries and EVs, alongside sizeable gains in the US\n\n\\[SINGAPORE\\] The share of global foreign direct investments (FDI) going into China’s semiconductor sector dropped from 43 per cent during the period between 2016 and 2019, to 3 per cent between 2021 and 2025, a global investment outlook report by the Organisation for Economic and Co-operation and Development (OECD) showed.\n\nIn contrast, the share flowing towards US semiconductors rose from 9 per cent from the 2016-to-2019 period, to around 50 per cent over 2021 to 2025, the report released on Tuesday (Dec 8) indicated. This is part of a wider rebalancing of FDI in strategic sectors – which includes batteries, data centres, electric vehicles, pharmaceuticals and biotechnology, renewable energy, as well as semiconductors – across the world’s major economies.\n\nAccording to the report, China, US and EU accounted for around 40 per cent of global greenfield FDI announcements in strategic sectors between 2003 and 2025.\n\nThese sectors accounted for 60 per cent of inward greenfield FDI in the US and EU by 2025, as a result of the OECD’s economic catching-up with China’s early lead.\n\nHowever, the FDI shifts are particularly pronounced in the semiconductor sector. This may partly reflect the concentration of new investment in advanced chips, where China has more limited production capabilities, the report’s authors said.\n\nInvestment from Taiwan to the US alone accounted for around one-third of global greenfield FDI in the sector between 2020 and 2025.\n\nBeyond semiconductors, China’s share also fell substantially in batteries and in EVs, alongside sizeable gains in the US.\n\nHowever, the report’s authors noted that this does not mean a broader withdrawal of foreign investment from Chinese manufacturing. Rather, China has captured a much smaller share of the recent global investment surge in strategic sectors.\n\nThe rise in FDI in strategic sectors has coincided with a broader investment boom and a turn towards industrial policies aimed at expanding domestic capacity in semiconductors, batteries, EVs and clean-energy technologies.\n\n“The green and digital transitions, the Covid-19 pandemic and rising geopolitical tensions have redirected investment towards industries considered critical for technological leadership, supply-chain resilience and economic security,” the report read.\n\nStrategic sectors accounted for 54 per cent of announced global greenfield capital expenditure in 2025, up from 19 per cent in 2016 and 6 per cent in the early 2000s.\n\nGeopolitical alignment appears to shape bilateral FDI relationships, the report showed.\n\nIt found that bilateral FDI ties are weaker between economies in different geopolitical blocs than between those within the same bloc. “This relationship holds even after controlling for economic size, distance, trade and regional trade agreements.”\n\nThe analysis points to the relative deepening of investment ties within the OECD relative to investment relations with countries outside the economic bloc.\n\n“Overall, the evidence points to a gradual shift in global investment relationships than with widespread fragmentation,” said the report’s authors.\n\nThe future of international investment remains uncertain. The report found signs of deeper geopolitical fragmentation, as well as a growing concentration of investment around a few large firms and technologies. These trends point to a common challenge for governments in sustaining international investment, strengthening resilience and ensuring that its benefits are widely shared.\n\nThe report’s authors recommended that governments keep markets open and rules predictable, tailor investment policies to countries’ capabilities and development priorities to deliver wider benefits, build resilience through diversification, and cooperate to avoid costly fragmentation.\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nCopyright SPH Media. All rights reserved.",
+      "content_url": "https://www.businesstimes.com.sg/singapore/economy-policy/chinas-share-global-chip-fdi-plunges-43-3-oecd"
+    },
+    {
+      "id": "2026-12-09-35e625",
+      "title": "Meeza signs USD 121 million capacity leasing deal in Qatar",
+      "summary": "Meeza has signed a leasing agreement worth QAR 444 million with an unnamed global hyperscaler to provide operational data center capacity. The arrangement delivers 3.6 MW of capacity designed to support cloud and AI workloads in Qatar.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "colocation",
+        "hyperscale",
+        "leasing",
+        "cloud"
+      ],
+      "published_at": "2026-12-08T11:25:32Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/meeza-signs-usd-121-million-capacity-leasing-deal-in-qatar/136559038",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Meeza"
+      ],
+      "title_zh": "Meeza在卡塔尔签署1.21亿美元容量租赁协议",
+      "content": "Qatar-based data center provider Meeza has announced a leasing agreement worth QAR 444 million, or approximately US$ 121 million, with an unnamed global hyperscaler. Under the terms of the agreement, the company will provide 3.6 MW of operational data center capacity to support cloud and artificial intelligence workloads.Meeza stated that the partner is one of the fastest-growing cloud service providers globally. The hosting facility aims to deliver high levels of reliability and efficiency for enterprise workloads.Mohammed Ali Al-Ghaithani, CEO, Meeza, said, “Our partnership with one of the world’s fastest-growing cloud service providers is strong evidence of Meeza’s pivotal role in accelerating Qatar’s digital transformation.” He added that the agreement strengthens the country as a trusted destination for technology infrastructure investment.The announcement follows a previous agreement signed in September 2026, in which Meeza secured a long-term leasing deal valued at over QAR 1 billion, or US$ 275 million, to provide 8 MW of operational capacity to an unnamed cloud provider. According to Arizton Intelligence, the Qatari data center market was valued at US$ 203 million in 2025 and is projected to reach US$ 702 million by 2031, expanding at a compound annual growth rate of 22.97 per cent.\n\n- Investments & Deals\n- 1 min Read\n\n# Meeza signs USD 121 million capacity leasing deal in Qatar\n\nMeeza has signed a leasing agreement worth QAR 444 million with an unnamed global hyperscaler to provide operational data center capacity. The arrangement delivers 3.6 MW of capacity designed to support cloud and AI workloads in Qatar.\n\n- Published On Dec 08, 2026 at 04:55 PM IST\n\n## Highlights\n\n- Meeza signed a QAR 444 million leasing agreement with an unnamed hyperscaler.\n- The deal provides 3.6 MW of operational data center capacity for cloud and AI workloads.\n- CEO Mohammed Ali Al-Ghaithani stated the partnership accelerates Qatar digital transformation.\n- Qatar data center market is projected to reach US$ 702 million by 2031.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/meeza-signs-usd-121-million-capacity-leasing-deal-in-qatar/136559038"
+    },
+    {
+      "id": "2026-12-09-5c2173",
+      "title": "Nvidia aims to submit delayed quarterly filing by Dec 9 even as some directors favour more time",
+      "summary": "Documents remain under review and the timeline may change",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai",
+        "finance"
+      ],
+      "published_at": "2026-12-08T06:14:15Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/nvidia-aims-submit-delayed-quarterly-filing-dec-9-even-some-directors-favour-more-time-report",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "NVIDIA目标在12月9日前提交延迟的季度报告，尽管部分董事希望获得更多时间",
+      "content": "Documents remain under review and the timeline may change\n\nSOME Nvidia board members are wary of rushing to meet a Wednesday (Dec 9) deadline to submit the company’s delayed quarterly filing, news outlet Semafor reported on Monday, citing people familiar with the matter.\n\nThe members would prefer taking more time to address questions around financial reporting and internal controls, the report added.\n\nReuters could not immediately verify the report. Nvidia did not immediately respond to Reuters request for comment outside regular business hours.\n\nFailure to remain current with US Securities and Exchange Commission filing requirements can affect a company’s access to capital markets and may complicate the execution of share repurchase programmes, including Nvidia’s recently expanded US$150 billion buyback authorisation.\n\nThe chipmaker disclosed in a regulatory filing on Friday that it had notified the SEC that it would delay filing its quarterly report on Form 10-Q.\n\nSEC rules require large companies to file quarterly reports within 40 days of the end of a fiscal quarter. Companies that notify the regulator of a delay and provide an explanation can receive a five-day extension, making Nvidia’s filing due on Wednesday.\n\nNvidia’s finance team still expects to complete the filing on Wednesday, though the documents remain under review and the timeline could change, the Semafor report said.\n\nThe chipmaker, which typically files its quarterly report on the same day it reports earnings, said on Friday that it expected to submit the filing within the extension period.\n\nThe delay comes as the company investigates CEO Jensen Huang’s relationship with Alice Huang, a former Megaspeed executive believed by US intelligence to be a Chinese spy, an allegation that Beijing has denied. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/nvidia-aims-submit-delayed-quarterly-filing-dec-9-even-some-directors-favour-more-time-report"
+    }
+  ]
+}

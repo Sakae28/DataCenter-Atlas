@@ -64920,19 +64920,21 @@
       "capacity_mw": 50,
       "status": "operational",
       "developer": null,
-      "investor": null,
+      "investor": "consortium of global institutional investors",
       "investment": null,
       "phases": null,
       "anchor_tenants": [],
       "power": null,
       "announced": null,
       "construction_start": null,
-      "rfs": null,
+      "rfs": "H2 2029",
       "status_history": [],
-      "story_ids": [],
+      "story_ids": [
+        "2026-12-09-857428"
+      ],
       "first_seen": "2026-08-17",
-      "last_updated": null,
-      "seed": true,
+      "last_updated": "2026-12-09",
+      "seed": false,
       "source": "datacentermap",
       "capacity_note": "built-out capacity per DataCenterMap",
       "lat": 34.87593,
@@ -105962,7 +105964,172 @@
       "last_updated": "2026-12-08",
       "seed": false,
       "capacity_note": "proposed"
+    },
+    {
+      "id": "viettel-hanoi-an-khanh-data-center",
+      "name": "An Khanh Data Center",
+      "operator": "Viettel",
+      "region": "southeast-asia",
+      "country": "Vietnam",
+      "city": "Hanoi",
+      "capacity_mw": null,
+      "status": "operational",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "operational",
+          "date": "2026-12-09",
+          "story_id": "2026-12-09-ec2bf0"
+        }
+      ],
+      "story_ids": [
+        "2026-12-09-ec2bf0"
+      ],
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "seed": false
+    },
+    {
+      "id": "viettel-ho-chi-minh-city-hoang-hoa-tham-data-center",
+      "name": "Hoang Hoa Tham Data Center",
+      "operator": "Viettel",
+      "region": "southeast-asia",
+      "country": "Vietnam",
+      "city": "Ho Chi Minh City",
+      "capacity_mw": null,
+      "status": "operational",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "operational",
+          "date": "2026-12-09",
+          "story_id": "2026-12-09-ec2bf0"
+        }
+      ],
+      "story_ids": [
+        "2026-12-09-ec2bf0"
+      ],
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "seed": false
+    },
+    {
+      "id": "reech-corporations-group-nodelis-global-data-centers-vietnam",
+      "name": "Nodelis Global Data Centers Vietnam",
+      "operator": "Reech Corporations Group",
+      "region": "southeast-asia",
+      "country": "Vietnam",
+      "city": "",
+      "capacity_mw": 260,
+      "status": "announced",
+      "developer": "Nodelis Global Data Centers",
+      "investor": null,
+      "investment": "US$2.8 billion",
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-09",
+          "story_id": "2026-12-09-2cec3f"
+        }
+      ],
+      "story_ids": [
+        "2026-12-09-2cec3f"
+      ],
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "seed": false,
+      "capacity_note": "total planned"
+    },
+    {
+      "id": "scx-ai-node-2-melbourne",
+      "name": "SCX.ai Node 2 Melbourne",
+      "operator": "SCX.ai",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Melbourne",
+      "capacity_mw": null,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": "early 2027",
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-09",
+          "story_id": "2026-12-09-2a643c"
+        }
+      ],
+      "story_ids": [
+        "2026-12-09-2a643c"
+      ],
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "seed": false
     }
   ],
-  "updated_at": "2026-12-08T12:06:38Z"
+  "updated_at": "2026-12-09T13:06:18Z"
 }
