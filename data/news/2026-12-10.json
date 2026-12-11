@@ -3,9 +3,9 @@
   "generated_at": "2026-12-10T15:27:31Z",
   "hot": [
     "2026-12-10-517384",
+    "2026-12-10-cd9490",
     "2026-12-10-a54648",
     "2026-12-10-54f08d",
-    "2026-12-10-cd9490",
     "2026-12-10-4f977e"
   ],
   "stories": [
@@ -15,7 +15,7 @@
       "summary": "Sea Ltd has committed over S$1.2 billion to construct an AI-focused data center on Jurong Island in Singapore, with construction and operation planned across the next decade. The facility will support the Southeast Asian technology conglomerate's expanding artificial intelligence capabilities across e-commerce, gaming, and financial services.",
       "why_it_matters": "Sea Ltd's Jurong Island selection is strategically significant—Singapore has tightly restricted new data center approvals to locations with exceptional power and sustainability credentials, and Jurong's industrial zone offers access to potential maritime cooling and integrated energy solutions. The decade-long S$1.2 billion commitment signals Sea is internalizing AI infrastructure rather than relying on cloud providers, a trend that could reduce hyperscale cloud revenue from Southeast Asia's largest digital economy while pressuring Singapore's power grid with another massive baseload addition.",
       "score": 85,
-      "heat": 3,
+      "heat": 5,
       "regions": [
         "southeast-asia"
       ],
@@ -42,17 +42,30 @@
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/829270",
           "type": "html-list"
+        },
+        {
+          "name": "W.Media",
+          "url": "https://w.media/sea-ltd-to-develop-a-40-mw-ai-data-center-in-singapore/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/sea-ltd-plans-40-mw-ai-data-center-in-singapore/136647041",
+          "type": "rss"
         }
       ],
       "companies": [
         "Sea",
-        "Sea Ltd"
+        "Sea Ltd",
+        "Sea Ltd.",
+        "JTC Corporation"
       ],
       "title_zh": "Sea将在裕廊岛建设12亿新元AI数据中心",
       "summary_zh": "Sea Ltd已承诺投入超过12亿新元在新加坡裕廊岛建造一座专注于AI的data centre，计划在未来十年内进行建设和运营。该设施将支持这家东南亚科技集团在其电商、游戏和金融服务领域扩展AI能力。",
       "why_zh": "Sea Ltd选择裕廊岛具有战略意义——新加坡严格限制新data centre审批，仅批准具有卓越电力和可持续性资质的地点，而裕廊的工业区提供了潜在的maritime cooling和综合能源解决方案。长达十年的12亿新元承诺表明Sea正在将AI基础设施内部化，而非依赖云提供商，这一趋势可能会减少hyperscale cloud来自东南亚最大数字经济的收入，同时给新加坡电网增加另一项大型baseload负担。",
       "content": "This is the first time the technology company will design and develop its own data centre\n\n\\[SINGAPORE\\] Sea on Thursday (Dec 10) announced plans for a new 40 MW artificial intelligence data centre in the upcoming Jurong Island Data Centre Park.\n\nThis is the first time the technology company will design and develop its own data centre. The company has committed S$1.2 billion over the next 10 years to develop the project.\n\nWith 40 MW of information-technology capacity, the facility will provide support for Sea’s growing AI applications into the next decade.\n\nIt will also provide the added capability for Sea Cloud to potentially offer localised compute solutions to customers who require their AI workloads to stay in Singapore.\n\nUnveiled in October 2026 as an AI-first enterprise platform, Sea Cloud will make Sea’s internally developed cloud solutions powering its e-commerce platform Shopee, its online game developer and publisher Garena and its digital financial-services division Monee available to enterprise customers.\n\nSea plans to break ground on the facility in early 2027. Data centre operations are expected to start by 2029.\n\nForrest Li, chairman and CEO of Sea, said: “This AI data centre in the Jurong Island Data Centre Park will help to power consumer-facing AI applications.\n\n“It will also create a launchpad for us to potentially serve the AI needs of enterprises through Sea Cloud, in particular sovereign and regulated use cases that depend on workloads staying in Singapore.”\n\n## Building for the AI era\n\nThe Jurong Island facility will use an integrated ownership and operating model that gives Sea end-to-end control – from the site, building and data halls to the specialised computing equipment and the proprietary AI workloads that run on them.\n\nThe 20-hectare Jurong Island Data Centre Park, developed by JTC Corporation and Singapore’s infrastructure agencies, is designed to support up to 700 MW of capacity as Singapore’s largest low-carbon data centre development.\n\nThe company expects to contribute to the broader economy with more than 90 new roles, including those for engineers, specialists, technicians and project managers.\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nCopyright SPH Media. All rights reserved.",
-      "content_url": "https://www.businesstimes.com.sg/companies-markets/sea-build-s1-2-billion-ai-data-centre-jurong-island"
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/sea-build-s1-2-billion-ai-data-centre-jurong-island",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-10-b293e2",
@@ -86,6 +99,39 @@
       "title_zh": "Nvidia chip在中国黑市价格上涨30%，因美国限制措施",
       "content": "(Dec 10): The Trump administration’s latest push to prevent Chinese companies from accessing Nvidia Corp.’s advanced AI hardware has sent the cost of black-market chips soaring and prompted some traders to adjust their strategies.\n\nPrices have surged since the US announced new rules requiring some companies to obtain government licenses to purchase US-made chips last month, according to buyers, sellers and brokers in Asia familiar with how restricted hardware makes its way into China. A flurry of messages has circulated among potential buyers representing China-based companies and sellers over the past few weeks listing available hardware containing Nvidia chips, they said, asking not to be identified discussing sensitive matters.\n\nIn early December, Nvidia B300 servers were advertised for US$2.7 million (RM11.2 million) each with a minimum purchase of 32 units in private groups on Wechat, a popular Chinese messaging app, according to two messages seen by *Bloomberg News*. People familiar with the offer said the price was a roughly 30% increase from the previous record of US$2.1 million in the black market that they had seen in May.\n\nNvidia did not respond to requests for comment. The company said in its 10-Q filing on Wednesday that third parties may divert its products in violation of export controls without its knowledge or consent and that Nvidia seeks to strictly comply with all regulations. China’s foreign ministry has repeatedly criticised the US for restricting the sale of its chips to Chinese companies.\n\nA US$2.7 million price tag would also be a markup of several times compared with typical B300 servers sold by official manufacturers such as Dell Technologies Inc and Super Micro Computer Inc. B300s are not Nvidia’s most advanced chips, but can be used to train large language models and are covered by the latest US curbs.\n\nThe US interim rule released in November increased scrutiny of companies in Singapore, Malaysia, Thailand and Indonesia that import American chips. That’s made it harder to move hardware stockpiled in those countries into the black market, reducing overall supply and increasing the price that sellers can demand, the people said. Some Chinese buyers are also anxious to get more chips onshore before any further tightening of restrictions, they said.\n\nNvidia’s top-shelf accelerators are key to developing AI models, placing those chips at the center of an intensifying race between the US and China to dominate a revolutionary technology. Washington has long sought to curtail the flow of American technology to a geopolitical rival, but the persistence of an agile black market highlights the uphill battle for US officials.\n\nAfter the Biden administration imposed export restrictions on graphics processing units in 2022, some Southeast Asian countries became hubs for data centres and neoclouds that purchase US chips and help Chinese technology companies access them remotely. But there have also been allegations that third-party entities have helped bring the hardware itself into China. Epoch AI, a research firm, estimates that between 211,000 and 1.1 million chips were smuggled into China through the end of 2025.\n\nThe US government was investigating Singapore-based Apex Logistics, a unit of the shipping giant Kuehne+Nagel, for potentially facilitating the movement of advanced AI hardware into China, *Bloomberg* reported in August. That route saw Nvidia-powered servers go from Taiwan to the US, then to an Asian destination outside of China before delivery to Hong Kong, people familiar with the US investigation said previously. Once in Hong Kong, the hardware would be driven into mainland China.\n\nApex did not respond to a request for comment. The firm previously told *Bloomberg* that the company is aware of Washington’s “concern for and interest in a small number of shipments that Apex handled in 2024 and which may have involved materials and equipment which were ultimately forwarded to prohibited locations.”\n\nThe Commerce Department’s Bureau of Industry and Security, which has been leading the probe into Apex, didn’t respond to a request for comment.\n\nThe latest US crackdown has prompted some intermediaries to recalibrate their strategies, the people familiar with the black market said. Immediately after the new rules were announced in mid-November, sellers quickly tried to organise auctions in Malaysia and Thailand to offload B300 servers, they said. But at least some of those auctions were paused within two weeks when news broke late last month that Nvidia would be halting shipments of advanced chips to those countries even though they were allowed, the people said.\n\nGovernment representatives in Malaysia, Thailand and Hong Kong did not immediately respond to requests for comment.\n\nSince late November, some buyers and sellers have become more cautious. Three potential buyers and sellers say they’ve stopped receiving clear signals of when new chips might appear from the intermediaries they’re usually in contact with, who have been based in Malaysia and Thailand.\n\nMore sellers have begun asking for proof of funds and official Chinese company registration paperwork before allowing potential buyers to physically view the chips for sale, the people familiar said. Buyers now request videos showing the server, manufacturer and model, with an agreed phrase spoken or displayed to prove the footage is current, before making contact in person, they said. Black-market transactions are typically settled in crypto currency, with a preference for USDT, the people said.\n\nDespite the new restrictions, some face-to-face interactions to complete sales have taken place in warehouses in Hong Kong that have been converted into showrooms for Nvidia chips, the people added. Several people who have visited such warehouses said that once a sale is made, the next batch of servers is brought in — a seamless conveyor belt of activity.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
       "content_url": "https://theedgemalaysia.com/node/829250"
+    },
+    {
+      "id": "2026-12-10-99fab6",
+      "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February, people say",
+      "summary": "The company expects its revenue growth to receive a big boost from price hikes, among others, a source adds",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "investment",
+        "chips",
+        "ipo"
+      ],
+      "published_at": "2026-12-10T10:11:38Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/deepseek-weighs-us250-billion-ipo-valuation-filing-early-february-people-say",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "DeepSeek"
+      ],
+      "title_zh": "消息称DeepSeek考虑以2500亿美元估值IPO，计划2月初提交申请",
+      "content": "The company expects its revenue growth to receive a big boost from price hikes, among others, a source adds\n\n\\[SHANGHAI\\] Chinese artificial intelligence startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering, and aims to file documents for the planned Shanghai listing by early February 2027, two people with knowledge of the matter said.\n\nIf achieved, the valuation would represent a nearly three times jump from just a couple of months ago, defying concerns about the AI sector globally and in China, where listed tech companies’ valuations have tumbled amid concerns about demand and moves to curb the country’s access to AI chips.\n\nDeepSeek, which is backed by a clutch of state and private investors, was valued at over 600 billion yuan (US$89.9 billion) after raising more than 100 billion yuan in a funding round that concluded in October, said one of the people and two separate sources with knowledge of the matter.\n\nThe valuation in October itself was a jump compared with the 350.88 billion yuan, or around US$52 billion, that DeepSeek was valued at in its inaugural US$7.4 billion external funding round in June, filings by two of its Chinese investors in July showed.\n\nDeepSeek did not respond to queries by Reuters. It was not immediately clear how the company was aiming to achieve the surge in valuation, and its financial details are not known.\n\nDeepSeek has internally discussed the IPO valuation target in recent days, said the people. One of the people said that the company expects its revenue growth to receive a big boost from price hikes and growth in institutional adoption of its models.\n\nIn August, DeepSeek formally released its V4 Pro model, pricing it several times higher than its V4 Flash model as it seeks to turn stronger benchmark performance into a premium flagship offering.\n\nThe company’s US$250 billion IPO valuation expectation comes even as new US chip export restrictions and Washington’s crackdown on distillation threaten Chinese AI development and have caused at least one company to delay its new model development, Reuters reported in late November.\n\nDistillation is a technique in which developers train models using answers generated by more capable ones.\n\nCompanies, including DeepSeek, have to increasingly rely on domestic chips as sourcing advanced Nvidia chips has become much harder under the new rules, analysts have said.\n\nDeepSeek aims to file for the IPO by Feb 6, coinciding with the start of the Lunar New Year, China’s biggest annual holiday.\n\nThe people expect the Hangzhou-based company’s IPO application to go through a faster regulatory review process, keeping it on track to debut on Shanghai’s Nasdaq-style Star Market around the middle of 2027, they said.\n\nThe IPO timetable and valuation have not been finalised and could still change, depending on market conditions, the people added.\n\nDeepSeek shook global technology and financial markets in January 2025 when it released its R1 model. The company said the model matched or even outperformed leading US systems in some tests at a fraction of the cost. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/deepseek-weighs-us250-billion-ipo-valuation-filing-early-february-people-say"
     },
     {
       "id": "2026-12-10-4f977e",
@@ -123,6 +169,39 @@
       "content_url": "https://theedgemalaysia.com/node/829241"
     },
     {
+      "id": "2026-12-10-06b0ea",
+      "title": "Singaporean nominee director of firm linked to Chinese CEO in US Nvidia chips case plans to resign",
+      "summary": "He is not named in any investigation or accused of any wrongdoing",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "china",
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai"
+      ],
+      "published_at": "2026-12-10T08:03:58Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/singaporean-nominee-director-firm-linked-chinese-ceo-us-nvidia-chips-case-plans-resign",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "与美国NVIDIA芯片案相关中国CEO所涉公司的新加坡挂名董事计划辞职",
+      "content": "He is not named in any investigation or accused of any wrongdoing\n\n\\[SINGAPORE\\] A Singaporean nominee director of a firm linked to Shuwei “Sam” Shao, a Chinese businessman recently charged in the US for diverting computer servers with Nvidia technology for the benefit of China, has told *The Straits Times* that he plans to resign.\n\nDominic Ow El Gene, a former deputy director at the Ministry of Defence, said he learnt about Shao’s Dec 8 indictment only when the news broke.\n\nOw has been a nominee director at electronic components wholesaler Lettall Holding Singapore since November 2025.\n\nShao was listed as a director at Lettall from September 2020 to November 2025. The company is a wholly owned subsidiary of Jiangsu Lettall Electronic, where the 52-year-old is chairman and the controlling shareholder.\n\nFollowing Shao’s indictment, Ow told ST via LinkedIn message: “In accordance with Accounting and Corporate Regulatory Authority’s (Acra) KYC compliance guidelines, I will be resigning soon as nominee director.”\n\nKYC, or “know your customer”, is a common due diligence process used to verify business legitimacy and assess financial crime risks, among other functions.\n\nOw is not named in any investigation or accused of any wrongdoing. He declined to elaborate on which Acra guideline he was referring to, why he decided to resign and his role at the firm.\n\nJiangsu Lettall Electronic and its subsidiaries have also not been publicly blacklisted or placed under investigation.\n\nOw was awarded the Singapore Armed Forces overseas scholarship in 1992, according to his LinkedIn profile, and worked at the Ministry of Defence from 1996 to 2007, where he held the role of deputy director, before moving into film and video production.\n\n*The Straits Times* understands that Ow will be prevented from resigning until a director who is ordinarily resident in Singapore is appointed to the role.\n\nThis is because the Companies Act requires businesses incorporated in Singapore ensure there is at least one person in the Republic responsible for the firm’s compliance with legal obligations.\n\nLettall’s other appointed director Shi Xuping has a listed address in China’s Jiangsu province, according to Acra records obtained by ST on Dec 10.\n\nA nominee director is appointed to act on the instructions of another person or entity, known as the nominator. It is difficult to identify nominators as the information is not public.\n\nHowever, the nominee director must still act in the company’s best interests and not simply follow the nominator’s wishes, said Nanthini Vijayakumar, partner at TSMP Law, who regularly advises directors on their responsibilities.\n\n“A nominee director may take into account the interest of his nominator as long as the interest does not conflict with that of the company,” she added.\n\nLawyer Nicolas Tang, founder and managing director at Farallon Law, said nominee directors, who can be appointed at the request of an overseas shareholder, have the same core legal responsibilities to a company as other directors.\n\nThis applies even if a nominee director has a different practical role from an executive director who manages daily operations.\n\nTang said: “The responsibilities include taking reasonable steps to understand and oversee the company’s affairs, as well as attending to obligations concerning proper accounting records, financial statements where required, and statutory filings.\n\n“The risks are personal and potentially significant. A failure to exercise reasonable diligence can itself attract liability, even without proof that the director knowingly participated in the underlying wrongdoing.”\n\nTang also said he would not infer wrongdoing by a director merely from the appointment or association with someone who has been indicted overseas.\n\nShao was indicted in the US on Dec 8 for conspiring with two former employees of US server supplier Super Micro Computer to divert “significant quantities of export-controlled US super intelligence technology to China”.\n\nThe Chinese businessman is also accused of using his companies as a front to conceal server orders he placed on behalf of Megaspeed and customers in China.\n\nSingapore-based cloud computing firm Megaspeed, which is under investigation here and in the US, has said it has never authorised Shao to act on its behalf in any capacity.\n\nShao chaired an earnings briefing call for the Shanghai-listed Jiangsu Lettall Electronic on Dec 10.\n\nAsked by an investor if the US allegations were true and whether the case will have an adverse impact on the company, Shao said Jiangsu Lettall Electronic was operating as normal, and he was among executives carrying out their usual duties.\n\nHe added that the company and its overseas subsidiaries have “always operated lawfully and conducted business in strict compliance with laws and regulations” in countries where they are based in.\n\nShao said he personally does not rule out taking legal action to protect his rights and interests.\n\nHeadquartered in China’s Jiangsu province, the firm has over 2,000 employees and an operating revenue of 3.3 billion yuan (US$494 million) in the 2025 fiscal year, according to Chinese corporate records.\n\nIt has overseas subsidiaries in Singapore, Vietnam and Mexico.\n\nShao could not be reached for comment. THE STRAITS TIMES\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/singaporean-nominee-director-firm-linked-chinese-ceo-us-nvidia-chips-case-plans-resign"
+    },
+    {
       "id": "2026-12-10-02cc60",
       "title": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid — Zafrul",
       "summary": "Malaysia will impose stricter oversight on data center projects and reclaim electricity allocations from developers lacking confirmed customers, according to Investment, Trade and Industry Minister Tengku Zafrul Aziz. The policy response addresses mounting concerns that speculative project announcements are outpacing actual demand and overloading the national power grid.",
@@ -152,6 +231,46 @@
       "why_zh": "打击\"幻影\"需求直接针对这样一种现象：开发商预留大量电力配额以获取土地和许可，然后却难以找到租户。通过回收未使用的电力，马来西亚旨在防止电网紧张并防范可能导致资产闲置的潜在供应过剩；然而，该政策也为规划中的合法项目引入了监管不确定性，可能放缓APAC最热门数据中心市场之一的投资时间表。",
       "content": "> While current data centres were unlikely to be affected, future projects \"may have to relook at who their tenants and clients will be,\" he said. \"What will happen if they just have to leave? ... Who's going to pay for it?\"\n\nHONG KONG (Dec 10): Malaysia will tighten scrutiny of data centres and reclaim electricity allocations from developers that do not have confirmed customers, a senior official said, as the AI boom strains power supplies and raises concerns about overinvestment.\n\nTengku Datuk Seri Zafrul Abdul Aziz, chairman of the Malaysian Investment Development Authority (Mida) and an adviser to Prime Minister Datuk Seri Anwar Ibrahim, told *Reuters* in a recent interview that some developers were reserving electricity capacity without securing customers, creating what he called \"phantom demand.\"\n\n\"They bid for the power ... (but) they don't have customers,\" Zafrul said.\n\nDevelopers would have to demonstrate that they secured customers or risk losing their allocations, he said.\n\n\"We're becoming more selective in allocating who gets the power,\" he said.\n\nAs of August, data centres were drawing only 1,374 megawatts of the 2,346 megawatts they had contracted, according to Deputy Prime Minister Datuk Seri Fadillah Yusof, just 58.5% of reserved capacity.\n\nA tracker maintained by Malaysia-based think tank Seafic, chaired by Zafrul, recorded 10,607 megawatts of built or contracted capacity across 105 campuses in Malaysia as of October, of which only 1,089 megawatts, or roughly 10%, was operational — with 6,110 megawatts still in the pipeline.\n\nThe move highlights Malaysia's challenge of turning its data centre boom into lasting economic gains without overwhelming its power infrastructure.\n\nMalaysia approved RM123.5 billion in data centre and cloud computing investments in the first nine months of 2026, up 44.5% from a year earlier, according to Mida. That represented 35% of total approved investments of RM350.4 billion.\n\nProximity to Singapore, relatively inexpensive land and electricity, and an established semiconductor industry have driven the boom.\n\nZafrul said planned data centre power capacity could reach about 23 gigawatts over the next decade, approaching the scale of electricity capacity that Malaysia has built since independence in 1957.\n\n\"I'm the chairman of Mida, so I'm worried as well that the growth is too fast,\" he said.\n\nMalaysia plans to rank data centre projects using a scorecard, giving priority in securing electricity supplies to investments that deliver greater economic benefits.\n\nZafrul warned that utilities and consumers could face financial risks if large customers abandoned projects after power infrastructure had been built.\n\nMalaysia has set a minimum 30% local-content requirement and is pressing investors to bring customers, suppliers and other businesses into the country.\n\nSome benefits were emerging, but local AI businesses were developing more slowly than computing capacity, Zafrul said.\n\nThe data centre expansion also faces uncertainty from Washington's tightening restrictions on advanced AI chips.\n\nOn Nov 16, the US Commerce Department imposed licensing requirements on shipments of advanced AI chips to five countries, including Malaysia, citing risks of diversion to China.\n\nMalaysia said it was considering legislation to monitor data centre operations, including their use of high-performance AI chips.\n\nZafrul said the licence requirement from Washington was meant to ensure greater traceability, with individual companies responsible for obtaining such a license. He added that Chinese companies were not barred from using computing capacity hosted in the country, provided users disclosed their identities.\n\nMalaysia would apply the same investment standards to American and Chinese companies and investors, he said.\n\n\"We cannot say yes to the US and then no to China,\" he said.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
       "content_url": "https://theedgemalaysia.com/node/829204"
+    },
+    {
+      "id": "2026-12-10-54f08d",
+      "title": "Nvidia warns of 'material' fines tied to Taiwan chip flows",
+      "summary": "Nvidia disclosed in a quarterly filing that it faces potential 'material' fines related to regulatory scrutiny of chip shipments to Taiwan, alongside several class-action lawsuits against the company. The warning adds to growing legal and compliance pressures on the semiconductor giant as governments intensify export control enforcement.",
+      "why_it_matters": "The Taiwan chip flow disclosure is particularly sensitive given the island's central role in both advanced semiconductor manufacturing and geopolitical tensions between the US and China. Material fines would directly impact Nvidia's margins and could force operational changes in how it routes products through its Taiwan-based supply chain partners; more broadly, the warning signals that export control enforcement is becoming a genuine earnings risk rather than a compliance checkbox, with implications for how all major chip designers manage regional distribution and customer due diligence.",
+      "score": 85,
+      "heat": 2,
+      "regions": [
+        "global",
+        "southeast-asia"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-10T07:18:52Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/nvidia-warns-material-fines-tied-taiwan-chip-flows",
+          "type": "rss"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829158",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "NVIDIA警告称与台湾芯片流动相关的罚款可能达到\"重大\"程度",
+      "summary_zh": "Nvidia在季度文件中披露，由于监管机构对其向台湾发货芯片的审查，该公司面临潜在的\"重大\"罚款，同时还面临多起针对该公司的集体诉讼。随着各国政府加强出口管制执法，这一警告增加了这家半导体巨头面临的法律和合规压力。",
+      "why_zh": "台湾芯片流动的披露特别敏感，鉴于该岛在先进半导体制造和中美地缘政治紧张关系中的核心作用。重大罚款将直接影响Nvidia的利润，并可能迫使其改变通过台湾供应链合作伙伴路由产品的运营方式；更广泛而言，该警告表明出口管制执法正在变成真正的盈利风险，而非合规复选框，这对所有主要芯片设计公司如何管理区域分销和客户尽职调查都有影响。",
+      "content": "Other disclosures in its quarterly filing involve several class-action lawsuits against the company\n\nNVIDIA warned in a delayed regulatory filing that it is facing the prospect of “material” fines tied to a single unidentified customer, Taiwan deliveries and possible violations of US government export controls.\n\nThe world’s leading artificial intelligence chipmaker is reviewing “certain Taiwan deliveries of controlled products involving one customer”, the company said in its 10-Q filing.\n\n“We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.”\n\nNvidia is grappling with the fallout of CEO Jensen Huang’s extramarital affairs, including one with a woman who is suspected of being a Chinese intelligence asset and had been an executive of a company accused of helping China gain access to Nvidia chips.\n\nThe fresh disclosures shined a light on the material consequences of a scandal that has prompted widespread concern about the future of the largest semiconductor maker and its management.\n\nNvidia did manage to meet a key deadline for filing the 10-Q after an initial delay, bringing some relief to investors. The company’s shares gained 2.5 per cent in extended trading.\n\nHuang admitted to having an affair with Alice Huang, a former executive at the Singaporean AI computing firm Megaspeed International. He was ousted from the company he co-founded, only to be reinstated 11 days later after US President Donald Trump intervened.\n\nSome of Nvidia’s past customers, including Megaspeed, are now the subject of several government investigations related to chip smuggling.\n\n## Company involved not identified\n\nBoth Jensen Huang and Nvidia general counsel Tim Teter were extensively questioned by US lawmakers about Nvidia’s dealings with these clients during hours-long meetings in Washington last week.\n\nNvidia customers based in Taiwan accounted for roughly US$30.3 billion of the company’s revenue in the quarter ended Oct 25, representing more than a quarter of overall sales.\n\nBusiness from the region skyrocketed after Nvidia changed its accounting method to tally sales based on the headquarters of its customers, rather than billing location.\n\nAfter the accounting changed, US revenue also surged, reaching 69 per cent of the total in fiscal 2026 compared with 47 per cent.\n\nSingapore revenue, meanwhile, became so negligible it was lumped into another category. The adjustment made it harder to ascertain the overall revenue from chips that were ultimately shipped to South-east Asia, a region US officials suspect to be a launching pad for chip smuggling.\n\nIn Wednesday’s filing, Nvidia did not identify the company it believes may have been involved in export control violations.\n\nTaiwan is a major hub for contractors who take chips from companies such as Nvidia and assemble them into devices ranging from smartphones to the most powerful supercomputers.\n\nMost of the chips that go to customers headquartered in Taiwan end up in data centres or finished pieces of electronics elsewhere. The island is also home to Taiwan Semiconductor Manufacturing, Nvidia’s biggest supplier by far, which turns Nvidia’s designs into finished components.\n\nNvidia said in the filing that it cannot currently estimate the potential loss tied to the possible export-control violations and fines. The company, meanwhile, is not currently pursuing any additional licences from the US government to ship products to China, and had already halted shipments of older-generation chips to the Asian nation despite having licences.\n\nConfirming what has already been widely reported, the chipmaker said: “Government entities, including the SEC, the US departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current Nvidia customers, export control compliance, Mr Huang’s relationships, decisions, and actions, our internal controls, our board of directors’ decisions with regard to Mr Huang and its oversight of Nvidia, and/or our public disclosures.”\n\nOverall, the company repeated earlier language about material weaknesses in its reporting process, following the disclosure of Jensen Huang’s affair with Alice Huang and another one with an Nvidia executive.\n\nThe board is still investigating the facts in those cases, as well as the relationship of a former head of operations at Nvidia, Jay Puri, with an executive of another customer.\n\nThe company said it is trying to remediate those weaknesses in steps including training for leaders and staff.\n\n“We will not consider the material weaknesses remediated until the applicable controls have operated for a sufficient period of time and management has concluded, through testing, that such controls are operating effectively,” the firm said.\n\n## Other disclosures\n\nAmong the other disclosures that Nvidia made in the 10-Q filing:\n\n- Nvidia’s so-called neocloud partners, providers of AI computing power, have experienced delays or changes in planned capital raises.\n- Nvidia received a grand jury subpoena in December 2025 seeking information related to Megaspeed and related entities.\n- Nvidia’s board was assured by senior White House staff that the US government had no evidence that Jensen Huang had violated any laws and would not have national security concerns, should Huang be reinstated as CEO.\n- Nvidia is facing several class-action lawsuits, including some accusing the CEO of making false or misleading statements.\n- Reports made through an internal “Speak Up” hotline were not escalated to the appropriate personnel.\n\nNvidia also revealed that a single “AI research and deployment” company yielded a “meaningful” amount of revenue in the first nine months. That firm should be ChatGPT-developer OpenAI, Bloomberg Intelligence analysts said.\n\nBloomberg Intelligence analysts Mandeep Singh and William Tong said: “We believe that customer is OpenAI, which could put Nvidia’s exposure at 15 to 20 per cent.\n\n“Hyperscalers account for around 56 per cent of revenue, with OpenAI a customer of hyperscalers, showing revenue-concentration risk is likely to rise if neoclouds scale back further in the near term.\n\n“This suggests that Nvidia could withdraw some neocloud backing, but not for OpenAI, given the likely scale of its indirect exposure to the company.”\n\n## Looming problems\n\nNvidia repeated an earlier disclosure that a breakdown in internal controls would not result in formal corrections to prior financial statements, and flagged that guardrail issues “could result” in material misstatements not being prevented or detected quickly.\n\nThe filing offered no definitive insights on financial reporting errors, but that does not mean problems are not looming, said Nerissa Brown, accounting professor at the University of Illinois Gies College of Business.\n\nThe government investigations might uncover issues, she said. “This is where, from an accounting standpoint, things can start to unravel,” she said. “Even before you get to the financials, it sets the stage for potential cash flow risk.”\n\nIn a separate filing on Wednesday, Nvidia said Jensen Huang will be paid a base salary of US$1 annually and will not receive additional cash or equity incentive awards to fiscal year 2028.\n\nHuang had been paid more than US$34 million for each of the previous three fiscal years. When he stepped down as CEO on Nov 11, he forfeited all of his unvested equity awards, which were worth as much as US$189 million, assuming they all vested at the maximum level.\n\nStill, the pay cut only represents a fraction of Huang’s wealth. As at Wednesday’s close, he is worth US$111.2 billion, with nearly all of that in Nvidia stock, according to the Bloomberg Billionaires Index.\n\nChief financial officer Colette Kress, who stepped in as interim CEO, is getting a US$250,000 cash stipend and restricted stock units (RSUs) with a target value of US$20 million, vesting over two years.\n\nThe awards were “in recognition of the significant additional responsibilities assumed by Ms Kress during her tenure as the company’s interim chief executive officer”, the filing shows.\n\nIt is a significant payout for Kress, who earned US$14 million in total compensation last year, according to a proxy filing.\n\nKress and three other executives, including Teter, will also receive retention bonus RSUs with a target value of US$15 million each.\n\nThe awards, “subject to the executive officer’s continuous service to the company through each applicable vesting date”, are effective Dec 8 and vest over a two-year period. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/nvidia-warns-material-fines-tied-taiwan-chip-flows"
     },
     {
       "id": "2026-12-10-b47c36",
@@ -247,6 +366,37 @@
       "content_url": "https://theedgemalaysia.com/node/829172"
     },
     {
+      "id": "2026-12-10-6c9b3e",
+      "title": "AI demand pushes global colocation revenue past $20 billion in Q3",
+      "summary": "Third-quarter global colocation revenue hit $20.3 billion in 2026, with hyperscale AI demand accelerating wholesale leasing and reshaping traditional market growth patterns. The shift marks a structural change in how data center capacity is contracted and monetized globally.",
+      "why_it_matters": "The $20 billion quarterly milestone signals that AI infrastructure spending is no longer speculative—it is now the dominant revenue driver for colocation providers. Wholesale deals historically represented a smaller slice of the market; their rapid expansion means enterprise customers may face tighter availability and pricing pressure as operators prioritize hyperscale tenants with larger footprints and longer contracts.",
+      "score": 90,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "colocation",
+        "ai",
+        "revenue",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-10T02:00:43Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/market-insights-analysis/ai-demand-pushes-global-colocation-revenue-past-20-billion-in-q3/136608834",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "AI需求推动全球colocation收入在Q3突破200亿美元",
+      "summary_zh": "2026年第三季度全球colocation收入达到203亿美元，hyperscale AI需求推动wholesale leasing快速增长，正在重塑数据中心市场的传统增长轨迹和构成。",
+      "why_zh": "季度200亿美元的里程碑表明AI基础设施支出不再是投机性的——它现在已成为colocation提供商的主导收入来源。wholesale交易历史上只占市场较小份额；其快速扩张意味着企业客户可能面临更紧张的可用性和定价压力，因为运营商优先选择占地面积更大、合同期限更长的hyperscale租户。",
+      "content": "Global colocation revenue reached $20.3 billion in the third quarter of 2026, marking an 18 per cent increase year-on-year according to Synergy Research Group. Growth across the past four quarters averaged 17 per cent, accelerating from an 11 per cent average over the preceding four periods.Hyperscale customers including AWS, Microsoft, Meta, and Google now account for 42 per cent of total colocation revenue. Synergy Research Group previously forecast that hyperscalers will represent more than 60 per cent of all data center capacity by 2029.Equinix and Digital Realty lead the market with respective revenue shares of 12 per cent and 11 per cent, followed by NTT with a 5 per cent share. Neocloud operators such as Core Scientific, Crusoe, Applied Digital, and TeraWulf are also expanding the market by leasing artificial intelligence data center space.\n\n- Market Insights & Analysis\n- 1 min Read\n\n# AI demand pushes global colocation revenue past $20 billion in Q3\n\nGlobal colocation revenue reached $20.3 billion in the third quarter of 2026, driven by a surge in hyperscale demand for artificial intelligence capacity. Wholesale leasing is expanding rapidly, altering the historical composition and growth trajectory of the data center market.\n\n- Published On Dec 10, 2026 at 07:30 AM IST\n\n## Highlights\n\n- Global colocation revenue reached $20.3 billion in the third quarter of 2026.\n- Hyperscale customers account for 42 per cent of total market revenue.\n- Wholesale colocation revenues are growing much more rapidly than retail segments.\n- Equinix and Digital Realty lead the market with 12 per cent and 11 per cent shares.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/market-insights-analysis/ai-demand-pushes-global-colocation-revenue-past-20-billion-in-q3/136608834"
+    },
+    {
       "id": "2026-12-10-be417a",
       "title": "Nvidia slashes Huang's salary to US$1 as chipmaker details mounting legal woes",
       "summary": "BENGALURU/SAN FRANCISCO (Dec 9): Nvidia slashed CEO Jensen Huang's salary to US$1 a year and laid bare the myriad risks facing the chipmaker from government probes to shareholder lawsuits and potential export-control penalties, according to regulatory filings on Wednesday.",
@@ -277,143 +427,6 @@
       "title_zh": "NVIDIA将黄仁勋薪资削减至1美元，同时披露日益严峻的法律风险",
       "content": "BENGALURU/SAN FRANCISCO (Dec 9): Nvidia slashed CEO Jensen Huang's salary to US$1 a year and laid bare the myriad risks facing the chipmaker from government probes to shareholder lawsuits and potential export-control penalties, according to regulatory filings on Wednesday.\n\nHuang agreed to forfeit about US$189 million in unvested stock awards when he resigned last month over violations of company policies, Nvidia said in a filing. On his reinstatement he agreed to take a US$1 annual salary, forgo cash bonuses through fiscal 2028 and receive no new equity awards in the March 2027 compensation cycle. Huang’s target base salary for fiscal 2026 was US$1.5 million.\n\nThe company also filed its delayed 10-Q, or quarterly report, with disclosures that underscored how a scandal involving Huang's personal relationships and allegations of Nvidia-chip diversions to China have escalated into a broader crisis over corporate governance, possible lack of compliance with US export rules and the board's oversight of its powerful CEO.\n\nThe chipmaker placed Huang's personal relationships squarely among its formal risk disclosures, which ran to 14 pages in its latest 10-Q filing, more than double the previous quarter's.\n\nNvidia revealed that in December 2025, it had been served with a grand jury subpoena in California seeking information concerning its Singaporean cloud customer Megaspeed and related entities and individuals. Megaspeed, which bought billions of dollars' worth of Nvidia chips, is also under investigation by US and Singaporean authorities for potentially smuggling Nvidia chips into China. Megaspeed has said it conducted \"lawful business.\"\n\nHuang has admitted to an affair with Alice Huang, a former executive of Megaspeed who has also been accused by US officials of having links to Chinese intelligence, an allegation Beijing denies.\n\n\"My main takeaway was relief,\" said Armina Rosenberg, co-founder of Sydney-based Minotaur Capital, which holds Nvidia stock. \"The numbers held. They filed late and there was a lot of extra review, but the 10-Q came out the same as the November results.\"\n\nNvidia's shares rose 2% in after-hours trading on Wednesday. They have fallen about 39% since the *New York Times* first reported in October that US intelligence officials had identified a woman with close ties to Huang as a Chinese intelligence operative.\n\nNvidia also said it bought or committed to about US$11 billion in additional equity investments between the end of the quarter and Dec 7, on top of the roughly US$114 billion it already held.\n\nThe company flagged mounting financial risks from the AI infrastructure boom, warning for the first time that AI data centre partners were struggling to raise capital and secure land and power.\n\nThe company said guarantees backing AI equipment financing and data centre power supplies could leave it facing substantial payments if customers default, with little assurance it could recover the full amount.\n\nRosenberg said that while Nvidia's governance problems would take time and money to resolve, the bigger concern for investors was how the AI infrastructure boom was being financed.\n\nLawmakers last week lambasted Huang over the alleged diversion of chips to China in violation of US export restrictions, questioning his credibility, judgement and handling of national security risks.\n\nHuang has maintained that he did not believe Megaspeed was diverting Nvidia chips to China, while Nvidia's general counsel, Tim Teter, has said the company's diligence on Megaspeed found no red flags.\n\n\"We have received requests and inquiries from certain members of Congress regarding Megaspeed ... and whether our chief executive officer may have been the target of a foreign intelligence effort,\" Nvidia said in its 10-Q. Reports that its chips had been diverted, \"even when unsubstantiated and untrue,\" had already hurt its business and reputation, the company said.\n\nNvidia also warned it could face material penalties over certain deliveries of export-controlled products to Taiwan involving one customer, which it did not name, and said it could not yet estimate the potential financial impact.\n\n\"Despite our compliance efforts, third parties, including our customers, partners and other downstream purchasers, may divert, reexport, transfer or use our controlled products, or provide access to computing capacity using our products, in violation of applicable export controls,\" Nvidia said.\n\nNvidia disclosed \"material weaknesses\" in its internal controls over financial reporting, but said they did not result in a misstatement of previously issued financial statements. The company warned, however, that they could lead to a material misstatement in future reports.\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
       "content_url": "https://theedgemalaysia.com/node/829145"
-    },
-    {
-      "id": "2026-12-10-99fab6",
-      "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February, people say",
-      "summary": "The company expects its revenue growth to receive a big boost from price hikes, among others, a source adds",
-      "why_it_matters": "",
-      "score": 75,
-      "heat": 1,
-      "regions": [
-        "china",
-        "global"
-      ],
-      "topics": [
-        "ai",
-        "investment",
-        "chips",
-        "ipo"
-      ],
-      "published_at": "2026-12-10T10:11:38Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Business Times",
-          "url": "https://www.businesstimes.com.sg/international/deepseek-weighs-us250-billion-ipo-valuation-filing-early-february-people-say",
-          "type": "rss"
-        }
-      ],
-      "companies": [
-        "DeepSeek"
-      ],
-      "title_zh": "消息称DeepSeek考虑以2500亿美元估值IPO，计划2月初提交申请",
-      "content": "The company expects its revenue growth to receive a big boost from price hikes, among others, a source adds\n\n\\[SHANGHAI\\] Chinese artificial intelligence startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering, and aims to file documents for the planned Shanghai listing by early February 2027, two people with knowledge of the matter said.\n\nIf achieved, the valuation would represent a nearly three times jump from just a couple of months ago, defying concerns about the AI sector globally and in China, where listed tech companies’ valuations have tumbled amid concerns about demand and moves to curb the country’s access to AI chips.\n\nDeepSeek, which is backed by a clutch of state and private investors, was valued at over 600 billion yuan (US$89.9 billion) after raising more than 100 billion yuan in a funding round that concluded in October, said one of the people and two separate sources with knowledge of the matter.\n\nThe valuation in October itself was a jump compared with the 350.88 billion yuan, or around US$52 billion, that DeepSeek was valued at in its inaugural US$7.4 billion external funding round in June, filings by two of its Chinese investors in July showed.\n\nDeepSeek did not respond to queries by Reuters. It was not immediately clear how the company was aiming to achieve the surge in valuation, and its financial details are not known.\n\nDeepSeek has internally discussed the IPO valuation target in recent days, said the people. One of the people said that the company expects its revenue growth to receive a big boost from price hikes and growth in institutional adoption of its models.\n\nIn August, DeepSeek formally released its V4 Pro model, pricing it several times higher than its V4 Flash model as it seeks to turn stronger benchmark performance into a premium flagship offering.\n\nThe company’s US$250 billion IPO valuation expectation comes even as new US chip export restrictions and Washington’s crackdown on distillation threaten Chinese AI development and have caused at least one company to delay its new model development, Reuters reported in late November.\n\nDistillation is a technique in which developers train models using answers generated by more capable ones.\n\nCompanies, including DeepSeek, have to increasingly rely on domestic chips as sourcing advanced Nvidia chips has become much harder under the new rules, analysts have said.\n\nDeepSeek aims to file for the IPO by Feb 6, coinciding with the start of the Lunar New Year, China’s biggest annual holiday.\n\nThe people expect the Hangzhou-based company’s IPO application to go through a faster regulatory review process, keeping it on track to debut on Shanghai’s Nasdaq-style Star Market around the middle of 2027, they said.\n\nThe IPO timetable and valuation have not been finalised and could still change, depending on market conditions, the people added.\n\nDeepSeek shook global technology and financial markets in January 2025 when it released its R1 model. The company said the model matched or even outperformed leading US systems in some tests at a fraction of the cost. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
-      "content_url": "https://www.businesstimes.com.sg/international/deepseek-weighs-us250-billion-ipo-valuation-filing-early-february-people-say"
-    },
-    {
-      "id": "2026-12-10-06b0ea",
-      "title": "Singaporean nominee director of firm linked to Chinese CEO in US Nvidia chips case plans to resign",
-      "summary": "He is not named in any investigation or accused of any wrongdoing",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "china",
-        "southeast-asia",
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "ai"
-      ],
-      "published_at": "2026-12-10T08:03:58Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Business Times",
-          "url": "https://www.businesstimes.com.sg/companies-markets/singaporean-nominee-director-firm-linked-chinese-ceo-us-nvidia-chips-case-plans-resign",
-          "type": "rss"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "与美国NVIDIA芯片案相关中国CEO所涉公司的新加坡挂名董事计划辞职",
-      "content": "He is not named in any investigation or accused of any wrongdoing\n\n\\[SINGAPORE\\] A Singaporean nominee director of a firm linked to Shuwei “Sam” Shao, a Chinese businessman recently charged in the US for diverting computer servers with Nvidia technology for the benefit of China, has told *The Straits Times* that he plans to resign.\n\nDominic Ow El Gene, a former deputy director at the Ministry of Defence, said he learnt about Shao’s Dec 8 indictment only when the news broke.\n\nOw has been a nominee director at electronic components wholesaler Lettall Holding Singapore since November 2025.\n\nShao was listed as a director at Lettall from September 2020 to November 2025. The company is a wholly owned subsidiary of Jiangsu Lettall Electronic, where the 52-year-old is chairman and the controlling shareholder.\n\nFollowing Shao’s indictment, Ow told ST via LinkedIn message: “In accordance with Accounting and Corporate Regulatory Authority’s (Acra) KYC compliance guidelines, I will be resigning soon as nominee director.”\n\nKYC, or “know your customer”, is a common due diligence process used to verify business legitimacy and assess financial crime risks, among other functions.\n\nOw is not named in any investigation or accused of any wrongdoing. He declined to elaborate on which Acra guideline he was referring to, why he decided to resign and his role at the firm.\n\nJiangsu Lettall Electronic and its subsidiaries have also not been publicly blacklisted or placed under investigation.\n\nOw was awarded the Singapore Armed Forces overseas scholarship in 1992, according to his LinkedIn profile, and worked at the Ministry of Defence from 1996 to 2007, where he held the role of deputy director, before moving into film and video production.\n\n*The Straits Times* understands that Ow will be prevented from resigning until a director who is ordinarily resident in Singapore is appointed to the role.\n\nThis is because the Companies Act requires businesses incorporated in Singapore ensure there is at least one person in the Republic responsible for the firm’s compliance with legal obligations.\n\nLettall’s other appointed director Shi Xuping has a listed address in China’s Jiangsu province, according to Acra records obtained by ST on Dec 10.\n\nA nominee director is appointed to act on the instructions of another person or entity, known as the nominator. It is difficult to identify nominators as the information is not public.\n\nHowever, the nominee director must still act in the company’s best interests and not simply follow the nominator’s wishes, said Nanthini Vijayakumar, partner at TSMP Law, who regularly advises directors on their responsibilities.\n\n“A nominee director may take into account the interest of his nominator as long as the interest does not conflict with that of the company,” she added.\n\nLawyer Nicolas Tang, founder and managing director at Farallon Law, said nominee directors, who can be appointed at the request of an overseas shareholder, have the same core legal responsibilities to a company as other directors.\n\nThis applies even if a nominee director has a different practical role from an executive director who manages daily operations.\n\nTang said: “The responsibilities include taking reasonable steps to understand and oversee the company’s affairs, as well as attending to obligations concerning proper accounting records, financial statements where required, and statutory filings.\n\n“The risks are personal and potentially significant. A failure to exercise reasonable diligence can itself attract liability, even without proof that the director knowingly participated in the underlying wrongdoing.”\n\nTang also said he would not infer wrongdoing by a director merely from the appointment or association with someone who has been indicted overseas.\n\nShao was indicted in the US on Dec 8 for conspiring with two former employees of US server supplier Super Micro Computer to divert “significant quantities of export-controlled US super intelligence technology to China”.\n\nThe Chinese businessman is also accused of using his companies as a front to conceal server orders he placed on behalf of Megaspeed and customers in China.\n\nSingapore-based cloud computing firm Megaspeed, which is under investigation here and in the US, has said it has never authorised Shao to act on its behalf in any capacity.\n\nShao chaired an earnings briefing call for the Shanghai-listed Jiangsu Lettall Electronic on Dec 10.\n\nAsked by an investor if the US allegations were true and whether the case will have an adverse impact on the company, Shao said Jiangsu Lettall Electronic was operating as normal, and he was among executives carrying out their usual duties.\n\nHe added that the company and its overseas subsidiaries have “always operated lawfully and conducted business in strict compliance with laws and regulations” in countries where they are based in.\n\nShao said he personally does not rule out taking legal action to protect his rights and interests.\n\nHeadquartered in China’s Jiangsu province, the firm has over 2,000 employees and an operating revenue of 3.3 billion yuan (US$494 million) in the 2025 fiscal year, according to Chinese corporate records.\n\nIt has overseas subsidiaries in Singapore, Vietnam and Mexico.\n\nShao could not be reached for comment. THE STRAITS TIMES\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
-      "content_url": "https://www.businesstimes.com.sg/companies-markets/singaporean-nominee-director-firm-linked-chinese-ceo-us-nvidia-chips-case-plans-resign"
-    },
-    {
-      "id": "2026-12-10-54f08d",
-      "title": "Nvidia warns of 'material' fines tied to Taiwan chip flows",
-      "summary": "Nvidia disclosed in a quarterly filing that it faces potential 'material' fines related to regulatory scrutiny of chip shipments to Taiwan, alongside several class-action lawsuits against the company. The warning adds to growing legal and compliance pressures on the semiconductor giant as governments intensify export control enforcement.",
-      "why_it_matters": "The Taiwan chip flow disclosure is particularly sensitive given the island's central role in both advanced semiconductor manufacturing and geopolitical tensions between the US and China. Material fines would directly impact Nvidia's margins and could force operational changes in how it routes products through its Taiwan-based supply chain partners; more broadly, the warning signals that export control enforcement is becoming a genuine earnings risk rather than a compliance checkbox, with implications for how all major chip designers manage regional distribution and customer due diligence.",
-      "score": 85,
-      "heat": 2,
-      "regions": [
-        "global",
-        "southeast-asia"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "ai",
-        "supply-chain"
-      ],
-      "published_at": "2026-12-10T07:18:52Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Business Times",
-          "url": "https://www.businesstimes.com.sg/international/nvidia-warns-material-fines-tied-taiwan-chip-flows",
-          "type": "rss"
-        },
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/829158",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "NVIDIA警告称与台湾芯片流动相关的罚款可能达到\"重大\"程度",
-      "summary_zh": "Nvidia在季度文件中披露，由于监管机构对其向台湾发货芯片的审查，该公司面临潜在的\"重大\"罚款，同时还面临多起针对该公司的集体诉讼。随着各国政府加强出口管制执法，这一警告增加了这家半导体巨头面临的法律和合规压力。",
-      "why_zh": "台湾芯片流动的披露特别敏感，鉴于该岛在先进半导体制造和中美地缘政治紧张关系中的核心作用。重大罚款将直接影响Nvidia的利润，并可能迫使其改变通过台湾供应链合作伙伴路由产品的运营方式；更广泛而言，该警告表明出口管制执法正在变成真正的盈利风险，而非合规复选框，这对所有主要芯片设计公司如何管理区域分销和客户尽职调查都有影响。",
-      "content": "Other disclosures in its quarterly filing involve several class-action lawsuits against the company\n\nNVIDIA warned in a delayed regulatory filing that it is facing the prospect of “material” fines tied to a single unidentified customer, Taiwan deliveries and possible violations of US government export controls.\n\nThe world’s leading artificial intelligence chipmaker is reviewing “certain Taiwan deliveries of controlled products involving one customer”, the company said in its 10-Q filing.\n\n“We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.”\n\nNvidia is grappling with the fallout of CEO Jensen Huang’s extramarital affairs, including one with a woman who is suspected of being a Chinese intelligence asset and had been an executive of a company accused of helping China gain access to Nvidia chips.\n\nThe fresh disclosures shined a light on the material consequences of a scandal that has prompted widespread concern about the future of the largest semiconductor maker and its management.\n\nNvidia did manage to meet a key deadline for filing the 10-Q after an initial delay, bringing some relief to investors. The company’s shares gained 2.5 per cent in extended trading.\n\nHuang admitted to having an affair with Alice Huang, a former executive at the Singaporean AI computing firm Megaspeed International. He was ousted from the company he co-founded, only to be reinstated 11 days later after US President Donald Trump intervened.\n\nSome of Nvidia’s past customers, including Megaspeed, are now the subject of several government investigations related to chip smuggling.\n\n## Company involved not identified\n\nBoth Jensen Huang and Nvidia general counsel Tim Teter were extensively questioned by US lawmakers about Nvidia’s dealings with these clients during hours-long meetings in Washington last week.\n\nNvidia customers based in Taiwan accounted for roughly US$30.3 billion of the company’s revenue in the quarter ended Oct 25, representing more than a quarter of overall sales.\n\nBusiness from the region skyrocketed after Nvidia changed its accounting method to tally sales based on the headquarters of its customers, rather than billing location.\n\nAfter the accounting changed, US revenue also surged, reaching 69 per cent of the total in fiscal 2026 compared with 47 per cent.\n\nSingapore revenue, meanwhile, became so negligible it was lumped into another category. The adjustment made it harder to ascertain the overall revenue from chips that were ultimately shipped to South-east Asia, a region US officials suspect to be a launching pad for chip smuggling.\n\nIn Wednesday’s filing, Nvidia did not identify the company it believes may have been involved in export control violations.\n\nTaiwan is a major hub for contractors who take chips from companies such as Nvidia and assemble them into devices ranging from smartphones to the most powerful supercomputers.\n\nMost of the chips that go to customers headquartered in Taiwan end up in data centres or finished pieces of electronics elsewhere. The island is also home to Taiwan Semiconductor Manufacturing, Nvidia’s biggest supplier by far, which turns Nvidia’s designs into finished components.\n\nNvidia said in the filing that it cannot currently estimate the potential loss tied to the possible export-control violations and fines. The company, meanwhile, is not currently pursuing any additional licences from the US government to ship products to China, and had already halted shipments of older-generation chips to the Asian nation despite having licences.\n\nConfirming what has already been widely reported, the chipmaker said: “Government entities, including the SEC, the US departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current Nvidia customers, export control compliance, Mr Huang’s relationships, decisions, and actions, our internal controls, our board of directors’ decisions with regard to Mr Huang and its oversight of Nvidia, and/or our public disclosures.”\n\nOverall, the company repeated earlier language about material weaknesses in its reporting process, following the disclosure of Jensen Huang’s affair with Alice Huang and another one with an Nvidia executive.\n\nThe board is still investigating the facts in those cases, as well as the relationship of a former head of operations at Nvidia, Jay Puri, with an executive of another customer.\n\nThe company said it is trying to remediate those weaknesses in steps including training for leaders and staff.\n\n“We will not consider the material weaknesses remediated until the applicable controls have operated for a sufficient period of time and management has concluded, through testing, that such controls are operating effectively,” the firm said.\n\n## Other disclosures\n\nAmong the other disclosures that Nvidia made in the 10-Q filing:\n\n- Nvidia’s so-called neocloud partners, providers of AI computing power, have experienced delays or changes in planned capital raises.\n- Nvidia received a grand jury subpoena in December 2025 seeking information related to Megaspeed and related entities.\n- Nvidia’s board was assured by senior White House staff that the US government had no evidence that Jensen Huang had violated any laws and would not have national security concerns, should Huang be reinstated as CEO.\n- Nvidia is facing several class-action lawsuits, including some accusing the CEO of making false or misleading statements.\n- Reports made through an internal “Speak Up” hotline were not escalated to the appropriate personnel.\n\nNvidia also revealed that a single “AI research and deployment” company yielded a “meaningful” amount of revenue in the first nine months. That firm should be ChatGPT-developer OpenAI, Bloomberg Intelligence analysts said.\n\nBloomberg Intelligence analysts Mandeep Singh and William Tong said: “We believe that customer is OpenAI, which could put Nvidia’s exposure at 15 to 20 per cent.\n\n“Hyperscalers account for around 56 per cent of revenue, with OpenAI a customer of hyperscalers, showing revenue-concentration risk is likely to rise if neoclouds scale back further in the near term.\n\n“This suggests that Nvidia could withdraw some neocloud backing, but not for OpenAI, given the likely scale of its indirect exposure to the company.”\n\n## Looming problems\n\nNvidia repeated an earlier disclosure that a breakdown in internal controls would not result in formal corrections to prior financial statements, and flagged that guardrail issues “could result” in material misstatements not being prevented or detected quickly.\n\nThe filing offered no definitive insights on financial reporting errors, but that does not mean problems are not looming, said Nerissa Brown, accounting professor at the University of Illinois Gies College of Business.\n\nThe government investigations might uncover issues, she said. “This is where, from an accounting standpoint, things can start to unravel,” she said. “Even before you get to the financials, it sets the stage for potential cash flow risk.”\n\nIn a separate filing on Wednesday, Nvidia said Jensen Huang will be paid a base salary of US$1 annually and will not receive additional cash or equity incentive awards to fiscal year 2028.\n\nHuang had been paid more than US$34 million for each of the previous three fiscal years. When he stepped down as CEO on Nov 11, he forfeited all of his unvested equity awards, which were worth as much as US$189 million, assuming they all vested at the maximum level.\n\nStill, the pay cut only represents a fraction of Huang’s wealth. As at Wednesday’s close, he is worth US$111.2 billion, with nearly all of that in Nvidia stock, according to the Bloomberg Billionaires Index.\n\nChief financial officer Colette Kress, who stepped in as interim CEO, is getting a US$250,000 cash stipend and restricted stock units (RSUs) with a target value of US$20 million, vesting over two years.\n\nThe awards were “in recognition of the significant additional responsibilities assumed by Ms Kress during her tenure as the company’s interim chief executive officer”, the filing shows.\n\nIt is a significant payout for Kress, who earned US$14 million in total compensation last year, according to a proxy filing.\n\nKress and three other executives, including Teter, will also receive retention bonus RSUs with a target value of US$15 million each.\n\nThe awards, “subject to the executive officer’s continuous service to the company through each applicable vesting date”, are effective Dec 8 and vest over a two-year period. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
-      "content_url": "https://www.businesstimes.com.sg/international/nvidia-warns-material-fines-tied-taiwan-chip-flows"
-    },
-    {
-      "id": "2026-12-10-6c9b3e",
-      "title": "AI demand pushes global colocation revenue past $20 billion in Q3",
-      "summary": "Third-quarter global colocation revenue hit $20.3 billion in 2026, with hyperscale AI demand accelerating wholesale leasing and reshaping traditional market growth patterns. The shift marks a structural change in how data center capacity is contracted and monetized globally.",
-      "why_it_matters": "The $20 billion quarterly milestone signals that AI infrastructure spending is no longer speculative—it is now the dominant revenue driver for colocation providers. Wholesale deals historically represented a smaller slice of the market; their rapid expansion means enterprise customers may face tighter availability and pricing pressure as operators prioritize hyperscale tenants with larger footprints and longer contracts.",
-      "score": 90,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "colocation",
-        "ai",
-        "revenue",
-        "hyperscale"
-      ],
-      "published_at": "2026-12-10T02:00:43Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "ET Datacenters",
-          "url": "https://datacenters.economictimes.indiatimes.com/news/market-insights-analysis/ai-demand-pushes-global-colocation-revenue-past-20-billion-in-q3/136608834",
-          "type": "rss"
-        }
-      ],
-      "title_zh": "AI需求推动全球colocation收入在Q3突破200亿美元",
-      "summary_zh": "2026年第三季度全球colocation收入达到203亿美元，hyperscale AI需求推动wholesale leasing快速增长，正在重塑数据中心市场的传统增长轨迹和构成。",
-      "why_zh": "季度200亿美元的里程碑表明AI基础设施支出不再是投机性的——它现在已成为colocation提供商的主导收入来源。wholesale交易历史上只占市场较小份额；其快速扩张意味着企业客户可能面临更紧张的可用性和定价压力，因为运营商优先选择占地面积更大、合同期限更长的hyperscale租户。",
-      "content": "Global colocation revenue reached $20.3 billion in the third quarter of 2026, marking an 18 per cent increase year-on-year according to Synergy Research Group. Growth across the past four quarters averaged 17 per cent, accelerating from an 11 per cent average over the preceding four periods.Hyperscale customers including AWS, Microsoft, Meta, and Google now account for 42 per cent of total colocation revenue. Synergy Research Group previously forecast that hyperscalers will represent more than 60 per cent of all data center capacity by 2029.Equinix and Digital Realty lead the market with respective revenue shares of 12 per cent and 11 per cent, followed by NTT with a 5 per cent share. Neocloud operators such as Core Scientific, Crusoe, Applied Digital, and TeraWulf are also expanding the market by leasing artificial intelligence data center space.\n\n- Market Insights & Analysis\n- 1 min Read\n\n# AI demand pushes global colocation revenue past $20 billion in Q3\n\nGlobal colocation revenue reached $20.3 billion in the third quarter of 2026, driven by a surge in hyperscale demand for artificial intelligence capacity. Wholesale leasing is expanding rapidly, altering the historical composition and growth trajectory of the data center market.\n\n- Published On Dec 10, 2026 at 07:30 AM IST\n\n## Highlights\n\n- Global colocation revenue reached $20.3 billion in the third quarter of 2026.\n- Hyperscale customers account for 42 per cent of total market revenue.\n- Wholesale colocation revenues are growing much more rapidly than retail segments.\n- Equinix and Digital Realty lead the market with 12 per cent and 11 per cent shares.\n\n## Comments\n\nWhat are your thoughts?",
-      "content_url": "https://datacenters.economictimes.indiatimes.com/news/market-insights-analysis/ai-demand-pushes-global-colocation-revenue-past-20-billion-in-q3/136608834"
     },
     {
       "id": "2026-12-10-6f5d79",
@@ -761,7 +774,7 @@
       "summary": "NEXTDC has publicly challenged Goodman Group and Digital Realty after the pair raised their combined stake in the Australian data center operator to 19.9 percent, just below the 20 percent threshold that would trigger takeover disclosure requirements. The board expressed deep concern that the investors seek influence without extending a formal bid to all shareholders.",
       "why_it_matters": "The 19.9 percent positioning—deliberately calibrated to avoid regulatory scrutiny—suggests Goodman and Digital Realty are testing governance defenses before deciding on a full acquisition or strategic collaboration. For NEXTDC, the defensive posture reflects vulnerability to a two-tier market structure where global giants can accumulate influence without premium payments; if successful, this approach could become a template for how established operators penetrate APAC's remaining independent data center assets without triggering shareholder protections.",
       "score": 85,
-      "heat": 2,
+      "heat": 5,
       "regions": [
         "australia"
       ],
@@ -783,6 +796,21 @@
           "name": "AFR — Data Centres topic",
           "url": "https://www.afr.com/companies/infrastructure/nextdc-hunts-for-rival-suitors-after-goodman-secures-19-9pc-20261210-p61lbb",
           "type": "html-list"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+          "type": "rss"
+        },
+        {
+          "name": "iTnews",
+          "url": "https://www.itnews.com.au/news/nextdc-in-talks-with-other-suitors-631041?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/nextdc-pushes-back-as-goodman-and-digital-realty-stake-hits-19-9-per-cent/136647362",
+          "type": "rss"
         }
       ],
       "companies": [

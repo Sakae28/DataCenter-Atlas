@@ -106253,7 +106253,133 @@
       "first_seen": "2026-12-10",
       "last_updated": "2026-12-10",
       "seed": false
+    },
+    {
+      "id": "digital-realty-cyberjaya-kul12",
+      "name": "KUL12",
+      "operator": "Digital Realty",
+      "region": "southeast-asia",
+      "country": "Malaysia",
+      "city": "Cyberjaya",
+      "capacity_mw": 14,
+      "status": "under_construction",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "under_construction",
+          "date": "2026-12-11",
+          "story_id": "2026-12-11-e192c6"
+        }
+      ],
+      "story_ids": [
+        "2026-12-11-e192c6"
+      ],
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "seed": false,
+      "capacity_note": "planned facility"
+    },
+    {
+      "id": "hyperdc-development-project-cdc-geelong-campus",
+      "name": "HyperDC development project / CDC Geelong Campus",
+      "operator": "CDC Data Centres",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Geelong",
+      "capacity_mw": 480,
+      "status": "announced",
+      "developer": "HyperDC",
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-11",
+          "story_id": "2026-12-11-9c334d"
+        }
+      ],
+      "story_ids": [
+        "2026-12-11-9c334d"
+      ],
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "seed": false,
+      "capacity_note": "total planned campus"
+    },
+    {
+      "id": "digital-realty-jakarta-campus",
+      "name": "Digital Realty Jakarta Campus",
+      "operator": "Digital Realty",
+      "region": "southeast-asia",
+      "country": "Indonesia",
+      "city": "Jakarta",
+      "capacity_mw": 27,
+      "status": "under_construction",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "under_construction",
+          "date": "2026-12-11",
+          "story_id": "2026-12-11-fbb425"
+        }
+      ],
+      "story_ids": [
+        "2026-12-11-fbb425"
+      ],
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "seed": false,
+      "capacity_note": "new building on existing campus"
     }
   ],
-  "updated_at": "2026-12-10T15:35:43Z"
+  "updated_at": "2026-12-11T16:41:10Z"
 }
