@@ -4,9 +4,9 @@
   "hot": [
     "2026-12-11-b5b9c7",
     "2026-12-11-e192c6",
+    "2026-12-11-a085f6",
     "2026-12-11-b9cadb",
-    "2026-12-11-68c2ce",
-    "2026-12-11-a2a8ee"
+    "2026-12-11-68c2ce"
   ],
   "stories": [
     {
@@ -151,7 +151,7 @@
       "summary": "The Australian Energy Market Commission has opened consultation on a proposal that would compel large data centers to prove their electricity demand is backed by firm generation or storage capacity. The rule change request from Climate Change and Energy Minister Chris Bowen reflects growing political pressure to prevent new digital infrastructure from exacerbating grid reliability concerns.",
       "why_it_matters": "If enacted, this would make Australia the first major Asia-Pacific market to impose mandatory firming obligations specifically on data centers rather than relying on voluntary green power purchasing, fundamentally altering project economics by requiring developers to either invest in on-site generation or secure long-term storage contracts that could add 15-20% to power costs.",
       "score": 85,
-      "heat": 1,
+      "heat": 2,
       "regions": [
         "australia"
       ],
@@ -168,6 +168,11 @@
           "name": "ET Datacenters",
           "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/aemc-consults-on-mandatory-firming-obligation-for-australian-data-centres/136661444",
           "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+          "type": "rss"
         }
       ],
       "companies": [
@@ -177,7 +182,8 @@
       "summary_zh": "澳大利亚能源市场委员会已就一项提案展开咨询，该提案将强制大型数据中心证明其电力需求由稳定发电或储能容量支持。气候变化和能源部长Chris Bowen提出的规则变更请求反映了日益增长的政治压力，以防止新的数字基础设施加剧电网可靠性担忧。",
       "why_zh": "如果实施，这将使澳大利亚成为首个对数据中心强制实施稳定义务而非依赖自愿绿色电力采购的主要亚太市场，通过要求开发商投资现场发电或确保长期储能合同（可能增加15-20%的电力成本），从根本上改变项目经济性。",
       "content": "The Australian Energy Market Commission (AEMC) is seeking feedback on a proposed requirement for large data centres to demonstrate that their electricity demand is backed by firmed energy. The consultation paper follows a rule change request submitted by federal Minister for Climate Change and Energy Chris Bowen on 20 October.The proposal introduces a mandatory contracting obligation requiring data centres to support their electricity consumption through eligible arrangements involving generation, storage and dependable demand flexibility. The measure aims to bring forward investment in new firming resources and reduce the risk that rapid data centre growth places upward pressure on wholesale electricity prices.Submissions to the consultation close on 11 February 2027. The Commission cites Australian Energy Market Operator forecasts projecting data centre electricity consumption in the National Electricity Market to rise from approximately 5TWh today to 34TWh by 2036.\n\n- Energy, Cooling & Sustainability\n- 1 min Read\n\n# AEMC consults on mandatory firming obligation for Australian data centres\n\nThe Australian Energy Market Commission is seeking feedback on a proposed requirement for large data centres to demonstrate firmed energy backing for their electricity demand. The consultation follows a rule change request submitted by federal Minister for Climate Change and Energy Chris Bowen.\n\n- Published On Dec 11, 2026 at 09:35 PM IST\n\n## Highlights\n\n- AEMC is seeking feedback on a mandatory firming obligation for large data centres.\n- The consultation follows a rule change request submitted by federal Minister Chris Bowen.\n- Forecasts project data centre electricity consumption to reach 34TWh by 2036.\n- Submissions to the ongoing consultation close on 11 February 2027.\n\n## Comments\n\nWhat are your thoughts?",
-      "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/aemc-consults-on-mandatory-firming-obligation-for-australian-data-centres/136661444"
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/aemc-consults-on-mandatory-firming-obligation-for-australian-data-centres/136661444",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-11-b9cadb",
@@ -252,135 +258,6 @@
       "content_url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/"
     },
     {
-      "id": "2026-12-11-5777ab",
-      "title": "EdgeUP: Nvidia After Jensen's Return - What Changes?",
-      "summary": "Jensen Huang is back as Nvidia’s CEO, but does that mean everything goes back to normal? Not quite.",
-      "why_it_matters": "",
-      "score": 55,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "ai",
-        "leadership",
-        "hyperscale"
-      ],
-      "published_at": "2026-12-11T09:32:10Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/829380",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "EdgeUP: Nvidia After Jensen's Return - What Changes?",
-      "content": "Jensen Huang is back as Nvidia’s CEO, but does that mean everything goes back to normal? Not quite. \n\nBehind the headlines, the fallout could reshape US chip export rules, put pressure on AI infrastructure companies and change how countries access advanced computing power.\n\nThe ripple effects could extend well beyond Nvidia.\n\nMalaysia is also caught in the middle, with reported pauses in AI server shipments and growing scrutiny over data centres.\n\nWatch this week’s EdgeUP to find out what’s really changing behind the Nvidia saga - and the consequences that could reach much further than one company.\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/829380"
-    },
-    {
-      "id": "2026-12-11-2327ea",
-      "title": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
-      "summary": "MSFusion — a company linked to Singaporean cloud computing firm Megaspeed and blacklisted by Washington — has no approval to operate data centres in Malaysia, the country's trade minister Datuk Seri Johari Abdul Ghani told Reuters.",
-      "why_it_matters": "",
-      "score": 75,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "regulation",
-        "colocation",
-        "investment",
-        "hyperscale"
-      ],
-      "published_at": "2026-12-11T05:48:36Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/829340",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "MSFusion",
-        "Megaspeed"
-      ],
-      "title_zh": "被美国列入黑名单的MSFusion未获批准运营数据中心，Johari Ghani表示",
-      "content": "KUALA LUMPUR (Dec 11): MSFusion — a company linked to Singaporean cloud computing firm Megaspeed and blacklisted by Washington — has no approval to operate data centres in Malaysia, the country's trade minister Datuk Seri Johari Abdul Ghani told *Reuters*.\n\nMalaysia-based MSFusion began developing a major data centre campus in Johor state after buying 52 acres (21 hectares) of land in August 2025, with a planned allocation of 300 megawatts of power.\n\nBut revelations that Nvidia chief executive officer Jensen Huang had an affair with Alice Huang, a former Megaspeed executive accused by some US officials of having links to Chinese intelligence, have increased scrutiny of how Chinese firms can circumvent US export controls. That includes access to computing power in Southeast Asian data centres.\n\nIn November, Megaspeed and MSFusion were added to a US trade blacklist. Malaysia's trade ministry also said that month it would advise data centre operators not to host, lease space or provide services to US-blacklisted entities.\n\n\"As far as (the trade ministry) is concerned, MSFusion has no approval to operate data centres,\" Johari said in a text message.\n\nMSFusion did not respond to a request for comment.\n\nJohari did not respond to questions on whether MSFusion's approval had been revoked or whether it had failed to apply for a licence. He referred questions about the project's construction status to Johor state authorities.\n\nA *Reuters* visit to the site this week found partially completed structures, but there was no construction activity at the time.\n\nLee Ting Han, the deputy chair of Johor's data centre development coordination committee, said local authorities have not ordered construction at the site to stop.\n\nMSFusion was recorded as a dormant, wholly owned subsidiary of Megaspeed in 2024 filings by the Singaporean firm. Corporate filings in Malaysia show it is now owned by WFCT Cayman Holdings, though it has several directors in common with other Megaspeed entities.\n\nMSFusion said in November that there was no equity relationship of any kind between it and Megaspeed.\n\nMegaspeed did not respond to *Reuters* requests for comment on MSFusion and the data centre campus. It said earlier this week that it would fully cooperate with the US government.\n\nBeijing denies the allegations that Alice Huang is an intelligence asset and *Reuters* has not been able to reach her for comment.\n\nMalaysia's trade ministry is separately investigating whether any AI chips imported by Megaspeed's Malaysian unit Speedmatrix had been re-exported to other countries and if so, whether those shipments complied with the law.\n\n*Read also: Who are the Malaysia-based companies blacklisted by the US over the Megaspeed chip diversion scandal?  Putrajaya tells data centres to steer clear of seven US-blacklisted firms  US blacklists Megaspeed and Malaysian units, Southeast Asian firms over chip diversion risk*\n\n*Uploaded by Chng Shear Lane*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/829340"
-    },
-    {
-      "id": "2026-12-11-fb02c8",
-      "title": "Taiwan seeks Nvidia explanation on reported chip export violations",
-      "summary": "Taiwan is seeking details from Nvidia on the US company's recent warning that it could face \"material\" fines related to potential violations of export controls on advanced artificial intelligence (AI) chips.",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "ai",
-        "export controls"
-      ],
-      "published_at": "2026-12-11T05:03:56Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/829335",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "台湾寻求Nvidia对芯片出口违规报道的解释",
-      "content": "TAIPEI (Dec 11): Taiwan is seeking details from Nvidia on the US company's recent warning that it could face \"material\" fines related to potential violations of export controls on advanced artificial intelligence (AI) chips.\n\nThe scandal-hit firm said in a filing on Wednesday that it was reviewing \"certain Taiwan deliveries of controlled products involving one customer to ensure compliance with US export rules and regulations\".\n\nThe US restricts exports of top-end chips, used to power AI systems, to China citing national security concerns.\n\nWashington moved to beef up its export rules last month, with illicit Chinese access to chips designed by industry leader Nvidia under scrutiny since a sex-and-espionage scandal engulfed chief executive officer Jensen Huang.\n\n\"If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties,\" Nvidia's filing said, without naming the customer.\n\n\"We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.\"\n\nNvidia designs chips originally created for 3D visuals in video games. These can crunch massive amounts of data, so are also used at scale to train and run AI tools.\n\nNvidia's AI semiconductors are made in Taiwan and assembled into servers destined for global data centres, a booming industry worldwide.\n\nFollowing the US firm's filing, the island's ministry of economic affairs said on Thursday that it was \"currently contacting Nvidia\".\n\n\"The company should explain the relevant circumstances,\" the ministry said in a statement.\n\n\"This case may be related to recent media reports that AI servers from a domestic company \\[were\\] suspected of having been transshipped to mainland China via a third location.\"\n\nLast week, Taiwanese AI hardware maker Gigabyte Technology said it was probing if a server rack containing Nvidia chips reportedly found in China was the same one it shipped to a Malaysian client in 2025.\n\nGigabyte sought to distance itself from the unnamed company in the Nvidia filing, saying that certain headlines could \"lead readers to improperly associate the company with the specific customer referred to in the quarterly report, thereby causing misunderstandings\".\n\nIt added it had \"not received any concerns raised by Nvidia regarding potential export control violations\" nor \"received any notification from Nvidia indicating that the company is the subject of such review or investigation\".\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/829335"
-    },
-    {
-      "id": "2026-12-11-522404",
-      "title": "Huang is turning Nvidia into world's gatekeeper of AI computing",
-      "summary": "Nvidia Corp’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence (AI) computing.",
-      "why_it_matters": "",
-      "score": 65,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "ai",
-        "regulation",
-        "supply chain"
-      ],
-      "published_at": "2026-12-11T01:51:38Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/829308",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "黄仁勋正将Nvidia转变为全球AI计算守门人",
-      "content": "(Dec 11): Nvidia Corp’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence (AI) computing.\n\nAs part of a pledge to safeguard Nvidia’s powerful chips, chief executive officer Jensen Huang announced plans Thursday to change the way the company does business. Under the new approach, Nvidia will retain ownership of computers supplied to overseas cloud providers, making it harder for its technology to be illegally diverted to China, he told lawmakers.\n\nThough the move was aimed at addressing national-security concerns about China gaining access to AI chips, the impact will reverberate across the industry. Regional cloud providers, which rent out computing power based on Nvidia’s hardware, are a vital and fast-growing piece of the AI economy. They’ll now face greater hurdles to getting their hands on the technology underpinning the data centre boom.\n\n“The board and I are committed to ensuring that Nvidia does not do business with bad actors,” Huang said in remarks prepared for an appearance before the US House Intelligence Committee. “Nvidia has become critical infrastructure for the world and a pillar of US national security. That is an honour and a privilege, and it comes with responsibilities.”\n\nAs part of the changes, Nvidia plans to perform periodic physical inspections to ensure that its systems are located in the right place.\n\nNvidia is the dominant developer of chips used to train and run AI models. That makes its products a precious commodity worldwide, and the US has imposed export curbs on their sale to China on national-security grounds.\n\n“Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China,” Huang said. “The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it.”\n\nThe new measures are poised to dramatically change Nvidia’s role in the AI supply chain. Instead of simply selling its chips and computing systems to affected customers, the company will become a major owner, financier and operator of a more extensive network of AI infrastructure. Still, the new rules don’t apply to hyperscalers — the world’s biggest cloud providers — which account for much of Nvidia’s revenue.\n\nThe policy shift follows a scandal involving extramarital affairs by Huang, including one with a former executive at Megaspeed International Pte, which the Justice Department has accused of having ties to chip smugglers. The CEO said Thursday that the new protocols would have addressed the Megaspeed concerns. The Singapore-based business has denied it diverted Nvidia’s chips to China.\n\nLawmakers who heard Huang’s proposal remained sceptical of whether his company’s record in the area makes it believable as an enforcer of export controls.\n\nBoth Democrats and Republicans were “on the same page” in believing that the compliance measures that Huang laid out on Thursday “should’ve been established long ago”, said Representative Pat Fallon, a Texas Republican. “I don’t think he should be CEO.”\n\nHuang has now been called to testify before Congress multiple times to explain his conduct and defend the company’s security procedures. Nvidia’s board, which ousted Huang as CEO before reinstating him 11 days later, also is investigating his actions.\n\nThe upheaval has rocked Nvidia shares. Though the stock briefly rallied after Huang was brought back as CEO, those gains have now largely been erased. Nvidia slid 5.5% to US$125.57 (RM523.20) in New York trading Thursday, putting its year-to-date decline at 33%.\n\nData centre operators in Southeast Asia — included in the category of regional cloud providers — have come under increasing scrutiny. There’s growing evidence that some of them provide an illicit conduit for China to either physically obtain restricted US chips or remotely use them.\n\nIn addition to keeping tighter control on where the machines are, “cloud providers will be required to disclose end users to Nvidia and obtain any required US Department of Commerce licences before providing access”, the chipmaker said.\n\nFrom now on, Nvidia will only provide its latest chips — the Vera Rubin design — to regional cloud providers under the new arrangement. It wasn’t immediately clear how far along Nvidia is in imposing the new rules or whether its rivals will follow suit. Advanced Micro Devices Inc also sells powerful AI chips that are barred from export to China.\n\nDepending on how Nvidia defines “regional cloud providers”, an entire industry of computing partners will face greater obstacles to gaining access to chips. That could put smaller cloud providers — known as neoclouds — at an even greater disadvantage against major computing suppliers like Amazon.com Inc, Microsoft Corp and Alphabet Inc’s Google.\n\nSuch a structure threatens to slow the AI boom outside of the US, particularly in Asia and the Middle East, where Nvidia has marketed its products as a means for governments to preserve their sovereignty and bolster domestic development of the technology. Nvidia gets more than a third of its revenue from overseas, with Taiwan accounting for the biggest single chunk of international sales.\n\nIn previous calls with investors, Nvidia has used the term regional cloud partners to broadly describe a variety of cloud and AI computing businesses. It has made references to CoreWeave Inc, Nebius Group NV, Nscale plc and others in this context.\n\nOther potentially affected customers include Firebird in Armenia; Cassava Technologies in Africa; GMI Cloud in Taiwan; Yotta and Neysa in India; Firmus in Australia; and YTL AI Cloud in Malaysia.\n\nThe change will also make it harder for Santa Clara, California-based Nvidia to argue that it’s not responsible for what happens with its products.\n\n“Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,” Huang said.\n\nTraditionally, Nvidia and its peers have sold their products to computer makers, which then sold them to end users. That step would conclude the semiconductor maker’s role in the chain of custody.\n\nUS lawmakers, in their often brutal examination of Huang, have made it clear that’s no longer good enough.\n\n“This is the beginning of our oversight, not the end,” US Representative Jason Crow, a Colorado Democrat, told reporters after Thursday’s hearing ended. “There was to me a lack of credibility.”\n\n*Uploaded by Chng Shear Lane*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/829308"
-    },
-    {
       "id": "2026-12-11-a2a8ee",
       "title": "CTS Group opens Singapore office as a hub for its business in Asia",
       "summary": "CTS Group, a Swiss-headquartered company that designs and builds data centers, has opened an office in Singapore to serve as a hub for its Asian business. The timing is significant, as Singapore is expanding its data center capacity under new rules. Readers would recall that in August, the government provisionally allocated 200 MW of new […]",
@@ -449,7 +326,8 @@
       ],
       "companies": [
         "IQM",
-        "QAI Co."
+        "QAI Co.",
+        "QAI"
       ],
       "title_zh": "IQM将于2027年在韩国数据中心部署54 qubit量子计算机",
       "summary_zh": "IQM Quantum Computers已从韩国量子AI基础设施公司QAI获得订单，将于2027年前在首尔数据中心安装一台54量子比特的IQM Radiance R3量子计算机。该交易涵盖完整的量子计算系统和相关服务，标志着欧洲量子硬件在亚洲商业设施中的首批部署之一。",
@@ -505,6 +383,38 @@
       "content_url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/"
     },
     {
+      "id": "2026-12-11-5777ab",
+      "title": "EdgeUP: Nvidia After Jensen's Return - What Changes?",
+      "summary": "Jensen Huang is back as Nvidia’s CEO, but does that mean everything goes back to normal? Not quite.",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "leadership",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-11T09:32:10Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829380",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "EdgeUP: Nvidia After Jensen's Return - What Changes?",
+      "content": "Jensen Huang is back as Nvidia’s CEO, but does that mean everything goes back to normal? Not quite. \n\nBehind the headlines, the fallout could reshape US chip export rules, put pressure on AI infrastructure companies and change how countries access advanced computing power.\n\nThe ripple effects could extend well beyond Nvidia.\n\nMalaysia is also caught in the middle, with reported pauses in AI server shipments and growing scrutiny over data centres.\n\nWatch this week’s EdgeUP to find out what’s really changing behind the Nvidia saga - and the consequences that could reach much further than one company.\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829380"
+    },
+    {
       "id": "2026-12-11-9c334d",
       "title": "CDC plans 480MW data center campus outside Melbourne, Australia",
       "summary": "CDC Data Centres has acquired HyperDC's development project near Geelong, southwest of Melbourne, with plans to construct a 480 MW data center campus. The site represents one of the largest greenfield data center developments in Australian history and positions CDC to capture growing demand from cloud providers and AI workloads in the Victoria region.",
@@ -542,7 +452,8 @@
       "summary_zh": "CDC Data Centres已收购HyperDC位于墨尔本西南部吉朗附近的开发项目，计划建设一个480 MW的数据中心园区。该场地代表了澳大利亚历史上最大的绿地数据中心开发之一，并使CDC能够获取维多利亚地区云提供商和AI工作负载的不断增长需求。",
       "why_zh": "480 MW的规模重新设定了澳大利亚数据中心容量规划的预期，迫使州电网运营商和可再生能源开发商与前所未有的数字基础设施负载协调；CDC对这一巨型场地的整合也加剧了对NextDC和AirTrunk的竞争压力，可能引发在澳大利亚东南部输电受限地区对类似大规模地块的土地储备竞赛。",
       "content": "CDC is planning to develop a new 480MW data center campus outside Melbourne, Australia.\n\nThe Australian operator has announced plans for a campus in Moorabool near Geelong in Victoria.\n\nThe proposed development includes two single-story data center buildings totaling 480MW.\n\nThe project will be constructed in stages on a 40-hectare site along Ballan Road, adjacent to existing electricity transmission infrastructure. The campus will use a closed-loop cooling system to reduce water use.\n\nCurrently zoned for farming, CDC said the Moorabool site was selected for its proximity to existing electricity infrastructure, including the Moorabool Terminal Station, which the company said was “essential to supporting a data center of this scale.”\n\nThe company noted that the site is “not considered highly productive agricultural land, with high-voltage transmission infrastructure already crossing the site.”\n\nThe Moorabool project was originally proposed by HyperDC, which undertook the initial development and planning work for the site. CDC said it has since acquired the project.\n\nNews of the project first surfaced in September when HyperDC filed plans with the Victorian government. The project would be located at 715 Ballan Road, a plot of largely vacant land outside Geelong, some 75km (47 miles) west of Melbourne.\n\nThe site is close to the 300MW Victorian Big Battery site. Built by HMC Capital-backed Illuma, the site totals 210 Tesla Megapacks. AusNet Services’ existing Moorabool Terminal Station is also located close by.\n\nFounded in 2007 and backed by investment firm Infratil, CDC has nearly 20 sites in operation and development across Sydney, Canberra, Melbourne, and Auckland, New Zealand.\n\nIt has more than 600MW of data center capacity in operation and development across Melbourne, Sydney, Canberra, and New Zealand (70MW). The company’s future development pipeline now totals a further 1.6GW out to 2034.",
-      "content_url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/"
+      "content_url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-11-fbb425",
@@ -579,7 +490,8 @@
       ],
       "title_zh": "Digital Realty在印度尼西亚雅加达启动27MW数据中心建设",
       "content": "Digital Realty is expanding its data center footprint in Jakarta, Indonesia.\n\n“We marked an important milestone for Digital Realty Bersama as we celebrated the groundbreaking of CGK11 Phase 2,” the company said on LinkedIn this week.\n\nDescribed by the colo firm as a “major expansion,” the new project will see the East Jakarta facility increase from 5MW to 32MW of capacity, adding 17,000 sqm (182,985 sq ft).\n\nThe project adds 27MW across an eight-story building with 16 data halls, with completion planned for 2028.\n\nRaymond Yan, president director, Digital Realty Bersama, said, “CGK11’s expansion is our strategic response to the rapid growth of digital infrastructure needs in Indonesia. This capacity-building plan to 32 MW is designed to provide additional scalability, so customers can focus on developing their business with the support of global-standard facilities.”\n\nDigital Realty Bersama is a joint venture between Digital Realty, Saratoga, Provident, and Macquarie. It operates the 11-story CGK10 and CGK11 facilities in Jakarta, which opened in 2020 and 2024, respectively.\n\nDigital entered Indonesia last year, forming a joint venture with Bersama Digital Infrastructure Asia (BDIA), a local colo firm founded in 2022. BDIA contributed its two facilities to the JV as part of the deal.",
-      "content_url": "https://www.datacenterdynamics.com/en/news/digital-realty-starts-work-on-27mw-data-center-in-jakarta-indonesia/"
+      "content_url": "https://www.datacenterdynamics.com/en/news/digital-realty-starts-work-on-27mw-data-center-in-jakarta-indonesia/",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-11-f182fb",
@@ -612,6 +524,73 @@
       "title_zh": "Treasuries extend gains as tech stock losses fuel haven bids",
       "content": "Nvidia’s push to prevent chip smuggling renews pressure on the AI trade\n\nBENCHMARK Treasuries headed for a third day of gains as losses in technology stocks fuelled demand for the safety of US government debt.\n\nYields fell across the curve, with the rate on 10-year Treasuries dropping four basis points to 4.87 per cent, while those on five-year debt declined four basis points to 4.72 per cent.\n\nTech-heavy share gauges in Taiwan, South Korea and Japan led a retreat in regional equities after Nvidia’s push to prevent chip smuggling renewed pressure on the artificial intelligence trade.\n\n“Near-term US Treasury performances continue to be driven by the AI-related risk sentiment, with USTs currently benefiting from flight-to-quality flows,” said Frances Cheung, head of foreign exchange and rates strategy at OCBC.\n\n“The curve stays flat on a hawkish Federal Reserve.”\n\nFriday’s moves add to an overnight advance in Treasuries, as a retreat in equities underscored the dampening effect of further interest-rate increases on the world’s biggest economy.\n\nYields had climbed earlier on Thursday (Dec 10), after US consumer prices data bolstered expectations for at least two quarter-point rate hikes next year.\n\nIn a decision announced on Wednesday, Fed officials raised interest rates by a quarter percentage point and pencilled in an additional 50 basis points of increases in 2027 to combat persistent inflation.\n\n“The bond market is taking its cue from equities, but the Fed is sending a very different signal,” said Oliver Levingston, Group of 10 foreign-exchange and rates strategist at Bank of America Securities.\n\n“This week’s meeting was unambiguously hawkish, and we expect further rate hikes at consecutive meetings. That leaves scope for two-year Treasury yields to rise and the yield curve to flatten.” BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
       "content_url": "https://www.businesstimes.com.sg/international/treasuries-extend-gains-tech-stock-losses-fuel-haven-bids"
+    },
+    {
+      "id": "2026-12-11-2327ea",
+      "title": "US-blacklisted MSFusion has no approval to operate data centres, says Johari Ghani",
+      "summary": "MSFusion — a company linked to Singaporean cloud computing firm Megaspeed and blacklisted by Washington — has no approval to operate data centres in Malaysia, the country's trade minister Datuk Seri Johari Abdul Ghani told Reuters.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "regulation",
+        "colocation",
+        "investment",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-11T05:48:36Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829340",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "MSFusion",
+        "Megaspeed"
+      ],
+      "title_zh": "被美国列入黑名单的MSFusion未获批准运营数据中心，Johari Ghani表示",
+      "content": "KUALA LUMPUR (Dec 11): MSFusion — a company linked to Singaporean cloud computing firm Megaspeed and blacklisted by Washington — has no approval to operate data centres in Malaysia, the country's trade minister Datuk Seri Johari Abdul Ghani told *Reuters*.\n\nMalaysia-based MSFusion began developing a major data centre campus in Johor state after buying 52 acres (21 hectares) of land in August 2025, with a planned allocation of 300 megawatts of power.\n\nBut revelations that Nvidia chief executive officer Jensen Huang had an affair with Alice Huang, a former Megaspeed executive accused by some US officials of having links to Chinese intelligence, have increased scrutiny of how Chinese firms can circumvent US export controls. That includes access to computing power in Southeast Asian data centres.\n\nIn November, Megaspeed and MSFusion were added to a US trade blacklist. Malaysia's trade ministry also said that month it would advise data centre operators not to host, lease space or provide services to US-blacklisted entities.\n\n\"As far as (the trade ministry) is concerned, MSFusion has no approval to operate data centres,\" Johari said in a text message.\n\nMSFusion did not respond to a request for comment.\n\nJohari did not respond to questions on whether MSFusion's approval had been revoked or whether it had failed to apply for a licence. He referred questions about the project's construction status to Johor state authorities.\n\nA *Reuters* visit to the site this week found partially completed structures, but there was no construction activity at the time.\n\nLee Ting Han, the deputy chair of Johor's data centre development coordination committee, said local authorities have not ordered construction at the site to stop.\n\nMSFusion was recorded as a dormant, wholly owned subsidiary of Megaspeed in 2024 filings by the Singaporean firm. Corporate filings in Malaysia show it is now owned by WFCT Cayman Holdings, though it has several directors in common with other Megaspeed entities.\n\nMSFusion said in November that there was no equity relationship of any kind between it and Megaspeed.\n\nMegaspeed did not respond to *Reuters* requests for comment on MSFusion and the data centre campus. It said earlier this week that it would fully cooperate with the US government.\n\nBeijing denies the allegations that Alice Huang is an intelligence asset and *Reuters* has not been able to reach her for comment.\n\nMalaysia's trade ministry is separately investigating whether any AI chips imported by Megaspeed's Malaysian unit Speedmatrix had been re-exported to other countries and if so, whether those shipments complied with the law.\n\n*Read also: Who are the Malaysia-based companies blacklisted by the US over the Megaspeed chip diversion scandal?  Putrajaya tells data centres to steer clear of seven US-blacklisted firms  US blacklists Megaspeed and Malaysian units, Southeast Asian firms over chip diversion risk*\n\n*Uploaded by Chng Shear Lane*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829340",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-11-fb02c8",
+      "title": "Taiwan seeks Nvidia explanation on reported chip export violations",
+      "summary": "Taiwan is seeking details from Nvidia on the US company's recent warning that it could face \"material\" fines related to potential violations of export controls on advanced artificial intelligence (AI) chips.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai",
+        "export controls"
+      ],
+      "published_at": "2026-12-11T05:03:56Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829335",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "台湾寻求Nvidia对芯片出口违规报道的解释",
+      "content": "TAIPEI (Dec 11): Taiwan is seeking details from Nvidia on the US company's recent warning that it could face \"material\" fines related to potential violations of export controls on advanced artificial intelligence (AI) chips.\n\nThe scandal-hit firm said in a filing on Wednesday that it was reviewing \"certain Taiwan deliveries of controlled products involving one customer to ensure compliance with US export rules and regulations\".\n\nThe US restricts exports of top-end chips, used to power AI systems, to China citing national security concerns.\n\nWashington moved to beef up its export rules last month, with illicit Chinese access to chips designed by industry leader Nvidia under scrutiny since a sex-and-espionage scandal engulfed chief executive officer Jensen Huang.\n\n\"If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties,\" Nvidia's filing said, without naming the customer.\n\n\"We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.\"\n\nNvidia designs chips originally created for 3D visuals in video games. These can crunch massive amounts of data, so are also used at scale to train and run AI tools.\n\nNvidia's AI semiconductors are made in Taiwan and assembled into servers destined for global data centres, a booming industry worldwide.\n\nFollowing the US firm's filing, the island's ministry of economic affairs said on Thursday that it was \"currently contacting Nvidia\".\n\n\"The company should explain the relevant circumstances,\" the ministry said in a statement.\n\n\"This case may be related to recent media reports that AI servers from a domestic company \\[were\\] suspected of having been transshipped to mainland China via a third location.\"\n\nLast week, Taiwanese AI hardware maker Gigabyte Technology said it was probing if a server rack containing Nvidia chips reportedly found in China was the same one it shipped to a Malaysian client in 2025.\n\nGigabyte sought to distance itself from the unnamed company in the Nvidia filing, saying that certain headlines could \"lead readers to improperly associate the company with the specific customer referred to in the quarterly report, thereby causing misunderstandings\".\n\nIt added it had \"not received any concerns raised by Nvidia regarding potential export control violations\" nor \"received any notification from Nvidia indicating that the company is the subject of such review or investigation\".\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829335",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-11-d83efb",
@@ -678,6 +657,39 @@
       "why_zh": "马来西亚的举动标志着2023-2024年东南亚AI数据中心淘金热特征的'先宣布、后确保需求'阶段的终结，迫使开发商提前加载客户合同，并可能加速向已建立的hyperscale运营商整合，同时搁置那些依赖投机性GPU供应链的边缘项目。",
       "content": "Malaysia will tighten scrutiny of data centres and reclaim electricity allocations from developers that do not have confirmed customers, a senior official said, as the artificial intelligence boom strains power supplies and raises concerns about overinvestment.Zafrul Aziz, chairman of the Malaysian Investment Development Authority and an adviser to Prime Minister Anwar Ibrahim, told Reuters in a recent interview that some developers were reserving electricity capacity without securing customers.This practice creates what the official termed phantom demand in the regional infrastructure market. Developers bid for power allocations without having actual customers lined up for the capacity.\n\n- Energy, Cooling & Sustainability\n- 1 min Read\n\n# Malaysia targets phantom data centre demand amid grid strain\n\nMalaysia will reclaim electricity allocations from data centre developers lacking confirmed customers to combat phantom demand. The move addresses growing power grid strain and overinvestment concerns driven by the artificial intelligence boom.\n\n- Published On Dec 11, 2026 at 08:05 AM IST\n\n## Highlights\n\n- Malaysia plans to reclaim unallocated power from speculative developers.\n- The policy targets developers reserving electricity capacity without confirmed customers.\n- Authorities aim to ease growing grid strain driven by artificial intelligence demand.\n- Zafrul Aziz cited concerns regarding potential overinvestment in power resources.\n\n## Comments\n\nWhat are your thoughts?",
       "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/malaysia-targets-phantom-data-centre-demand-amid-grid-strain/136640887"
+    },
+    {
+      "id": "2026-12-11-522404",
+      "title": "Huang is turning Nvidia into world's gatekeeper of AI computing",
+      "summary": "Nvidia Corp’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence (AI) computing.",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "regulation",
+        "supply chain"
+      ],
+      "published_at": "2026-12-11T01:51:38Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829308",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "黄仁勋正将Nvidia转变为全球AI计算守门人",
+      "content": "(Dec 11): Nvidia Corp’s push to prevent chip smuggling and assert more control over its technology threatens to bring a far-reaching consequence: turning the company into a global gatekeeper for artificial intelligence (AI) computing.\n\nAs part of a pledge to safeguard Nvidia’s powerful chips, chief executive officer Jensen Huang announced plans Thursday to change the way the company does business. Under the new approach, Nvidia will retain ownership of computers supplied to overseas cloud providers, making it harder for its technology to be illegally diverted to China, he told lawmakers.\n\nThough the move was aimed at addressing national-security concerns about China gaining access to AI chips, the impact will reverberate across the industry. Regional cloud providers, which rent out computing power based on Nvidia’s hardware, are a vital and fast-growing piece of the AI economy. They’ll now face greater hurdles to getting their hands on the technology underpinning the data centre boom.\n\n“The board and I are committed to ensuring that Nvidia does not do business with bad actors,” Huang said in remarks prepared for an appearance before the US House Intelligence Committee. “Nvidia has become critical infrastructure for the world and a pillar of US national security. That is an honour and a privilege, and it comes with responsibilities.”\n\nAs part of the changes, Nvidia plans to perform periodic physical inspections to ensure that its systems are located in the right place.\n\nNvidia is the dominant developer of chips used to train and run AI models. That makes its products a precious commodity worldwide, and the US has imposed export curbs on their sale to China on national-security grounds.\n\n“Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China,” Huang said. “The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it.”\n\nThe new measures are poised to dramatically change Nvidia’s role in the AI supply chain. Instead of simply selling its chips and computing systems to affected customers, the company will become a major owner, financier and operator of a more extensive network of AI infrastructure. Still, the new rules don’t apply to hyperscalers — the world’s biggest cloud providers — which account for much of Nvidia’s revenue.\n\nThe policy shift follows a scandal involving extramarital affairs by Huang, including one with a former executive at Megaspeed International Pte, which the Justice Department has accused of having ties to chip smugglers. The CEO said Thursday that the new protocols would have addressed the Megaspeed concerns. The Singapore-based business has denied it diverted Nvidia’s chips to China.\n\nLawmakers who heard Huang’s proposal remained sceptical of whether his company’s record in the area makes it believable as an enforcer of export controls.\n\nBoth Democrats and Republicans were “on the same page” in believing that the compliance measures that Huang laid out on Thursday “should’ve been established long ago”, said Representative Pat Fallon, a Texas Republican. “I don’t think he should be CEO.”\n\nHuang has now been called to testify before Congress multiple times to explain his conduct and defend the company’s security procedures. Nvidia’s board, which ousted Huang as CEO before reinstating him 11 days later, also is investigating his actions.\n\nThe upheaval has rocked Nvidia shares. Though the stock briefly rallied after Huang was brought back as CEO, those gains have now largely been erased. Nvidia slid 5.5% to US$125.57 (RM523.20) in New York trading Thursday, putting its year-to-date decline at 33%.\n\nData centre operators in Southeast Asia — included in the category of regional cloud providers — have come under increasing scrutiny. There’s growing evidence that some of them provide an illicit conduit for China to either physically obtain restricted US chips or remotely use them.\n\nIn addition to keeping tighter control on where the machines are, “cloud providers will be required to disclose end users to Nvidia and obtain any required US Department of Commerce licences before providing access”, the chipmaker said.\n\nFrom now on, Nvidia will only provide its latest chips — the Vera Rubin design — to regional cloud providers under the new arrangement. It wasn’t immediately clear how far along Nvidia is in imposing the new rules or whether its rivals will follow suit. Advanced Micro Devices Inc also sells powerful AI chips that are barred from export to China.\n\nDepending on how Nvidia defines “regional cloud providers”, an entire industry of computing partners will face greater obstacles to gaining access to chips. That could put smaller cloud providers — known as neoclouds — at an even greater disadvantage against major computing suppliers like Amazon.com Inc, Microsoft Corp and Alphabet Inc’s Google.\n\nSuch a structure threatens to slow the AI boom outside of the US, particularly in Asia and the Middle East, where Nvidia has marketed its products as a means for governments to preserve their sovereignty and bolster domestic development of the technology. Nvidia gets more than a third of its revenue from overseas, with Taiwan accounting for the biggest single chunk of international sales.\n\nIn previous calls with investors, Nvidia has used the term regional cloud partners to broadly describe a variety of cloud and AI computing businesses. It has made references to CoreWeave Inc, Nebius Group NV, Nscale plc and others in this context.\n\nOther potentially affected customers include Firebird in Armenia; Cassava Technologies in Africa; GMI Cloud in Taiwan; Yotta and Neysa in India; Firmus in Australia; and YTL AI Cloud in Malaysia.\n\nThe change will also make it harder for Santa Clara, California-based Nvidia to argue that it’s not responsible for what happens with its products.\n\n“Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,” Huang said.\n\nTraditionally, Nvidia and its peers have sold their products to computer makers, which then sold them to end users. That step would conclude the semiconductor maker’s role in the chain of custody.\n\nUS lawmakers, in their often brutal examination of Huang, have made it clear that’s no longer good enough.\n\n“This is the beginning of our oversight, not the end,” US Representative Jason Crow, a Colorado Democrat, told reporters after Thursday’s hearing ended. “There was to me a lack of credibility.”\n\n*Uploaded by Chng Shear Lane*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829308",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-11-b5b9c7",

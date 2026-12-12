@@ -15,7 +15,7 @@
       "summary": "Sea Ltd has committed over S$1.2 billion to construct an AI-focused data center on Jurong Island in Singapore, with construction and operation planned across the next decade. The facility will support the Southeast Asian technology conglomerate's expanding artificial intelligence capabilities across e-commerce, gaming, and financial services.",
       "why_it_matters": "Sea Ltd's Jurong Island selection is strategically significant—Singapore has tightly restricted new data center approvals to locations with exceptional power and sustainability credentials, and Jurong's industrial zone offers access to potential maritime cooling and integrated energy solutions. The decade-long S$1.2 billion commitment signals Sea is internalizing AI infrastructure rather than relying on cloud providers, a trend that could reduce hyperscale cloud revenue from Southeast Asia's largest digital economy while pressuring Singapore's power grid with another massive baseload addition.",
       "score": 85,
-      "heat": 5,
+      "heat": 6,
       "regions": [
         "southeast-asia"
       ],
@@ -51,6 +51,11 @@
         {
           "name": "ET Datacenters",
           "url": "https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/sea-ltd-plans-40-mw-ai-data-center-in-singapore/136647041",
+          "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
           "type": "rss"
         }
       ],

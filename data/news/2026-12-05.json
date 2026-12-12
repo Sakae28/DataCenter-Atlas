@@ -3,8 +3,8 @@
   "generated_at": "2026-12-05T09:13:59Z",
   "hot": [
     "2026-12-05-47e12c",
-    "2026-12-05-b12409",
     "2026-12-05-7736f2",
+    "2026-12-05-b12409",
     "2026-12-05-8e246d",
     "2026-12-05-154d43"
   ],
@@ -315,7 +315,7 @@
       "summary": "A loan tied to a 300 MW data center for ByteDance in the Pecém Industrial and Port Complex in Brazil has encountered a hurdle as banks reassess the US$ 1.2 billion loan after the US implemented new export controls for advanced semiconductors last month. According to people familiar with the matter who spoke with Bloomberg, […]",
       "why_it_matters": "",
       "score": 65,
-      "heat": 3,
+      "heat": 4,
       "regions": [
         "china",
         "global"
@@ -343,10 +343,16 @@
           "name": "The Business Times",
           "url": "https://www.businesstimes.com.sg/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
           "type": "rss"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+          "type": "rss"
         }
       ],
       "companies": [
-        "ByteDance"
+        "ByteDance",
+        "NVIDIA"
       ],
       "title_zh": "银行重新评估ByteDance巴西数据中心12亿美元贷款",
       "content": "A loan tied to a 300 MW data center for ByteDance in the Pecém Industrial and Port Complex in Brazil has encountered a hurdle as banks reassess the US$ 1.2 billion loan after the US implemented new export controls for advanced semiconductors last month.\n\nAccording to people familiar with the matter who spoke with Bloomberg, BNP Paribas, Bank of China, Citigroup, Industrial and Commercial Bank of China, and Santander began syndicating the loan across Asia and Brazil in September. The process was reportedly at the finish line before the US announced its new controls last month. No banks have pulled out of the deal to date, and delays are not uncommon in loan syndication. The loan has not been formally underwritten.\n\nThe borrower is Omnia, a data center developer and operator in Brazil, and ByteDance is said to be the customer for what will become its largest data center outside of China. The TikTok owner is also eyeing an expansion in Ceará, the state where the Pecém project is located, and is seeking a developer for an even larger project and is in talks about another project outside the port.\n\nAs w.media reported last month, the US Department of Commerce’s Bureau of Industry and Security’s (BIS) new rule doesn’t apply to “commercial recommender systems, such as those used by online retailers or social media companies, as these functions do not pose the same national security threat.” It’s not clear whether ByteDance’s use of the facility would fall under that exemption.\n\nBloomberg reports that banks that had previously secured credit approvals for the loan to Omnia have now withheld their commitments and will need to restart internal processes to assess regulatory and customer risks.\n\nLast month, w.media reported that ByteDance faced two financing setbacks in Malaysia: financing for a data center it plans to use was delayed, and a loan to fund the purchase of Nvidia chips was frozen. In that matter, a US$ 480 million loan meant to fund the purchase of AI chips for a Malaysian data center being developed by Aolani Cloud Pte, a Singapore-based neocloud serving ByteDance, has been frozen. The other project was delayed after a presentation to banks and a site tour linked to the syndication of a US$ 488 million loan were missed.",
