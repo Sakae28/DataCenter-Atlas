@@ -1,0 +1,253 @@
+{
+  "type": "weekly",
+  "period": "2026-W50",
+  "date_range": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "generated_at": "2026-12-14T15:59:25Z",
+  "complete": true,
+  "stats": {
+    "stories": 132,
+    "sources": 14,
+    "days": 7,
+    "read_minutes": 2
+  },
+  "title": "US chip curbs reshape APAC data center map",
+  "lede": "The week of 7–13 December 2026 saw US semiconductor export controls tighten dramatically, sending shockwaves through APAC data center markets and supply chains. Washington fast-tracked new AI chip restrictions following Nvidia CEO Jensen Huang's congressional testimony, while criminal charges against a Chinese executive and Singapore-based reseller Megaspeed spotlighted alleged diversion schemes. The regulatory pressure is already reshaping commercial relationships: private lenders forced neocloud DayOne to drop Chinese client Xiaohongshu, SoftBank dumped startup SkyVault over suspected Huang links, and Nvidia warned of material fines while pivoting to sell only integrated systems to some regional cloud providers. Against this backdrop, Southeast Asian markets are scrambling to balance extraordinary investment inflows—RM368 billion approved in Peninsular Malaysia alone—with stricter resource guardrails on phantom demand, water supply, and power grid strain. Cooling consolidation also accelerated with Samsung's record $14.5 billion Modexus acquisition and Koc's Güntner purchase, as AI rack densities drive infrastructure toward 800 VDC architectures.",
+  "themes": [
+    {
+      "heading": "US tightens AI chip export controls",
+      "narrative": "Washington accelerated proposed export controls after Nvidia CEO Jensen Huang testified before Congress, while lawmakers simultaneously drafted new chip legislation and kept pressure on the company. Nvidia disclosed potential material fines related to Taiwan chip flows, and its shares dropped nearly 9% amid an employee investigation. The company is now restricting some regional cloud providers to integrated systems only.",
+      "story_ids": [
+        "2026-12-09-b8e169",
+        "2026-12-10-54f08d",
+        "2026-12-11-b5b9c7",
+        "2026-12-11-c21ad3",
+        "2026-12-08-a201f1"
+      ],
+      "heading_zh": "美国收紧AI芯片出口管制",
+      "narrative_zh": "在Nvidia首席执行官Jensen Huang向国会作证后，华盛顿加快了拟议的出口管制，而立法者同时起草了新的芯片法案，并持续向该公司施压。Nvidia披露了与台湾芯片流动相关的潜在重大罚款，其股价因员工调查而下跌近9%。该公司现在正限制部分区域性云服务商仅可采购集成系统。"
+    },
+    {
+      "heading": "Enforcement actions rattle supply chains",
+      "narrative": "US authorities charged a Chinese technology executive for allegedly conspiring with Singapore-based Megaspeed to divert restricted Nvidia GPUs to China. The case ensnared SoftBank, which acquired and rapidly sold data center startup SkyVault over possible links to former Megaspeed executive Alice Huang. Private lenders also pushed neocloud DayOne to sever ties with Chinese platform Xiaohongshu.",
+      "story_ids": [
+        "2026-12-09-2f16c9",
+        "2026-12-12-a4268a",
+        "2026-12-09-e05b44"
+      ],
+      "heading_zh": "执法行动震动供应链",
+      "narrative_zh": "美国当局指控一名中国科技高管涉嫌与总部位于新加坡的Megaspeed合谋，将受限制的Nvidia GPU转运至中国。此案牵连了SoftBank，后者收购并迅速出售了数据中心初创公司SkyVault，因其可能与Megaspeed前高管Alice Huang存在关联。私人贷款机构还推动neocloud公司DayOne切断与中国平台小红书的联系。"
+    },
+    {
+      "heading": "Malaysia grapples with scale and scrutiny",
+      "narrative": "Malaysia approved 60 data center projects worth RM368 billion through November 2026, even as authorities moved to crack down on phantom demand by reclaiming electricity allocations from developers without committed customers. Deputy ministers also warned that projects will be rejected if water supply is insufficient, reflecting intensifying resource constraints.",
+      "story_ids": [
+        "2026-12-08-3aba14",
+        "2026-12-10-02cc60",
+        "2026-12-10-4f977e",
+        "2026-12-11-4b3f78",
+        "2026-12-08-5e394c"
+      ],
+      "heading_zh": "马来西亚在规模与审查之间艰难应对",
+      "narrative_zh": "截至2026年11月，马来西亚已批准60个数据中心项目，总价值达3680亿令吉，但当局同时开始打击虚假需求，收回未锁定客户的开发商的电力配额。副部长还警告称，若供水不足，项目将被拒绝，反映出资源约束日益加剧。"
+    },
+    {
+      "heading": "Cooling sector sees mega-deals",
+      "narrative": "Samsung Electronics agreed to acquire data center cooling specialist Modexus for $14.5 billion in the largest thermal management transaction on record, while Turkey's Koc Holding struck a €1.69 billion deal for German cooling manufacturer Güntner. Schneider Electric and Veolia also partnered on integrated fluid management for liquid-cooled facilities.",
+      "story_ids": [
+        "2026-12-09-d689ec",
+        "2026-12-07-814ca7",
+        "2026-12-08-4368ae"
+      ],
+      "heading_zh": "冷却行业现mega-deals",
+      "narrative_zh": "Samsung Electronics同意以145亿美元收购数据中心冷却专业公司Modexus，创下热管理领域交易纪录；土耳其Koc Holding则以16.9亿欧元收购德国冷却设备制造商Güntner。Schneider Electric与Veolia也就液冷设施的集成流体管理达成合作。"
+    },
+    {
+      "heading": "Australia tightens energy rules",
+      "narrative": "Australian regulators advanced proposals to impose firm generation obligations on large data centers, with the AEMC consulting on mandatory requirements and New South Wales finalizing rules demanding matched renewable energy and storage. Queensland is also centralizing planning authority amid controversy over massive projects.",
+      "story_ids": [
+        "2026-12-11-a085f6",
+        "2026-12-11-b9cadb",
+        "2026-12-08-e83430",
+        "2026-12-10-6f5d79",
+        "2026-12-08-fadc37"
+      ],
+      "heading_zh": "澳大利亚收紧能源法规",
+      "narrative_zh": "澳大利亚监管机构推进对大型数据中心实施硬性发电义务的方案，AEMC正在就强制性要求进行征询，而新南威尔士州则敲定了要求匹配可再生能源和储能的规则。昆士兰州也在集中规划审批权，此前围绕大型项目曾引发争议。"
+    },
+    {
+      "heading": "Southeast Asia investment surges",
+      "narrative": "Beyond Malaysia, Vietnam attracted a $2.8 billion, 260 MW AI data center commitment from Reech Corporations Group, while Sea Ltd pledged S$1.2 billion for a Singapore AI facility on Jurong Island. Indonesia's Danantara sovereign wealth fund is discussing $20 billion in digital infrastructure investments. Samsung and Panasonic are separately expanding AI server supply chains across the region.",
+      "story_ids": [
+        "2026-12-09-2cec3f",
+        "2026-12-10-517384",
+        "2026-12-08-1155e4",
+        "2026-12-09-b6beb3"
+      ],
+      "heading_zh": "东南亚投资激增",
+      "narrative_zh": "除马来西亚外，越南还吸引了Reech Corporations Group投资28亿美元、建设260 MW AI数据中心的承诺；Sea Ltd则承诺投资12亿新元在新加坡裕廊岛建设AI设施。印度尼西亚主权财富基金Danantara正在讨论200亿美元的数字基础设施投资。Samsung和Panasonic也在分别扩展该地区的AI服务器供应链。"
+    }
+  ],
+  "project_milestones": [
+    {
+      "project_id": "aws-negeri-sembilan-data-center",
+      "name": "AWS Negeri Sembilan Data Center",
+      "operator": "AWS",
+      "date": "2026-12-07",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-12-07-f1f231"
+    },
+    {
+      "project_id": "arvica-cloud-queensland-queensland-ai-hub",
+      "name": "Queensland AI Hub",
+      "operator": "Arvica Cloud",
+      "date": "2026-12-07",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-07-e2e5e7"
+    },
+    {
+      "project_id": "cdc-data-centres-moorabool-near-geelong-moorabool-data-centre-campus",
+      "name": "Moorabool data centre campus",
+      "operator": "CDC Data Centres",
+      "date": "2026-12-08",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-08-51ec3b"
+    },
+    {
+      "project_id": "viettel-hanoi-an-khanh-data-center",
+      "name": "An Khanh Data Center",
+      "operator": "Viettel",
+      "date": "2026-12-09",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-12-09-ec2bf0"
+    },
+    {
+      "project_id": "viettel-ho-chi-minh-city-hoang-hoa-tham-data-center",
+      "name": "Hoang Hoa Tham Data Center",
+      "operator": "Viettel",
+      "date": "2026-12-09",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-12-09-ec2bf0"
+    },
+    {
+      "project_id": "reech-corporations-group-nodelis-global-data-centers-vietnam",
+      "name": "Nodelis Global Data Centers Vietnam",
+      "operator": "Reech Corporations Group",
+      "date": "2026-12-09",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-09-2cec3f"
+    },
+    {
+      "project_id": "scx-ai-node-2-melbourne",
+      "name": "SCX.ai Node 2 Melbourne",
+      "operator": "SCX.ai",
+      "date": "2026-12-09",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-09-2a643c"
+    },
+    {
+      "project_id": "sea-jurong-island-ai-data-centre",
+      "name": "Sea Jurong Island AI Data Centre",
+      "operator": "Sea Ltd",
+      "date": "2026-12-10",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-10-517384"
+    },
+    {
+      "project_id": "reech-corporations-group-dong-nai-data-center",
+      "name": "Reech Corporations Group Dong Nai Data Center",
+      "operator": "Reech Corporations Group",
+      "date": "2026-12-10",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-10-1adf06"
+    },
+    {
+      "project_id": "china-telecom-hong-kong-data-center",
+      "name": "China Telecom Hong Kong Data Center",
+      "operator": "China Telecom",
+      "date": "2026-12-10",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-12-10-a54648"
+    },
+    {
+      "project_id": "digital-realty-cyberjaya-kul12",
+      "name": "KUL12",
+      "operator": "Digital Realty",
+      "date": "2026-12-11",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": null,
+      "change": "First tracked as under construction",
+      "story_id": "2026-12-11-e192c6"
+    },
+    {
+      "project_id": "hyperdc-development-project-cdc-geelong-campus",
+      "name": "HyperDC development project / CDC Geelong Campus",
+      "operator": "CDC Data Centres",
+      "date": "2026-12-11",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-11-9c334d"
+    },
+    {
+      "project_id": "digital-realty-jakarta-campus",
+      "name": "Digital Realty Jakarta Campus",
+      "operator": "Digital Realty",
+      "date": "2026-12-11",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "under_construction",
+      "prev_status": null,
+      "change": "First tracked as under construction",
+      "story_id": "2026-12-11-fbb425"
+    }
+  ],
+  "title_zh": "美国芯片出口管制重塑亚太数据中心格局",
+  "lede_zh": "2026年12月7日至13日这一周，美国半导体出口管制急剧收紧，在亚太数据中心市场和供应链中引发震荡。在Nvidia首席执行官Jensen Huang出席国会作证后，华盛顿快速推进了新的AI芯片限制措施，同时针对一名中国企业高管和新加坡经销商Megaspeed的刑事指控，将所谓的芯片转移计划置于聚光灯下。监管压力已在重塑商业关系：私人贷款方迫使neocloud DayOne放弃中国客户Xiaohongshu，SoftBank因怀疑与Huang有关联而抛售初创公司SkyVault，Nvidia则警告可能面临重大罚款，同时转向仅向部分区域云提供商销售集成系统。在此背景下，东南亚市场正竞相平衡现有"
+}
