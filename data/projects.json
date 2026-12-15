@@ -106463,7 +106463,133 @@
       "last_updated": "2026-12-14",
       "seed": false,
       "capacity_note": "additional allocation"
+    },
+    {
+      "id": "southern-nsw-barry-ai",
+      "name": "Barry AI",
+      "operator": "Barry AI",
+      "region": "australia",
+      "country": "Australia",
+      "city": "southern NSW",
+      "capacity_mw": null,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": "US$300 million ($464.7 million)",
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-15",
+          "story_id": "2026-12-15-ee6164"
+        }
+      ],
+      "story_ids": [
+        "2026-12-15-ee6164"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "seed": false
+    },
+    {
+      "id": "macquarie-technology-group-sydney-ic3-superwest",
+      "name": "IC3 SuperWest",
+      "operator": "Macquarie Technology Group",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Sydney",
+      "capacity_mw": null,
+      "status": "operational",
+      "developer": null,
+      "investor": null,
+      "investment": "AU$230 million annual accounting EBITDA at full operation",
+      "phases": null,
+      "anchor_tenants": [
+        "Anthropic"
+      ],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "operational",
+          "date": "2026-12-15",
+          "story_id": "2026-12-15-984884"
+        }
+      ],
+      "story_ids": [
+        "2026-12-15-984884"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "seed": false
+    },
+    {
+      "id": "1414-degrees-port-augusta-aurora-energy-precinct",
+      "name": "Aurora Energy Precinct",
+      "operator": "1414 Degrees",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Port Augusta",
+      "capacity_mw": 1000,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": "four priced firm power proposals; modular AI data centers",
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-15",
+          "story_id": "2026-12-15-42a072"
+        }
+      ],
+      "story_ids": [
+        "2026-12-15-42a072"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "seed": false,
+      "capacity_note": "up to 1GW of firm generation capacity"
     }
   ],
-  "updated_at": "2026-12-14T15:58:41Z"
+  "updated_at": "2026-12-15T20:32:24Z"
 }
