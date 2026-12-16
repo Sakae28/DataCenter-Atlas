@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T12:32:56Z",
+  "hot": [
+    "2026-12-16-1bc7a6",
+    "2026-12-16-e94958",
+    "2026-12-16-f65e5e",
+    "2026-12-16-23452a",
+    "2026-12-16-02dff6"
+  ],
+  "stories": [
+    {
+      "id": "2026-12-16-990487",
+      "title": "Intel works with Japan's Toray to solve chip-packaging bottleneck",
+      "summary": "TAIPEI -- Intel is working with Japan's Toray Engineering on bespoke bonding machines to improve capacity for advanced chip packaging, a key technology for AI chips that the U.S. chipmaker aims to…",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "japan",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "packaging",
+        "supply-chain",
+        "semiconductor"
+      ],
+      "published_at": "2026-12-16T12:32:56Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Intel",
+        "Toray"
+      ],
+      "title_zh": "Intel与日本Toray合作解决chip-packaging瓶颈",
+      "content": "TAIPEI -- Intel is working with Japan's Toray Engineering on bespoke bonding machines to improve capacity for advanced chip packaging, a key technology for AI chips that the U.S. chipmaker aims to provide to customers including Google and Microsoft, several people familiar with the partnership told Nikkei Asia.\n\nToray has customized its machines for Intel in limited quantities, three people briefed on the matter said. The U.S. chipmaker is helping coordinate their allocation among its three main chip substrate suppliers -- Japan's Ibiden and Shinko, and Taiwan's Unimicron, the people said. Toray Engineering is the equipment arm of Toray Industries, a Japanese chemical and materials group.\n\nThe production quality of Intel's special chip substrates has become a key constraint on the U.S. chipmaker's ability to massively expand its chip-packaging capacity, several industry executives told Nikkei Asia. As an integrated device manufacturer, Intel has long designed, made and packaged its own chips.\n\nOne critical step in its advanced packaging technology, known as the embedded multi-die interconnect bridge (EMIB), involves embedding tiny interconnect components, or \"bridge dies,\" inside chip substrates to connect multiple chips with different functions. Embedding the bridge dies adds another layer of manufacturing complexity, and proper bonding has become crucial.\n\n\"How to bury multiple connecting chips inside the substrates has become a critical challenge for the Intel chip supply chain,\" a chip-packaging executive supplying Nvidia, Intel and Google told Nikkei Asia. \"Previously, chip substrate makers only needed to manufacture the substrates. Now, they must also precisely embed bridge chips within them, adding a complex new production step that requires a steep learning curve and considerable time to improve yields and manufacturing quality.\"\n\nChip substrates serve as a critical interconnection layer between semiconductor chips and printed circuit boards (PCBs). After fabrication, chips are mounted onto substrates before being integrated into circuit boards. As AI chips become increasingly complex and powerful, the substrates supporting them must also become more sophisticated, requiring greater precision and more advanced manufacturing processes. Industry executives have described chip substrates as a persistent bottleneck in the AI supply chain, with shortages extending to the specialized equipment needed to manufacture them.\n\nIntel's collaboration with Toray shows how bonding technologies have become vital to leading chipmakers -- from processor makers Intel and Taiwan Semiconductor Manufacturing Co. to memory manufacturers Samsung Electronics and SK Hynix--as they seek more advanced ways to stack and package chips to boost performance.\n\n\"As it becomes increasingly difficult to pack more transistors into the same chip area and boost performance simply by shrinking transistor sizes, Moore's Law is slowing; that industry trend is making various bonding technologies increasingly important. We are seeing rapid growth in the market for bonding equipment,\" said David Dai, a veteran semiconductor analyst at Bernstein Research.\n\nFor example, high-bandwidth memory (HBM), a critical component of AI computing chips used in data centers, relies on thermocompression bonding technology to stack and connect multiple dynamic random-access memory (DRAM) chips. TSMC's advanced chip-packaging technologies, used to manufacture AI processors for Nvidia, Google, Amazon and AMD, also rely on various bonding techniques to integrate multiple chips into a single package. Production of the latest optical engines -- connecting electronics' integrated circuits with photonic ICs -- also requires bonding tech. China's chip champion YMTC has also used it to overcome severe U.S. export controls.\n\nMajor suppliers of bonding equipment include BE Semiconductor Industries (Besi), Kulicke & Soffa, ASMPT, Hanmi Semiconductor, Hanwha Semitech, Shibaura Mechatronics and Toray Engineering. Applied Materials, the leading U.S. chip equipment maker, has teamed up with Besi to develop advanced hybrid bonding solutions for next-generation chip assembly and 3D chip stacking.\n\nThe market for thermocompression and hybrid bonding equipment is expected to grow from about $947 million in 2025 to more than $3.4 billion by 2028, according to estimates from TechInsights and Bernstein Research, driven by rising demand from memory and logic chipmakers.\n\nIntel is taking a different approach to TSMC's chip-on-wafer-on-substrate (CoWoS) advanced packaging technology, widely used for AI chips designed by Nvidia, Google, AMD and Amazon. TSMC's solution relies on an interconnect layer known as an interposer to link multiple chips, while Intel embeds small silicon bridges directly into the chip substrate to connect different chips.\n\nTSMC also uses various types of die-attach bonding equipment from Japanese suppliers Shibaura Mechatronics and Toray Engineering in its advanced packaging processes. Unlike Intel, which uses customized equipment from Toray, TSMC relies on different models of the company's machines. TSMC is also working with Dutch equipment maker Besi on next-generation hybrid bonding technology.\n\nIntel is pushing to expand its contract chipmaking business, with its advanced packaging technologies emerging as an immediate draw for AI chip developers amid tight capacity at TSMC.\n\nMicrosoft, MediaTek, Cisco and Marvell have all confirmed they are working with Intel to use its advanced chip-packaging technologies. Its sites are in Arizona and New Mexico in the U.S., and Penang, Malaysia, where it just announced a $2.7 billion expansion plan.\n\nContacted by Nikkei Asia, Intel said that it does not comment on partners or suppliers, while Toray Engineering did not respond.",
+      "content_url": "https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck"
+    },
+    {
+      "id": "2026-12-16-0ab03c",
+      "title": "TSMC's $265bn bet on America",
+      "summary": "Welcome to the Tech Latest podcast. Every Tuesday, we deliver the hottest trends and news from the tech sector.",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "geopolitics",
+        "semiconductor"
+      ],
+      "published_at": "2026-12-16T12:32:56Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "title_zh": "TSMC 2650亿美元押注美国",
+      "content": "#### Find us on Apple Podcasts | Spotify | YouTube | YouTube Music | Amazon Music | Voicy\n\nWelcome to the Tech Latest podcast. Every Tuesday, we deliver the hottest trends and news from the tech sector.\n\nIn this episode, host Chris Nuttall speaks with chief tech correspondent Annie Cheng Ting-Fang about TSMC's massive $265 billion expansion in Arizona, the challenges of building a semiconductor manufacturing hub in the U.S. and how Taiwanese engineers and their families are adapting to life in the desert.\n\n### Announcements:\n\nTech Latest will take its annual holiday break and be back on Jan. 5.\n\nWe're also pleased to announce a new flagship podcast from Nikkei Asia, fittingly called The Nikkei Asia Podcast. It launches Jan. 8, with new episodes every Friday. Join Nikkei Asia's journalists as they go beyond the headlines, speaking with correspondents and guests closest to the stories shaping the world's largest and most dynamic region.\n\nAnd from all of us at Tech Latest, thanks for listening this year. We'll be back soon with more updates on the tech trends that matter.\n\nHappy holidays!",
+      "content_url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america"
+    },
+    {
+      "id": "2026-12-16-b0f1c3",
+      "title": "STMicroelectronics strikes multi-billion-dollar Amazon deal for AI data centre laser chips",
+      "summary": "European chipmaker STMicroelectronics said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business, entering a part of the AI data centre market where manufacturers are struggling to keep up with demand.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "hyperscale",
+        "supply chain"
+      ],
+      "published_at": "2026-12-16T07:32:27Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829965",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "STMicroelectronics",
+        "Amazon"
+      ],
+      "title_zh": "STMicroelectronics与Amazon达成数十亿美元AI数据中心激光芯片协议",
+      "content": "(Dec 16): European chipmaker STMicroelectronics said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business, entering a part of the AI data centre market where manufacturers are struggling to keep up with demand.\n\nST also granted Amazon warrants to acquire a further 1.5% stake in the chipmaker for around US$555 million (RM2.3 billion).\n\nThe multi-year agreement with Amazon Web Services builds on a deal announced in February to supply Amazon with chips including silicon photonics and power semiconductors.\n\nWhen the February deal was announced, ST issued warrants for Amazon Web Services to buy its shares. The new warrants bring Amazon's potential holdings to the equivalent of 4.3% of ST's outstanding shares.\n\nIn a separate announcement on Wednesday, ST said it had agreed to acquire laser technology and manufacturing capacity from France's Almae Technologies for an undisclosed sum.\n\nST will use Almae's indium phosphide laser technology and invest more than US$250 million in the coming years at its plant in Tours, France, to produce hundreds of millions of lasers, Rémi El-Ouazzane, who heads the company's digital chips business, told Reuters in an interview.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829965"
+    },
+    {
+      "id": "2026-12-16-23452a",
+      "title": "Firms linked to US-blacklisted Inspur shipped US$4b in servers to ByteDance, records show",
+      "summary": "Corporate records show that entities connected to Inspur Group, a Chinese server manufacturer blacklisted by the US in 2023, shipped at least $4 billion in computing equipment to ByteDance after the sanctions were imposed. The shipments continued despite Washington's tightening of advanced chip export restrictions aimed at curtailing China's AI development.",
+      "why_it_matters": "The scale of post-sanctions trade demonstrates systemic limitations in unilateral export controls when supply chains rely on component-level rather than system-level restrictions, and when enforcement depends on self-reporting by non-US logistics networks. ByteDance's AI training capabilities remain insulated from supply disruption, undermining a core objective of US technology policy.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "chips",
+        "servers",
+        "regulation",
+        "supply chain"
+      ],
+      "published_at": "2026-12-16T07:19:25Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829957",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Inspur",
+        "ByteDance"
+      ],
+      "title_zh": "记录显示，与美国黑名单上的Inspur有关联的公司向ByteDance运送了40亿美元服务器",
+      "summary_zh": "企业记录显示，与美国2023年列入黑名单的中国服务器制造商Inspur Group有关联的实体，在制裁实施后向ByteDance运送了至少40亿美元的计算设备。尽管华盛顿收紧了旨在遏制中国AI发展的先进芯片出口限制，这些货运仍在继续。",
+      "why_zh": "制裁后贸易的规模表明，当供应链依赖零部件层面而非系统层面的限制，且执法依赖于非美国物流网络的自我报告时，单边出口管制存在系统性局限。ByteDance的AI训练能力未受供应中断影响，这削弱了美国技术政策的核心目标。",
+      "content": "(Dec 16): Companies linked to Chinese server maker Inspur Group shipped at least US$4 billion (RM16.7 billion) of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of advanced chips, shipment data showed.\n\nThe companies supplied about 40% of the US$11 billion in servers imported by TikTok owner ByteDance into Southeast Asia since Washington began restricting advanced chip exports to China in 2022, a *Reuters* analysis of shipping records found. Most shipments took place in 2024 and 2025.\n\nThe findings reveal how Inspur's broader network of affiliates and companies with ownership ties continued supplying advanced computing equipment to Chinese customers, exposing what analysts said could be gaps in Washington's efforts to curb China's access to sensitive American technology.\n\nSingapore-based cloud firm Megaspeed, which is under US investigation over allegations that it had diverted restricted Nvidia chips to China, also received servers from Inspur-linked company Aivres Systems, *Reuters* previously reported. Megaspeed has said it conducted \"legitimate and lawful business,\" and would cooperate with US authorities.\n\nWashington blacklisted Inspur, one of China's largest server makers, in 2023 to restrict its access to US technology over concerns about its role in China's military modernisation.\n\nThe blacklisting did not automatically cover Inspur's affiliates, some of which continued supplying high-value servers and advertising equipment fitted with restricted Nvidia chips.\n\nUS export licence approvals for companies linked to blacklisted entities could face scrutiny when Commerce Secretary Howard Lutnick testifies on Thursday, amid Nvidia's disclosures of weaknesses in its compliance with US rules.\n\nByteDance's purchases included servers containing Nvidia chips subject to US export licensing requirements, as well as systems designed to house the US chipmaker's products priced at levels consistent with AI-training equipment.\n\nUnlike earlier records, most high-value shipments after Washington tightened export controls in 2023 omitted chip details, obscuring the technology being shipped. The expanded restrictions sought partly to prevent Chinese firms from accessing advanced US technology through overseas subsidiaries.\n\n\"These trade patterns, particularly in combination, should raise red flags for BIS,\" said Jacob Feldgoise, senior analyst at the Washington-based Center for Security and Emerging Technology, referring to the Bureau of Industry and Security, the US Commerce Department agency responsible for enforcing export controls.\n\nHe said, \"Flagging servers with a declared value above a threshold, perhaps US$150,000 per unit, could help identify shipments that warrant additional review.\"\n\nByteDance operates data centres in Malaysia and Indonesia that support services including TikTok and e-commerce.\n\n\"ByteDance complies with applicable laws and regulations where we operate, including relevant export control requirements that govern our activities,\" the company told Reuters.\n\n\"As these requirements continue to evolve, we update our procurement and supplier engagement practices to remain in compliance,\" it added.\n\nByteDance declined to identify the chips used in specific server models it imported.\n\nThe US Department of Commerce, BIS and Inspur did not respond to requests for comment.\n\nInspur used a network of trading companies, often bearing its name, to export servers to Southeast Asia. These accounted for the largest share of shipments by value to ByteDance and typically supplied Inspur-branded servers.\n\nOne such company, Aivres Systems, has ownership ties to Inspur and operated as Inspur Systems before the Chinese firm's blacklisting in 2023.\n\nShipment records show Aivres continued using the Inspur Systems name in January 2024, when it shipped dozens of servers containing unidentified chips to ByteDance in Malaysia, each valued at about US$235,000.\n\nNvidia lists Aivres as a partner. An Nvidia spokesperson said in November the chipmaker was completing its due diligence on Aivres and did not plan to sell to it. Aivres did not respond to requests for comment.\n\nServer prices depend on several factors, including the number and type of chips they contain. However, by comparison, servers imported by ByteDance subsidiaries that explicitly listed unrestricted chips were generally priced at around US$15,000 each, although some cost as much as US$90,000, the records showed.\n\nAnother supplier, Maginfra, shares ownership and research links with Inspur Group. Both are controlled by China's Shandong province, and a *Reuters* review found that 24 of the 26 inventors listed in Maginfra's Chinese patent applications had previously appeared on Inspur filings.\n\nEstablished in February 2025, Maginfra shipped tens of thousands of servers worth about US$1.7 billion to ByteDance subsidiaries in Indonesia and Malaysia. Some servers had declared values as low as US$13,000, while most of the higher-value servers did not identify chips and were priced between US$134,000 and nearly US$250,000 apiece, with some costing more.\n\n\"Omitting chip specifications data should be seen as an attempt at obfuscation, which is a red flag,\" said Gregory Allen, an AI and defence technology expert who leads analysis firm Decision Tree Research.\n\nMaginfra did not respond to requests for comment.\n\nSingapore-based Kaytus Systems, formerly known as Inspur Electronic Information Singapore, shipped nearly US$250 million worth of servers to ByteDance subsidiaries between December 2023 and November 2025, including Inspur-branded equipment.\n\nCorporate filings identify Kaytus' ultimate holding company as IEIT Systems, another US-blacklisted company controlled by Inspur Group.\n\nIn May 2025, Kaytus shipped 400 servers containing Nvidia H20 chips to ByteDance in Indonesia, a month after Washington imposed export licensing requirements on the chips, which were designed specifically for the Chinese market.\n\nThe restriction sought to prevent the chips from being used in Chinese supercomputers, according to an Nvidia filing, which did not clarify whether suppliers could resell chips acquired before the curbs took effect.\n\nKaytus Systems and IEIT Systems did not respond to requests for comment.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829957"
+    },
+    {
+      "id": "2026-12-16-9ed2db",
+      "title": "Nvidia plunges 50% from high as Huang scrutiny lingers",
+      "summary": "The drama surrounding Nvidia Corp sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of chief executive officer Jensen Huang.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "investment"
+      ],
+      "published_at": "2026-12-16T03:52:59Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829923",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "Nvidia股价从历史高点暴跌50%，因对Huang的审查持续",
+      "content": "(Dec 16): The drama surrounding Nvidia Corp sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of chief executive officer Jensen Huang.\n\nThe shares closed down 3.6% to US$119.18, falling from a high of US$239.24 reached on Oct 6. The stock held its losses of about 1% in post-market trading after *The New York Times* reported that Jensen Huang had admitted during a closed-door congressional hearing last week to having sexual relations with more foreign nationals than he had previously acknowledged.\n\nThe selling has the company, which was up until recently the biggest in the world, valued at US$2.86 trillion (RM11.95 trillion), its lowest market capitalisation since May 2025. The rout has erased about US$2.9 trillion in market valuation. Meanwhile, a measure of 30-day realised volatility in Nvidia’s stock is the highest it has been at any time in the last 20 years, aside from the Covid pandemic in 2020 and the global financial crisis in 2008, according to data compiled by *Bloomberg*.\n\nThe swings are happening as the leading artificial intelligence (AI) chipmaker continues to be rocked by revelations about its CEO’s extramarital affairs, including one with a suspected Chinese spy. Nvidia temporarily ousted Huang last month before US President Donald Trump pressured the board to reinstate him 11 days later.\n\n“The more questions you have, the more volatility there’s likely to be,” said Cyrus Amini, the chief investment officer of Hyphen Wealth Management. “And we have a lot of questions right now.”\n\nThe dynamic was on display on Monday, when the stock jumped 1.7% in the first half-hour of trading before quickly reversing direction and turning lower. It ended the session down 3.1% at US$123.62, surrendering the entire 31% gain Nvidia posted on Nov 23 in the euphoria after the company gave Huang his job back.\n\nStockholders are confronting a growing number of risks, from regulatory investigations, to scrutiny from lawmakers, to rising competition from rival chipmakers who see an opportunity with the company in a weakened state.\n\n“You have policy implications, regulatory implications, and all that is before you get to the competitive dynamics that are becoming increasingly important,” Amini said. “All of that makes forward projections much more fragile than they were not that long ago.”\n\nSince Huang’s return, US lawmakers have questioned his personal conduct, with a focus on national security as Nvidia’s chips have ended up in Chinese data centres. Lawmakers from both parties have spent hours grilling Huang and general counsel Tim Teter on Capitol Hill over Nvidia’s compliance with US export restrictions this month.\n\nRevelations from those hearings were a factor in Nvidia’s decision to delay its 10-Q filing last week, which spooked investors further. Nvidia eventually filed the report on Dec 9, disclosing weaknesses in internal controls and potential “material” fines tied to a single unidentified customer. The company also said Huang and former sales chief Jay Puri are subjects of independent investigations that began last month.\n\nNvidia’s sell-off has raised more questions about the decision to reinstate Huang despite his violations of corporate policies. In particular, some market watchers are wondering if his actions risk affecting the company’s finances and operations as US lawmakers pledge to keep investigating.\n\n“We don’t know the depths of what we’re talking about,” said Peter Andersen, the chief investment officer of Andersen Capital Management, which is short Nvidia shares. “Each probe has contributed to the sense of a rolling disclosure. That kind of situation always trends to the negative. Any new news we get doesn’t improve Nvidia’s position, it weakens Nvidia’s story.”\n\nStill, investors are finding a reason to buy Nvidia shares: They are incredibly cheap. The stock is trading at less eight times earnings expected over the next 12 months, its lowest valuation multiple since at least 2008.\n\nPart of the calculation to stick with Nvidia shares is based on the assumption that the fundamental backdrop remains strong. The company’s revenues are expected to rise 73% in its next fiscal year, which ends on Jan 31, 2028, while profits are projected to jump 61%. And Wall Street analysts have raised their estimates for both over the past month.\n\n“There are likely to be more ugly headlines going forward, but at some point the headlines will go away, and the demand is still going to be there,” said Tim Ghriskey, a senior portfolio strategist at Ingalls & Snyder, which owns Nvidia shares.\n\n“Who knows what’s going to happen over the short term, and to a certain extent short-term valuation metrics go out the window with things so volatile and uncertain,” Ghriskey said. “That said, right now it seems too cheap to sell.”\n\n*Read also: Nvidia CEO admitted sex with more foreign women — New York Times Trump warns against pushing Jensen Huang’s chip genius to China*\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829923"
+    },
+    {
+      "id": "2026-12-16-7f2e76",
+      "title": "China says Trump vowed to 'cooperate' on chips during Xi dinner",
+      "summary": "The US president says America is willing to export more chips to China, according to a Chinese readout",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "trade",
+        "regulation",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-16T11:23:34Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "中国称Trump在与Xi晚宴上承诺就chips进行\"合作\"",
+      "content": "The US president says America is willing to export more chips to China, according to a Chinese readout\n\n\\[HONG KONG\\] Donald Trump and Xi Jinping agreed to cooperate on chips, Chinese state media reported after the two leaders concluded their fourth meeting of the year and as Congress pushes to pass new export controls.\n\nDuring a private dinner held Tuesday (Dec 15) after the G20 summit, Trump said the US was willing to export more chips to China, according to the Chinese readout. It did not specify what type of semiconductors the two men had discussed, with Nvidia’s top class offerings subject to American curbs.\n\n“Both sides agreed to cooperate in the chip sector to achieve mutual benefit and a win-win outcome,” according to a readout published by the official Xinhua News Agency.\n\nThe US side has not yet put out a statement detailing its account of what was discussed over the two-and-a-half-hour meal in Miami, Florida.\n\nRelations between the US and China have been strained by America’s tightening of export restrictions on advanced technology.\n\nIn recent weeks, Beijing has threatened retaliation over a series of US legislative measures aimed at further restricting Chinese access to advanced semiconductors and chipmaking equipment.\n\nThose bills have been incorporated into the National Defense Authorization Act, which lawmakers are seeking to pass before Congress enters recess on Dec 18.\n\nOver dinner, Xi also reiterated his position on Taiwan, according to Xinhua. China cited Trump as saying the US “does not support the ideas or actions” of Taiwan’s leader – in what would be unusually direct language from a US president about the leader of the democratically ruled island Beijing claims as its own.\n\nThe readout did not mention whether the two sides intend to extend their trade truce that’s set to expire on Jan 10. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    },
+    {
+      "id": "2026-12-16-e94958",
+      "title": "Data centre delays in Malaysia could strain utilities and builders: Marc Ratings",
+      "summary": "The agency urges investors to check how much power demand is contracted before capacity opens",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 2,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "data center",
+        "power",
+        "construction",
+        "investment"
+      ],
+      "published_at": "2026-12-16T08:00:05Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/data-centre-delays-malaysia-could-strain-utilities-and-builders-marc-ratings",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/international/asean/data-centre-delays-malaysia-could-strain-utilities-and-builders-marc-ratings",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Marc Ratings"
+      ],
+      "title_zh": "马来西亚数据中心延迟可能给公用事业和建筑商带来压力：Marc Ratings",
+      "content": "The agency urges investors to check how much power demand is contracted before capacity opens\n\n\\[KUALA LUMPUR\\] Malaysia’s data centre boom is driving investment in power networks and industrial parks, but Marc Ratings has warned that project delays could spread financial strain to utilities and contractors.\n\nA slowdown in project completions could also spill over to industrial property developers and equipment suppliers, said deputy chief rating officer Taufiq Kamal at the agency’s 2027 outlook webinar on Wednesday (Dec 16).\n\nThe exposure would extend further if utilities had already built power infrastructure in anticipation of demand, he added. “How much of the demand is contractually committed? How much is speculative? When will the facilities become operational?”\n\nTaufiq noted that power companies need to invest in generation capacity, transmission lines and substations before customers start drawing electricity.\n\nWhile regulated utilities generally have mechanisms to recover these costs, tariffs will need to balance supporting that investment with keeping Malaysia competitive for industrial projects.\n\nContractors face a similar timing mismatch, having to mobilise workers, purchase materials and provide performance guarantees before receiving their first progress payment. Taufiq noted that a record order book can tie up even more working capital, particularly when multiple projects run concurrently.\n\nTo gauge risk, investors should watch profit margins, how quickly contractors collect payments, and whether their clients have a track record of paying on time, he added.\n\n## Borrowing comes before cash flow\n\nMalaysia’s investment boom could test the balance sheets of its biggest beneficiaries. Data centres, power infrastructure and industrial parks all require substantial upfront borrowing, and the longer projects take to generate cash, the more pressure that debt puts on credit quality.\n\n“Debt tends to arrive quite punctually,” Taufiq noted. “Revenue can take a more relaxed approach.”\n\nAlthough Marc Ratings – a subsidiary of Malaysian Rating Corp – expects corporate ratings to remain broadly stable in 2027, Taufiq cautioned that issuers sharing the same rating could increasingly diverge in financial strength.\n\n“A company’s rating can hold steady even as borrowing rises, cash flow weakens and the business becomes more reliant on refinancing,” he explained.\n\nFor investors, a key measure of resilience is how long a company can manage if a project takes six to 12 months longer than planned.\n\nTaufiq noted that cash reserves, committed bank lines, and the flexibility to defer spending or cut dividends can buy companies crucial time to meet their obligations while waiting for new investments to pay off.\n\n## Bond inflows and ringgit outlook\n\nAt a separate session, Marc Ratings’ capital markets and fixed income economist Revina Sidhu said that foreign investors are expected to continue buying Malaysian bonds in 2027.\n\nThis demand should help the ringgit trade between RM4.05 and RM4.20 against the US dollar, even as elevated US yields pose a downside risk.\n\nShe added that robust electrical and electronics exports, alongside continued foreign direct investment, will cushion the currency, while a potential move towards a higher policy rate in Malaysia could further burnish the appeal of local bond yields.\n\nForeign investors poured a net RM24.7 billion (US$5.9 billion) into Malaysian bonds in the first 10 months of 2026, up from RM16.5 billion a year earlier.\n\nThat buying helped turn overall foreign portfolio flows positive, bringing net inflows to RM15.4 billion and reversing net outflows of RM3 billion over the same period in 2025.\n\nMarc Ratings expects the yield on 10-year Malaysian Government Securities to range between 3.95 and 4.05 per cent in 2027.\n\nThe yield stood at 3.79 per cent on Nov 30, up 30 basis points since the start of the year. The agency’s published outlook flagged market expectations that Bank Negara Malaysia’s overnight policy rate could edge towards 3 per cent in 2027.\n\nThe ringgit traded around RM4.13 to the US dollar on Nov 30, compared with RM4.06 at the start of the year.\n\nStill, Sidhu flagged higher US Treasury yields as a primary risk if the Federal Reserve maintains a hawkish stance, as rising US yields can erode the relative attractiveness of Malaysian bonds even if local yields climb.\n\nMarc Ratings projects that Malaysia’s economy will grow 5 per cent in 2027, supported by domestic demand, continued investment and technology-related exports, with inflation expected to hold around 2 per cent.\n\nThe agency expects those domestic fundamentals to sustain foreign demand for Malaysian debt.\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nCopyright SPH Media. All rights reserved.",
+      "content_url": "https://www.businesstimes.com.sg/international/asean/data-centre-delays-malaysia-could-strain-utilities-and-builders-marc-ratings"
+    },
+    {
+      "id": "2026-12-16-9ebf75",
+      "title": "Neuralwatt launches power software to raise AI inference capacity",
+      "summary": "Neuralwatt has developed power-management software designed to let data centers handle twice the AI inference capacity without extra electricity. The startup raised $7 million in seed funding and launched three core products to optimize hardware workloads.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "power",
+        "software",
+        "efficiency"
+      ],
+      "published_at": "2026-12-16T07:40:26Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/neuralwatt-launches-power-software-to-raise-ai-inference-capacity/136781930",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Neuralwatt"
+      ],
+      "title_zh": "Neuralwatt发布power software以提升AI inference容量",
+      "content": "Neuralwatt has built software that it says can let data centers handle twice as much AI inference without needing additional power. The startup spent the last two years building tools to help data centers squeeze more out of their existing hardware for AI inference.Scott Chamberlin, the company co-founder and chief technology officer, explained that computer performance does not rise and fall in step with energy usage. Neuralwatt uses that quirk of physics to make specialized GPU chips that handle much of AI work as energy efficient as possible rather than simply as fast as possible.The key is a product called Optimize, a set of custom power governors that adjust, every 100 milliseconds, how much electricity GPUs draw while working. In a real-world trial, Neuralwatt worked with Mercury Computing and a large U.S. utility to test its power-management software.The entire group of servers used 23.3 per cent less power without slowing service, the startup said. To get its software installed more widely, Neuralwatt raised $7 million in seed funding in a round led by Blue Bear Capital.Additional participants in the round include Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital, and Banyan Ventures. In addition to Optimize, Neuralwatt has developed Deploy and Cloud to help add the software to existing data centers and route AI requests efficiently.\n\n- Energy, Cooling & Sustainability\n- 1 min Read\n\n# Neuralwatt launches power software to raise AI inference capacity\n\nNeuralwatt has developed power-management software designed to let data centers handle twice the AI inference capacity without extra electricity. The startup raised $7 million in seed funding and launched three core products to optimize hardware workloads.\n\n- Published On Dec 16, 2026 at 01:10 PM IST\n\n## Highlights\n\n- Neuralwatt launched power-management software designed to double AI inference capacity without extra electricity.\n- The Optimize product adjusts GPU electricity draw every 100 milliseconds using custom power governors.\n- A trial with Mercury Computing and a US utility reduced server power usage by 23.3 per cent without impacting service speed.\n- The startup raised $7 million in seed funding led by Blue Bear Capital.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/neuralwatt-launches-power-software-to-raise-ai-inference-capacity/136781930"
+    },
+    {
+      "id": "2026-12-16-e3529d",
+      "title": "CTS Group opens Singapore office for Southeast Asia",
+      "summary": "The move comes as demand for data-centre capacity grows in Southeast Asia, with Singapore tightening rules on security, resilience and energy efficiency.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "colocation",
+        "investment",
+        "regulation",
+        "expansion"
+      ],
+      "published_at": "2026-12-16T05:02:12Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "DataCenterNews Asia",
+          "url": "https://datacenternews.asia/story/cts-group-opens-singapore-office-for-southeast-asia",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "CTS Group"
+      ],
+      "title_zh": "CTS Group开设新加坡办事处，拓展东南亚业务",
+      "content": "Wed, 16th Dec 2026 (Today)\nCTS Group has opened its first office in Singapore, which will serve as its Southeast Asia base.\n\nThe Swiss-headquartered data centre design-and-build contractor has hired 14 local staff for the Raffles Place office and plans to expand the team across energy, design and build, and operations. The opening gives CTS Group a presence in a market adding new data centre capacity under tighter regulatory rules.\n\nSingapore is intended to anchor the group's regional push as operators expand in nearby markets including Johor, Batam and Thailand. The company is also discussing projects in Indonesia, Thailand and India.\n\n“This is our first office in Singapore, and we're viewing it as our gateway to Southeast Asia,” said Alex Sharp, Chairman of the Board, CTS Group.\n\n“What we're intending to do is establish a full base in Singapore, with a team that can support any activity in the country. We can then expand to cover areas such as Indonesia, Malaysia and Thailand, and we'll have a big presence in India as well. This will be the hub for us,” Sharp said.\n\nCustomer demand drove the move into Southeast Asia, with Singapore expected to act as a regional gateway for work with existing clients.\n\n“We're establishing a presence in Southeast Asia because of customer demand,” Sharp said.\n\n“Customers we're working with are asking us to come to Southeast Asia, and Singapore is a fantastic gateway to the whole region,” he said.\n\n### Operations focus\n\nCTS Group operates across three business lines: energy infrastructure, design and build, and operations. In Singapore, operations will be an early priority because of the city-state's large installed base of data centres.\n\nThat focus reflects the structure of the local market, where operators already run a significant number of facilities and face increasing scrutiny on resilience and energy efficiency. Parliament has passed the Digital Infrastructure Bill, creating licensing rules covering the security, resilience and energy efficiency of data centres.\n\n“Operations is probably where we'll focus heavily on building teams, because there are already a vast number of data centres in Singapore, and we can add significant value there ahead of anything that we build,” Sharp said.\n\nThe Singapore team is recruiting in customer and business development, project management, and engineering. Design staff in the city will work with the group's design and engineering hub in Porto, Portugal.\n\nCTS Group does not plan to manufacture equipment in Singapore. Its electrical and mechanical modules are produced in the company's own factories, while regional assembly is likely to be based in India.\n\n### Modular model\n\nThe company designs and manufactures data centres as modules assembled and tested in factories before being transported to site. Sharp said that approach could reduce the labour needed on site and shorten testing and construction schedules.\n\n“We cut down on construction time, and we cut down on the number of people required on a site, which can be very disruptive, at a time when there's a real skilled labour shortage,” Sharp said.\n\n“When the data centre is assembled, it's much quicker for us to test it, because we've already tested it in the factory environment. We're just repeating those tests on site,” he said.\n\nCTS Group said its designs use closed-loop direct liquid cooling to the racks, with about 85% of the hall liquid-cooled. Sharp said the system was designed to improve energy efficiency in hot climates and limit water use after the initial fill because it does not rely on adiabatic cooling.\n\n“In hot climates like Singapore, you would typically expect a data centre to run at around 1.4 to 1.5 PUE, which means that if you need a megawatt of power, you'll have to use 1.4 to 1.5 megawatts, because you lose efficiency through the cooling process,” Sharp said.\n\n“With ours, it's 1.2, and that's an annualised figure,” he said.\n\nThe group offers three standard designs, ranging from smaller prefabricated modular facilities to larger sites aimed at artificial intelligence workloads. It is also developing 800-volt DC power modules for future graphics processing unit generations. CTS Group said its modular approach to power and cooling allows infrastructure to be replaced as hardware changes without shutting a facility down.\n\n### Expansion drive\n\nThe Singapore opening follows a broader international expansion. CTS Group has recently opened offices in Mumbai, Milan and São Paulo, and has added manufacturing capacity in Portugal.\n\nEstablished in 2019, the group has about 4,350 employees and expects that figure to rise to around 9,000 by the end of 2027. It has 13 offices and expects to have 18 early in 2027, including another office in Hyderabad.\n\nThe Singapore office houses regional leadership, including Kevin Tan, Regional Chief Financial Officer. CTS Group expects turnover of around EUR 10 billion in 2027.\n\n“We're not interested in getting involved in a race to the bottom,” Sharp said. “What we are interested in is making sure that when our customers place an order with us, we can say with certainty that we can deliver by the date that we've committed to, so that they can fulfil their contractual obligations with their end users.”",
+      "content_url": "https://datacenternews.asia/story/cts-group-opens-singapore-office-for-southeast-asia"
+    },
+    {
+      "id": "2026-12-16-1bc7a6",
+      "title": "Bankers who rode South-east Asia data centre boom brace for sharp slowdown",
+      "summary": "Investment bankers and developers who capitalized on Southeast Asia's data center construction boom are now confronting a sharp deceleration as new US restrictions on AI chip exports to China disrupt expansion plans. The curbs have forced many projects originally targeting Chinese cloud and AI companies to pivot or stall.",
+      "why_it_matters": "Southeast Asian markets that positioned themselves as neutral hubs for Chinese AI infrastructure investment—particularly Malaysia and Indonesia—face stranded asset risk and repriced valuations as the addressable customer base contracts. Regional lenders with concentrated exposure to speculative data center developments may need to provision for distressed projects.",
+      "score": 85,
+      "heat": 2,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "data center",
+        "investment",
+        "chips",
+        "regulation"
+      ],
+      "published_at": "2026-12-16T04:13:50Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/bankers-who-rode-south-east-asia-data-centre-boom-brace-sharp-slowdown",
+          "type": "rss"
+        },
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/international/asean/bankers-who-rode-south-east-asia-data-centre-boom-brace-sharp-slowdown",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "乘上东南亚数据中心繁荣浪潮的银行家准备迎接急剧放缓",
+      "summary_zh": "曾从东南亚数据中心建设热潮中获利的投资银行家和开发商现在正面临急剧放缓，因为美国对中国AI芯片出口的新限制打乱了扩张计划。这些管制迫使许多原本面向中国云和AI公司的项目转向或停滞。",
+      "why_zh": "将自己定位为中国AI基础设施投资中立枢纽的东南亚市场——特别是马来西亚和印尼——面临资产搁浅风险和估值重估，因为可寻址客户群正在收缩。对投机性数据中心开发有集中敞口的区域贷款机构可能需要为困境项目计提拨备。",
+      "content": "New US chip curbs are hurting the AI-driven expansion developers and lenders had been counting on\n\n\\[SINGAPORE\\] Bankers who reaped the most from South-east Asia’s data centre boom are beginning to fret about a slowdown in deals and smaller bonuses, after US chip curbs upended one of their most lucrative pipelines.\n\nSingaporean banks in particular have become go-to lenders for data centres in their backyard.\n\nSince 2023, the nation’s three major banks – DBS, UOB and OCBC – have led the most syndicated loans to data centre-related firms, according to data compiled by Bloomberg.\n\nThey also helped arrange some of the largest financings for companies with Chinese clients such as ByteDance, Alibaba and Tencent.\n\nBut that was before the Trump administration imposed new restrictions in November that make it harder to import advanced chips from the US and sell computing power to Chinese firms – hurting the artificial intelligence-driven expansion developers and lenders had been counting on.\n\nSingapore banks’ loan growth will likely slow to the mid-single digits in fiscal-year 2027, according to CreditSights analysts, after reporting higher-than-expected increases of between 6 to 14 per cent in the first nine months of 2026.\n\nBankers at multiple lenders in Asia said they expect uncertainties around the US curbs, and broader volatility in AI-related assets, will make it more challenging to bring in deals in 2027 and meet performance metrics tied to their bonuses.\n\nHowever, firms could adjust their targets to take the new climate into account, two of them said.\n\nOne Singaporean bank drew up preliminary 2027 revenue goals several months ago, assuming interest rates would hold and the Iran War would end, according to a person familiar with the plans.\n\nNeither has happened, and nothing obvious has emerged to replace the AI-related deal flow, leaving executives worried those targets are already out of reach.\n\nAt another Singaporean lender, a year-end review showed that a large proportion of loan fees came from data centre deals, sparking discussion about how the potential loss of such transactions would impact future bonuses, according to a separate person familiar.\n\nData centres were supposed to be just the beginning, the person said, with more banks moving into riskier chip loans.\n\nA DBS spokesperson said the bank “predominantly supports conventional cloud capacity” and does not anticipate any significant impact on upcoming deals.\n\nUOB said the bank’s data centre loans make up less than 2 per cent of its total book and mostly involve Western customers.\n\nUOB had estimated mid-single-digit loan growth for 2027 before the US curbs. An OCBC representative said the “vast majority of our data centre exposure is to US hyperscalers”.\n\nSouth-east Asian lenders provided about a third of the roughly US$48 billion in syndicated loans for the region’s data centres since 2023, according to Natixis.\n\nNow, deals tied to advanced chips have stalled, global banks are reviewing existing clients, and some lenders are finding it harder to sell down exposure.\n\nThe biggest risk would be if lenders have to absorb losses while data centres sit empty, said Alicia Garcia-Herrero, chief economist for Asia Pacific and Middle East at Natixis.\n\nSystemic risk is likely limited, she said, but bankers will feel the loss of deals and fees, with the “very high contribution from data centres unlikely to be fully replaced in the near term”.\n\n## Chinese customers\n\nSince 2022, there has been seemingly endless demand for data centres.\n\nChinese tech firms were expanding overseas and seeking remote access to cutting-edge chips, while US companies more recently turned to Asia as a hedge against backlash at home.\n\nJoshua Robinson, a veteran data centre investment adviser who now works at Colliers International Group, recalled a week about three years ago when “pretty much every private equity firm” asked him to come to Singapore.\n\nMultiple tenders to rent space in their data centres had come from a single customer, ByteDance, and they wanted to evaluate the risk of relying so heavily on one tenant, he said.\n\nData centre operators and neoclouds rarely disclose their customers publicly. But lenders often require that information to decide whether to fund them.\n\nBloomberg’s reporting on loans in Asia showed that Asian and European banks were involved in the largest number of data centre and chip deals involving Chinese clients.\n\nOverall, a third or more of data centre capacity across Singapore, Malaysia, Indonesia and Thailand could be linked to Chinese customers, according to estimates from Natixis.\n\nUS banks were less active than global peers, with JPMorgan Chase and Citigroup the only known lenders that funded a data centre operator with Chinese offtakers.\n\nGoldman Sachs Group helped arrange financing for an Australian neocloud that plans to sell some compute to Tencent’s music platform, according to people familiar with the deal. Goldman declined to comment.\n\n## Sweet deals\n\nThe rise of AI came as Asia’s syndicated loan market hit a 16-year low, and data centres quickly became one of the few sources of big-ticket deals.\n\nArranging banks could more easily hit lending targets by putting over US$100 million into multibillion-dollar syndicated debt deals, at juicy margins of 200 to 300 basis points over benchmark rates.\n\nThe boom reshaped loan teams. Jordan Wong, a recruiter at Selby Jennings, said that by the end of 2025 half of the requests he received from banks were for candidates with data centre expertise.\n\nAt one lender’s Singapore office, four bankers from the leveraged and acquisition finance team received pay bumps of at least 20 per cent when they shifted work to data centre deals, he said.\n\nAs lenders got comfortable, loan terms got looser, especially for borrowers with strong sponsors and contracted revenue from top-rated hyperscalers, according to bankers.\n\nSome loans, including for data centre operators backed by Blackstone and KKR, did not even require borrowers to regularly submit proof that they were hitting certain financial targets, people familiar said.\n\nSome bankers that worked on such deals privately called the loose covenants “crazy”, and an infringement of “Project Finance 101”. But they became the price of admission, since any lender that backed out was easily replaced.\n\n## In limbo\n\nAs bankers wait to see how strongly the new US regulations will be enforced, the dealmaking chill has spread. Negotiations with neoclouds that only have US clients and companies outside the four most-impacted South-east Asian countries have also stalled.\n\nStill, some bankers are optimistic that the damage will not be that bad.\n\nThe new rule targets advanced AI chips, which are not typically required for conventional uses such as data storage, transaction processing and standard cloud services.\n\nSuch traditional computing made up more than 90 per cent of Southeast Asia’s data centre demand in 2023 and will still account for the majority in 2030, according to BCG estimates. Plus, any capacity Chinese tenants give up could potentially be taken up by US hyperscalers.\n\nBut the days of loose covenants and sponsors holding significant power over banks desperate for deals are over, market participants said.\n\nLenders’ funding costs are going up, and when the dust settles, loans will likely be more expensive and have more demanding terms, while banks will be more selective.\n\nWong from Selby Jennings said requests from banks looking for data centre specialists have died down. Instead, he said, lenders “want us to search for those with a diverse range of networks, to originate as many deals as possible, no matter the sector”. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/asean/bankers-who-rode-south-east-asia-data-centre-boom-brace-sharp-slowdown"
+    },
+    {
+      "id": "2026-12-16-6ab974",
+      "title": "Schneider Electric publishes guide for 800 VDC data center power",
+      "summary": "Schneider Electric has released a specifier guide addressing 800 VDC standards, component selection, and arc flash safety for high-density AI data centers. The document outlines current code compliance, component testing gaps, and system-level evidence required for AI training racks.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "power",
+        "standards",
+        "ai",
+        "equipment"
+      ],
+      "published_at": "2026-12-16T03:30:25Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/schneider-electric-publishes-guide-for-800-vdc-data-center-power/136776745",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Schneider Electric"
+      ],
+      "title_zh": "Schneider Electric发布800 VDC data center power指南",
+      "content": "No single standard covers an 800 VDC data center today, requiring a combination of the National Electrical Code, NFPA 70E, and component product standards. AI training racks now routinely exceed 100 kW, and the NVIDIA-led 800 VDC architecture is planned to support 1 MW IT racks starting in 2027.Product standards are still catching up to converter-fed DC behavior, leaving gaps in test waveforms, branch circuit fuses above 600 VDC, transfer switches, and system-level certification. Schneider Electric executives noted these challenges at the 2026 OCP Global Summit.\n### Standards and safety requirements\n\nThe National Electrical Code governs 800 VDC as low-voltage DC up to 1,500 VDC, while NFPA 70E requires an arc flash risk assessment. Schneider Electric study findings indicate that simplified methods overstated incident energy by roughly 70 per cent to 90 per cent in facility-level cases.\n\n- Energy, Cooling & Sustainability\n- 1 min Read\n\n# Schneider Electric publishes guide for 800 VDC data center power\n\nSchneider Electric has released a specifier guide addressing 800 VDC standards, component selection, and arc flash safety for high-density AI data centers. The document outlines current code compliance, component testing gaps, and system-level evidence required for AI training racks.\n\n- Published On Dec 16, 2026 at 09:00 AM IST\n\n## Highlights\n\n- No single standard covers 800 VDC data centers, requiring combined compliance codes.\n- AI training racks exceed 100 kW, with 1 MW racks planned starting in 2027.\n- Simplified arc flash methods overstated incident energy by up to 90 per cent.\n- No standard was available for branch circuit fuses above 600 VDC as of October 2026.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/schneider-electric-publishes-guide-for-800-vdc-data-center-power/136776745"
+    },
+    {
+      "id": "2026-12-16-02dff6",
+      "title": "Oracle AI cloud backlog falls $26 billion following US chip export rules",
+      "summary": "Oracle disclosed a $26 billion reduction in its contracted cloud revenue backlog during the most recent quarter, attributing the decline to new US semiconductor export restrictions affecting international customer commitments. Chief Financial Officer Hilary Maxson noted that Oracle largely offset the canceled value through replacement cloud infrastructure contracts.",
+      "why_it_matters": "The magnitude of Oracle's backlog erosion reveals how deeply US chip controls have penetrated enterprise cloud demand, not merely Chinese AI procurement, forcing global providers to renegotiate or terminate contracts with affected international customers. Oracle's ability to backfill with alternative demand demonstrates market elasticity but masks potential margin compression from less AI-intensive replacement workloads.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "cloud",
+        "chips",
+        "regulation",
+        "ai"
+      ],
+      "published_at": "2026-12-16T02:10:48Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/oracle-ai-cloud-backlog-falls-26-billion-following-us-chip-export-rules/136775535",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Oracle"
+      ],
+      "title_zh": "Oracle AI cloud backlog因美国芯片出口规则下降260亿美元",
+      "summary_zh": "Oracle披露其最近一个季度的签约云收入 backlog 减少了260亿美元，归因于影响国际客户承诺的美国新半导体出口限制。首席财务官Hilary Maxson表示，Oracle主要通过替代云基础设施合同在很大程度上抵消了取消的价值。",
+      "why_zh": "Oracle backlog 侵蚀的规模揭示了美国芯片管制已深入企业云需求，而非仅影响中国AI采购，迫使全球提供商与受影响的国际客户重新谈判或终止合同。Oracle用替代需求填补缺口的能力显示了市场弹性，但掩盖了来自AI密度较低的替代工作负载的潜在利润率压缩。",
+      "content": "Oracle experienced a $26 billion drop in its contracted revenue backlog for its latest quarter following US regulatory changes affecting remote access to advanced chips. Remaining performance obligations fell from $664 billion in the first quarter to $638 billion in the second quarter, despite securing $42 billion in new cloud infrastructure contracts.Speaking to investors, Oracle Chief Financial Officer Hilary Maxson attributed the backlog reduction to the removal of specific contracts in response to interim rules issued by the US Department of Commerce. The affected agreements included a lease arrangement with Tencent for datacenter access in Southeast Asia, which was canceled amid pressure from the Trump administration.Despite these adjustments, Oracle posted total quarterly revenues of $22.1 billion for the period ending November 30, marking a 38 percent increase year-on-year. Operating income rose 57 percent to $7.4 billion, while the company also completed its datacenter in Abilene, Texas, for OpenAI ahead of schedule.\n\n- AI & Compute Infrastructure\n- 1 min Read\n\n# Oracle AI cloud backlog falls $26 billion following US chip export rules\n\nOracle reported a $26 billion drop in its contracted revenue backlog during the latest quarter due to new US semiconductor restrictions. Chief Financial Officer Hilary Maxson stated that the company successfully replaced most of the canceled contract value with new cloud infrastructure agreements.\n\n- Published On Dec 16, 2026 at 07:40 AM IST\n\n## Highlights\n\n- Oracle reported a $26 billion drop in contracted revenue backlog for the quarter.\n- The backlog decline followed US Department of Commerce rules on remote chip access.\n- Chief Financial Officer Hilary Maxson stated canceled contracts were largely replaced with new deals.\n- The company completed the OpenAI datacenter in Abilene, Texas, ahead of schedule.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/oracle-ai-cloud-backlog-falls-26-billion-following-us-chip-export-rules/136775535"
+    },
+    {
+      "id": "2026-12-16-96f316",
+      "title": "Australian data centre operators face liquid cooling capacity trade-offs",
+      "summary": "Schneider Electric's analysis for Australian data center operators highlights critical trade-offs in adopting liquid cooling for high-density AI workloads, including reduced usable IT capacity, increased water consumption, retrofit limitations in existing facilities, and extended deployment timelines. The assessment frames liquid cooling as a strategic capacity decision rather than purely technical upgrade.",
+      "why_it_matters": "Australian operators must now choose between accommodating fewer racks per hall with liquid cooling or risking thermal throttling of GPU clusters, a constraint that directly impacts revenue per square meter and competitive positioning for AI training contracts. Water-scarce regions face additional regulatory exposure as environmental authorities scrutinize data center consumption amid broader drought adaptation planning.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "liquid cooling",
+        "capacity",
+        "power",
+        "operations"
+      ],
+      "published_at": "2026-12-16T02:10:33Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/australian-data-centre-operators-face-liquid-cooling-capacity-trade-offs/136775531",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Schneider Electric"
+      ],
+      "title_zh": "澳大利亚data centre运营商面临liquid cooling容量权衡",
+      "summary_zh": "Schneider Electric对澳大利亚数据中心运营商的分析强调了采用液冷技术应对高密度AI工作负载时的关键权衡，包括可用IT容量减少、用水量增加、现有设施改造限制以及部署周期延长。该评估将液冷定位为战略性容量决策，而非纯粹的技术升级。",
+      "why_zh": "澳大利亚运营商现在必须在液冷条件下每厅容纳更少机架与GPU集群热节流风险之间做出选择，这一限制直接影响每平方米收入和AI训练合同的竞争定位。在水资源稀缺地区，随着环境部门在更广泛干旱适应规划中审查数据中心耗水，还面临额外的监管风险。",
+      "content": "Usable IT capacity serves as the primary economic output when building a liquid cooling business case for data centres, according to Schneider Electric. Operators must evaluate dependable compute within grid, electrical distribution, cooling, and redundancy constraints rather than relying solely on PUE.The comparison requires pricing the full thermal path, including rack cooling, residual air load, facility water, heat rejection, and local water requirements. Time to service materially changes returns, requiring finance teams to model long-lead equipment, retrofit disruption, and phased capacity.Access to electricity networks remains the primary constraint reported by data centre developers in metropolitan areas. At GreenSquare's Norwest conversion in Sydney, the operator reported a two hundred seventy-five per cent increase in IT capacity within the original footprint after a wider retrofit.\n\n- Energy, Cooling & Sustainability\n- 1 min Read\n\n# Australian data centre operators face liquid cooling capacity trade-offs\n\nAustralian data centre operators evaluating liquid cooling must weigh usable IT capacity against water use, retrofit constraints, and delivery timelines. Schneider Electric outlined these business case factors for the 2027 fiscal year.\n\n- Published On Dec 16, 2026 at 07:40 AM IST\n\n## Highlights\n\n- Usable IT capacity is the core economic output for liquid cooling business cases.\n- Power usage effectiveness alone can mislead designers comparing absolute energy use.\n- GreenSquare reported a two hundred seventy-five per cent capacity increase at its Sydney retrofit.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/australian-data-centre-operators-face-liquid-cooling-capacity-trade-offs/136775531"
+    },
+    {
+      "id": "2026-12-16-f65e5e",
+      "title": "US computer exports to Southeast Asia surged before latest curbs, led by Malaysia",
+      "summary": "US exports to Southeast Asia in a class of computer equipment that includes servers containing Nvidia Corp’s artificial intelligence (AI) chips have surged this year, highlighting the economic stakes of Washington’s push to keep advanced American technology from being diverted to China.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 2,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "trade",
+        "servers"
+      ],
+      "published_at": "2026-12-15T12:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/us-computer-exports-south-east-asia-surged-latest-chip-curbs",
+          "type": "rss"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829897",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "美国向Southeast Asia的计算机出口在最新限制前激增，马来西亚领先",
+      "published_precision": "day",
+      "content": "Malaysia is top destination in first 10 months of 2026, receiving US$3.7 billion or 16.2% of worldwide total\n\nUS EXPORTS to South-east Asia in a class of computer equipment that includes servers containing Nvidia’s artificial intelligence chips have surged in 2026, highlighting the economic stakes of Washington’s push to keep advanced American technology from being diverted to China.\n\nMalaysia was the top destination for US domestic exports of so-called digital processing units in the first 10 months of 2026, receiving US$3.7 billion – or 16.2 per cent of the worldwide total – according to detailed Census Bureau trade records compiled by Bloomberg.\n\nMalaysia and Thailand together accounted for 21.2 per cent of such shipments from the US by value, up from 2.6 per cent in all of 2025.\n\nThe figures underscore how some of the countries that the Trump administration hit with tighter export curbs in November over chip smuggling concerns have become increasingly important markets for American computer equipment.\n\nTotal US exports of computers and accessories worldwide surged to a record in October, according to Census Bureau data.\n\n“These data seem consistent with a rapid build-out of AI computing capacity in Malaysia and in other South-east Asian countries,” said Jacob Feldgoise, a senior data research analyst at Georgetown University’s Center for Security and Emerging Technology.\n\n“A good chunk of that, it appears, was intended to serve large Chinese customers in arrangements that were perfectly legal until November.”\n\nPolicymakers in Washington have increased their scrutiny of possible AI chip diversion in the aftermath of Jensen Huang’s brief ouster in November as Nvidia CEO over his admission to multiple affairs, including with a suspected Chinese spy whose Singapore-based company is under US investigation for export control violations.\n\nWithin days after Huang’s resignation, the Commerce Department imposed new licensing requirements on purchases of advanced AI chips from Nvidia and other American manufacturers by data centre operators in Singapore, Malaysia, Thailand, Indonesia and Brazil.\n\nThe rules are aimed at restricting remote access by Chinese companies to advanced computing power at overseas data centres, while also reining in chip diversion.\n\nMalaysia and Thailand in particular have emerged as hot spots for data centres, with major Chinese tech companies including Alibaba Group and ByteDance helping to drive the build-out.\n\nChinese firms announced more than 10 times as much investment in South-east Asian data centres since 2024 as in the preceding eight years combined, according to a recent Rhodium Group report.\n\nIn response to a request for comment, a Commerce Department spokesperson referred to the text of November’s rule.\n\nWhile Huang has since returned as CEO, Nvidia’s business in South-east Asia has remained under scrutiny.\n\nTo address concerns about leakages to China of his company’s prized AI chips, Huang said last week that Nvidia would retain ownership of servers supplied to regional cloud providers and perform periodic physical inspections of sites where its chips have been sold.\n\nA bipartisan group of senators on Monday (Dec 14) urged Commerce Secretary Howard Lutnick to revoke or suspend licences for shipments of Nvidia chips to China and intermediaries in South-east Asia, including Malaysia and Thailand.\n\nLutnick is set to testify on Thursday before the Senate Banking Committee, where he will face questions about his agency’s export controls and licensing decisions, as well as allegations that he and his deputies impeded probes into chip smuggling.\n\nThe Census Bureau’s digital processing units classification encompasses a wide range of computing equipment, from desktop gaming computers to sophisticated AI servers.\n\nIn a ruling earlier in 2026, US Customs and Border Protection categorised an Nvidia GB300 NVL72 AI server rack containing 72 of the company’s Blackwell Ultra graphics processing units under the same numerical product classification.\n\nNvidia’s Blackwell processors are effectively barred from shipment to buyers in China as part of export controls on AI chips that have been steadily tightened by the US government since 2022 over national security concerns.\n\nThe restrictions are intended to keep Beijing’s military and intelligence agencies from gaining access to technology that policymakers in Washington fear could be turned against the US.\n\nChinese AI companies have been able to exploit a gap in those restrictions by remotely accessing Nvidia technology in data centres located outside China, including in South-east Asian countries where, until recently, US permission was not needed to buy those chips.\n\nThe Census Bureau trade records do not identify the make or model of the equipment being shipped to Malaysia and Thailand.\n\nNearly one-third of the US$3.7 billion of US domestic exports of digital processing units to Malaysia in the first 10 months of 2026 were recorded from customs districts in months when shipments averaged at least US$100,000 per reported unit, according to data compiled by Bloomberg.\n\nThat measure provides a possible indication of exports containing particularly expensive systems, although the averages may obscure the actual product mix.\n\nMalaysia has asked the US to list the companies importing Nvidia’s AI chips, saying it lacks the basic information needed to enforce Washington’s tighter restrictions.\n\n“We do not even know who is importing these chips,” Johari Abdul Ghani, Malaysia’s minister of investment, trade and industry, told the country’s parliament on Dec 1.\n\nThe Commerce Department’s new remote access restrictions could change which companies build and use data centres in South-east Asia without necessarily curtailing global demand for AI chips, Feldgoise said.\n\n“It’ll be very interesting to watch whether compute that otherwise would’ve gone to South-east Asia ends up in data centres elsewhere around the world,” he said. “There’s this insatiable demand, for example, in the United States for AI compute.” BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/asean/us-computer-exports-south-east-asia-surged-latest-chip-curbs"
+    },
+    {
+      "id": "2026-12-16-8bb5e3",
+      "title": "Broadcom posts record Q4 revenue driven by AI chip sales",
+      "summary": "Broadcom Inc, a U.S. technology company, reported Q4 fiscal 2026 revenue of US$ 35.4 billion which is a 97 percent increase since 2025, driven by strong sales in AI semiconductors amid rising demand for artificial intelligence infrastructure. AI semiconductor revenue rose 245 percent year-over-year (YoY) to US$ 22.3 billion, accounting for a significant share of […]",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "earnings",
+        "infrastructure"
+      ],
+      "published_at": "2026-12-15T08:44:18Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/broadcom-posts-record-q4-revenue-driven-by-ai-chip-sales/",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Broadcom"
+      ],
+      "title_zh": "Broadcom创纪录Q4营收，由AI芯片销售驱动",
+      "content": "Broadcom Inc, a U.S. technology company, reported Q4 fiscal 2026 revenue of US$ 35.4 billion which is a 97 percent increase since 2025, driven by strong sales in AI semiconductors amid rising demand for artificial intelligence infrastructure.\n\nAI semiconductor revenue rose 245 percent year-over-year (YoY) to US$ 22.3 billion, accounting for a significant share of the company’s quarterly revenue growth. The increase highlights the growing contribution of AI chip sales to Broadcom’s business according to a press release.\n\nBy November 1, 2026, Generally Accepted Accounting Principles (GAAP) operating income was US$ 19.4 billion, while non-GAAP operating income reached US$ 23.6 billion. GAAP diluted earnings per share (EPS) stood at US$ 3.22, compared with non-GAAP diluted EPS of US$ 3.91.\n\nHock Tan, President and CEO, Broadcom Inc, said, “The fundamentals of our AI business continue to be strong. In Q4, AI semiconductor revenue of US$ 22.3 billion increased 245 percent year-over-year. The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of US$ 26.0 billion.”\n\nAmie Thuener, CFO, Broadcom Inc, said, “Broadcom achieved record revenue and operating profit in Q4. Consolidated revenue grew 97 percent year-over-year to US$ 35.4 billion, and non-GAAP EPS grew 100 percent year-over-year to US$ 3.91. We expect Q1 2027 consolidated revenue of US$ 38.7 billion, an increase of 100 percent year-over-year, and we expect to maintain our non-GAAP operating margin at 66 percent.”\n\nBroadcom generated US$ 14.3 billion in operating cash flow and spent US$ 0.9 billion on capital expenditures, resulting in US$ 13.3 billion in free cash flow, equivalent to 38 percent of revenue. Cash and cash equivalents totalled US$ 28.6 billion Q4 2026, up from US$ 24 billion in Q3 2026. Broadcom expects revenue of US$ 38.7 billion in the first quarter of fiscal 2027, representing 100 percent growth from the same period a year earlier.\n\nThe company expects non-GAAP operating income to account for approximately 66 percent of first-quarter revenue and the guidance covers the quarter ending January 31, 2027. Broadcom’s board approved an 11 percent increase in its quarterly dividend to US$ 0.72 per share, payable on December 31 to shareholders of record as of December 21 while the company previously paid a dividend of US$ 0.65 per share on September 30.\n\nThe board also authorised US$ 20 billion in share repurchases through December 31, 2027. Repurchases may be conducted through open-market transactions, private purchases or transactions related to stock-based compensation. The timing and amount would depend on market conditions and other factors and that it was not obligated to repurchase a specific number of shares.",
+      "content_url": "https://w.media/broadcom-posts-record-q4-revenue-driven-by-ai-chip-sales/"
+    },
+    {
+      "id": "2026-12-16-24ab79",
+      "title": "How inadequate physical security planning could cost your data centre project dear in 2027",
+      "summary": "Poorly planned perimeter controls could make a data centre build unprofitable if retrofits are needed to satisfy regulators and tenants.",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "security",
+        "regulation",
+        "data-center",
+        "construction"
+      ],
+      "published_at": "2026-12-14T22:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "DataCenterNews Asia",
+          "url": "https://datacenternews.asia/story/how-inadequate-physical-security-planning-could-cost-your-data-centre-project-dear-in-2027",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "物理安全规划不足或将在2027年给数据中心项目带来高昂代价",
+      "content": "Tue, 15th Dec 2026 (Yesterday)\nIs entering the data centre market part of your growth strategy for 2027? For many local developers and builders, the answer is a resounding yes.\n\nIt could prove a timely move, given Australia is in the throes of a data centre construction boom. The last financial year saw the completion of projects totalling $6.4 billion, close to double the previous year's figure. Construction starts reached $18.2 billion over the same period and all signs suggest the trend has a long way to run yet.\n\nWith top tier tenants and skeleton AI start-ups alike seeking to scale their capacity and operations, developers are heeding the call. They're scouting for land, seeking to fast track the approval process and racing to turn the sod on projects that right now look like a better bet financially than the office towers, shopping centres and logistics facilities that were their chief focus in days of yore.\n\n### Understanding the complexities of critical infrastructure\n\nA data centre can be highly profitable, if the developer understands the brief and builds a fit-for-purpose facility that ticks all the right boxes for operators and their tenants.\n\nBut, unfortunately, pulling off a project successfully can be far from easy. There are pitfalls aplenty for new market entrants that don't get to grips with the sector's complexities and unique requirements during the earliest planning stages.\n\nCompliance with stringent legislation, in the form of the Security of Critical Infrastructure Act (2018), is chief among those requirements.\n\nIn force since 2018, this legislation regulates critical infrastructure across 11 industries, including data storage and processing. It specifies the legal obligations of the parties that own, operate and have direct interests in such assets. These obligations include maintaining a risk management program to identify and mitigate a broad range of threats, from cyber attacks to the security of on-site personnel.\n\nCritical infrastructure facilities are subject to regular government audits and are required to submit annual compliance reports detailing the protections they have in place.\n\n### Keeping the tenants satisfied\n\nData centre owners and operators don't only have to ensure their security stands up to official scrutiny. Very often, prospective tenants have security standards and protocols of their own. They may refuse to contemplate operating from premises where these can't be accommodated and require operators to sign stringent service level agreements specifying the security responses they'll enact in the event of an incident.\n\nThe Genetec 2027 State of Physical Security Report indicates that 90.9% of respondents place at least some importance on data centre location when selecting a vendor, while almost half (48.5%) consider location either a main selection critera or require an in-country data centre.\n\nDesign and fortify your data centre facility to the same standard as you would a warehouse or apartment complex and it likely won't make the grade.\n\nThat's because, in addition to the cameras, access control and staffed concierge or reception counter that come standard in many such developments, data centres need to have robust perimeter security measures in place. These typically include bollards, smart fences, cameras and intercom systems to make it difficult for trespassers and bad actors to gain access to precincts, carparks and facilities.\n\nIdeally, these perimeter systems should be integrated with the electronic security inside the building. Bringing the two together via a unified security platform can afford security personnel a bird's eye view of the entire precinct; making it easier for them to identify and respond to threats rapidly.\n\n### Seeking expert advice early\n\nGetting security signed off by regulators and tenants is easier if all the requisite elements are included in your original building design.\n\nHaving to install them retrospectively because they were overlooked or poorly specified can be a trickier proposition. Retro-fitting security infrastructure is often costly and complicated, as is building custom integrations because the hardware and solutions you've chosen aren't compatible.\n\nIn a worst-case scenario, unbudgeted variations and modifications can turn a potentially profitable project into a loss making one.\n\nThat's why it pays to take advice early on, from a reputable security consultant or firm that's familiar with the data centre market, and from security technology vendors that have a strong track record working with operators in this space.\n\nDrawing on their expertise during the risk assessment and design and construction phases of your project will help you deliver a highly secure facility that meets the needs of the market.\n\n### Making the most of the data centre opportunity\n\nEntering the data centre market is a smart strategy, for developers who know what's required and can deliver on those requirements. Working with security specialists who understand the unique needs of the sector will help ensure your success.",
+      "content_url": "https://datacenternews.asia/story/how-inadequate-physical-security-planning-could-cost-your-data-centre-project-dear-in-2027"
+    }
+  ]
+}

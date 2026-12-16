@@ -681,7 +681,7 @@
       "summary": "AWS has signed an MoU with Singapore's Economic Development Board for an additional 100 MW of data center capacity, marking a significant expansion of cloud infrastructure in the city-state. The allocation comes as Singapore carefully manages its limited energy resources while trying to maintain its position as a regional digital hub.",
       "why_it_matters": "This deal signals Singapore's calibrated reopening of its data center moratorium, prioritizing established hyperscalers with proven sustainability commitments over speculative developments. Local operators and smaller colocation providers may face stiffer competition for the remaining limited power allocations, while enterprise customers could benefit from expanded AWS service availability in the region.",
       "score": 90,
-      "heat": 4,
+      "heat": 5,
       "regions": [
         "southeast-asia"
       ],
@@ -713,6 +713,11 @@
           "name": "The Business Times — Data Centres topic",
           "url": "https://www.businesstimes.com.sg/singapore/edb-aws-ink-mou-proposed-100-mw-new-data-centre-capacity-singapore",
           "type": "html-list"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+          "type": "rss"
         }
       ],
       "companies": [
