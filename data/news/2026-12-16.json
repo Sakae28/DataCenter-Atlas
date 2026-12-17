@@ -3,10 +3,10 @@
   "generated_at": "2026-12-16T12:32:56Z",
   "hot": [
     "2026-12-16-1bc7a6",
+    "2026-12-16-7f2e76",
     "2026-12-16-e94958",
-    "2026-12-16-f65e5e",
-    "2026-12-16-23452a",
-    "2026-12-16-02dff6"
+    "2026-12-16-b0f1c3",
+    "2026-12-16-f65e5e"
   ],
   "stories": [
     {
@@ -76,111 +76,12 @@
       "content_url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/tsmc-s-265bn-bet-on-america"
     },
     {
-      "id": "2026-12-16-b0f1c3",
-      "title": "STMicroelectronics strikes multi-billion-dollar Amazon deal for AI data centre laser chips",
-      "summary": "European chipmaker STMicroelectronics said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business, entering a part of the AI data centre market where manufacturers are struggling to keep up with demand.",
-      "why_it_matters": "",
-      "score": 75,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "ai",
-        "hyperscale",
-        "supply chain"
-      ],
-      "published_at": "2026-12-16T07:32:27Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/829965",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "STMicroelectronics",
-        "Amazon"
-      ],
-      "title_zh": "STMicroelectronics与Amazon达成数十亿美元AI数据中心激光芯片协议",
-      "content": "(Dec 16): European chipmaker STMicroelectronics said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business, entering a part of the AI data centre market where manufacturers are struggling to keep up with demand.\n\nST also granted Amazon warrants to acquire a further 1.5% stake in the chipmaker for around US$555 million (RM2.3 billion).\n\nThe multi-year agreement with Amazon Web Services builds on a deal announced in February to supply Amazon with chips including silicon photonics and power semiconductors.\n\nWhen the February deal was announced, ST issued warrants for Amazon Web Services to buy its shares. The new warrants bring Amazon's potential holdings to the equivalent of 4.3% of ST's outstanding shares.\n\nIn a separate announcement on Wednesday, ST said it had agreed to acquire laser technology and manufacturing capacity from France's Almae Technologies for an undisclosed sum.\n\nST will use Almae's indium phosphide laser technology and invest more than US$250 million in the coming years at its plant in Tours, France, to produce hundreds of millions of lasers, Rémi El-Ouazzane, who heads the company's digital chips business, told Reuters in an interview.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/829965"
-    },
-    {
-      "id": "2026-12-16-23452a",
-      "title": "Firms linked to US-blacklisted Inspur shipped US$4b in servers to ByteDance, records show",
-      "summary": "Corporate records show that entities connected to Inspur Group, a Chinese server manufacturer blacklisted by the US in 2023, shipped at least $4 billion in computing equipment to ByteDance after the sanctions were imposed. The shipments continued despite Washington's tightening of advanced chip export restrictions aimed at curtailing China's AI development.",
-      "why_it_matters": "The scale of post-sanctions trade demonstrates systemic limitations in unilateral export controls when supply chains rely on component-level rather than system-level restrictions, and when enforcement depends on self-reporting by non-US logistics networks. ByteDance's AI training capabilities remain insulated from supply disruption, undermining a core objective of US technology policy.",
-      "score": 85,
-      "heat": 1,
-      "regions": [
-        "china"
-      ],
-      "topics": [
-        "chips",
-        "servers",
-        "regulation",
-        "supply chain"
-      ],
-      "published_at": "2026-12-16T07:19:25Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/829957",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Inspur",
-        "ByteDance"
-      ],
-      "title_zh": "记录显示，与美国黑名单上的Inspur有关联的公司向ByteDance运送了40亿美元服务器",
-      "summary_zh": "企业记录显示，与美国2023年列入黑名单的中国服务器制造商Inspur Group有关联的实体，在制裁实施后向ByteDance运送了至少40亿美元的计算设备。尽管华盛顿收紧了旨在遏制中国AI发展的先进芯片出口限制，这些货运仍在继续。",
-      "why_zh": "制裁后贸易的规模表明，当供应链依赖零部件层面而非系统层面的限制，且执法依赖于非美国物流网络的自我报告时，单边出口管制存在系统性局限。ByteDance的AI训练能力未受供应中断影响，这削弱了美国技术政策的核心目标。",
-      "content": "(Dec 16): Companies linked to Chinese server maker Inspur Group shipped at least US$4 billion (RM16.7 billion) of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of advanced chips, shipment data showed.\n\nThe companies supplied about 40% of the US$11 billion in servers imported by TikTok owner ByteDance into Southeast Asia since Washington began restricting advanced chip exports to China in 2022, a *Reuters* analysis of shipping records found. Most shipments took place in 2024 and 2025.\n\nThe findings reveal how Inspur's broader network of affiliates and companies with ownership ties continued supplying advanced computing equipment to Chinese customers, exposing what analysts said could be gaps in Washington's efforts to curb China's access to sensitive American technology.\n\nSingapore-based cloud firm Megaspeed, which is under US investigation over allegations that it had diverted restricted Nvidia chips to China, also received servers from Inspur-linked company Aivres Systems, *Reuters* previously reported. Megaspeed has said it conducted \"legitimate and lawful business,\" and would cooperate with US authorities.\n\nWashington blacklisted Inspur, one of China's largest server makers, in 2023 to restrict its access to US technology over concerns about its role in China's military modernisation.\n\nThe blacklisting did not automatically cover Inspur's affiliates, some of which continued supplying high-value servers and advertising equipment fitted with restricted Nvidia chips.\n\nUS export licence approvals for companies linked to blacklisted entities could face scrutiny when Commerce Secretary Howard Lutnick testifies on Thursday, amid Nvidia's disclosures of weaknesses in its compliance with US rules.\n\nByteDance's purchases included servers containing Nvidia chips subject to US export licensing requirements, as well as systems designed to house the US chipmaker's products priced at levels consistent with AI-training equipment.\n\nUnlike earlier records, most high-value shipments after Washington tightened export controls in 2023 omitted chip details, obscuring the technology being shipped. The expanded restrictions sought partly to prevent Chinese firms from accessing advanced US technology through overseas subsidiaries.\n\n\"These trade patterns, particularly in combination, should raise red flags for BIS,\" said Jacob Feldgoise, senior analyst at the Washington-based Center for Security and Emerging Technology, referring to the Bureau of Industry and Security, the US Commerce Department agency responsible for enforcing export controls.\n\nHe said, \"Flagging servers with a declared value above a threshold, perhaps US$150,000 per unit, could help identify shipments that warrant additional review.\"\n\nByteDance operates data centres in Malaysia and Indonesia that support services including TikTok and e-commerce.\n\n\"ByteDance complies with applicable laws and regulations where we operate, including relevant export control requirements that govern our activities,\" the company told Reuters.\n\n\"As these requirements continue to evolve, we update our procurement and supplier engagement practices to remain in compliance,\" it added.\n\nByteDance declined to identify the chips used in specific server models it imported.\n\nThe US Department of Commerce, BIS and Inspur did not respond to requests for comment.\n\nInspur used a network of trading companies, often bearing its name, to export servers to Southeast Asia. These accounted for the largest share of shipments by value to ByteDance and typically supplied Inspur-branded servers.\n\nOne such company, Aivres Systems, has ownership ties to Inspur and operated as Inspur Systems before the Chinese firm's blacklisting in 2023.\n\nShipment records show Aivres continued using the Inspur Systems name in January 2024, when it shipped dozens of servers containing unidentified chips to ByteDance in Malaysia, each valued at about US$235,000.\n\nNvidia lists Aivres as a partner. An Nvidia spokesperson said in November the chipmaker was completing its due diligence on Aivres and did not plan to sell to it. Aivres did not respond to requests for comment.\n\nServer prices depend on several factors, including the number and type of chips they contain. However, by comparison, servers imported by ByteDance subsidiaries that explicitly listed unrestricted chips were generally priced at around US$15,000 each, although some cost as much as US$90,000, the records showed.\n\nAnother supplier, Maginfra, shares ownership and research links with Inspur Group. Both are controlled by China's Shandong province, and a *Reuters* review found that 24 of the 26 inventors listed in Maginfra's Chinese patent applications had previously appeared on Inspur filings.\n\nEstablished in February 2025, Maginfra shipped tens of thousands of servers worth about US$1.7 billion to ByteDance subsidiaries in Indonesia and Malaysia. Some servers had declared values as low as US$13,000, while most of the higher-value servers did not identify chips and were priced between US$134,000 and nearly US$250,000 apiece, with some costing more.\n\n\"Omitting chip specifications data should be seen as an attempt at obfuscation, which is a red flag,\" said Gregory Allen, an AI and defence technology expert who leads analysis firm Decision Tree Research.\n\nMaginfra did not respond to requests for comment.\n\nSingapore-based Kaytus Systems, formerly known as Inspur Electronic Information Singapore, shipped nearly US$250 million worth of servers to ByteDance subsidiaries between December 2023 and November 2025, including Inspur-branded equipment.\n\nCorporate filings identify Kaytus' ultimate holding company as IEIT Systems, another US-blacklisted company controlled by Inspur Group.\n\nIn May 2025, Kaytus shipped 400 servers containing Nvidia H20 chips to ByteDance in Indonesia, a month after Washington imposed export licensing requirements on the chips, which were designed specifically for the Chinese market.\n\nThe restriction sought to prevent the chips from being used in Chinese supercomputers, according to an Nvidia filing, which did not clarify whether suppliers could resell chips acquired before the curbs took effect.\n\nKaytus Systems and IEIT Systems did not respond to requests for comment.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/829957"
-    },
-    {
-      "id": "2026-12-16-9ed2db",
-      "title": "Nvidia plunges 50% from high as Huang scrutiny lingers",
-      "summary": "The drama surrounding Nvidia Corp sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of chief executive officer Jensen Huang.",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "ai",
-        "investment"
-      ],
-      "published_at": "2026-12-16T03:52:59Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/829923",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NVIDIA"
-      ],
-      "title_zh": "Nvidia股价从历史高点暴跌50%，因对Huang的审查持续",
-      "content": "(Dec 16): The drama surrounding Nvidia Corp sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of chief executive officer Jensen Huang.\n\nThe shares closed down 3.6% to US$119.18, falling from a high of US$239.24 reached on Oct 6. The stock held its losses of about 1% in post-market trading after *The New York Times* reported that Jensen Huang had admitted during a closed-door congressional hearing last week to having sexual relations with more foreign nationals than he had previously acknowledged.\n\nThe selling has the company, which was up until recently the biggest in the world, valued at US$2.86 trillion (RM11.95 trillion), its lowest market capitalisation since May 2025. The rout has erased about US$2.9 trillion in market valuation. Meanwhile, a measure of 30-day realised volatility in Nvidia’s stock is the highest it has been at any time in the last 20 years, aside from the Covid pandemic in 2020 and the global financial crisis in 2008, according to data compiled by *Bloomberg*.\n\nThe swings are happening as the leading artificial intelligence (AI) chipmaker continues to be rocked by revelations about its CEO’s extramarital affairs, including one with a suspected Chinese spy. Nvidia temporarily ousted Huang last month before US President Donald Trump pressured the board to reinstate him 11 days later.\n\n“The more questions you have, the more volatility there’s likely to be,” said Cyrus Amini, the chief investment officer of Hyphen Wealth Management. “And we have a lot of questions right now.”\n\nThe dynamic was on display on Monday, when the stock jumped 1.7% in the first half-hour of trading before quickly reversing direction and turning lower. It ended the session down 3.1% at US$123.62, surrendering the entire 31% gain Nvidia posted on Nov 23 in the euphoria after the company gave Huang his job back.\n\nStockholders are confronting a growing number of risks, from regulatory investigations, to scrutiny from lawmakers, to rising competition from rival chipmakers who see an opportunity with the company in a weakened state.\n\n“You have policy implications, regulatory implications, and all that is before you get to the competitive dynamics that are becoming increasingly important,” Amini said. “All of that makes forward projections much more fragile than they were not that long ago.”\n\nSince Huang’s return, US lawmakers have questioned his personal conduct, with a focus on national security as Nvidia’s chips have ended up in Chinese data centres. Lawmakers from both parties have spent hours grilling Huang and general counsel Tim Teter on Capitol Hill over Nvidia’s compliance with US export restrictions this month.\n\nRevelations from those hearings were a factor in Nvidia’s decision to delay its 10-Q filing last week, which spooked investors further. Nvidia eventually filed the report on Dec 9, disclosing weaknesses in internal controls and potential “material” fines tied to a single unidentified customer. The company also said Huang and former sales chief Jay Puri are subjects of independent investigations that began last month.\n\nNvidia’s sell-off has raised more questions about the decision to reinstate Huang despite his violations of corporate policies. In particular, some market watchers are wondering if his actions risk affecting the company’s finances and operations as US lawmakers pledge to keep investigating.\n\n“We don’t know the depths of what we’re talking about,” said Peter Andersen, the chief investment officer of Andersen Capital Management, which is short Nvidia shares. “Each probe has contributed to the sense of a rolling disclosure. That kind of situation always trends to the negative. Any new news we get doesn’t improve Nvidia’s position, it weakens Nvidia’s story.”\n\nStill, investors are finding a reason to buy Nvidia shares: They are incredibly cheap. The stock is trading at less eight times earnings expected over the next 12 months, its lowest valuation multiple since at least 2008.\n\nPart of the calculation to stick with Nvidia shares is based on the assumption that the fundamental backdrop remains strong. The company’s revenues are expected to rise 73% in its next fiscal year, which ends on Jan 31, 2028, while profits are projected to jump 61%. And Wall Street analysts have raised their estimates for both over the past month.\n\n“There are likely to be more ugly headlines going forward, but at some point the headlines will go away, and the demand is still going to be there,” said Tim Ghriskey, a senior portfolio strategist at Ingalls & Snyder, which owns Nvidia shares.\n\n“Who knows what’s going to happen over the short term, and to a certain extent short-term valuation metrics go out the window with things so volatile and uncertain,” Ghriskey said. “That said, right now it seems too cheap to sell.”\n\n*Read also: Nvidia CEO admitted sex with more foreign women — New York Times Trump warns against pushing Jensen Huang’s chip genius to China*\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/829923"
-    },
-    {
       "id": "2026-12-16-7f2e76",
       "title": "China says Trump vowed to 'cooperate' on chips during Xi dinner",
       "summary": "The US president says America is willing to export more chips to China, according to a Chinese readout",
       "why_it_matters": "",
       "score": 75,
-      "heat": 1,
+      "heat": 2,
       "regions": [
         "china",
         "global"
@@ -197,6 +98,11 @@
         {
           "name": "The Business Times",
           "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner",
+          "type": "rss"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says",
           "type": "rss"
         }
       ],
@@ -274,6 +180,83 @@
       "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/neuralwatt-launches-power-software-to-raise-ai-inference-capacity/136781930"
     },
     {
+      "id": "2026-12-16-b0f1c3",
+      "title": "STMicroelectronics strikes multi-billion-dollar Amazon deal for AI data centre laser chips",
+      "summary": "European chipmaker STMicroelectronics said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business, entering a part of the AI data centre market where manufacturers are struggling to keep up with demand.",
+      "why_it_matters": "",
+      "score": 75,
+      "heat": 2,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "hyperscale",
+        "supply chain"
+      ],
+      "published_at": "2026-12-16T07:32:27Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829965",
+          "type": "html-list"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "STMicroelectronics",
+        "Amazon",
+        "Almae Technologies",
+        "AWS"
+      ],
+      "title_zh": "STMicroelectronics与Amazon达成数十亿美元AI数据中心激光芯片协议",
+      "content": "(Dec 16): European chipmaker STMicroelectronics said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business, entering a part of the AI data centre market where manufacturers are struggling to keep up with demand.\n\nST also granted Amazon warrants to acquire a further 1.5% stake in the chipmaker for around US$555 million (RM2.3 billion).\n\nThe multi-year agreement with Amazon Web Services builds on a deal announced in February to supply Amazon with chips including silicon photonics and power semiconductors.\n\nWhen the February deal was announced, ST issued warrants for Amazon Web Services to buy its shares. The new warrants bring Amazon's potential holdings to the equivalent of 4.3% of ST's outstanding shares.\n\nIn a separate announcement on Wednesday, ST said it had agreed to acquire laser technology and manufacturing capacity from France's Almae Technologies for an undisclosed sum.\n\nST will use Almae's indium phosphide laser technology and invest more than US$250 million in the coming years at its plant in Tours, France, to produce hundreds of millions of lasers, Rémi El-Ouazzane, who heads the company's digital chips business, told Reuters in an interview.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829965",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-16-23452a",
+      "title": "Firms linked to US-blacklisted Inspur shipped US$4b in servers to ByteDance, records show",
+      "summary": "Corporate records show that entities connected to Inspur Group, a Chinese server manufacturer blacklisted by the US in 2023, shipped at least $4 billion in computing equipment to ByteDance after the sanctions were imposed. The shipments continued despite Washington's tightening of advanced chip export restrictions aimed at curtailing China's AI development.",
+      "why_it_matters": "The scale of post-sanctions trade demonstrates systemic limitations in unilateral export controls when supply chains rely on component-level rather than system-level restrictions, and when enforcement depends on self-reporting by non-US logistics networks. ByteDance's AI training capabilities remain insulated from supply disruption, undermining a core objective of US technology policy.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "chips",
+        "servers",
+        "regulation",
+        "supply chain"
+      ],
+      "published_at": "2026-12-16T07:19:25Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829957",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Inspur",
+        "ByteDance"
+      ],
+      "title_zh": "记录显示，与美国黑名单上的Inspur有关联的公司向ByteDance运送了40亿美元服务器",
+      "summary_zh": "企业记录显示，与美国2023年列入黑名单的中国服务器制造商Inspur Group有关联的实体，在制裁实施后向ByteDance运送了至少40亿美元的计算设备。尽管华盛顿收紧了旨在遏制中国AI发展的先进芯片出口限制，这些货运仍在继续。",
+      "why_zh": "制裁后贸易的规模表明，当供应链依赖零部件层面而非系统层面的限制，且执法依赖于非美国物流网络的自我报告时，单边出口管制存在系统性局限。ByteDance的AI训练能力未受供应中断影响，这削弱了美国技术政策的核心目标。",
+      "content": "(Dec 16): Companies linked to Chinese server maker Inspur Group shipped at least US$4 billion (RM16.7 billion) of computing technology to Chinese AI developer ByteDance after Washington blacklisted Inspur and tightened restrictions on exports of advanced chips, shipment data showed.\n\nThe companies supplied about 40% of the US$11 billion in servers imported by TikTok owner ByteDance into Southeast Asia since Washington began restricting advanced chip exports to China in 2022, a *Reuters* analysis of shipping records found. Most shipments took place in 2024 and 2025.\n\nThe findings reveal how Inspur's broader network of affiliates and companies with ownership ties continued supplying advanced computing equipment to Chinese customers, exposing what analysts said could be gaps in Washington's efforts to curb China's access to sensitive American technology.\n\nSingapore-based cloud firm Megaspeed, which is under US investigation over allegations that it had diverted restricted Nvidia chips to China, also received servers from Inspur-linked company Aivres Systems, *Reuters* previously reported. Megaspeed has said it conducted \"legitimate and lawful business,\" and would cooperate with US authorities.\n\nWashington blacklisted Inspur, one of China's largest server makers, in 2023 to restrict its access to US technology over concerns about its role in China's military modernisation.\n\nThe blacklisting did not automatically cover Inspur's affiliates, some of which continued supplying high-value servers and advertising equipment fitted with restricted Nvidia chips.\n\nUS export licence approvals for companies linked to blacklisted entities could face scrutiny when Commerce Secretary Howard Lutnick testifies on Thursday, amid Nvidia's disclosures of weaknesses in its compliance with US rules.\n\nByteDance's purchases included servers containing Nvidia chips subject to US export licensing requirements, as well as systems designed to house the US chipmaker's products priced at levels consistent with AI-training equipment.\n\nUnlike earlier records, most high-value shipments after Washington tightened export controls in 2023 omitted chip details, obscuring the technology being shipped. The expanded restrictions sought partly to prevent Chinese firms from accessing advanced US technology through overseas subsidiaries.\n\n\"These trade patterns, particularly in combination, should raise red flags for BIS,\" said Jacob Feldgoise, senior analyst at the Washington-based Center for Security and Emerging Technology, referring to the Bureau of Industry and Security, the US Commerce Department agency responsible for enforcing export controls.\n\nHe said, \"Flagging servers with a declared value above a threshold, perhaps US$150,000 per unit, could help identify shipments that warrant additional review.\"\n\nByteDance operates data centres in Malaysia and Indonesia that support services including TikTok and e-commerce.\n\n\"ByteDance complies with applicable laws and regulations where we operate, including relevant export control requirements that govern our activities,\" the company told Reuters.\n\n\"As these requirements continue to evolve, we update our procurement and supplier engagement practices to remain in compliance,\" it added.\n\nByteDance declined to identify the chips used in specific server models it imported.\n\nThe US Department of Commerce, BIS and Inspur did not respond to requests for comment.\n\nInspur used a network of trading companies, often bearing its name, to export servers to Southeast Asia. These accounted for the largest share of shipments by value to ByteDance and typically supplied Inspur-branded servers.\n\nOne such company, Aivres Systems, has ownership ties to Inspur and operated as Inspur Systems before the Chinese firm's blacklisting in 2023.\n\nShipment records show Aivres continued using the Inspur Systems name in January 2024, when it shipped dozens of servers containing unidentified chips to ByteDance in Malaysia, each valued at about US$235,000.\n\nNvidia lists Aivres as a partner. An Nvidia spokesperson said in November the chipmaker was completing its due diligence on Aivres and did not plan to sell to it. Aivres did not respond to requests for comment.\n\nServer prices depend on several factors, including the number and type of chips they contain. However, by comparison, servers imported by ByteDance subsidiaries that explicitly listed unrestricted chips were generally priced at around US$15,000 each, although some cost as much as US$90,000, the records showed.\n\nAnother supplier, Maginfra, shares ownership and research links with Inspur Group. Both are controlled by China's Shandong province, and a *Reuters* review found that 24 of the 26 inventors listed in Maginfra's Chinese patent applications had previously appeared on Inspur filings.\n\nEstablished in February 2025, Maginfra shipped tens of thousands of servers worth about US$1.7 billion to ByteDance subsidiaries in Indonesia and Malaysia. Some servers had declared values as low as US$13,000, while most of the higher-value servers did not identify chips and were priced between US$134,000 and nearly US$250,000 apiece, with some costing more.\n\n\"Omitting chip specifications data should be seen as an attempt at obfuscation, which is a red flag,\" said Gregory Allen, an AI and defence technology expert who leads analysis firm Decision Tree Research.\n\nMaginfra did not respond to requests for comment.\n\nSingapore-based Kaytus Systems, formerly known as Inspur Electronic Information Singapore, shipped nearly US$250 million worth of servers to ByteDance subsidiaries between December 2023 and November 2025, including Inspur-branded equipment.\n\nCorporate filings identify Kaytus' ultimate holding company as IEIT Systems, another US-blacklisted company controlled by Inspur Group.\n\nIn May 2025, Kaytus shipped 400 servers containing Nvidia H20 chips to ByteDance in Indonesia, a month after Washington imposed export licensing requirements on the chips, which were designed specifically for the Chinese market.\n\nThe restriction sought to prevent the chips from being used in Chinese supercomputers, according to an Nvidia filing, which did not clarify whether suppliers could resell chips acquired before the curbs took effect.\n\nKaytus Systems and IEIT Systems did not respond to requests for comment.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829957",
+      "published_precision": "day"
+    },
+    {
       "id": "2026-12-16-e3529d",
       "title": "CTS Group opens Singapore office for Southeast Asia",
       "summary": "The move comes as demand for data-centre capacity grows in Southeast Asia, with Singapore tightening rules on security, resilience and energy efficiency.",
@@ -341,6 +324,37 @@
       "why_zh": "将自己定位为中国AI基础设施投资中立枢纽的东南亚市场——特别是马来西亚和印尼——面临资产搁浅风险和估值重估，因为可寻址客户群正在收缩。对投机性数据中心开发有集中敞口的区域贷款机构可能需要为困境项目计提拨备。",
       "content": "New US chip curbs are hurting the AI-driven expansion developers and lenders had been counting on\n\n\\[SINGAPORE\\] Bankers who reaped the most from South-east Asia’s data centre boom are beginning to fret about a slowdown in deals and smaller bonuses, after US chip curbs upended one of their most lucrative pipelines.\n\nSingaporean banks in particular have become go-to lenders for data centres in their backyard.\n\nSince 2023, the nation’s three major banks – DBS, UOB and OCBC – have led the most syndicated loans to data centre-related firms, according to data compiled by Bloomberg.\n\nThey also helped arrange some of the largest financings for companies with Chinese clients such as ByteDance, Alibaba and Tencent.\n\nBut that was before the Trump administration imposed new restrictions in November that make it harder to import advanced chips from the US and sell computing power to Chinese firms – hurting the artificial intelligence-driven expansion developers and lenders had been counting on.\n\nSingapore banks’ loan growth will likely slow to the mid-single digits in fiscal-year 2027, according to CreditSights analysts, after reporting higher-than-expected increases of between 6 to 14 per cent in the first nine months of 2026.\n\nBankers at multiple lenders in Asia said they expect uncertainties around the US curbs, and broader volatility in AI-related assets, will make it more challenging to bring in deals in 2027 and meet performance metrics tied to their bonuses.\n\nHowever, firms could adjust their targets to take the new climate into account, two of them said.\n\nOne Singaporean bank drew up preliminary 2027 revenue goals several months ago, assuming interest rates would hold and the Iran War would end, according to a person familiar with the plans.\n\nNeither has happened, and nothing obvious has emerged to replace the AI-related deal flow, leaving executives worried those targets are already out of reach.\n\nAt another Singaporean lender, a year-end review showed that a large proportion of loan fees came from data centre deals, sparking discussion about how the potential loss of such transactions would impact future bonuses, according to a separate person familiar.\n\nData centres were supposed to be just the beginning, the person said, with more banks moving into riskier chip loans.\n\nA DBS spokesperson said the bank “predominantly supports conventional cloud capacity” and does not anticipate any significant impact on upcoming deals.\n\nUOB said the bank’s data centre loans make up less than 2 per cent of its total book and mostly involve Western customers.\n\nUOB had estimated mid-single-digit loan growth for 2027 before the US curbs. An OCBC representative said the “vast majority of our data centre exposure is to US hyperscalers”.\n\nSouth-east Asian lenders provided about a third of the roughly US$48 billion in syndicated loans for the region’s data centres since 2023, according to Natixis.\n\nNow, deals tied to advanced chips have stalled, global banks are reviewing existing clients, and some lenders are finding it harder to sell down exposure.\n\nThe biggest risk would be if lenders have to absorb losses while data centres sit empty, said Alicia Garcia-Herrero, chief economist for Asia Pacific and Middle East at Natixis.\n\nSystemic risk is likely limited, she said, but bankers will feel the loss of deals and fees, with the “very high contribution from data centres unlikely to be fully replaced in the near term”.\n\n## Chinese customers\n\nSince 2022, there has been seemingly endless demand for data centres.\n\nChinese tech firms were expanding overseas and seeking remote access to cutting-edge chips, while US companies more recently turned to Asia as a hedge against backlash at home.\n\nJoshua Robinson, a veteran data centre investment adviser who now works at Colliers International Group, recalled a week about three years ago when “pretty much every private equity firm” asked him to come to Singapore.\n\nMultiple tenders to rent space in their data centres had come from a single customer, ByteDance, and they wanted to evaluate the risk of relying so heavily on one tenant, he said.\n\nData centre operators and neoclouds rarely disclose their customers publicly. But lenders often require that information to decide whether to fund them.\n\nBloomberg’s reporting on loans in Asia showed that Asian and European banks were involved in the largest number of data centre and chip deals involving Chinese clients.\n\nOverall, a third or more of data centre capacity across Singapore, Malaysia, Indonesia and Thailand could be linked to Chinese customers, according to estimates from Natixis.\n\nUS banks were less active than global peers, with JPMorgan Chase and Citigroup the only known lenders that funded a data centre operator with Chinese offtakers.\n\nGoldman Sachs Group helped arrange financing for an Australian neocloud that plans to sell some compute to Tencent’s music platform, according to people familiar with the deal. Goldman declined to comment.\n\n## Sweet deals\n\nThe rise of AI came as Asia’s syndicated loan market hit a 16-year low, and data centres quickly became one of the few sources of big-ticket deals.\n\nArranging banks could more easily hit lending targets by putting over US$100 million into multibillion-dollar syndicated debt deals, at juicy margins of 200 to 300 basis points over benchmark rates.\n\nThe boom reshaped loan teams. Jordan Wong, a recruiter at Selby Jennings, said that by the end of 2025 half of the requests he received from banks were for candidates with data centre expertise.\n\nAt one lender’s Singapore office, four bankers from the leveraged and acquisition finance team received pay bumps of at least 20 per cent when they shifted work to data centre deals, he said.\n\nAs lenders got comfortable, loan terms got looser, especially for borrowers with strong sponsors and contracted revenue from top-rated hyperscalers, according to bankers.\n\nSome loans, including for data centre operators backed by Blackstone and KKR, did not even require borrowers to regularly submit proof that they were hitting certain financial targets, people familiar said.\n\nSome bankers that worked on such deals privately called the loose covenants “crazy”, and an infringement of “Project Finance 101”. But they became the price of admission, since any lender that backed out was easily replaced.\n\n## In limbo\n\nAs bankers wait to see how strongly the new US regulations will be enforced, the dealmaking chill has spread. Negotiations with neoclouds that only have US clients and companies outside the four most-impacted South-east Asian countries have also stalled.\n\nStill, some bankers are optimistic that the damage will not be that bad.\n\nThe new rule targets advanced AI chips, which are not typically required for conventional uses such as data storage, transaction processing and standard cloud services.\n\nSuch traditional computing made up more than 90 per cent of Southeast Asia’s data centre demand in 2023 and will still account for the majority in 2030, according to BCG estimates. Plus, any capacity Chinese tenants give up could potentially be taken up by US hyperscalers.\n\nBut the days of loose covenants and sponsors holding significant power over banks desperate for deals are over, market participants said.\n\nLenders’ funding costs are going up, and when the dust settles, loans will likely be more expensive and have more demanding terms, while banks will be more selective.\n\nWong from Selby Jennings said requests from banks looking for data centre specialists have died down. Instead, he said, lenders “want us to search for those with a diverse range of networks, to originate as many deals as possible, no matter the sector”. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
       "content_url": "https://www.businesstimes.com.sg/international/asean/bankers-who-rode-south-east-asia-data-centre-boom-brace-sharp-slowdown"
+    },
+    {
+      "id": "2026-12-16-9ed2db",
+      "title": "Nvidia plunges 50% from high as Huang scrutiny lingers",
+      "summary": "The drama surrounding Nvidia Corp sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of chief executive officer Jensen Huang.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "investment"
+      ],
+      "published_at": "2026-12-16T03:52:59Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/829923",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "Nvidia股价从历史高点暴跌50%，因对Huang的审查持续",
+      "content": "(Dec 16): The drama surrounding Nvidia Corp sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of chief executive officer Jensen Huang.\n\nThe shares closed down 3.6% to US$119.18, falling from a high of US$239.24 reached on Oct 6. The stock held its losses of about 1% in post-market trading after *The New York Times* reported that Jensen Huang had admitted during a closed-door congressional hearing last week to having sexual relations with more foreign nationals than he had previously acknowledged.\n\nThe selling has the company, which was up until recently the biggest in the world, valued at US$2.86 trillion (RM11.95 trillion), its lowest market capitalisation since May 2025. The rout has erased about US$2.9 trillion in market valuation. Meanwhile, a measure of 30-day realised volatility in Nvidia’s stock is the highest it has been at any time in the last 20 years, aside from the Covid pandemic in 2020 and the global financial crisis in 2008, according to data compiled by *Bloomberg*.\n\nThe swings are happening as the leading artificial intelligence (AI) chipmaker continues to be rocked by revelations about its CEO’s extramarital affairs, including one with a suspected Chinese spy. Nvidia temporarily ousted Huang last month before US President Donald Trump pressured the board to reinstate him 11 days later.\n\n“The more questions you have, the more volatility there’s likely to be,” said Cyrus Amini, the chief investment officer of Hyphen Wealth Management. “And we have a lot of questions right now.”\n\nThe dynamic was on display on Monday, when the stock jumped 1.7% in the first half-hour of trading before quickly reversing direction and turning lower. It ended the session down 3.1% at US$123.62, surrendering the entire 31% gain Nvidia posted on Nov 23 in the euphoria after the company gave Huang his job back.\n\nStockholders are confronting a growing number of risks, from regulatory investigations, to scrutiny from lawmakers, to rising competition from rival chipmakers who see an opportunity with the company in a weakened state.\n\n“You have policy implications, regulatory implications, and all that is before you get to the competitive dynamics that are becoming increasingly important,” Amini said. “All of that makes forward projections much more fragile than they were not that long ago.”\n\nSince Huang’s return, US lawmakers have questioned his personal conduct, with a focus on national security as Nvidia’s chips have ended up in Chinese data centres. Lawmakers from both parties have spent hours grilling Huang and general counsel Tim Teter on Capitol Hill over Nvidia’s compliance with US export restrictions this month.\n\nRevelations from those hearings were a factor in Nvidia’s decision to delay its 10-Q filing last week, which spooked investors further. Nvidia eventually filed the report on Dec 9, disclosing weaknesses in internal controls and potential “material” fines tied to a single unidentified customer. The company also said Huang and former sales chief Jay Puri are subjects of independent investigations that began last month.\n\nNvidia’s sell-off has raised more questions about the decision to reinstate Huang despite his violations of corporate policies. In particular, some market watchers are wondering if his actions risk affecting the company’s finances and operations as US lawmakers pledge to keep investigating.\n\n“We don’t know the depths of what we’re talking about,” said Peter Andersen, the chief investment officer of Andersen Capital Management, which is short Nvidia shares. “Each probe has contributed to the sense of a rolling disclosure. That kind of situation always trends to the negative. Any new news we get doesn’t improve Nvidia’s position, it weakens Nvidia’s story.”\n\nStill, investors are finding a reason to buy Nvidia shares: They are incredibly cheap. The stock is trading at less eight times earnings expected over the next 12 months, its lowest valuation multiple since at least 2008.\n\nPart of the calculation to stick with Nvidia shares is based on the assumption that the fundamental backdrop remains strong. The company’s revenues are expected to rise 73% in its next fiscal year, which ends on Jan 31, 2028, while profits are projected to jump 61%. And Wall Street analysts have raised their estimates for both over the past month.\n\n“There are likely to be more ugly headlines going forward, but at some point the headlines will go away, and the demand is still going to be there,” said Tim Ghriskey, a senior portfolio strategist at Ingalls & Snyder, which owns Nvidia shares.\n\n“Who knows what’s going to happen over the short term, and to a certain extent short-term valuation metrics go out the window with things so volatile and uncertain,” Ghriskey said. “That said, right now it seems too cheap to sell.”\n\n*Read also: Nvidia CEO admitted sex with more foreign women — New York Times Trump warns against pushing Jensen Huang’s chip genius to China*\n\n*Uploaded by Tham Yek Lee*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/829923"
     },
     {
       "id": "2026-12-16-6ab974",

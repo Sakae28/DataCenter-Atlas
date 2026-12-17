@@ -106589,7 +106589,89 @@
       "last_updated": "2026-12-15",
       "seed": false,
       "capacity_note": "up to 1GW of firm generation capacity"
+    },
+    {
+      "id": "airtrunk-victoria-mel3-campus",
+      "name": "MEL3 Campus",
+      "operator": "AirTrunk",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Victoria",
+      "capacity_mw": null,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": "650MW proposed renewable energy and battery storage projects; energy matching for expansion",
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-17",
+          "story_id": "2026-12-17-872407"
+        }
+      ],
+      "story_ids": [
+        "2026-12-17-872407"
+      ],
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "seed": false
+    },
+    {
+      "id": "new-relic-first-australian-data-centre",
+      "name": "First Australian Data Centre",
+      "operator": "New Relic",
+      "region": "australia",
+      "country": "Australia",
+      "city": "",
+      "capacity_mw": null,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": null,
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": "2027",
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-17",
+          "story_id": "2026-12-17-104ba7"
+        }
+      ],
+      "story_ids": [
+        "2026-12-17-104ba7"
+      ],
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "seed": false
     }
   ],
-  "updated_at": "2026-12-15T20:32:24Z"
+  "updated_at": "2026-12-17T07:33:21Z"
 }

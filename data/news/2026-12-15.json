@@ -2,8 +2,8 @@
   "date": "2026-12-15",
   "generated_at": "2026-12-15T20:25:28Z",
   "hot": [
-    "2026-12-15-136234",
     "2026-12-15-984884",
+    "2026-12-15-136234",
     "2026-12-15-23327a",
     "2026-12-15-1f51f5",
     "2026-12-15-b4177d"
@@ -85,7 +85,8 @@
       ],
       "title_zh": "Oracle替换与中国关联的云交易，收入增长38%",
       "content": "PALO ALTO, California -- Oracle said on Monday it had secured enough new cloud contracts to replace those removed from its backlog after U.S. restrictions limited Chinese companies' access to advanced AI chips via overseas data centers.\n\nThe announcement came as the cloud computing giant reported strong quarterly revenue growth driven by demand for AI computing power, even as its contracted backlog declined sequentially and data center spending continued to weigh on cash flow.\n\nFor the three months ended Nov. 30, Oracle reported revenue of $22.1 billion, up 38% from a year earlier and nearly $1 billion above guidance.\n\nCloud revenue rose 80% to $14.3 billion, while cloud infrastructure revenue, which includes renting computing power to AI customers, surged 146% to $10 billion.\n\nOracle shares rose more than 1% in extended trading on Monday.\n\nOracle's remaining performance obligations (RPO), a measure of contracted future revenue, stood at $638 billion, up $115 billion from a year earlier but down $26 billion from the previous quarter.\n\nChief Financial Officer Hilary Maxson attributed the sequential decline to the \"removal of certain contracts\" following a Nov. 19 U.S. Commerce Department rule restricting Chinese companies' access to advanced AI chips through overseas data centers.\n\nThe Financial Times reported in November that Oracle had terminated a $7 billion contract with Tencent involving data centers in Southeast Asia.\n\nMaxson said Oracle had replaced most of the lost contract value during the quarter ended Nov. 30 and had signed enough additional deals since then to fully offset the removed contracts.\n\nThose newer agreements were not reflected in the quarter-end backlog because they were signed \"after the quarter has closed, so that wouldn't be reflected in those \\[Nov. 30 quarter\\] RPO numbers yet,\" Maxson said.\n\nDespite growing opposition to data center developments, Oracle said demand for AI computing capacity remained strong and projected continued revenue growth in the coming quarter.\n\nFor the December-to-February quarter, the company expects total revenue to grow in the range of 38% to 42% in constant currency, with cloud revenue rising 77% to 83%.\n\nOracle has faced local opposition, permitting delays and regulatory scrutiny over Project Jupiter, its massive AI data center campus in New Mexico.\n\nThe rapid AI infrastructure expansion is also pressuring Oracle's finances. Free cash flow was negative $24.4 billion in the three months ended Nov. 30, as capital expenditures surged to $30.8 billion from $12 billion a year earlier.",
-      "content_url": "https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38"
+      "content_url": "https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-15-91fd12",
@@ -275,7 +276,9 @@
       ],
       "companies": [
         "Bridge Data Centres",
-        "ITOCHU"
+        "ITOCHU",
+        "BDC",
+        "ITOCHU Corporation"
       ],
       "title_zh": "Bridge Data Centres与ITOCHU合作开发日本数据中心",
       "summary_zh": "Bridge Data Centres 已与 ITOCHU Corporation 正式签署谅解备忘录，共同在日本 pursue data center development 和投资机会。BDC 在十年区域扩张后，其 APAC 组合于2026年突破了 1 GW capacity。",
@@ -366,7 +369,7 @@
       "summary": "AI cloud firm CoreWeave has secured a $4.3 billion loan to acquire nearly 60,000 GPUs for deployment in a data center in Dalton, Georgia.",
       "why_it_matters": "",
       "score": 70,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "global"
       ],
@@ -388,6 +391,11 @@
           "name": "Data Center Dynamics — News archive",
           "url": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
           "type": "html-list"
+        },
+        {
+          "name": "W.Media",
+          "url": "https://w.media/coreweave-closes-multi-billion-dollar-investment-grade-loan-facility/",
+          "type": "rss"
         }
       ],
       "companies": [
@@ -442,7 +450,8 @@
         "Formosa",
         "Fubon",
         "Formosa Plastics Group",
-        "Fubon Financial Holdings"
+        "Fubon Financial Holdings",
+        "FPG"
       ],
       "title_zh": "台湾塑料公司Formosa与富邦合作开发80MW数据中心",
       "published_precision": "day",
@@ -793,7 +802,7 @@
       "summary": "Macquarie Technology Group has secured a 15-year lease with Anthropic for its entire IC3 SuperWest facility in Sydney, with the deal projected to generate roughly AU$230 million in annual accounting EBITDA at full operation. The agreement designates the US AI firm as the building's exclusive tenant, covering all available capacity.",
       "why_it_matters": "This deal concentrates significant AI compute capacity under a single foreign tenant, altering Sydney's data center competitive landscape and establishing Macquarie as a preferred host for frontier AI labs. Local enterprises and domestic cloud providers may face tighter supply as hyperscale AI demand locks up premium capacity, while the long-term structure signals investor confidence in Australia's regulatory stability for AI infrastructure.",
       "score": 95,
-      "heat": 4,
+      "heat": 5,
       "regions": [
         "australia"
       ],
@@ -825,17 +834,24 @@
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/829758",
           "type": "html-list"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+          "type": "rss"
         }
       ],
       "companies": [
         "Macquarie Technology Group",
         "Anthropic",
-        "Macquarie Technology"
+        "Macquarie Technology",
+        "Macquarie"
       ],
       "title_zh": "Anthropic签署15年租约承租Macquarie全部IC3 SuperWest数据中心",
       "summary_zh": "Macquarie Technology Group 已与 Anthropic 签署为期15年的租约，将其位于悉尼的 IC3 SuperWest 设施全部租出，该交易预计在全面运营后每年产生约 AU$230 million 的 accounting EBITDA。该协议指定这家美国 AI 公司为该建筑的独家租户，涵盖所有可用容量。",
       "content": "Macquarie Technology Group has signed a 15-year data centre lease with Anthropic, making the US AI company the sole tenant of its IC3 SuperWest facility in Sydney, in a deal expected to contribute approximately AU$230 million (about US$148m) in annual accounting EBITDA once fully operational.\n\nThe contract covers the full capacity of the building, reported to be 55MW, at Macquarie Technology Group’s Macquarie Park Data Centre Campus, operated by its Macquarie Data Centres business. The agreement includes additional renewal options at Anthropic’s discretion. The company has not disclosed the total value of the lease; Reuters reported it at more than AU$3 billion.\n\nThe deal is being delivered in three phases. The core and shell of the facility, together with an initial 7MW fitout, was completed in September 2026, on time and on budget, according to the company. Billing for this first phase is expected to begin in June 2027.\n\nThe second phase is expected to commence billing by September 2027, with long-lead equipment secured and the same builder retained. The final 36MW phase is targeted to begin billing by the end of Macquarie’s 2028 financial year.\n\nMacquarie said all end-state power for IC3 SuperWest has been energised and water secured, meaning no further external power or water infrastructure investment is required to deliver the building’s full capacity. The remaining work is focused on internal fitout and commissioning.\n\nOnce complete, the three data centres at the Macquarie Park campus, IC2, IC3 East and IC3 SuperWest, will have combined capacity of 73MW, up from the previously stated 65MW.\n\nThe AU$230m annual EBITDA contribution is based on operating lease accounting, where revenue and EBITDA are recognised on a straight-line basis over the contract term. The contract carries an annual escalator, so early cash rent sits below that average. Assuming all three phases are delivered and begin billing on schedule, Macquarie expects cash base-rent billings to be approximately AU$190m in the first 12 months in which all three phases are billing. Power, water and other operating costs are passed through directly to Anthropic.\n\nThe full cost of the IC3 SuperWest development, including customer fitout and costs incurred to date, is approximately AU$1.1bn, excluding funding costs.\n\n### Upsized debt\n\nMacquarie has also signed amended, extended and upsized corporate debt facilities totalling AU$950m to support delivery. The facilities represent a AU$450m increase on its previous AU$500m syndicated debt arrangements and comprise revolving and term facilities from domestic and international banks. The debt maturity profile has been extended to up to seven years, with a weighted average tenor of 4.2 years. Of the AU$950m, AU$254m was used in August to fund the METC land purchase.\n\nThe remaining project expenditure will be funded through the debt facilities, cash, the ramp-up in customer billings, business-as-usual cash generation and other existing sources. The debt facilities remain subject to customary conditions to financial close. Macquarie estimates peak leverage of 3.5 times as the final phase is completed, measured under its syndicated facility agreements and including contracted forward EBITDA.\n\nMacquarie expects FY27 EBITDA to be materially in line with FY26 actuals, with accounting under the contract yet to be determined. Further guidance will be given with its H1 FY27 results.\n\nThe company expects to spend AU$420m-470m on IC3 SuperWest during FY27. Group capital expenditure guidance for the year is AU$737m-798m, including AU$254m for the acquisition of land for its proposed Macquarie Edge Technology Campus (METC).\n\n### Anthropic’s Australian capacity push\n\nThe agreement is another milestone in Anthropic’s efforts to secure large amounts of data centre capacity in Australia. The Australian Financial Review reported in July that the company was seeking at least 1.4GW of capacity from Australian data centre developers, with an initial target of using at least 1GW by the end of 2027.\n\nIts reported tender sought a long-term development partner and allowed for the possibility of jointly developing a site that was not yet fully developed.\n\nIn September, Anthropic signed lease documentation for the first stage of the proposed Western Downs Digital Park in Queensland, a project being developed by Singapore-based Zerra DC in partnership with Macquarie Capital and Australian Data Centres. Dexus, which holds an 85 percent interest in Australian Data Centres, disclosed that the lease was subject to customary approvals. The proposed campus has been reported at up to 1.44GW of IT load, although the development remains at an earlier stage.\n\nThe Queensland government subsequently directed Western Downs Regional Council to pause its consideration of the development application for 60 business days, citing state interests including energy and water supply. The move put the project on pause for now.\n\nThe Macquarie agreement gives Anthropic a more advanced commitment: a signed long-term lease for an existing building with its core and shell complete, power energised and a phased fitout schedule in place. The Claude family developer is yet to spell out how capacity at either Australian site will be divided between model training, inference and other workloads.",
-      "content_url": "https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre/"
+      "content_url": "https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre/",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-15-517b79",
@@ -956,7 +972,8 @@
       ],
       "title_zh": "Equinix支持Amogy在新加坡裕廊岛开展氨转电试点项目",
       "content": "Global colocation firm Equinix is funding an ammonia-to-power pilot project in Singapore.\n\nThe company partnered with ammonia-to-power developer Amogy on the pilot project on Jurong Island, the city-state’s purpose-built industrial island off southwestern Singapore.\n\nAccording to the companies, the project will demonstrate how ammonia can deliver end-to-end power generation, with operations targeted for 2028.\n\nThe project is one of several initiatives that Equinix has supported through its S$9 million (US$6.92m) commitment to accelerate Singapore’s clean energy transition and innovation by 2028.\n\nThe project will build on Amogy’s previously announced ammonia-to-hydrogen collaboration at the Low-Carbon Technology Translational Testbed (LCT³) on Jurong Island, in partnership with the Agency for Science, Technology and Research (A\\*STAR).\n\n\"Equinix has a strong track record of supporting Singapore's digital ambitions while advancing sustainability, and we are excited to contribute to its efforts,\" said Seonghoon Woo, CEO of Amogy. \"This project builds on our work at LCT³ by enabling an end-to-end pilot of an ammonia-to-power solution in Singapore. It shows how ammonia can provide low-carbon, dispatchable power to support Singapore’s green energy ambitions.”\n\nYee May Leong, managing director, Singapore, Equinix, added: “The next phase of digital and AI-driven growth will require not only advanced infrastructure, but also innovative energy solutions that support long-term sustainability. At Equinix, we believe exploring emerging technologies is essential to building a resilient digital future. Through our collaboration with Amogy, we aim to better understand the role ammonia could play as a low-carbon, dispatchable power source for data centers, supporting Singapore's ambitions to grow its digital economy while advancing the goals of the Singapore Green Plan 2030.”\n\nBrooklyn-based Amogy’s ammonia-to-power system utilizes catalyst materials to crack ammonia into hydrogen, which is subsequently converted into electricity through hydrogen fuel cells or engines. In August, the company partnered with German energy company 2G Energy on an ammonia-to-power test at Amogy’s Houston facility to evaluate the technology's capacity to power data center infrastructure.\n\nAmmonia cracking is a chemical process that utilizes heat and a catalyst to break down ammonia into hydrogen and nitrogen. The hydrogen produced by the reaction can then be fed into fuel cells, blended with conventional fuels, or purified for industrial use. Proponents consider it one of the most efficient ways to transport and supply hydrogen energy.\n\nHowever, the technology faces several challenges, including significant energy requirements, limited catalyst performance, and the risk of producing hydrogen that falls short of the purity required for sensitive applications.\n\nThere has been little movement in the use of ammonia cracking technology within the data center sector so far. In 2022, Fujitsu said data centers could be powered by ammonia in the future, and the company reportedly worked on a cleaner method to produce the caustic gas required for the cracking process.\n\nThis is the first time Equinix has backed an ammonia-to-power system. However, it has previously backed other hydrogen-based power solutions. Most recently, in June, Equinix commenced its first trial of using hydrogen fuel cell technology as an alternative to diesel backup generation at a data center in Ireland.\n\nOperating in Singapore since 2022, Equinix currently operates six facilities in Singapore, the latest launching in November. The company was also one of four companies granted new capacity by the government earlier this year.",
-      "content_url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/"
+      "content_url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-15-42a072",
