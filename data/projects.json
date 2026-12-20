@@ -106712,7 +106712,48 @@
       "first_seen": "2026-12-18",
       "last_updated": "2026-12-18",
       "seed": false
+    },
+    {
+      "id": "hyundai-saemangeum-saemangeum-ai-data-center",
+      "name": "Saemangeum AI Data Center",
+      "operator": "Hyundai",
+      "region": "korea",
+      "country": "South Korea",
+      "city": "Saemangeum",
+      "capacity_mw": null,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": "$7.39bn",
+      "phases": null,
+      "anchor_tenants": [],
+      "power": "200MW solar power plant paired with data center",
+      "announced": null,
+      "construction_start": null,
+      "rfs": null,
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-20",
+          "story_id": "2026-12-20-39daf2"
+        }
+      ],
+      "story_ids": [
+        "2026-12-20-39daf2"
+      ],
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "seed": false
     }
   ],
-  "updated_at": "2026-12-18T06:52:54Z"
+  "updated_at": "2026-12-20T07:10:51Z"
 }

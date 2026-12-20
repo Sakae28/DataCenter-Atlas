@@ -5,8 +5,8 @@
     "2026-12-19-4fd7a8",
     "2026-12-19-d651db",
     "2026-12-19-bbded5",
-    "2026-12-19-e96c21",
-    "2026-12-19-99e3d2"
+    "2026-12-19-0c9860",
+    "2026-12-19-e96c21"
   ],
   "stories": [
     {
@@ -144,7 +144,7 @@
       "summary": "The US Commerce Department has added Megaspeed's Indonesian subsidiary to its Entity List alongside 46 other companies, blocking their access to advanced American technology. The designation is part of a broader enforcement push targeting Nvidia chip diversion to China.",
       "why_it_matters": "Megaspeed's blacklisted Indonesian unit loses all legal access to US-origin chips and software, instantly invalidating its data center business model and sending shockwaves through Southeast Asia's colocation sector as landlords and lenders scramble to audit tenant end-users and renegotiate contracts with enhanced compliance clauses.",
       "score": 85,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "southeast-asia",
         "global"
@@ -166,6 +166,11 @@
         {
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/830396",
+          "type": "html-list"
+        },
+        {
+          "name": "Nikkei Asia — data center search",
+          "url": "https://asia.nikkei.com/economy/trade-war/us-adds-3-japan-based-companies-to-trade-blacklist-to-prevent-chip-access",
           "type": "html-list"
         }
       ],
@@ -392,66 +397,8 @@
       "summary_zh": "由Bain Capital拥有的Bridge Data Centres (BDC)正在终止与一家美国tenant在马来西亚的合同，此前该公司已终止与Megaspeed的合作。此举是该公司为遵守特朗普政府收紧的先进芯片出口管制所做的努力。",
       "why_zh": "东南亚的数据中心运营商在托管可能涉及美国芯片的tenant时面临更高的合规风险，迫使合同重组，这可能重塑马来西亚的colocation市场，并阻止某些与中国有关联的客户。",
       "content": "(Dec 18): Bain Capital-owned Bridge Data Centres (BDC) is terminating its contract with a US tenant in Malaysia as part of its efforts to comply with the Trump administration’s new chip curbs.\n\nThe tenant, called Zenlayer Inc, occupies a niche role in the data centre industry: it describes itself as a sublandlord, meaning that it leases space from BDC and then rents that space to companies including so-called neoclouds, which install AI servers. Megaspeed International Pte Ltd, a neocloud at the centre of a Nvidia Corp chip smuggling scandal, was previously a BDC tenant in Malaysia before the Bain data centre replaced it with Zenlayer earlier this year.\n\nBDC’s decision to terminate its relationship with Zenlayer reflects an abundance of caution in response to new chips restrictions from the US, people familiar with the matter said. Los Angeles-headquartered Zenlayer is not on any US blacklist and hasn’t been identified by American officials for any potential rule infractions.\n\n“At Bridge Data Centres’ Malaysian facilities, Zenlayer’s services are limited to reselling BDC’s power and space,” the firm said in an emailed statement to *Bloomberg News*. “BDC has issued us a notice of termination, and we have notified our affected customers that these co-location services will end.”\n\nZenlayer took over the space Megaspeed had rented from BDC in February, a few months after the latter company first came under public scrutiny for its suspected involvement in diverting Nvidia chips to China. *Bloomberg* reported at the time that it was unclear what would happen to the Nvidia hardware Megaspeed installed at BDC, its largest data centre. Zenlayer, for its part, declined to say to whom it has leased the space where Megaspeed installed its servers.\n\nThe move also underscores BDC’s effort to mitigate any potential political fallout at a time that the company is seeking to secure additional financing, the people added. They declined to be named discussing private corporate matters.\n\nBain did not respond to requests for comment. “BDC is a provider of data centre infrastructure, including power, space, and cooling, and does not provide computing power to its customers. BDC has neither ownership nor operational access to chips,” the data centre operator said, without addressing its relationship with Zenlayer.\n\nThe region’s data centre industry has found itself in Washington’s crosshairs thanks to the explosive saga surrounding Megaspeed. The neocloud was founded by Alice Huang — who had an affair with Nvidia’s chief Jensen Huang and is suspected of gathering intelligence for China — and is alleged to have played a role in smuggling Nvidia chips to the world’s second-largest economy.\n\nThe scandal prompted Washington to effectively cut off sales of American technology to Megaspeed, slap new controls on AI accelerator shipments to Southeast Asia more broadly, and restrict Chinese firms’ ability to access cutting-edge US hardware remotely. That setup historically allowed Chinese firms like Alibaba Group Holding Ltd — which are restricted from buying Nvidia chips themselves — to rent the use of that hardware from companies located overseas, such as Megaspeed. Megaspeed has said it operates in accordance with applicable US laws.\n\nIn response to Washington’s crackdown, and a directive from the Malaysian government, data centre landlords in Southeast Asia have been cutting ties with Megaspeed and other entities recently added to a US trade blacklist.\n\nBDC told lenders earlier this month that it’s in the process of severing ties with Zenlayer in Malaysia, according to the people. The operator told banks that it will formally end the lease within 90 days, the people added, saying that it’s unclear who will take over the space.\n\nBDC remains in talks with banks to increase an existing loan to US$6.3 billion (RM26.4 billion), the people said. That represents a US$300 million downsize from its previous request, which *Bloomberg News* reported in October. Lenders will have to be in agreement for the extra financing to come through, the people said.\n\nBDC’s ability to secure an expanded debt deal will be a critical test for its growth, which still includes a plan for an initial public offering, the people said.\n\nOn Tuesday, BDC signed a memorandum of understanding with Japan’s Itochu Corp to jointly explore data centre development opportunities in and outside of the East Asian nation, according to a company press release.\n\nBDC is a unit of Wintrix, formerly known as Chindata Group Holdings Ltd, the Chinese data centre operator that Bain Capital took private in 2023 in a deal worth about US$3.2 billion. The firm currently has facilities in Malaysia, Thailand and India, according to its company website.\n\nZenlayer was founded in 2014 by Joe Zhu, a former senior vice-president of ChinaCache International Holdings Ltd, a Beijing-based content delivery network, according to his LinkedIn profile. The US cloud provider has a presence in more than 50 countries including Dubai, China, Egypt, and France. It has dozens of partners including Google Cloud and Oracle Corp, its website shows.\n\n*Uploaded by Chng Shear Lane*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/830367"
-    },
-    {
-      "id": "2026-12-19-c9beb7",
-      "title": "Malaysia's November exports surge at record pace as chip, AI demand soars",
-      "summary": "KUALA LUMPUR (Dec 18): Malaysian exports grew at record pace as shipments of electronics doubled amid global demand for chips, and deliveries to the US soared, official data showed.",
-      "why_it_matters": "",
-      "score": 55,
-      "heat": 1,
-      "regions": [
-        "southeast-asia"
-      ],
-      "topics": [
-        "chips",
-        "ai",
-        "trade",
-        "exports"
-      ],
-      "published_at": "2026-12-18T04:07:44Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/830287",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "芯片与AI需求飙升，马来西亚11月出口创纪录增长",
-      "content": "KUALA LUMPUR (Dec 18): Malaysian exports grew at record pace as shipments of electronics doubled amid global demand for chips, and deliveries to the US soared, official data showed.\n\nExports totalled RM236.89 billion in November, an increase of 75.4% when compared to the same month in 2025, according to the Ministry of Investment, Trade and Industry. The reading was sharply higher than the median 67.7% increase in a *Bloomberg* poll and October’s 61.1% year-on-year rise.\n\nThe focus going forward will remain on “enhancing export competitiveness, diversifying export markets, facilitating business expansion and supporting Malaysian companies in navigating emerging global trade challenges to sustain the country’s trade momentum”, the ministry said.\n\nMalaysia’s export-oriented factories are riding a global boom in artificial intelligence hardware, semiconductors, and data centre equipment.\n\nSupply disruptions from the ongoing geopolitical conflict in the Middle East have also lifted the export value of oil and gas, as well as refined products.\n\nShipments of electrical and electronics products, which now made up more than half of the total exports, surged 109% in November. Petroleum products also nearly doubled year-on-year in November.\n\nIn total, the value of manufactured goods delivered abroad surged 83%.\n\nBy destination, exports more than doubled to the US, Singapore and Taiwan, while rising 43% to Malaysia’s largest trading partner China.\n\nGross imports rose 51.3% to RM194.92 billion, driven by stronger demand for capital goods, parts and accessories, as well as non-durables.\n\nInbound shipments of capital goods — physical assets used in production — climbed 119.4% while that of intermediate goods, semi-finished products used in final assembly, expanded 62.8%. Consumption goods imports were up 9.7% in November.\n\nMalaysia’s trade surplus widened nearly sevenfold year-on-year to RM41.97 billion but shrank 1.3% on a month-on-month basis.\n\nEdited ByJason Ng\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/830287"
-    },
-    {
-      "id": "2026-12-19-5ce1a1",
-      "title": "US curbs on chip access put banner year for Thai stocks at risk",
-      "summary": "(Dec 18): Thai stocks risk surrendering more gains after outperforming Southeast Asian peers by the most in over two decades, as tighter US chip export controls and a sluggish tourism recovery cloud the earnings outlook. Wall Street banks are cautious on the market, with Citigroup ...",
-      "why_it_matters": "",
-      "score": 55,
-      "heat": 1,
-      "regions": [
-        "southeast-asia",
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "investment",
-        "regulation",
-        "capital-markets"
-      ],
-      "published_at": "2026-12-18T01:37:58Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/830257",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "美国芯片出口管制收紧危及泰国股市丰收年",
-      "content": "(Dec 18): Thai stocks risk surrendering more gains after outperforming Southeast Asian peers by the most in over two decades, as tighter US chip export controls and a sluggish tourism recovery cloud the earnings outlook.\n\nWall Street banks are cautious on the market, with Citigroup Inc. cutting its 2027 target for Thailand’s stock index on elevated public and household debt. JPMorgan Chase & Co noted that expectations of further Federal Reserve interest-rate hikes may weigh on foreign flows.\n\nThe nation’s emergence as a major beneficiary of the global data centre boom has helped put its equity market on course to snap three years of losses. Yet mounting risks to artificial intelligence-related investments from US chip curbs and a fragile domestic economic recovery threaten to narrow its lead over regional peers.\n\n“Thailand continues to face structural challenges, including elevated household debt, subdued consumption and relatively modest economic growth,” said Bryan Yeong, a portfolio manager at Eastspring Investments. Tighter export restrictions on advanced AI chips could moderate “an important source of investment growth,” he said.\n\nThe benchmark SET Index has fallen 13% from a July peak, paring this year’s advance to 14%, as earlier optimism over political stability and stimulus measures fade. Greater controls on US chip exports have added to pressure on Delta Electronics Thailand Pcl, the index’s biggest constituent with a weighting of over 12%.\n\nDelta, one of Southeast Asia’s largest suppliers of data centre components, has wiped out US$73 billion in market value since its June peak, reversing much of an earlier rally that nearly doubled its valuation.\n\n“Thailand is arguably more vulnerable given the concentration of its recent investment recovery coming from the digital sector,” said Joanna Cheah, an analyst at Jefferies Financial Group Inc. “Any meaningful delay or scaling back of data centre investments could slow the recovery.”\n\nThe country’s key tourism sector is also grappling with travel disruptions linked to the Middle East conflict and growing competition from Vietnam, putting foreign arrivals on track for their first back-to-back yearly decline outside the pandemic in at least three decades. The prolonged shortfall matters for an economy where tourism accounts for about a fifth of economic activity and supports millions of jobs and businesses, from hotels and airlines to restaurants and retailers.\n\nThailand remains the only market among regional peers to attract inflows this year, with global funds buying US$14.4 million of local shares on a net basis. The benchmark’s heavier tilt to high dividend-paying lenders and energy companies may appeal to investors seeking shelter from global volatility in AI stocks.\n\nStill, Thailand’s economic growth of over 2% continues to lag most Southeast Asian peers, with Vietnam growing almost 10% and Indonesia, Singapore and Malaysia all expanding more than 5%. Analysts have also trimmed forward earnings expectations for the SET Index since mid-November after chip controls were announced, data compiled by *Bloomberg* showed.\n\n“Market performance will increasingly depend on policy execution and earnings delivery rather than optimism alone,” said Khoi Vu, lead Asean equity strategist at JPMorgan. While the downside may be limited, “further earnings downgrades and valuation compression remain possible,” he said.\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/830257"
+      "content_url": "https://theedgemalaysia.com/node/830367",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-19-ebd57e",
@@ -552,7 +499,10 @@
       "summary_zh": "由前议员Charles Santiago领导的马来西亚政策智库Monitoring Sustainability of Globalisation (MSN)呼吁暂停新数据中心审批，直到当局评估国家资源充足性。该组织要求在行业进一步扩张前建立全面的监管框架。",
       "why_zh": "如果该暂停提议被采纳，将冻结马来西亚作为亚太首选hyperscale目的地的崛起，而新加坡的制约正推动需求向北转移，可能将数十亿投资重定向至印度尼西亚或泰国，同时迫使现有的柔佛运营商在日益加剧的环境和政治审查下为其水和电力消耗进行辩护。",
       "content": "Monitoring Sustainability of Globalisation (MSN), a policy based advocacy think tank, led by former MP Charles Santiago, has urged the Malaysian government to suspend approvals for new data centers until it establishes whether the country has sufficient resources and infrastructure to support the industry. The think tank also called for a regulatory framework to be put in place before any further projects are approved.\n\nThe proposed moratorium is one of four recommendations outlined in MSN’s report, titled “Water, Power and Profit: Assessing Malaysia’s Data Centre Governance and Its Fit within the Just Transition.” The other recommendations include making environmental and social impact assessments mandatory before construction, requiring operators to disclose their electricity and water consumption, and introducing compulsory reporting of greenhouse gas emissions.\n\nCharles Santiago published MSN’s statement on the report in a Facebook post. “The Government is now scrambling to introduce new requirements, explore gas-powered electricity and commit billions to supporting infrastructure. This is planning backwards: approve the projects first, then figure out how to resource them. Therefore, Malaysia must impose a moratorium on new data centre approvals until an independent assessment establishes the country’s capacity to manage the industry’s demands and a credible regulatory framework is in place.”\n\nThe statement cited Singapore, Ireland and the Netherlands as examples of countries that had introduced planning controls and restrictions in response to infrastructure and resource constraints. MSN also proposed the establishment of an independent data center commission to coordinate planning, assess resource capacity, oversee approvals and monitor regulatory compliance.\n\nThe think tank also urged the government to reassess whether its digital economy strategy would primarily benefit multinational corporations or instead build domestic capabilities, create jobs, strengthen local businesses and support a just energy transition.\n\n“A moratorium is not a rejection of investment. It is a necessary pause to ensure that investment serves Malaysia’s long-term interests,” says Santiago. “Investment figures are not a measure of development if the profits are private but the costs are public. Malaysia must stop subsidising a digital dream without first accounting for its price.”\n\nMSN has made four key demands:\n\n1. Impose a moratorium on new approvals: It wants the government to commission an independent assessment of electricity, water, land and infrastructure capacity, and review existing approvals and commitments against realistic demand and resource availability.\n2. Make environmental and social assessments mandatory: It wants Environmental Impact Assessments, Social Impact Assessments, public health impact assessments, cumulative impact assessments and cost-benefit analyses to be made a requirement so that the combined effects of multiple facilities on ecosystems, communities and public infrastructure can be properly evaluated.\n3. Mandate transparency and disclosure: It wants operators to report electricity and water consumption, renewable energy sourcing, efficiency performance and greenhouse gas emissions. It also wants the resource allocations and infrastructure commitments attached to major projects to be made public, and to ensure developers pay for the infrastructure costs attributable to their developments.\n4. Establish an independent Data Centre Commission: It wants the creation of an expert-led body with the authority to coordinate planning, assess resource capacity, oversee approvals, monitor compliance and enforce conditions across energy, water, environment, land use and economic development.\n\nThe recommendations come as the Malaysian government considers introducing new requirements for data centers, exploring gas-fired power generation and committing billions of ringgit to supporting infrastructure. An independent assessment of the country’s electricity, water, land and infrastructure capacity, along with a review of existing data center approvals, should come before any further expansion.\n\nThe government is taking sustainability concerns seriously and is developing policies to prevent wastage and misallocation of resources. Readers will recall that earlier this month the Malaysian government had cracked down on “phantom demand”, saying that it could soon claw back energy allocations from data center developers who have no confirmed customers as it tries to deal with an artificial intelligence boom straining power supplies and address concerns about overinvestment in the market.\n\nMalaysia’s Deputy Minister of Energy Transition and Water Transformation Datuk Seri Abdul Rahman Mohamad had also said that the government will not consider new data center applications if the proposed sites lack sufficient water supply or risk affecting existing consumers. Now, all applications will be required to undergo a comprehensive assessment by the Data Centre Task Force under the Ministry of Investment, Trade and Industry (Miti), together with relevant agencies.",
-      "content_url": "https://w.media/malaysian-think-tank-calls-for-moratorium-on-new-data-center-approvals/"
+      "content_url": "https://w.media/malaysian-think-tank-calls-for-moratorium-on-new-data-center-approvals/",
+      "companies": [
+        "Monitoring Sustainability of Globalisation"
+      ]
     },
     {
       "id": "2026-12-19-6125c5",
@@ -589,7 +539,7 @@
       "summary": "Converge ICT Solutions Inc., a telecommunications company in the Philippines, has said it is upgrading its national fiber network and expanding its domestic data center footprint to accelerate adoption of artificial intelligence in the country in order to make the Philippines more competitive in the global economy. This is the vision Dennis Anthony Uy, Converge […]",
       "why_it_matters": "",
       "score": 70,
-      "heat": 1,
+      "heat": 2,
       "regions": [
         "southeast-asia"
       ],
@@ -605,6 +555,11 @@
         {
           "name": "W.Media",
           "url": "https://w.media/converge-lays-out-plan-to-turn-its-infrastructure-into-an-ai-platform/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/cloud-colocation-connectivity/converge-plans-fiber-and-data-center-expansion-for-ai-workloads/136850486",
           "type": "rss"
         }
       ],
@@ -641,7 +596,8 @@
         }
       ],
       "companies": [
-        "Huawei"
+        "Huawei",
+        "NVIDIA"
       ],
       "title_zh": "华为目标2027年出货超200万颗AI芯片，但内存短缺威胁目标达成：消息人士",
       "summary_zh": "据供应链消息人士称，华为目标是到2027年每年生产超过200万颗自研AI芯片，以减少对外国半导体的依赖。然而，该公司面临高带宽内存的严重短缺，这可能阻碍该目标的实现。",
@@ -684,6 +640,67 @@
       "content_url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/pathway-develops-software-to-speed-up-nvidia-and-amd-ai-chips/136842543"
     },
     {
+      "id": "2026-12-19-c9beb7",
+      "title": "Malaysia's November exports surge at record pace as chip, AI demand soars",
+      "summary": "KUALA LUMPUR (Dec 18): Malaysian exports grew at record pace as shipments of electronics doubled amid global demand for chips, and deliveries to the US soared, official data showed.",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "trade",
+        "exports"
+      ],
+      "published_at": "2026-12-18T04:07:44Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/830287",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "芯片与AI需求飙升，马来西亚11月出口创纪录增长",
+      "content": "KUALA LUMPUR (Dec 18): Malaysian exports grew at record pace as shipments of electronics doubled amid global demand for chips, and deliveries to the US soared, official data showed.\n\nExports totalled RM236.89 billion in November, an increase of 75.4% when compared to the same month in 2025, according to the Ministry of Investment, Trade and Industry. The reading was sharply higher than the median 67.7% increase in a *Bloomberg* poll and October’s 61.1% year-on-year rise.\n\nThe focus going forward will remain on “enhancing export competitiveness, diversifying export markets, facilitating business expansion and supporting Malaysian companies in navigating emerging global trade challenges to sustain the country’s trade momentum”, the ministry said.\n\nMalaysia’s export-oriented factories are riding a global boom in artificial intelligence hardware, semiconductors, and data centre equipment.\n\nSupply disruptions from the ongoing geopolitical conflict in the Middle East have also lifted the export value of oil and gas, as well as refined products.\n\nShipments of electrical and electronics products, which now made up more than half of the total exports, surged 109% in November. Petroleum products also nearly doubled year-on-year in November.\n\nIn total, the value of manufactured goods delivered abroad surged 83%.\n\nBy destination, exports more than doubled to the US, Singapore and Taiwan, while rising 43% to Malaysia’s largest trading partner China.\n\nGross imports rose 51.3% to RM194.92 billion, driven by stronger demand for capital goods, parts and accessories, as well as non-durables.\n\nInbound shipments of capital goods — physical assets used in production — climbed 119.4% while that of intermediate goods, semi-finished products used in final assembly, expanded 62.8%. Consumption goods imports were up 9.7% in November.\n\nMalaysia’s trade surplus widened nearly sevenfold year-on-year to RM41.97 billion but shrank 1.3% on a month-on-month basis.\n\nEdited ByJason Ng\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/830287",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-19-5ce1a1",
+      "title": "US curbs on chip access put banner year for Thai stocks at risk",
+      "summary": "(Dec 18): Thai stocks risk surrendering more gains after outperforming Southeast Asian peers by the most in over two decades, as tighter US chip export controls and a sluggish tourism recovery cloud the earnings outlook. Wall Street banks are cautious on the market, with Citigroup ...",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "regulation",
+        "capital-markets"
+      ],
+      "published_at": "2026-12-18T01:37:58Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/830257",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "美国芯片出口管制收紧危及泰国股市丰收年",
+      "content": "(Dec 18): Thai stocks risk surrendering more gains after outperforming Southeast Asian peers by the most in over two decades, as tighter US chip export controls and a sluggish tourism recovery cloud the earnings outlook.\n\nWall Street banks are cautious on the market, with Citigroup Inc. cutting its 2027 target for Thailand’s stock index on elevated public and household debt. JPMorgan Chase & Co noted that expectations of further Federal Reserve interest-rate hikes may weigh on foreign flows.\n\nThe nation’s emergence as a major beneficiary of the global data centre boom has helped put its equity market on course to snap three years of losses. Yet mounting risks to artificial intelligence-related investments from US chip curbs and a fragile domestic economic recovery threaten to narrow its lead over regional peers.\n\n“Thailand continues to face structural challenges, including elevated household debt, subdued consumption and relatively modest economic growth,” said Bryan Yeong, a portfolio manager at Eastspring Investments. Tighter export restrictions on advanced AI chips could moderate “an important source of investment growth,” he said.\n\nThe benchmark SET Index has fallen 13% from a July peak, paring this year’s advance to 14%, as earlier optimism over political stability and stimulus measures fade. Greater controls on US chip exports have added to pressure on Delta Electronics Thailand Pcl, the index’s biggest constituent with a weighting of over 12%.\n\nDelta, one of Southeast Asia’s largest suppliers of data centre components, has wiped out US$73 billion in market value since its June peak, reversing much of an earlier rally that nearly doubled its valuation.\n\n“Thailand is arguably more vulnerable given the concentration of its recent investment recovery coming from the digital sector,” said Joanna Cheah, an analyst at Jefferies Financial Group Inc. “Any meaningful delay or scaling back of data centre investments could slow the recovery.”\n\nThe country’s key tourism sector is also grappling with travel disruptions linked to the Middle East conflict and growing competition from Vietnam, putting foreign arrivals on track for their first back-to-back yearly decline outside the pandemic in at least three decades. The prolonged shortfall matters for an economy where tourism accounts for about a fifth of economic activity and supports millions of jobs and businesses, from hotels and airlines to restaurants and retailers.\n\nThailand remains the only market among regional peers to attract inflows this year, with global funds buying US$14.4 million of local shares on a net basis. The benchmark’s heavier tilt to high dividend-paying lenders and energy companies may appeal to investors seeking shelter from global volatility in AI stocks.\n\nStill, Thailand’s economic growth of over 2% continues to lag most Southeast Asian peers, with Vietnam growing almost 10% and Indonesia, Singapore and Malaysia all expanding more than 5%. Analysts have also trimmed forward earnings expectations for the SET Index since mid-November after chip controls were announced, data compiled by *Bloomberg* showed.\n\n“Market performance will increasingly depend on policy execution and earnings delivery rather than optimism alone,” said Khoi Vu, lead Asean equity strategist at JPMorgan. While the downside may be limited, “further earnings downgrades and valuation compression remain possible,” he said.\n\n*Uploaded by Liza Shireen Koshy*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/830257",
+      "published_precision": "day"
+    },
+    {
       "id": "2026-12-19-99e3d2",
       "title": "Micron slides over 6% after sales outlook fails to impress investors",
       "summary": "Revenue will be about US$68 billion in Q2, but some projections eclipsed US$70 billion",
@@ -720,40 +737,8 @@
       ],
       "title_zh": "Micron因销售展望未能打动投资者而下跌超6%",
       "content": "Revenue will be about US$68 billion in Q2, but some projections eclipsed US$70 billion\n\n\\[SEATTLE\\] Micron Technology slipped in postmarket trading after the largest US memory-chip maker delivered an underwhelming sales forecast, a sign some investors were hoping for a bigger payoff from artificial intelligence spending.\n\nRevenue will be about US$68 billion in the fiscal second quarter, which runs through February, the company said in a statement on Thursday (Dec 17). Though analysts had estimated US$67.3 billion on average, some projections eclipsed US$70 billion.\n\nAfter an industry-leading stock rally, Micron investors are seeking reassurances that the company can maintain its explosive sales surge.\n\nDemand remains strong from AI computing providers and other customers, but stricter export curbs and data centre regulations threaten to hamper growth.\n\nThe shares fell more than 6 per cent in extended trading after the report was released. Micron has been the best-performing member of the Philadelphia Stock Exchange Semiconductor Index in 2026.\n\nIn a presentation posted to its website, Micron said it was “continuing to monitor factors like export control licensing, data centre regulations and financing, and consumer market weakness”. The factors have “impacted our demand outlook”, the company said.\n\nSupplies of computer memory are still “very tight”, Micron said. But demand is decreasing for personal computers and consumer devices such as smartphones, the company said.\n\nChief executive officer Sanjay Mehrotra also signalled that demand from cloud providers in South-east Asia has slowed. Those companies have come under scrutiny because they are seen as a conduit for smuggling powerful AI chips to China.\n\nBut the slowdown has been “more than offset” by higher demand from other large data centre customers, Mehrotra said on a conference call with analysts.\n\nThe memory-chip sector is famous for its boom-and-bust cycles, and Wall Street has already been looking for signs of when the red-hot market may cool.\n\nEarlier in December, Bernstein analyst Mark Li cut his rating on Micron shares, saying he expects memory prices to hit their peak within a year and normalise in 2028.\n\nExcluding some items, profit will be about US$43.50 a share in the second quarter, Micron said. That compares with a projection of US$42.03.\n\nIn the first quarter, which ended Dec 3, sales jumped an eye-popping 366 per cent to US$63.6 billion. Earnings soared to US$39.93 a share. Analysts on average had estimated US$62.2 billion in revenue and US$38.38 a share in profit.\n\nThe Boise, Idaho-based company also announced a US$36 billion boost in its stock buyback programme on Thursday as part of its quarterly report.\n\nMicron and rivals Samsung Electronics and SK Hynix have become the unlikely stars of the chip industry.\n\nThe appetite for memory components – both from AI computing companies like Nvidia and the broader technology industry – has spurred a record-setting jump in prices of the chips. That in turn has juiced sales and profit at the businesses.\n\nMicron, overwhelmed by orders, is investing heavily to build new manufacturing facilities in Boise and New York state.\n\nTo better cope with a volatile memory-chip industry, the company and its rivals also are lining up multi-year contracts with their customers, who are desperate to lock in supplies.\n\nThe rise in prices – without a corresponding increase in costs – is buoying Micron’s profit margins.\n\nThe company said that its adjusted gross margin was 87 per cent last quarter. Analysts had estimated 86.4 per cent for that measure, the percentage of sales remaining after deducting production costs.\n\nMicron expects the figure to stay around 87 per cent in the current quarter, compared with an analyst projection of 85.9 per cent. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
-      "content_url": "https://www.businesstimes.com.sg/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors"
-    },
-    {
-      "id": "2026-12-19-69febe",
-      "title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
-      "summary": "Elon Musk has said a Reuters report claiming SpaceX is working with Broadcom to build an in-house AI chip is “not true.”",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "ai",
-        "hyperscale"
-      ],
-      "published_at": "2026-12-17T12:00:00Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "Data Center Dynamics — News archive",
-          "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "SpaceX",
-        "Broadcom"
-      ],
-      "title_zh": "Elon Musk否认SpaceX正与Broadcom联合设计in-house AI chip的说法",
-      "published_precision": "day",
-      "content": "Elon Musk has said a Reuters report claiming SpaceX is working with Broadcom to build an in-house AI chip is “not true.”\n\nCiting “two people briefed on the plans,” Reuters had initially reported that SpaceX was planning to produce the chip in mid-2028, to be deployed in the company’s Earth-based facilities, as opposed to the orbital data centers that the company has continued to promote.\n\nThe news outlet said SpaceX and Broadcom had not responded to its requests for comment, with TSMC declining to comment.\n\nSpaceX currently has plans to invest $16.8 billion to build a TeraFab in Grimes County, Texas – a facility which Musk claimed in August 2026 would span more than 100 million square feet (9.3 million sqm) of manufacturing space at full build-out and be “50 times the size of the Pentagon when complete.”\n\nReuters claimed that the Broadcom co-designed chip would be fabricated by TSMC and not manufactured at the TeraFab site.\n\nBroadcom has been offering custom XPUs AI accelerators – custom ASIC chips developed in collaboration with major hyperscalers – since 2014. Last year Broadcom said it was sitting on a $73 billion backlog of AI-related orders, and had signed five XPU customers.\n\nThe company has been making Google’s Tensor Processing Units for more than a decade, and has secured the cloud and search company for several more generations of the chip. Beyond Google, Broadcom has signed a deal with OpenAI to co-develop custom AI hardware, and is also working with Meta on its own AI accelerator, known as the MTIA. TikTok owner ByteDance is also reportedly working with Broadcom on a custom AI chip.",
-      "content_url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/"
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-19-d81df3",
@@ -787,6 +772,39 @@
       "title_zh": "WTS Capital与Rafay Systems合作推出马来西亚AI token factory",
       "content": "KUALA LUMPUR (Dec 17): WTS Capital Bhd (KL:WTS), formerly known as Systech Bhd, said its wholly-owned subsidiary Systech Digital Solutions Sdn Bhd is collaborating with Dell technology partner Rafay Systems to roll out an AI token factory in Malaysia.\n\nIn a statement, WTS said token factory offerings allow customers to consume AI models as needed, requiring them to only pay for the tokens they consume. Tokens are the units of information processed or generated by AI models.\n\nThis is different from GPU-as-a-Service (GPUaaS) offerings that require customers to rent AI infrastructure for months or years at a time, it said.\n\nThrough the collaboration, Systech Digital will use the Rafay Platform — including Rafay Token Factory — as the software that turns its AI servers into ready-to-use, commercial AI services. The platform also provides governance, security, access controls, quotas and auditability to support the requirements of enterprise and public-sector customers, WTS said.\n\n\"Through the token factory, developers and IT professionals across enterprises and AI-native companies can access AI models to support use cases such as AI assistants, document processing, customer service automation and coding copilots,\" WTS said.\n\nHosted entirely within Malaysia’s borders, the platform ensures data sovereignty with no data egress required outside the country, it added.\n\n\"The future of AI is not merely about access to computing power, but how effectively that computing power is transformed into commercial value,\" said WTS Capital Managing Director Dr Wilson Low Min Yew. \"By integrating data centre capacity, GPU infrastructure and token-based AI services, we are building the foundation for a scalable and globally competitive AI infrastructure and services ecosystem.\"\n\nRafay co-founder and chief executive officer Haseeb Budhani noted AI infrastructure operators across Asia are moving from renting out GPUs to delivering AI services, and Systech Digital's token charge gives it a strong opening to scale with local developer demand.\n\nThe launch follows WTS's announcement on Dec 2 of the signing of four data centre leases and four operations and maintenance agreements in Japan, which saw it committing up to RM1.39 billion (about US$330 million) over an initial five years to secure dedicated AI centre capacity in Japan.\n\nWTS Capital ended half a sen or 3.33% higher on Thursday at 15.5 sen, valuing the group at RM109.9 million.\n\nEdited ByTan Choe Choe\n\nPrint\n\nText Size\n\nShare",
       "content_url": "https://theedgemalaysia.com/node/830222"
+    },
+    {
+      "id": "2026-12-19-69febe",
+      "title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+      "summary": "Elon Musk has said a Reuters report claiming SpaceX is working with Broadcom to build an in-house AI chip is “not true.”",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-17T12:00:00Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "SpaceX",
+        "Broadcom"
+      ],
+      "title_zh": "Elon Musk否认SpaceX正与Broadcom联合设计in-house AI chip的说法",
+      "published_precision": "day",
+      "content": "Elon Musk has said a Reuters report claiming SpaceX is working with Broadcom to build an in-house AI chip is “not true.”\n\nCiting “two people briefed on the plans,” Reuters had initially reported that SpaceX was planning to produce the chip in mid-2028, to be deployed in the company’s Earth-based facilities, as opposed to the orbital data centers that the company has continued to promote.\n\nThe news outlet said SpaceX and Broadcom had not responded to its requests for comment, with TSMC declining to comment.\n\nSpaceX currently has plans to invest $16.8 billion to build a TeraFab in Grimes County, Texas – a facility which Musk claimed in August 2026 would span more than 100 million square feet (9.3 million sqm) of manufacturing space at full build-out and be “50 times the size of the Pentagon when complete.”\n\nReuters claimed that the Broadcom co-designed chip would be fabricated by TSMC and not manufactured at the TeraFab site.\n\nBroadcom has been offering custom XPUs AI accelerators – custom ASIC chips developed in collaboration with major hyperscalers – since 2014. Last year Broadcom said it was sitting on a $73 billion backlog of AI-related orders, and had signed five XPU customers.\n\nThe company has been making Google’s Tensor Processing Units for more than a decade, and has secured the cloud and search company for several more generations of the chip. Beyond Google, Broadcom has signed a deal with OpenAI to co-develop custom AI hardware, and is also working with Meta on its own AI accelerator, known as the MTIA. TikTok owner ByteDance is also reportedly working with Broadcom on a custom AI chip.",
+      "content_url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/"
     },
     {
       "id": "2026-12-19-99f2b7",
