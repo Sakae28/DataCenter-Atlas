@@ -1,0 +1,212 @@
+{
+  "type": "weekly",
+  "period": "2026-W51",
+  "date_range": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "generated_at": "2026-12-21T07:28:35Z",
+  "complete": true,
+  "stats": {
+    "stories": 160,
+    "sources": 15,
+    "days": 7,
+    "read_minutes": 3
+  },
+  "title": "US chip curbs reshape APAC data center map",
+  "lede": "The week of 14–20 December 2026 saw Washington's tightening AI semiconductor export controls cast a long shadow across Asia-Pacific data center development, even as investment continued to flow into Australia and Japan. New US legislation and expanded Entity List designations disrupted supply chains and forced developers to reconsider expansion timelines in Southeast Asia, where Malaysia introduced stricter grid regulations and scrutinized \"phantom demand.\" Meanwhile, Australia secured major AI tenant commitments from Anthropic and advanced lending for new capacity, while Japan attracted a $20 billion AirTrunk pledge and deepening foreign partnerships. The bifurcation between markets with clear power and policy pathways and those facing geopolitical friction emerged as the defining storyline of the period.",
+  "themes": [
+    {
+      "heading": "US chip controls disrupt APAC planning",
+      "narrative": "New US restrictions on AI chip exports to China reverberated through APAC data center markets, with Senate-passed legislation and expanded Entity List designations forcing developers and financiers to brace for slowdowns. Nvidia halted shipments of previously compliant chips, while blacklisted entities linked to Inspur and Megaspeed were caught in enforcement crosshairs. The curbs prompted Nvidia to propose ownership-retention models for overseas deployment and accelerated geographic diversification strategies among Chinese AI firms.",
+      "story_ids": [
+        "2026-12-15-984884",
+        "2026-12-15-517b79",
+        "2026-12-16-1bc7a6",
+        "2026-12-16-23452a",
+        "2026-12-19-4fd7a8",
+        "2026-12-21-d5a0cd",
+        "2026-12-14-4f8199",
+        "2026-12-15-b4177d",
+        "2026-12-15-96e46e",
+        "2026-12-15-9f2e06",
+        "2026-12-18-955c8e",
+        "2026-12-19-99f2b7",
+        "2026-12-14-073353"
+      ],
+      "heading_zh": "美国芯片管制措施扰乱亚太地区规划",
+      "narrative_zh": "美国对华AI芯片出口新限制在亚太数据中心市场引发连锁反应，参议院通过的立法及扩大的实体清单迫使开发商和融资方准备应对放缓。Nvidia停止发运此前合规的芯片，而与Inspur和Megaspeed有关联的被列入黑名单的实体则陷入执法交叉火力。这些限制促使Nvidia为海外部署提出所有权保留模式，并加速了中国AI企业的地理多元化战略。"
+    },
+    {
+      "heading": "Australia draws major AI investment",
+      "narrative": "Australia emerged as a beneficiary of shifting global demand, with Anthropic signing a 15-year lease for Macquarie's entire IC3 SuperWest facility and committing to a second Sydney data center. Domestic lending to the sector surged to as much as one-fifth of national loan volume, though banks tightened terms around power and completion risks. New South Wales finalized mandatory renewable energy rules, while 1414 Degrees secured firm power proposals for a potential 1 GW AI data center complex in Port Augusta.",
+      "story_ids": [
+        "2026-12-15-7b8a15",
+        "2026-12-15-fb91a8",
+        "2026-12-15-42a072",
+        "2026-12-14-20b735"
+      ],
+      "heading_zh": "澳大利亚吸引重大AI投资",
+      "narrative_zh": "澳大利亚成为全球需求转移的受益者，Anthropic与Macquarie签署了IC3 SuperWest整个设施的15年租约，并承诺建设第二座悉尼数据中心。国内对该行业的贷款激增至全国贷款量的五分之一，但银行围绕电力和完工风险收紧了条款。新南威尔士州最终确定了强制性可再生能源规则，同时1414 Degrees为Port Augusta潜在1 GW AI数据中心综合体获得了确定电力方案。"
+    },
+    {
+      "heading": "Japan becomes key expansion frontier",
+      "narrative": "Japan attracted substantial foreign capital as developers sought alternatives to China-exposed markets. AirTrunk unveiled a $20 billion plan for 900 MW across Osaka, Tokyo and a regional cluster, while Bridge Data Centres entered via a partnership with ITOCHU and its broader APAC platform. JLL projected Japanese data center demand would double by 2030, and SK Hynix committed to its first Japan chip fab to secure advanced memory supply chains for AI systems.",
+      "story_ids": [
+        "2026-12-14-300f76",
+        "2026-12-14-d3df5d",
+        "2026-12-15-59e586",
+        "2026-12-15-32f02e",
+        "2026-12-15-582c66",
+        "2026-12-15-0a5a60"
+      ],
+      "heading_zh": "日本成为关键扩张前沿",
+      "narrative_zh": "日本吸引了大量外资，开发商寻求替代中国敞口市场的选择。AirTrunk公布了200亿美元计划，拟在大阪、东京及一个区域集群部署900 MW，而Bridge Data Centres通过与ITOCHU及其更广泛的亚太平台合作进入市场。JLL预测日本数据中心需求到2030年将翻倍，SK Hynix则承诺建设其首个日本芯片工厂，以确保AI系统先进内存供应链。"
+    },
+    {
+      "heading": "Malaysia tightens grip on data center growth",
+      "narrative": "Malaysia moved to rein in unfettered expansion as planned capacity neared 23 GW, with authorities considering reclaiming energy allocations from developers without confirmed tenants and introducing higher grid connection charges. Bridge Data Centres dropped multiple tenants including Megaspeed, while research warned of fewer construction contracts ahead as US hyperscalers grew more selective. The regulatory shift signals a transition from land-and-power competition to demand-verification discipline.",
+      "story_ids": [
+        "2026-12-14-8df16d",
+        "2026-12-19-3be7c6",
+        "2026-12-14-e427e9",
+        "2026-12-14-145e8a"
+      ],
+      "heading_zh": "马来西亚加强对数据中心增长的管控",
+      "narrative_zh": "马来西亚着手遏制无节制扩张，因规划容量接近23 GW，当局考虑从尚未确认租户的开发商手中收回能源配额，并引入更高的电网接入费用。Bridge Data Centres放弃了包括Megaspeed在内的多个租户，同时研究警告随着美国hyperscale变得更加挑剔，未来建筑合同将减少。监管转变标志着从土地和电力竞争向需求验证纪律的过渡。"
+    },
+    {
+      "heading": "Power and cooling constraints intensify",
+      "narrative": "Electricity supply and thermal management emerged as critical bottlenecks across the region. Singapore's Senoko Energy committed up to S$2.5 billion in new gas-fired generation explicitly for data center demand, while Nvidia advocated temporally flexible operations to ease global grid strain. In Australia, Schneider Electric warned operators faced trade-offs between liquid cooling adoption and usable IT capacity, reflecting the infrastructure complexity of densifying AI workloads.",
+      "story_ids": [
+        "2026-12-18-aec512",
+        "2026-12-15-f0e267",
+        "2026-12-16-96f316"
+      ],
+      "heading_zh": "电力与冷却约束加剧",
+      "narrative_zh": "电力供应和热管理成为整个地区的关键瓶颈。新加坡Senoko Energy承诺投入高达25亿新元的燃气发电新建项目，明确面向数据中心需求，同时Nvidia倡导时间灵活运营以缓解全球电网压力。在澳大利亚，Schneider Electric警告运营商在液冷采用和可用IT容量之间面临权衡，反映了AI工作负载密集化带来的基础设施复杂性。"
+    },
+    {
+      "heading": "South Korea advances state-backed AI infrastructure",
+      "narrative": "South Korea pressed forward with large-scale AI data center development, combining government initiative with private capital. Hyundai advanced plans for a $7.39 billion AI data center paired with 200 MW of solar generation at Saemangeum, while government-backed data center programs launched alongside the project. The integrated approach mirrors broader regional efforts to align power generation with compute infrastructure.",
+      "story_ids": [
+        "2026-12-20-39daf2",
+        "2026-12-19-d651db"
+      ],
+      "heading_zh": "韩国推进国家支持的AI基础设施",
+      "narrative_zh": "韩国推进大规模AI数据中心开发，结合政府 initiative 与私人资本。Hyundai推进了在Saemangeum建设73.9亿美元AI数据中心并配套200 MW太阳能发电的计划，同时政府支持的数据中心项目在该项目旁启动。这种综合方式反映了更广泛地区将发电与计算基础设施对齐的努力。"
+    }
+  ],
+  "project_milestones": [
+    {
+      "project_id": "airtrunk-japan-expansion-osaka-greater-tokyo-regional-cluster",
+      "name": "AirTrunk Japan Expansion (Osaka, Greater Tokyo, Regional Cluster)",
+      "operator": "AirTrunk",
+      "date": "2026-12-14",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-14-300f76"
+    },
+    {
+      "project_id": "aws-singapore-data-center-expansion",
+      "name": "AWS Singapore Data Center Expansion",
+      "operator": "AWS",
+      "date": "2026-12-14",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-14-14d243"
+    },
+    {
+      "project_id": "southern-nsw-barry-ai",
+      "name": "Barry AI",
+      "operator": "Barry AI",
+      "date": "2026-12-15",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-15-ee6164"
+    },
+    {
+      "project_id": "macquarie-technology-group-sydney-ic3-superwest",
+      "name": "IC3 SuperWest",
+      "operator": "Macquarie Technology Group",
+      "date": "2026-12-15",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-12-15-984884"
+    },
+    {
+      "project_id": "1414-degrees-port-augusta-aurora-energy-precinct",
+      "name": "Aurora Energy Precinct",
+      "operator": "1414 Degrees",
+      "date": "2026-12-15",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-15-42a072"
+    },
+    {
+      "project_id": "airtrunk-victoria-mel3-campus",
+      "name": "MEL3 Campus",
+      "operator": "AirTrunk",
+      "date": "2026-12-17",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-17-872407"
+    },
+    {
+      "project_id": "new-relic-first-australian-data-centre",
+      "name": "First Australian Data Centre",
+      "operator": "New Relic",
+      "date": "2026-12-17",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-17-104ba7"
+    },
+    {
+      "project_id": "serial-achieva-mimasaka-okayama-prefecture-mimasaka-project",
+      "name": "Mimasaka project",
+      "operator": "Serial Achieva",
+      "date": "2026-12-18",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-18-3705c2"
+    },
+    {
+      "project_id": "hyundai-saemangeum-saemangeum-ai-data-center",
+      "name": "Saemangeum AI Data Center",
+      "operator": "Hyundai",
+      "date": "2026-12-20",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-20-39daf2"
+    }
+  ],
+  "title_zh": "美国芯片管制重塑亚太数据中心版图",
+  "lede_zh": "2026年12月14日至20日这一周，华盛顿收紧的AI半导体出口管制在亚太地区数据中心发展领域投下了长长的阴影，尽管投资仍在持续流入澳大利亚和日本。美国新立法及扩大的实体清单认定扰乱了供应链，并迫使开发商重新考虑东南亚的扩张时间表，马来西亚在该地区出台了更严格的电网法规并审视\"虚假需求\"。与此同时，澳大利亚获得了Anthropic的重大AI租户承诺，并为新增容量推进了贷款安排，而日本则吸引了AirTrunk 200亿美元的承诺以及加深的外国合作伙伴关系。拥有清晰电力和政策路径的市场与面临地缘政治摩擦的市场之间的分化，成为本周的决定性叙事主线。"
+}
