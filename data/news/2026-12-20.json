@@ -86,7 +86,7 @@
       "summary": "The US Department of Commerce included 10 entities, two individuals in Taiwan on its Entity List",
       "why_it_matters": "",
       "score": 70,
-      "heat": 3,
+      "heat": 4,
       "regions": [
         "global"
       ],
@@ -113,6 +113,11 @@
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/830396",
           "type": "html-list"
+        },
+        {
+          "name": "W.Media",
+          "url": "https://w.media/us-adds-13-singapore-firms-to-export-control-entity-list/",
+          "type": "rss"
         }
       ],
       "title_zh": "台湾将调查因chip diversion被美国制裁的企业",
@@ -120,7 +125,8 @@
       "content_url": "https://www.businesstimes.com.sg/startups-tech/technology/taiwan-probe-firms-sanctioned-us-over-chip-diversion",
       "published_precision": "day",
       "companies": [
-        "Nvidia"
+        "Nvidia",
+        "U.S. Bureau of Industry and Security"
       ]
     },
     {

@@ -4067,21 +4067,29 @@
       "country": "Indonesia",
       "city": "Jakarta",
       "capacity_mw": 120,
-      "status": "under_construction",
+      "status": "operational",
       "developer": null,
       "investor": null,
-      "investment": null,
-      "phases": null,
+      "investment": "US$1 billion",
+      "phases": "Phase 1 brought online; 120 MW total",
       "anchor_tenants": [],
       "power": null,
       "announced": null,
       "construction_start": null,
       "rfs": null,
-      "status_history": [],
-      "story_ids": [],
+      "status_history": [
+        {
+          "status": "operational",
+          "date": "2026-12-22",
+          "story_id": "2026-12-22-00a683"
+        }
+      ],
+      "story_ids": [
+        "2026-12-22-00a683"
+      ],
       "first_seen": "2026-08-17",
-      "last_updated": null,
-      "seed": true,
+      "last_updated": "2026-12-22",
+      "seed": false,
       "capacity_note": "total power per Baxtel",
       "source": "baxtel",
       "lat": -6.3726,
@@ -106475,7 +106483,7 @@
       "status": "announced",
       "developer": null,
       "investor": null,
-      "investment": "US$300 million ($464.7 million)",
+      "investment": "US$200 million raising",
       "phases": null,
       "anchor_tenants": [],
       "power": null,
@@ -106499,10 +106507,11 @@
         }
       ],
       "story_ids": [
-        "2026-12-15-ee6164"
+        "2026-12-15-ee6164",
+        "2026-12-22-8ba14c"
       ],
       "first_seen": "2026-12-15",
-      "last_updated": "2026-12-15",
+      "last_updated": "2026-12-22",
       "seed": false
     },
     {
@@ -106724,7 +106733,7 @@
       "status": "announced",
       "developer": null,
       "investor": null,
-      "investment": "$7.39bn",
+      "investment": "KRW 10 trillion (US$7.39 billion)",
       "phases": null,
       "anchor_tenants": [],
       "power": "200MW solar power plant paired with data center",
@@ -106748,12 +106757,13 @@
         }
       ],
       "story_ids": [
-        "2026-12-20-39daf2"
+        "2026-12-20-39daf2",
+        "2026-12-22-87305f"
       ],
       "first_seen": "2026-12-20",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-22",
       "seed": false
     }
   ],
-  "updated_at": "2026-12-20T07:10:51Z"
+  "updated_at": "2026-12-22T07:45:33Z"
 }
