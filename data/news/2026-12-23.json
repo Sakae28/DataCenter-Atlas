@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:23:01Z",
+  "hot": [
+    "2026-12-23-1b1c49",
+    "2026-12-23-a76a16",
+    "2026-12-23-1b9a37",
+    "2026-12-23-865d6c",
+    "2026-12-23-f4ae47"
+  ],
+  "stories": [
+    {
+      "id": "2026-12-23-307dbb",
+      "title": "LG, SK vie to lead South Korea's sovereign AI effort",
+      "summary": "LG and SK Group are competing for leadership roles in South Korea's national sovereign AI initiative, with both conglomerates proposing competing infrastructure and model development strategies to secure government backing and funding allocations.",
+      "why_it_matters": "The rivalry between two of Korea's largest chaebols will determine whether the country's sovereign AI capabilities are built on LG's manufacturing-integrated approach or SK's energy-and-chip supply chain model, with the winner gaining preferential access to government contracts and shaping national standards for AI data center infrastructure procurement.",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "korea"
+      ],
+      "topics": [
+        "ai",
+        "sovereign ai",
+        "hyperscale",
+        "chips"
+      ],
+      "published_at": "2026-12-23T07:23:01Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "LG",
+        "SK"
+      ],
+      "title_zh": "LG、SK竞相领导韩国sovereign AI建设",
+      "summary_zh": "LG和SK Group正在竞争韩国国家sovereign AI initiative的领导角色，两家conglomerates都提出了competing infrastructure和model development strategies，以争取政府支持和资金分配。",
+      "why_zh": "韩国两大chaebols之间的竞争将决定该国sovereign AI capabilities是基于LG的制造集成模式还是SK的能源与芯片供应链模式，获胜者将获得政府合同的优先准入权，并塑造AI data center infrastructure procurement的国家标准。",
+      "content": "TOKYO -- South Korea is drawing on its semiconductor talent and supply chains to try to become a leading global player in artificial intelligence behind the U.S. and China.\n\nAmong the companies involved in this effort is LG AI Research, part of the LG group, which faces intense competition in its mainstay appliance business.\n\nThis past July, the company released an improved version of its K-EXAONE model with 750 billion parameters, making it the largest in South Korea. Massive amounts of data from across the LG group -- which spans businesses including electronics, chemistry and telecommunications -- were tapped to create the model.\n\n\"Our true value is in the data we got from a variety of industries,\" said Kim Youchul, a vice president at LG AI.\n\nLG AI was formed in December 2020 as a think tank, bringing in Lee Honglak of Google Brain, now Google DeepMind, as chief AI scientist. In 2025, it joined the South Korean government's sovereign AI initiative.\n\nThe team led by LG also includes FuriosaAI, a semiconductor design startup developing chips for inference, or the process of generating responses, rather than learning.\n\n\"AI chips are extremely important to the performance and economics of the infrastructure that AI services rely on,\" Chief Research Officer Kang Jeehoon said. The RNGD semiconductors, which entered mass production in 2026, are energy-efficient enough to be used in air-cooled data centers.\n\nSouth Korea's Ministry of Science and ICT began evaluating developers in 2025 for its Sovereign AI Foundation Model Project. Companies that passed muster receive government support in accessing graphics processing units, data and talent.\n\nFive teams were selected that August. Teams led by Naver Cloud and NC AI -- associated with internet company Naver and game developer NC, respectively -- were knocked out in January 2026, leaving LG AI, SK Telecom, and startup Upstage. Two teams will be chosen in February to proceed to the next round.\n\nModels are judged based on domestic and international benchmarks and reviews by experts and industry executives, as well as public opinion.\n\nUpstage, the sole startup in the project, has partnered with foreign companies on sovereign AI development, including Canada's Cohere and Japan's Karakuri.\n\n\"If we can control transparency in the development process, we can cooperate with foreign companies,\" Upstage Chief Technical Officer Lee Hwalsuk said.\n\nSouth Korea had 14 AI-related patents per 100,000 people in 2024 -- more than any other country, according to the Artificial Intelligence Index from Stanford University's Institute for Human-Centered Artificial Intelligence.\n\nIn September 2025, the government set up a committee to achieve its goal of making South Korea one of the top three players in AI.\n\nThe goal is partly to avoid relying too much on the U.S. or China. Losing access to foreign models could deal a heavy blow to a wide range of industries if AI becomes a bigger part of the economy. Washington imposed export controls on Anthropic's powerful Mythos tool at one point in June.\n\nSouth Korea's strength lies in its semiconductor industry base. Samsung Electronics and SK Hynix are leading players in high-bandwidth memory chips.\n\n\"South Korea is one of the few countries with full-stack AI technology, from infrastructure to services,\" said Shin Jinwoo, chair professor at the Korea Advanced Institute of Science and Technology and a member of the government AI strategy committee.\n\nBrain drain is a problem. As of 2024, South Korea had about 57,000 AI professionals, of whom about 16% were working overseas, according to the Bank of Korea. Many were employed in the U.S., where the pay premium for AI talent averaged about 25% compared with 6% in South Korea.\n\n\"There needs to be ample computing resources and data, as well as flexible compensation scales tied to performance,\" said Jae W. Lee, head of the AI Institute at Seoul National University.\n\nThe country also lags in private-sector AI investment, ranking 12th in 2025 with just $1.8 billion, according to Stanford. The U.S. was by far the highest with $285.9 billion, eclipsing even second-place China's $12.4 billion.\n\nFor small countries, cross-border cooperation is likely to be essential for AI development.\n\n\"Sovereign AI is changing from a closed-off concept to an outward-facing one,\" Lee said.",
+      "content_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort"
+    },
+    {
+      "id": "2026-12-23-488a48",
+      "title": "Nscale's data centre for Anthropic damaged before pause, report says",
+      "summary": "Nscale's data center project designed for AI company Anthropic reportedly sustained damage prior to a development pause, adding physical infrastructure setbacks to the already troubled joint venture between the two firms.",
+      "why_it_matters": "The reported damage compounds uncertainty around one of the most closely watched AI infrastructure partnerships, potentially delaying Anthropic's competitive capacity buildout against OpenAI and Google while raising questions about Nscale's construction management capabilities and project delivery track record for future hyperscale commitments.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "hyperscale",
+        "construction",
+        "ai",
+        "capacity"
+      ],
+      "published_at": "2026-12-23T07:23:01Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/international/nscales-data-centre-anthropic-damaged-pause-report-says",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Nscale",
+        "Anthropic"
+      ],
+      "title_zh": "报告称，Nscale为Anthropic建设的数据中心在暂停前受损",
+      "summary_zh": "据称，为AI公司Anthropic设计的Nscale data center项目在暂停开发前已遭受损坏，为两家本已陷入困境的joint venture增添了physical infrastructure setbacks。",
+      "why_zh": "据报道的损坏加剧了最受关注的AI infrastructure partnerships之一的不确定性，可能延迟Anthropic与OpenAI和Google竞争的capacity buildout，同时引发对Nscale的construction management能力和未来hyperscale commitments项目交付记录的质疑。",
+      "content": "The British neocloud is investigating the root cause of the incident\n\n\\[WEST VIRGINIA\\] Parts of a data centre that Nscale was building in the US collapsed days before the Nvidia-backed artificial-intelligence infrastructure company paused the project over financing problems, the *Financial Times* reported.\n\nSome of the structure’s large steel beams fell in high winds on top of construction equipment in early December at the Monarch Compute Campus in West Virginia, the report said. FT cited unidentified people familiar with the matter and drone footage.\n\nThe facility was unoccupied when the incident happened and Nscale is investigating the root cause, the paper said. Nscale declined to comment to FT.\n\nThe incident happened days before the British neocloud paused construction at the site, which was designed to support Anthropic’s compute needs.\n\nNscale was struggling to obtain capital after delays in lining up a crucial credit backstop with Nvidia. It had also pushed a planned initial public offering to 2027 as financing pressures mount.\n\nThe Monarch facility plays an essential role for Nscale’s growth because Anthropic has agreed to spend US$45 billion over six years for the first portion of the project. However, the AI company can walk away if Nscale cannot deliver the project on time.\n\nSpun out of a cryptocurrency mining operation in 2024, Nscale has amassed more than US$103 billion in contracts.\n\nBut its IPO filings show it had built less than 1 per cent of its overall targeted capacity, measured in gigawatts, to August. It leaned heavily on leasing from other providers to meet its contractual obligations, Bloomberg News reported in October.\n\nMonarch is not the only Nscale site that has faced issues. Its other projects in Norway, Portugal, the UK and US have experienced equipment malfunctions, power bottlenecks and local opposition. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/nscales-data-centre-anthropic-damaged-pause-report-says"
+    },
+    {
+      "id": "2026-12-23-ce38b3",
+      "title": "Analysts raise target prices on Sembcorp, citing promising energy, land sale deals",
+      "summary": "It announces land sales in the UK and Vietnam, as well as investments in gas-fired power assets",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "power",
+        "investment",
+        "land",
+        "energy"
+      ],
+      "published_at": "2026-12-23T07:23:01Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Business Times — Data Centres topic",
+          "url": "https://www.businesstimes.com.sg/companies-markets/analysts-raise-target-prices-sembcorp-citing-promising-energy-land-sale-deals",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Sembcorp"
+      ],
+      "title_zh": "分析师上调Sembcorp目标价， citing promising energy, land sale deals",
+      "content": "It announces land sales in the UK and Vietnam, as well as investments in gas-fired power assets\n\n\\[SINGAPORE\\] Analysts have raised their target prices on Sembcorp Industries after seeing promise in their recent moves in energy investments, data centre and land sale agreements.\n\nThe company announced land sales in the UK and Vietnam, as well as upcoming investments in Thai gas-fired power assets under B Grimm.\n\nFoo Zhiwei, equity research analyst at Macquarie Group, raised his target price on the counter to S$6.46 from S$6.39, in addition to upgrading the stock’s rating to “outperform” on Monday (Dec 14).\n\nThis comes as Sembcorp recognises a more than S$100 million revaluation gain in FY2026 with approval for the Wilton site in hand.\n\nWilton International is an industrial park in Teesside, north-east England, where the group already owns and operates utilities – including a private electricity network.\n\n“There is little capital outlay from Sembcorp Industries as it will only sell the land and electricity to future customers,” he said.\n\nCapital outlay is money spent to buy, build, upgrade or extend the life of long-term assets, usually those expected to benefit the buyer for more than one year.\n\nIn Vietnam, StarMason – a joint venture developing a hyperscale, artificial intelligence-ready data centre campus at Saigon Hi-Tech Park in Ho Chi Minh City – has a 90 megawatt planned information technology load, and is owned by Sembcorp Development and BB Holding.\n\n“The project has investment approval and a campus master plan, with power infrastructure planned for phased development and initial operations targeted for H1 2029,” wrote DBS equity research analyst Ho Pei Hwa.\n\nShe has a “buy” call and S$7.30 target price on the counter, based on her Monday report.\n\nThe B Grimm power acquisition is a “slight positive”, said Foo.\n\nMeghana Kande and Lim Siew Khee, analysts from CGS International, have a more conservative view on this particular move.\n\n“We…(factor) in the gradual transition of the remaining approximate 40 per cent of industrial customer contracts – or 12 per cent of its total portfolio – to gas-linked fuel cost pass-through, given the long-term nature of these contracts,” they wrote.\n\n“(Therefore), we estimate recurring earnings of S$30 million per annum, excluding financing costs, implying a 15 times FY2027 forward price-to-earnings multiple.”\n\nThis is above the company’s 10 times multiple, but broadly in line with Thai power sector peers’ 17 times figure.\n\nThey have kept an “add” rating on the stock, and raised their target price to S$7.58 from S$7.15.\n\nEarnings accretion is about 2 per cent in relation to this venture, with upside to be realised only in later years, added Foo.\n\nThe group also reiterated its commitment to raise its payout ratio, potentially above its peer-group average of 80 per cent, though a timeline was not cited.\n\n“A faster-than-expected increase in dividend payout would be an upside catalyst,” said Foo.\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nCopyright SPH Media. All rights reserved.",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/analysts-raise-target-prices-sembcorp-citing-promising-energy-land-sale-deals"
+    },
+    {
+      "id": "2026-12-23-22ec0f",
+      "title": "Why is Singapore a booking and billing hub for global companies like Nvidia?",
+      "summary": "The Republic is a hub where MNCs manage business transactions, even when the goods being bought and sold never reach its shores",
+      "why_it_matters": "",
+      "score": 45,
+      "heat": 1,
+      "regions": [
+        "southeast-asia",
+        "global"
+      ],
+      "topics": [
+        "tax",
+        "chips",
+        "nvidia",
+        "trade"
+      ],
+      "published_at": "2026-12-23T01:52:07Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/singapore/why-singapore-booking-and-billing-hub-global-companies-nvidia",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "为何新加坡是Nvidia等全球公司的booking和billing中心？",
+      "content": "The Republic is a hub where MNCs manage business transactions, even when the goods being bought and sold never reach its shores\n\n\\[SINGAPORE\\] Nearly one in five dollars earned by US chip giant Nvidia in revenue came from sales billed to customers with addresses in Singapore.\n\nYet shipments to the Republic accounted for less than 2 per cent of its worldwide revenue, according to its annual filing for the financial year ended January 2025.\n\nThe seemingly puzzling figures reflect Singapore’s role as a hub where multinational corporations (MNCs) manage billions of dollars in international business transactions, even when the goods being bought and sold never reach its shores.\n\n*The Straits Times* looks at how booking and billing centres work and why companies set them up here.\n\n## What does it mean for Singapore to be a booking and billing centre?\n\nMNCs have long used Singapore as a base to manage their cross-border operations, reduce administrative costs and manage their regional businesses more efficiently.\n\nInstead of having separate teams in every market to negotiate contracts, process invoices, collect payments and manage finances, companies can centralise these functions in Singapore.\n\nThe practice is not unique to chipmakers and is also used by businesses in industries such as commodities trading.\n\nMNCs may enter into sales contracts through their Singapore subsidiaries even when their customers and suppliers are based elsewhere, said Themin Suwardy, an associate professor of accounting at Singapore Management University.\n\nA chipmaker, for instance, may sell equipment through its Singapore subsidiary but have the products delivered directly from a factory in Taiwan to a customer overseas.\n\nSimilarly, an MNC buying equipment for its operations in several countries may centralise its purchases through its Singapore office.\n\nIn both instances, Singapore may be where the paperwork is processed, even if the goods never physically enter the country.\n\n## Why do companies choose Singapore?\n\nSingapore is attractive because of its political stability, skilled workforce, reliable infrastructure and strong international connectivity, said Simon Poh, an associate professor of accounting at the NUS Business School.\n\nThe Republic’s appeal also goes beyond its relatively low headline corporate income tax rate of 17 per cent, as companies that commit to substantive, long-term investments may qualify for tax incentives.\n\nWhen a Singapore billing hub invoices customers in other economies in the region for services, software or royalties, cross-border payments often trigger local withholding taxes in the buyer’s jurisdiction.\n\nThe Republic’s extensive network of Double Taxation Agreements significantly reduces or eliminates these levies.\n\nThe established banking sector here also allows MNCs to manage their cash, foreign currencies and payments more efficiently.\n\n## How does Singapore benefit from the arrangement?\n\nSingapore’s ambition to be a business hub in Asia is not simply about attracting companies to record their sales here.\n\nOver the decades, MNCs across the manufacturing and services sectors have anchored substantial business activities here, the Singapore Economic Development Board said, adding that these activities create value for their global businesses while creating good jobs for Singaporeans across a range of roles and career stages.\n\nSuwardy said the presence of MNCs also attracts investment and creates business for local companies, from office landlords to professional service providers.\n\nThe amount of revenue recorded here, however, does not necessarily reflect how much a company contributes to the economy. In Nvidia’s case, the tax benefits to Singapore are likely to be relatively limited, given the small amount of profit retained here.\n\nNevertheless, this helps broaden the tax base for Singapore, and the hope is that companies establishing their commercial operations here will eventually pursue higher-value activities such as research and manufacturing, he added.\n\nCorporate records show that Nvidia’s Singapore subsidiary recorded US$117.8 billion in revenue in the financial year ended January 2026, but made just US$53.4 million in after-tax profit. This translates to a net profit margin of less than 0.05 per cent.\n\nThe large difference may be explained by Nvidia Singapore’s role in the group’s worldwide operations.\n\nIf the Singapore subsidiary mainly handles billing or distribution, while other group companies develop the products, own the technology and take on the major business risks, most of the profits may legitimately belong to those other companies, said Poh.\n\n“Huge revenues and small profits do not necessarily signal tax avoidance,” he said. “What matters is whether the profits reported in Singapore fairly reflect the actual business activities carried out here.”\n\n## Could international scrutiny affect Singapore’s standing as a business hub?\n\nSingapore’s role as a regional business hub means that a large volume of commercial transactions taking place elsewhere in the world is administered by companies registered or operating here.\n\nAs governments impose tighter restrictions on the sale of sensitive technologies, companies involved in these transactions may face greater scrutiny over who their customers are and where their products eventually go.\n\nThere are also broader reputational concerns if MNCs are perceived to be booking substantial revenues or profits here without corresponding business activities, said Poh.\n\nHowever, Singapore has established transfer pricing rules to ensure that profits reported here reflect genuine business activities, he said.\n\n“The best way to protect Singapore’s reputation is to demonstrate that we attract real businesses, not merely companies seeking a convenient place to book their revenues or profits,” Poh said.\n\n“We want companies to bring genuine business activities to Singapore, not just their invoices.” THE STRAITS TIMES\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/singapore/why-singapore-booking-and-billing-hub-global-companies-nvidia"
+    },
+    {
+      "id": "2026-12-23-1b1c49",
+      "title": "Goodman, Digital Realty seek NextDC board influence as class action looms",
+      "summary": "NextDC faces a class action lawsuit regarding power infrastructure delays at its M3 Melbourne campus, while Goodman Group and Digital Realty have accumulated a combined 19.9% stake that could position them to influence board decisions or pursue strategic alternatives.",
+      "why_it_matters": "The convergence of litigation pressure and activist investor buildup creates governance uncertainty for one of Australia's largest data center operators, potentially triggering board restructuring, asset divestitures, or even a takeover bid that would reshape APAC colocation market consolidation dynamics.",
+      "score": 85,
+      "heat": 2,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "investment",
+        "governance",
+        "power",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-23T00:33:27Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/goodman-digital-realty-seek-nextdc-board-influence-as-class-action-looms/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/nextdc-faces-class-action-and-board-pressure-over-m3-power-delays/136967207",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Goodman Group",
+        "Digital Realty",
+        "NextDC"
+      ],
+      "title_zh": "Goodman、Digital Realty寻求NextDC董事会影响力，集体诉讼逼近",
+      "summary_zh": "NextDC因其M3 Melbourne campus的power infrastructure delays面临集体诉讼，同时Goodman Group和Digital Realty已合计积累19.9%的股份，这可能使它们能够影响董事会决策或寻求战略替代方案。",
+      "why_zh": "诉讼压力与activist investor持股增加的交汇，为澳大利亚最大的data center运营商之一带来了治理不确定性，可能引发董事会重组、资产剥离，甚至收购要约，从而重塑APAC colocation市场的整合动态。",
+      "content": "Australian-based, pan-Asian data centre operator NextDC is facing a class action over its handling of power infrastructure delays at its M3 Melbourne campus, as rivals Goodman Group and Digital Realty seek greater influence over the company through an interest that has reached 19.9 percent.\n\nNextDC confirmed it had been served with representative proceedings filed in the Federal Court of Australia by Campac Investments, which is represented by law firm Gordon Legal. The claim alleges continuous disclosure contraventions and misleading or deceptive conduct between 25 February and 20 October 2026. NextDC has said it will defend the proceedings.\n\nThe action centres on delays to electricity infrastructure works needed to supply additional capacity at M3. Energy network operator Jemena suspended parts of the upgrade in September following safety concerns, community opposition and difficulties accessing work sites. NextDC did not disclose the setback until 21 October, when it downgraded its financial guidance for the 2027 financial year and put future development projects on hold.\n\nThe company reduced its FY27 net revenue forecast from AU$615-640 million to AU$475-500 million, while underlying EBITDA guidance was cut from A$385-410 million to AU$245-265 million. Its shares fell 41.7 percent on the day of the announcement, wiping approximately AU$3 billion from its market value.\n\nGordon Legal alleges that NextDC failed to inform investors of material information in a timely manner, including during the period in which it raised AU$1.1 billion through convertible notes in September. The proceedings will examine when the company knew, or should have known, that the M3 delays put its financial forecasts at risk and whether investors should have been informed earlier.\n\nAccording to Gordon Legal, the claim covers investors who acquired NextDC shares between 25 February and 20 October, as well as certain holders of convertible notes. The allegations have not been tested in court.\n\n### Board pressure\n\nThe legal action adds to pressure on NextDC’s board, which is also resisting an attempt by Goodman and US-based Digital Realty to secure greater influence over the company.\n\nThe two data centre and property groups have built a combined relevant interest of 19.9 percent through their jointly owned investment vehicle, Ackland Investments. The position includes shares and total return swaps over a further 9.9 per cent of NextDC; the swaps do not carry voting rights, and taking delivery of the underlying shares is subject to Foreign Investment Review Board approval.\n\nThe Australian Financial Review has reported that Goodman and Digital Realty are canvassing investors as they prepare to seek the right to nominate directors to the NextDC board. NextDC chairman Doug Flynn has rejected board representation for the two companies, describing them as competitors and arguing that they should make an offer to all shareholders if they want control.\n\nNextDC has said it is engaging with other interested parties and is open to any change of control proposal that delivers a full control premium to all shareholders. In a 10 December statement, it said it had not received any change of control proposal from Ackland.\n\nThe boardroom dispute follows a difficult period for NextDC after the M3 power delay forced it to revise its growth outlook. The company subsequently increased its FY27 guidance in November, but the revised figures remained below its earlier forecast and excluded the affected M3 contracts.\n\nThe combination of the class action and the approach from two major industry competitors puts NextDC’s disclosure practices, project delivery and future ownership under scrutiny, as it works to deliver capacity already contracted with customers.",
+      "content_url": "https://w.media/goodman-digital-realty-seek-nextdc-board-influence-as-class-action-looms/"
+    },
+    {
+      "id": "2026-12-23-a76a16",
+      "title": "Sovereign Green Compute plans up to 1.2GW AI campus in Western Australia",
+      "summary": "Sovereign Green Compute has secured land rights for a massive AI data center campus in Western Australia's Mid West region, with plans to eventually scale to 1.2GW of IT capacity starting with a 135MW phase operational by 2029.",
+      "why_it_matters": "The project would establish one of the largest AI-focused data center campuses in the Southern Hemisphere, intensifying competition for renewable energy allocations in Western Australia and potentially redirecting hyperscale investment flows from saturated East Coast markets to underutilized regional infrastructure corridors.",
+      "score": 80,
+      "heat": 2,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "ai",
+        "capacity",
+        "power",
+        "investment"
+      ],
+      "published_at": "2026-12-23T00:11:36Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "W.Media",
+          "url": "https://w.media/sovereign-green-compute-plans-up-to-1-2gw-ai-campus-in-western-australia/",
+          "type": "rss"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/sovereign-green-compute-plans-up-to-1-2gw-ai-campus-in-western-australia/136967202",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Sovereign Green Compute"
+      ],
+      "title_zh": "Sovereign Green Compute计划在西澳大利亚建设最高1.2GW的AI园区",
+      "summary_zh": "Sovereign Green Compute已在西澳大利亚中西部地区获得土地权利，计划建设大规模AI data center campus，最终IT capacity将扩展至1.2GW，首期135MW阶段目标于2029年投入运营。",
+      "why_zh": "该项目将建成南半球最大的AI-focused data center campuses之一，加剧西澳大利亚renewable energy allocation的竞争，并可能将hyperscale investment flows从饱和的东海岸市场重新导向利用不足的区域基础设施走廊。",
+      "content": "Australian developer Sovereign Green Compute (SGC) has unveiled plans for an AI data centre campus in Western Australia’s Mid West, with potential IT capacity of up to 1.2GW and an initial 135MW stage targeted for 2029.\n\nThe Perth-based company says it has secured a land agreement for the site and is undertaking engineering and infrastructure studies to support a staged development. The precise location and land area have not been disclosed, although ABC reports the project is near Geraldton.\n\nSGC’s proposed development is built around an energy-first model, combining on-site renewable generation and storage with dispatchable power. The initial 135MW stage is expected to include co-located solar generation, while a wind farm is planned alongside the campus as computing capacity expands.\n\nThe company says its broader power strategy will combine wind and solar with battery storage and dispatchable generation, with a pathway towards supplying the majority of the campus’s electricity from renewable sources. It is also exploring whether the development could connect to and support the grid in future, where technically feasible.\n\nSGC has not disclosed generation capacities, storage volumes, fuel sources for dispatchable power or grid connection arrangements as yet.\n\nSGC co-founder and chief executive Paula Taylor said the company had spent two years searching for sites where it could develop power generation alongside AI infrastructure, with access to fibre connectivity and away from residential areas.\n\nThe company is also assessing water and cooling arrangements. It is working with Yamatji Water to investigate a dedicated water source separate from supplies used by residential and agricultural communities, while evaluating cooling technologies intended to reduce water consumption.\n\nOn connectivity, SGC is working with Vocus on a fibre study examining routes from the proposed campus to Jakarta and Singapore, as well as destinations across Australia, including the east coast. The company says the routes could provide access to markets with a combined population of up to two billion people at latencies of 50 milliseconds or less. Perth-based carrier CorpCloud will deliver IT and communications services to the site.\n\nThe company is also exploring high-speed connectivity and access to computing capacity for Western Australian industry and government customers, alongside serving international markets.\n\nThe proposal comes as the Western Australian Government sets out expectations for new data centre developments, including that proponents secure new renewable generation, fund required network upgrades, demonstrate demand flexibility and establish sustainable, site-specific water arrangements.\n\nProjects that align with the state’s expectations are likely to receive greater priority through government facilitation pathways.\n\nIt is still early days as SGC’s announcement does not yet establish a planning approval, confirmed grid connection, contracted electricity supply or named data centre customer, which are all key components for a data centre campus to get off the ground. As a result, the 1.2GW figure represents the potential ultimate IT capacity of the proposed campus, and not capacity approved or under construction.",
+      "content_url": "https://w.media/sovereign-green-compute-plans-up-to-1-2gw-ai-campus-in-western-australia/"
+    },
+    {
+      "id": "2026-12-23-43d02d",
+      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+      "summary": "This comes after the House of Representatives passed legislation that revived AI trade worries",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "nvidia",
+        "regulation"
+      ],
+      "published_at": "2026-12-22T22:04:48Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "title_zh": "芯片出口限制、NVIDIA降级，标普500和纳斯达克收低",
+      "content": "This comes after the House of Representatives passed legislation that revived AI trade worries\n\n\\[NEW YORK\\] The S&P 500 index and the tech-heavy Nasdaq ended lower on Tuesday (Dec 22) after the House of Representatives passed chip export-control legislation that revived artificial intelligence trade worries and put semiconductors under pressure, halting a four-session rally.\n\nNvidia, whose shares were volatile, ended lower after sentiment was hit by a double whammy – news about the export-control legislation, and a move by S&P Global Ratings to downgrade its rating to “AA-”. It recouped some early losses to close down 4.6 per cent.\n\n“We see minimal issues from (the S&P move) and the Street will view it as a knee-jerk move despite nervousness,” said Dan Ives, partner and analyst at Yorkville Ives & Co.\n\nS&P’s downgrade, following the scandal surrounding Nvidia chief executive officer Jensen Huang, is unlikely to immediately disrupt Nvidia’s financing arrangements, but further cuts could raise borrowing costs and affect companies relying on its financial support.\n\nIves cautioned, however, that the export-control bill could be “a sentiment hit” on a sector that has already been de-risked on China, but added it is unlikely to affect the AI build-out.\n\nIf US President Donald Trump signs the bill into law, it will give Congress power over advanced chip exports and impose new requirements for businesses to track their chips to combat smuggling.\n\nThe law would require US allies to restrict more sales of chipmaking equipment to China.\n\nNvidia peers Advanced Micro Devices and Broadcom also fell 5.8 per cent and 2.7 per cent, respectively. The broader chips index declined by 4.6 per cent.\n\nReuters reported that Intel won major purchase commitments for its new AI chips in China, a day after the US chip export-control legislation was passed, which could cast uncertainty over the deals. Intel shares ended almost 4 per cent lower.\n\nExport controls came into the spotlight after revelations of Huang’s affair with a former Megaspeed executive suspected of ties to Chinese intelligence.\n\nAfter questioning Huang and Commerce Secretary Howard Lutnick, lawmakers are now planning to question more Nvidia executives and seek testimony from Treasury Secretary Scott Bessent.\n\nThe news has unsettled AI stocks, compounding investor concerns over debt-backed AI financing and the US Federal Reserve hiking interest rates.\n\nThe S&P 500 ended 31.07 points, or 0.42 per cent, lower at 7,318.09 and the Nasdaq Composite lost 271.30 points, or 1.08 per cent, to close at 24,745.98 points.\n\nThe Dow Jones Industrial Average fell 18.25 points, or 0.04 per cent, to 49,781.58.\n\nThe S&P 500 had briefly turned positive for December following the four-session rally. If the index ends lower this month, it will mark its fourth straight month of declines, a year-end streak last seen in 1941.\n\n“Economic fundamentals continue to support the bull market, but that does not guarantee protection against corrections or even cyclical bear markets – especially if they are driven by the AI mega caps,” said Kevin Gordon, head of macro research and strategy at the Schwab Center for Financial Research.\n\n“The key for investors is not necessarily to reduce equity exposure, but to reduce concentration risk.”\n\nDeclines in semiconductor stocks dragged down the S&P 500 information technology sector. Of the “Magnificent 7”, Meta and Amazon posted gains of 1.3 per cent and 1.2 per cent, respectively.\n\nCaterpillar, which makes equipment for data centers, dropped 1.2 per cent, weighing on the S&P 500 industrials index and the Dow.\n\nAmong others, Gilead Sciences shares rose 3.8 per cent after the US Food and Drug Administration approved the company’s cell therapy for patients with an advanced form of blood cancer.\n\nMeanwhile, US consumer confidence fell in December, partially reversing the prior month’s jump, a survey showed on Tuesday.\n\nInvestors will scrutinise Wednesday’s Personal Consumption Expenditures report for clues on the interest rate outlook, after recent economic data reinforced expectations of further tightening in 2027.\n\nVolume on US exchanges was 14.09 billion shares, compared with the nearly 19.5 billion average for the full session over the last 20 trading days.\n\nDeclining issues outnumbered advancers by a 1.04-to-1 ratio on the New York Stock Exchange. There were 53 new highs and 194 new lows on the NYSE.\n\nOn the Nasdaq, 1,724 stocks rose and 2,981 fell as declining issues outnumbered advancers by a 1.73-to-1 ratio.\n\nThe S&P 500 posted two new 52-week highs and no new lows while the Nasdaq Composite recorded 37 new highs and 160 new lows. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "id": "2026-12-23-1b9a37",
+      "title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+      "summary": "Power and cooling firm Trane Technologies is set to pay $6.75 billion to acquire cooling vendor Baltimore Aircoil Company (BAC).",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 2,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "cooling",
+        "acquisition",
+        "m&a",
+        "investment"
+      ],
+      "published_at": "2026-12-22T12:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+          "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics — News archive",
+          "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Trane Technologies",
+        "BAC"
+      ],
+      "title_zh": "Trane Technologies将以67.5亿美元收购冷却设备供应商BAC",
+      "published_precision": "day",
+      "content": "Power and cooling firm Trane Technologies is set to pay $6.75 billion to acquire cooling vendor Baltimore Aircoil Company (BAC).\n\nIt has agreed a deal with BAC’s current owner, industrial manufacturing firm Amsted Industries, which it hopes will close in the second quarter of 2027.\n\nBAC produces a range of cooling towers and chillers, which will supplement Trane’s existing cooling offering to data centers and other sectors.\n\n“Across commercial, industrial and mission-critical data center environments, customers are navigating rising cooling loads and energy requirements, driving demand for smart, integrated and efficient thermal management solutions,” said Dave Regnery, chair and CEO of Trane Technologies.\n\n“The addition of BAC will expand our end-to-end thermal management capabilities, enabling us to deliver more sustainable, resilient and flexible systems that meet our customers’ needs at scale.”\n\nBAC was founded by John Engalitcheff Jr. in 1938 to commercialize an air conditioning coil he had invented in the garage of his home in Baltimore. It now offers air cooling systems to data centers and other industries, while also dabbling in technologies such as immersion cooling. It has been owned by Amsted Industries since 1985.\n\n“BAC has been an integral part of Amsted Industries for decades, and we are proud to have been part of its incredible growth,\" said Stephen Smith, chairman, president and CEO of Amsted Industries. “This transaction strengthens the long-term sustainability of Amsted’s ESOP-owned capital structure while placing BAC in ideal hands. Trane Technologies shares our people-first culture and brings the global scale and investment capacity to help BAC and its talented team reach their full potential.”\n\nTraditionally an HVAC company, Trane launched a 1MW coolant distribution unit in February 2025, and offers a fan wall for data centers, as well as chillers.\n\nIt has been actively growing its cooling business through acquisitions. In December 2025, it announced the purchase of liquid cooling specialist Stellar Energy Digital for an undisclosed sum. In February 2026, it took full ownership of another liquid cooling firm, LiquidStack. Again, terms were not disclosed. Trane had previously acquired Italian chiller manufacturer MTA in 2023.\n\n“This marks an exciting new chapter for BAC,” said Donald Fetzer, president of BAC. “Our strong strategic alignment with Trane Technologies positions us to accelerate growth, advance sustainable cooling solutions and deliver greater value to our customers. We are grateful to Amsted for its support throughout our journey and look forward to a future of shared growth and success with Trane Technologies.”",
+      "content_url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/"
+    },
+    {
+      "id": "2026-12-23-bbbeed",
+      "title": "EU and the Netherlands push back on new US chip restrictions in latest trade dispute",
+      "summary": "The European Union and Dutch government are formally contesting new US semiconductor export restrictions, reviewing the Match Act's implications for European customers and suppliers while assessing potential retaliatory or protective measures.",
+      "why_it_matters": "Transatlantic friction over chip controls creates openings for APAC data center markets to attract investment that might otherwise flow to European facilities, while also complicating procurement strategies for operators relying on Dutch ASML equipment and European supply chain components subject to competing regulatory jurisdictions.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global",
+        "china"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "trade",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-22T09:07:12Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "ASML"
+      ],
+      "title_zh": "欧盟与荷兰在最新贸易争端中反对美国新芯片限制",
+      "summary_zh": "欧盟和荷兰政府正在正式质疑新的US semiconductor export restrictions，审查Match Act对European customers和suppliers的影响，同时评估潜在的retaliatory或protective measures。",
+      "why_zh": "围绕chip controls的跨大西洋摩擦为APAC data center markets创造了吸引原本可能流向European facilities的投资的机会，同时也使依赖Dutch ASML设备和受competing regulatory jurisdictions约束的European supply chain components的运营商的采购策略复杂化。",
+      "content": "The Bill, passed over the weekend, must now be signed into law by President Donald Trump\n\nTHE EU expressed regret on Tuesday (Dec 22) at new legislation approved by the US Congress that aims to restrict the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries, in the latest trade dispute between Washington and Europe.\n\nThe Multilateral Alignment of Technology Controls on Hardware Act, known by its acronym the Match Act, was overwhelmingly approved on Monday by the House as US lawmakers sought to block foreign adversaries from gaining access to American companies’ most advanced computer chips.\n\nThe US Senate had already passed the Bill over the weekend. It must now be signed into law by US President Donald Trump.\n\nThe trade restrictions have become a pressing priority on both sides of the American political divide, amid concerns that the Trump administration was slow to respond to Nvidia’s technology making its way into China.\n\nBut Europe sees the Match Act as an unacceptable incursion on its member states’ right to make what European Council president Antonio Costa called “autonomous decisions regarding export controls and national security”.\n\n“The EU and the US are strong partners in trade and security and the EU shares the policy goals of ensuring economic security and preventing technological leakage,” Costa said. “However, extraterritorial export control measures run counter to this principle and cannot be considered an appropriate approach between close partners.”\n\nThe Match Act hits the Netherlands particularly hard, as it is home to semiconductor machine maker ASML, one of Europe’s most profitable tech companies.\n\nThe act will further restrict ASML from selling its lithography machines to Chinese companies. The machines use ultraviolet light to print minuscule patterns onto wafers that are at the heart of semiconductor chips. The chips are vital components in everything, from artificial intelligence and electric cars to smartphones and gaming consoles.\n\nASML already is under Dutch government restrictions on selling its most cutting-edge machines. Those restrictions are seen as part of a wider US policy that aims at stifling China’s access to materials used to make chips. The Match Act would target sales and servicing of older machines.\n\n## ASML reviewing impact\n\nASML told The Associated Press that the company headquartered near the southern Dutch city of Eindhoven is reviewing the legislation’s potential impact, but noted that its implementation “is complex on many fronts and includes governmental negotiations. The Congressional vote does not in itself introduce immediate changes to ASML’s operations”.\n\nHowever, the company also warned that the new set of rules could “weaken ASML’s ability to fulfil servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives.”\n\nIt said that the US legislation “could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the US, Europe and other economies”.\n\nDutch Prime Minister Rob Jetten, whose trade minister lobbied hard in Washington to prevent the act from being passed, called it “unnecessary and unwise” and said that his administration “will continue to oppose the implementation of any legislation that undermines our sovereignty regarding national security and that is not in the interest of the Netherlands or the EU”.\n\nJetten said in an X post that Dutch export control policy “is already highly rigorous and precise”.\n\nDespite the US move, ASML said that “in light of the very strong global demand”, the company still intends to boost capacity for its older deep ultraviolet machines by 30 per cent in 2027 and beyond the 30 per cent increase it had already announced for 2028. AP\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute"
+    },
+    {
+      "id": "2026-12-23-9eb384",
+      "title": "Malaysia's safe-bet status under threat from political strains, US chip curbs",
+      "summary": "The possibility of a government change will likely keep foreign cash on the sidelines, says Macquarie analysts",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "chips",
+        "investment",
+        "geopolitics",
+        "economy"
+      ],
+      "published_at": "2026-12-22T08:02:46Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/malaysias-safe-bet-status-under-threat-political-strains-us-chip-curbs",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Macquarie"
+      ],
+      "title_zh": "马来西亚的避险地位因政治紧张局势和美国芯片限制而受到威胁",
+      "content": "The possibility of a government change will likely keep foreign cash on the sidelines, says Macquarie analysts\n\n\\[SINGAPORE\\] Malaysia’s standing as a safe bet for investors is fraying as Prime Minister Anwar Ibrahim scrambles to hold his ruling coalition together and US trade restrictions cast a shadow over the country’s markets and artificial intelligence-linked growth outlook.\n\nMalaysia had been a standout market in South-east Asia in recent years, drawing foreign capital as political stability and its tech and data centre-driven economy outshone more sluggish peers such as Thailand and Indonesia, where investor confidence has collapsed.\n\nStocks, bonds and the ringgit dropped on Monday (Dec 22) when Barisan Nasional, Anwar’s key partner in government, said the coalition had lost confidence in the premier and that its ministers would withdraw from cabinet, spurring speculation of a snap election.\n\nAnwar said his administration is strong enough to serve the full term, which runs to February 2028.\n\nBut the episode is ramping up instability when Malaysian assets need it least, having been hit hard in recent months by fears of an AI slowdown and rising trade tensions.\n\nCruising until the end of August, the benchmark FTSE Bursa Malaysia KLCI index has slid about 13 per cent since then and hit an 18-month low on Monday, putting the market on track for its largest annual drop since 2008.\n\nLosses have been heaviest in a slew of companies from developers to power suppliers riding the AI boom, but have also extended to banks and telcos as investors fret about earnings in the years beyond the economy’s purple patch.\n\n“The Malaysian economy has been performing well,” said Khoon Goh, head of Asia research at ANZ.\n\n“The government still maintains a majority and can continue to govern. But markets will be sensitive to any further erosion of the government’s support,” he said.\n\n“If there are any indications of an early election in 2027, markets will turn more cautious towards Malaysian assets.”\n\n## Markets under pressure\n\nAnwar’s ruling alliance has provided fiscal and policy continuity since coming to power four years ago, after the collapse of a succession of governments as the country cycled through three prime ministers in the previous two years.\n\nMalaysia’s economy grew by 5.5 per cent year on year in the September quarter, exceeding analysts’ expectations on the back of strong domestic demand and robust tech exports.\n\nIt comfortably outpaced the Philippines’ 2.1 per cent third-quarter growth and Thailand, where 2.9 per cent third-quarter growth missed expectations.\n\nIndonesia’s growth has been strong, but markets have tanked on a combination of a looming index downgrade and unease about the political agenda.\n\nA rising dollar has most Asian currencies under pressure and the ringgit is pinned near a 13-month low, down more than 3 per cent this year after two straight years of strong gains.\n\nAlso causing concern is a US tightening of exports of advanced computer chips, including to Malaysia, as Washington seeks to restrict Chinese access to advanced computer chips.\n\nChina, meanwhile, is on a tech self-sufficiency drive, which could also put pressure on the outlook for earnings in Malaysia.\n\nTo be sure, a UOB analysis of official data found cumulative year-to-date net portfolio flows into Malaysian stocks and bonds remain positive at 15.3 billion ringgit (US$3.7 billion).\n\nBut analysts said that is unlikely to continue if political uncertainty adds to an already fragile AI investment theme.\n\nMacquarie analysts said the possibility of a change in government will likely keep foreign cash on the sidelines. Lloyd Chan, a currency strategist at MUFG, noted the uncertainty was unfriendly for the ringgit.\n\n“Together with recent US semiconductor export restrictions, this leaves near-term risks tilted to the downside.” REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/asean/malaysias-safe-bet-status-under-threat-political-strains-us-chip-curbs"
+    },
+    {
+      "id": "2026-12-23-865d6c",
+      "title": "Intel wins major China AI chip commitments as Nvidia falters",
+      "summary": "Intel has secured commitments exceeding $20 billion from major Chinese technology firms including ByteDance and Tencent for its AI chips, capitalizing on Nvidia's inability to sell its most advanced processors in China due to US export restrictions.",
+      "why_it_matters": "Intel's breakthrough in the China AI chip market demonstrates how US sanctions are reshaping competitive dynamics among semiconductor suppliers, potentially eroding Nvidia's dominance while creating dependency risks for Chinese tech giants on alternative architectures with uncertain long-term support roadmaps.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "hyperscale",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-22T07:41:49Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/intel-wins-major-china-ai-chip-commitments-nvidia-falters",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Intel",
+        "NVIDIA",
+        "ByteDance",
+        "Tencent"
+      ],
+      "title_zh": "Intel在NVIDIA受挫之际赢得中国重大AI芯片承诺",
+      "summary_zh": "Intel已从包括ByteDance和Tencent在内的主要中国科技公司获得超过200亿美元的AI chip采购承诺，利用Nvidia因US export restrictions无法在中国销售其最先进处理器的机会。",
+      "why_zh": "Intel在中国AI chip市场的突破表明，US sanctions正在重塑semiconductor供应商之间的竞争格局，可能侵蚀Nvidia的主导地位，同时使中国科技巨头对替代架构产生依赖风险，而这些架构的长期支持路线图尚不确定。",
+      "content": "ByteDance, Tencent are among customers committed to buy worth over US$20 billion of its chips, a source says\n\n\\[BEIJING\\] Intel has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by rival Nvidia’s deepening troubles in the world’s second-largest economy.\n\nThe previously unreported push could mark a breakthrough for the once-dominant US chipmaker after years of struggling to challenge Nvidia in AI, as a smuggling scandal engulfing its rival and US export controls reshape China’s lucrative computing market.\n\nByteDance, Alibaba and Tencent are among customers that have committed to buy more than two million of Intel’s Crescent Island chips, potentially worth over US$20 billion, one person said, though no firm orders have been placed yet.\n\nIntel salespeople are in private meetings with Chinese clients pitching the chip as an alternative to Nvidia’s RTX Pro 5500, two of the sources said, an export-compliant product whose shipments to China have been suspended amid mounting scrutiny of Nvidia’s adherence to US export controls.\n\nThe lower-powered Nvidia chip was in hot demand among Chinese technology giants just two months ago, handing Intel an opening in a market starved of AI computing power and domestic alternatives.\n\nBut Intel’s opportunity faces uncertainty, as the same US crackdown that has hobbled Nvidia could derail its own ambitions in China.\n\nIn an e-mail to Reuters, Intel declined to discuss customers who had not agreed to be publicly identified, but said it was committed to “serving customers worldwide while strictly adhering to applicable laws and regulations”.\n\nThe expansion could also revive political scrutiny of Intel CEO Lip-Bu Tan’s ties to China.\n\nUS President Donald Trump called for his resignation in August 2025 after Reuters reported on his investments in Chinese companies, including some with military links. The US government subsequently took a 9.9 per cent stake in Intel.\n\nNvidia, ByteDance, Alibaba and Tencent did not respond to queries.\n\n## Intel’s opening\n\nThe stakes are high, given the size of China’s AI chip market, estimated by Nvidia’s CEO Jensen Huang to be at about US$50 billion annually.\n\nAs US lawmakers question Nvidia’s compliance with export controls and its campaign to loosen them, the company suspended shipments to China of several export-compliant AI chips, including the RTX Pro 5500, Reuters reported last week.\n\nIt also paused sales in November of a more advanced product that had received US government approval in January.\n\nMajor Chinese cloud providers have already placed orders for Crescent Island, two people said.\n\nByteDance, Alibaba and Tencent are among customers that have committed to buy more than two million chips combined, one said. The three technology giants ordered more than three million RTX Pro 5500 cards with a collective sticker price of more than US$35 billion, Reuters reported in October.\n\nIntel, which began marketing Crescent Island before Nvidia suspended RTX Pro 5500 shipments, is pricing its chips at US$8,000 to US$11,000 apiece, one person said, below Nvidia’s roughly US$11,400 price Reuters previously reported and valuing Chinese customer purchase commitments at US$16 billion to US$22 billion.\n\nIntel has told customers it can supply more than 500,000 Crescent Island chips annually and is targeting output of one million a year, two people said. Mass production is expected to begin in the second quarter of 2027.\n\nCrescent Island has large memory capacity, the people said, and Intel is pitching its ability to work closely with the company’s central processing units (CPUs), general-purpose chips used in personal computers and data-centre servers.\n\nThe people declined to be identified because the discussions are private.\n\nIntel unveiled Crescent Island in October 2025, and has said that customer sampling was under way. It now markets the chip as the GPU D-Series, but has yet to announce pricing or a launch date.\n\nTan said in November that one customer had committed to nearly US$2.2 billion in orders, and another hyperscale customer was expected to follow. He did not identify them.\n\nIntel’s main business remains CPUs and China accounts for more than 20 per cent of its revenue, with Alibaba and Tencent among its customers.\n\nAI demand has boosted its server CPU sales, though the firm has made little headway in AI chips. Intel’s global server-CPU share fell to about 60 per cent in 2025 from over 90 per cent in 2019, UBS said. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/global/intel-wins-major-china-ai-chip-commitments-nvidia-falters"
+    },
+    {
+      "id": "2026-12-23-316291",
+      "title": "AI's next hardware race is in the mechanical room",
+      "summary": "Mechanical and cooling infrastructure is emerging as the next critical constraint for AI data center expansion, with traditional HVAC systems and liquid cooling deployments struggling to keep pace with rack densities exceeding 100kW per cabinet.",
+      "why_it_matters": "The cooling bottleneck is shifting competitive advantage from pure power availability to thermal engineering expertise, favoring specialized infrastructure vendors and operators with advanced liquid cooling deployments while threatening cost structures and deployment timelines for facilities designed around legacy air-cooled architectures.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "cooling",
+        "ai",
+        "infrastructure",
+        "capacity"
+      ],
+      "published_at": "2026-12-21T17:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "AI的下一场硬件竞赛在机房机械室",
+      "summary_zh": "Mechanical和cooling infrastructure正成为AI data center扩展的下一个关键制约因素，传统HVAC系统和liquid cooling部署难以跟上超过每柜100kW的rack densities增长步伐。",
+      "why_zh": "cooling bottleneck正将竞争优势从单纯的power availability转向thermal engineering expertise，有利于拥有advanced liquid cooling deployments的专业基础设施供应商和运营商，同时威胁围绕legacy air-cooled architectures设计的设施的成本结构和部署时间表。",
+      "content": "The AI hardware race is measured in GPUs, processing speeds, and server density. But every additional watt of computing power becomes heat that must be removed.\n\nBehind every high-density AI cluster is an interconnected system of compressors, pumps, motors, heat exchangers and controls. These mechanical systems have traditionally been treated as supporting infrastructure. Increasingly, they are determining how quickly new compute capacity can come online, how much energy a facility consumes and how reliably it can operate.\n\nThe next bottleneck may not be delivering the chips, but delivering the equipment needed to cool them.\n\n## Higher density changes the cooling equation\n\nFor years, data center cooling was designed around relatively predictable rack densities and established airflow practices. AI is changing those assumptions. Accelerator-based racks concentrate far more heat in smaller spaces, making conventional air cooling increasingly difficult to scale.\n\nLiquid cooling helps address that challenge. Direct-to-chip systems and rear-door heat exchangers can transport heat more effectively than air alone. Yet liquid cooling does not make heat disappear. It transfers that heat into a system that must ultimately reject it outdoors, often through dry coolers, cooling towers or chillers.\n\nThe mechanical plant remains central to performance. As facilities adopt hybrid cooling architectures, integrating data hall equipment with plant-level systems becomes more important and more complex.\n\n## Mechanical equipment becomes strategic\n\nCompressors illustrate the stakes. In a refrigeration system, they create the pressure differential that moves refrigerant through the cooling cycle. Their operating range and efficiency affect how much electricity a chiller needs to remove heat.\n\nAI workloads and outdoor conditions are not constant. Equipment optimized only around peak operation can perform inefficiently at partial load. Variable-speed drives allow compressor motors to respond to changing demand, while coordinated controls can improve system-wide efficiency.\n\nMagnetic bearings are another design option. In some compressor designs, they support the rotor without conventional mechanical contact, reducing friction and eliminating the need for an oil lubrication system. Their value still depends on how the equipment is engineered and operated.\n\nNo single compressor or cooling architecture fits every facility. The shift is in how these decisions are made: mechanical systems must be evaluated alongside computing equipment, power availability and operating requirements, not after them.\n\n## A manufacturing race of its own\n\nThe challenge is also a manufacturing one. A data center expansion needs more than GPUs and networking equipment. It needs chillers, compressors, pumps, motors, drives and heat-rejection systems, often sourced from specialized manufacturers.\n\nManufacturing capacity for this equipment cannot always be scaled simply by adding assembly lines. Expanding capacity requires production lines, precision components, qualified suppliers, testing facilities and skilled workers. Lead times for critical mechanical equipment can therefore become a constraint on construction schedules. A delayed chiller delivery can postpone commissioning and keep an otherwise completed data hall from serving customers.\n\nIndustry manufacturing capacity is expanding to meet demand, but it cannot always be added at the pace that computing requirements evolve. New capacity also depends on supplier readiness and rigorous equipment qualification. Developers who finalize cooling procurement late risk securing their servers and electrical infrastructure only to discover that the mechanical systems needed to operate them are not ready.\n\nEquipment availability should be considered when a campus is designed, not when construction is nearing completion.\n\n## Hot climates raise the stakes\n\nThe cooling challenge intensifies in hot regions, where heat-rejection systems face difficult operating conditions just as electricity demand peaks. For mechanically refrigerated systems, higher ambient temperatures increase the required compressor lift and can raise power consumption or reduce available capacity. Air-cooled equipment must reject heat directly into hotter ambient air; water-cooled systems raise questions about water availability and consumption.\n\nHigher-temperature cooling loops and economization can reduce mechanical refrigeration needs where conditions allow. But performance depends on climate, coolant temperatures, and facility design. Developers should test cooling strategies against the hottest expected operating conditions, not only nominal efficiency ratings. A system that performs well during mild weather may lose capacity or efficiency during a heat wave, constraining the compute it can support.\n\n## Cooling must scale like compute\n\nThe next generation of cooling infrastructure needs to be modular, efficient, and reliable, without locking operators into a single configuration as rack densities and cooling requirements change. Standardized equipment packages, scalable compressor and pumping capacity, and integrated controls can help facilities add cooling as new halls or compute clusters come online. Modularity alone is not resilience. Operators still need redundancy, maintenance access, fault isolation, and clear plans for how equipment behaves when one component fails.\n\nThe industry has spent years treating power generation and grid access as strategic constraints on AI growth. Cooling infrastructure deserves the same level of attention. Its design, manufacturability, and delivery schedule increasingly influence when compute investments begin producing value. The future of AI will be shaped by advances in silicon. But how quickly those advances can be deployed will also depend on the machinery that keeps them cool.",
+      "content_url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/"
+    },
+    {
+      "id": "2026-12-23-ba3e16",
+      "title": "Khazna secures US$ 1.3 bn financing for UAE AI infrastructure",
+      "summary": "Khazna Data Centers has secured up to AED 4.9 billion in financing through two facilities to develop hyperscale and AI-optimized infrastructure, with initial projects including a 30 MW Abu Dhabi facility and a 100 MW AI-specific data center in Ajman.",
+      "why_it_matters": "The massive financing commitment validates the UAE's ambition to become a Gulf AI infrastructure hub, intensifying regional competition with Saudi Arabia for hyperscale investments while establishing Khazna as a formidable competitor to global operators seeking to serve Middle Eastern AI workloads with sovereign data residency requirements.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "financing",
+        "ai",
+        "hyperscale",
+        "investment"
+      ],
+      "published_at": "2026-12-21T15:45:31Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/khazna-secures-us-1-3-bn-financing-for-uae-ai-infrastructure/136927499",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Khazna Data Centers"
+      ],
+      "title_zh": "Khazna获得13亿美元融资用于UAE AI基础设施",
+      "summary_zh": "Khazna Data Centers已通过两项融资工具获得高达49亿迪拉姆的资金，用于开发hyperscale和AI-optimized infrastructure，初始项目包括一个30 MW的Abu Dhabi设施和一个位于Ajman的100 MW AI-specific data center。",
+      "why_zh": "巨额融资承诺验证了阿联酋成为Gulf AI infrastructure hub的雄心，加剧了与沙特阿拉伯争夺hyperscale investments的区域竞争，同时使Khazna成为寻求服务具有sovereign data residency requirements的Middle Eastern AI workloads的全球运营商的强大竞争对手。",
+      "content": "Khazna Data Centers has closed two financing facilities totaling up to AED 4.9 billion, or approximately US$ 1.3 billion, to develop hyperscale and AI infrastructure across the United Arab Emirates, the company announced in a press release. The financing covers two specific sites located in Abu Dhabi and Ajman.The company secured up to AED 650 million for its Abu Dhabi site, which is being developed with an initial capacity of 30 MW and an expansion plan of up to 50 MW. A larger facility of up to AED 4.25 billion was secured for the Ajman development, designed as the region's first AI-optimized 100 MW data center.Reaching financial close on these transactions demonstrates the resilience of Khazna's business and the depth of confidence in the long-term infrastructure story of the United Arab Emirates, said Prasoon Jain, Director of Treasury at Khazna Data Centers. Together, the facilities provide access to capital for two strategically important assets and reinforce the disciplined financial base supporting the company's growth, Jain added.Khazna currently operates more than 30 live data centers representing a portfolio exceeding 650 MW across the Middle East and North Africa region. The United Arab Emirates-headquartered provider announced plans in October 2025 to expand operational capacity by more than 1 GW over the next five years.\n\n- Investments & Deals\n- 1 min Read\n\n# Khazna secures US$ 1.3 bn financing for UAE AI infrastructure\n\nKhazna Data Centers has closed two financing facilities totaling up to AED 4.9 billion to develop hyperscale and AI infrastructure across Abu Dhabi and Ajman. The funding supports an initial 30 MW Abu Dhabi site and a 100 MW AI-optimized data center in Ajman.\n\n- Published On Dec 21, 2026 at 09:15 PM IST\n\n## Highlights\n\n- Khazna closed financing facilities totaling up to AED 4.9 billion for United Arab Emirates digital infrastructure.\n- An Abu Dhabi site secured up to AED 650 million with an initial 30 MW capacity.\n- The Ajman development secured up to AED 4.25 billion as a 100 MW AI-optimized data center.\n- The company operates over 30 live data centers representing more than 650 MW of capacity.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/khazna-secures-us-1-3-bn-financing-for-uae-ai-infrastructure/136927499"
+    },
+    {
+      "id": "2026-12-23-f4ae47",
+      "title": "Miti renews warning to data centre operators after nine Malaysian entities added to US blacklist",
+      "summary": "Malaysia's Ministry of International Trade and Industry has reiterated warnings to domestic data center operators against contracting with US Entity List companies, following the blacklisting of nine additional Malaysian entities for alleged technology diversion.",
+      "why_it_matters": "The advisory puts Malaysian data center operators in a compliance bind between maintaining Chinese tenant relationships and avoiding US secondary sanctions, threatening to bifurcate the country's colocation market into US-aligned and China-aligned facilities with restricted technology access.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "regulation",
+        "data-center",
+        "chips",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-21T09:30:20Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/830565",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "九家马来西亚实体被列入美国黑名单后，Miti向数据中心运营商发出新警告",
+      "summary_zh": "马来西亚国际贸易与工业部（Miti）在九家马来西亚实体因 alleged technology diversion 被列入US blacklist后，再次警告国内data center operators不要与US Entity List上的公司签订合同。",
+      "why_zh": "该建议使马来西亚data center operators陷入合规困境，既要维持与中国租户的关系，又要避免US secondary sanctions，可能使该国colocation市场分裂为US-aligned和China-aligned两类设施，且技术获取受到限制。",
+      "content": "KUALA LUMPUR (Dec 21): Malaysia's data centre operators have been advised against entering into new contracts, leases or service arrangements with companies on the US Entity List, as Washington steps up scrutiny over the diversion of advanced computing technologies.\n\nIn a statement on Monday, the Investment, Trade and Industry Ministry (Miti) said that data centre operators should screen their customers, counterparties and business partners against the US Entity List.\n\nThe nine entities from Malaysia on the US list are Aolani Cloud Sdn Bhd, CHK Trading Sdn Bhd, Cosmos International Consultancy, Fusion Digital Sdn Bhd, Gamma Ilham Sdn Bhd, Greaterheat Pte Ltd, Novagate Cloud Sdn Bhd, Titan AI Tech Pte Ltd and ZData Computility.\n\n“Miti advises all data centre operators in Malaysia to screen their customers, counterparties and business partners against the Entity List published by the US. Data centre operators operating in Malaysia are also advised not to enter into any new contracts, leases, service arrangements or other new commitments with any listed entity,” the ministry said.\n\nMiti added that Malaysia remained committed to maintaining a secure and transparent trading environment based on clear rules, and that action would be taken against any party found to have contravened Malaysian laws.\n\nMiti's statement follows a US Department of Commerce's Bureau of Industry and Security (BIS) action of adding 47 entities from 12 economies to the Entity List to tighten export controls and prevent sensitive technologies, particularly advanced computing equipment, from being diverted to unauthorised end users.\n\nIt comes amid intensifying US-China technology rivalry, particularly over advanced semiconductors and artificial intelligence (AI) capabilities.\n\nApart from Malaysia, other affected countries are Brazil, China, France, Indonesia, Japan, Pakistan, Singapore, South Korea, Taiwan, Thailand and the United Arab Emirates.\n\nThe latest advisory follows an earlier round of US blacklist additions involving Malaysian-linked companies with alleged connections to Megaspeed International Group, a cloud computing provider that has come under scrutiny over the alleged diversion of artificial intelligence (AI) chips to China.\n\nThree US-blacklisted companies with Malaysian addresses and links to Megaspeed were found to have overlapping directors, addresses and shareholding connections, according to company documents. Two of the companies, MSFusion Sdn Bhd and Speedmatrix Sdn Bhd, are registered in Malaysia, while the third, PT Megaspeed International, is registered in Indonesia but has Malaysian business addresses.\n\nEdited BySyed Azahedi\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/830565"
+    }
+  ]
+}

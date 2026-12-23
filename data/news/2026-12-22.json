@@ -3,72 +3,12 @@
   "generated_at": "2026-12-22T07:38:03Z",
   "hot": [
     "2026-12-22-1350e9",
+    "2026-12-22-a2ee5f",
     "2026-12-22-9b2e75",
     "2026-12-22-00a683",
-    "2026-12-22-a2ee5f",
     "2026-12-22-383a09"
   ],
   "stories": [
-    {
-      "id": "2026-12-22-8ba14c",
-      "title": "Inside Sharon AI's daring pitch to stuff its boots pre-Christmas",
-      "summary": "Sharon AI is finalising a $US200 million ($308 million) raising for its data centre spin-off Barry AI in a deal that will allow it to purchase a 302-hectare site in southern NSW from the sister…",
-      "why_it_matters": "",
-      "score": 60,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "ai",
-        "data-center",
-        "investment"
-      ],
-      "published_at": "2026-12-22T06:33:54Z",
-      "featured": false,
-      "sources": [
-        {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/companies/infrastructure/inside-sharon-ai-s-daring-pitch-to-stuff-its-boots-pre-christmas-20261222-p61o5x",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "Sharon AI"
-      ],
-      "title_zh": "Sharon AI大胆冲刺圣诞节前扩张内幕",
-      "content": "Sharon AI is finalising a $US200 million ($308 million) raising for its data centre spin-off Barry AI in a deal that will allow it to purchase a 302-hectare site in southern NSW from the sister company.\n\nAn investor presentation for Barry AI said the planned Albury Technology Park site would generate 300 ongoing jobs, use existing water and power supply, and would be backed by an initial 10-year lease from SharonAI.\n\nLoading...",
-      "content_url": "https://www.afr.com/companies/infrastructure/inside-sharon-ai-s-daring-pitch-to-stuff-its-boots-pre-christmas-20261222-p61o5x"
-    },
-    {
-      "id": "2026-12-22-a08245",
-      "title": "Western Downs mayor fans fire over data centre energy supply",
-      "summary": "The mayor of the Queensland region hosting what could be Australia’s largest data centre says he is not bothered whether the facility is fuelled by coal, gas or renewables, in stark contrast to a…",
-      "why_it_matters": "",
-      "score": 65,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "data-center",
-        "power",
-        "energy",
-        "regulation"
-      ],
-      "published_at": "2026-12-22T05:00:00Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "AFR — Data Centres topic",
-          "url": "https://www.afr.com/companies/infrastructure/western-downs-mayor-fans-fire-over-data-centre-energy-supply-20261222-p61o5h",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "Western Downs市长就data centre能源供应问题火上浇油",
-      "content": "The mayor of the Queensland region hosting what could be Australia’s largest data centre says he is not bothered whether the facility is fuelled by coal, gas or renewables, in stark contrast to a federal government proposal to force the energy-hungry complexes to use renewables.\n\nAhead of a final planning decision on the $32 billion Western Downs Digital Park to be leased to Anthropic, Western Downs Regional Council Mayor Andrew Smith said that the opportunity the project presented for development and growth in the region outweighed issues over the energy source.\n\nLoading...",
-      "content_url": "https://www.afr.com/companies/infrastructure/western-downs-mayor-fans-fire-over-data-centre-energy-supply-20261222-p61o5h"
-    },
     {
       "id": "2026-12-22-9b2e75",
       "title": "Japan plans rapid renewable buildup to power AI data centers",
@@ -103,7 +43,40 @@
       "summary_zh": "日本正在加速扩大可再生能源发电的计划，专门用于满足AI数据中心激增的电力需求。这一推动反映出日本对电力供应限制可能阻碍其成为主要APAC数字基础设施hub的雄心日益担忧。",
       "why_zh": "日本的电网长期受到有限互联和福岛核事故后对核能的犹豫态度所制约；针对数据中心的定向可再生能源建设可能最终释放大规模清洁能源采购模式，其他工业领域可以效仿，同时将决定东京和大阪是否有能力与新加坡和马来西亚竞争hyperscale部署。",
       "content": "TOKYO -- Japan touted a new strategy on Monday to meet the soaring projected electricity demand for data centers, looking to encourage more public and private investment toward expanding renewable energy and updating the country's power grids.\n\n\"With artificial intelligence and semiconductors measuring national competitiveness, it is more essential than ever to secure power supplies that are sufficient both in quality and quantity,\" Prime Minister Sanae Takaichi said at the meeting of the government's Green Transformation Implementation Council.\n\nThe Power Green Transformation Strategy projects Japan's data center power demand reaching 10 gigawatts by fiscal 2031 and surpassing 20 GW by fiscal 2035. The strategy calls for securing 15 GW of supply capacity -- equivalent to 15 nuclear reactors -- by fiscal 2031, and 30 GW by fiscal 2035.\n\nThese figures top an earlier projection of 4 GW for data center power demand in fiscal 2031 cited by Japan's Organization for Cross-regional Coordination of Transmission Operators.\n\nPower consumption by data centers is set to climb amid government initiatives that prioritize locating these facilities near power plants and substations with available capacity.\n\n\"While Japan has an advantage over some Asian countries on semiconductor procurement from the U.S., the challenge it faces is that the expansion of power grids for data centers has not kept pace,\" said Kaho Morimoto, an SMBC Nikko Securities analyst. \"More widespread systems that allow for direct supply from power plants could help increase investment in data centers.\"\n\nMeeting the added demand appears difficult. Supply capacity is expected to decline through fiscal 2030 as aging conventional power plants are decommissioned, while renewable energy accounts for only 20% or so of Japan's power mix.\n\nTokyo looks to secure power from low-carbon sources including nuclear, offshore wind and next-generation perovskite solar cells. The government plans to bolster financing capabilities by amending the law governing the New Energy and Industrial Technology Development Organization, an agency that addresses energy and environmental problems.\n\nA government plan released in July includes promoting the development of offshore wind power industry clusters in regions including Hokkaido, Tohoku and Kyushu. In 2027, Japan will designate new priority areas for accelerated development and work to reduce costs for future implementation.\n\nManufacturers begin mass production of perovskite solar cells in 2027. Japan has designated the five years through 2031 as an intensive roll-out phase for these lighter, thinner cells, promoting adoption of the technology for public facilities as well as in infrastructure spaces like train stations and airports.\n\nHigh installation costs represent a major obstacle to offshore wind and next-generation solar. Replacing a nuclear reactor can take as long as 20 years from preliminary studies to operation and requires compliance with safety regulations.\n\nTokyo's new strategy includes development of innovative, energy-efficient data centers beginning in fiscal 2027.\n\nJapan also will expand subsidies for energy-saving investments over the next three years. It will raise the cap on subsidies for energy conservation and conversion to non-fossil energy sources from roughly 2 billion yen ($12.4 million) to 10 billion yen. The subsidies partially cover costs such as equipment upgrades.\n\nJapan has created a market for trading power generation capacity four years out, as well as mechanisms for sharing electricity across broad areas.\n\nYet these efforts are feared to fall short of rising demand. Falling behind on AI infrastructure could hamper Japan's social and economic activity.\n\n\"Data center operators should also bear their fair share of the costs of expanding power transmission and distribution networks and power generation facilities to keep the burden from being passed on to households and other businesses,\" said Kenji Asano, a senior research scientist at Japan's Central Research Institute of Electric Power Industry.\n\nLarge-scale investment in power grids also carries risks. Private-sector investment decisions are becoming increasingly difficult due to soaring raw material costs and other factors amid global inflationary pressures.\n\n\"Investors need long-term contracts to reduce the risk of failing to recover investments in case demand falls short of projections,\" Asano said.",
-      "content_url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers"
+      "content_url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
+      "published_precision": "day"
+    },
+    {
+      "id": "2026-12-22-8ba14c",
+      "title": "Inside Sharon AI's daring pitch to stuff its boots pre-Christmas",
+      "summary": "Sharon AI is finalising a $US200 million ($308 million) raising for its data centre spin-off Barry AI in a deal that will allow it to purchase a 302-hectare site in southern NSW from the sister…",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "ai",
+        "data-center",
+        "investment"
+      ],
+      "published_at": "2026-12-22T06:33:54Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/companies/infrastructure/inside-sharon-ai-s-daring-pitch-to-stuff-its-boots-pre-christmas-20261222-p61o5x",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Sharon AI"
+      ],
+      "title_zh": "Sharon AI大胆冲刺圣诞节前扩张内幕",
+      "content": "Sharon AI is finalising a $US200 million ($308 million) raising for its data centre spin-off Barry AI in a deal that will allow it to purchase a 302-hectare site in southern NSW from the sister company.\n\nAn investor presentation for Barry AI said the planned Albury Technology Park site would generate 300 ongoing jobs, use existing water and power supply, and would be backed by an initial 10-year lease from SharonAI.\n\nLoading...",
+      "content_url": "https://www.afr.com/companies/infrastructure/inside-sharon-ai-s-daring-pitch-to-stuff-its-boots-pre-christmas-20261222-p61o5x",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-22-6b8db2",
@@ -203,6 +176,36 @@
       "title_zh": "Arrcus ArcOS为UPI数字支付data center fabric提供支持",
       "content": "NEW DELHI: Arrcus said on Tuesday that it has deployed its ArcOS network operating system (OS) for a data center fabric for the Unified Payments Interface (UPI), operated by the National Payments Corporation of India.The payment network handles more than 820 million transactions daily, accounting for roughly half of all real-time digital transactions worldwide. Transaction volumes grew from 17.8 million in fiscal year 2016-2017 to more than 241.6 billion in fiscal year 2025-2026.Arrcus said its modern networking architecture delivers \"programmability, innovation, and automation, enabling rapid deployment across the network environment\".Financial terms were not disclosed.“Real-time payments at India’s scale are one of the most demanding workloads any network can carry, with no tolerance for downtime and no ceiling on growth,” said Shekar Ayyar, chairman and CEO of Arrcus. “ArcOS was built for exactly this: an open, programmable fabric that scales out with transaction volume while delivering carrier-grade availability. We are proud to power infrastructure at the heart of India’s digital economy as UPI continues to grow.”\n\n- AI & Compute Infrastructure\n- 1 min Read\n\n# Arrcus ArcOS powers UPI digital payment data center fabric\n\nArrcus said its modern networking architecture delivers \"programmability, innovation, and automation, enabling rapid deployment across the network environment\".\n\n- Published On Dec 22, 2026 at 10:49 AM IST\n\n## Comments\n\nWhat are your thoughts?",
       "content_url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/arrcus-arcos-powers-upi-digital-payment-data-center-fabric/136940128"
+    },
+    {
+      "id": "2026-12-22-a08245",
+      "title": "Western Downs mayor fans fire over data centre energy supply",
+      "summary": "The mayor of the Queensland region hosting what could be Australia’s largest data centre says he is not bothered whether the facility is fuelled by coal, gas or renewables, in stark contrast to a…",
+      "why_it_matters": "",
+      "score": 65,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "data-center",
+        "power",
+        "energy",
+        "regulation"
+      ],
+      "published_at": "2026-12-22T05:00:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/companies/infrastructure/western-downs-mayor-fans-fire-over-data-centre-energy-supply-20261222-p61o5h",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "Western Downs市长就data centre能源供应问题火上浇油",
+      "content": "The mayor of the Queensland region hosting what could be Australia’s largest data centre says he is not bothered whether the facility is fuelled by coal, gas or renewables, in stark contrast to a federal government proposal to force the energy-hungry complexes to use renewables.\n\nAhead of a final planning decision on the $32 billion Western Downs Digital Park to be leased to Anthropic, Western Downs Regional Council Mayor Andrew Smith said that the opportunity the project presented for development and growth in the region outweighed issues over the energy source.\n\nLoading...",
+      "content_url": "https://www.afr.com/companies/infrastructure/western-downs-mayor-fans-fire-over-data-centre-energy-supply-20261222-p61o5h",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-22-74c135",
@@ -561,6 +564,36 @@
       "content_url": "https://datacenters.economictimes.indiatimes.com/news/energy-cooling-sustainability/openai-reports-per-query-drop-in-data-center-power-and-water-use/136927504"
     },
     {
+      "id": "2026-12-22-5e33da",
+      "title": "AI giants rushing to recruit energy experts to meet massive power needs",
+      "summary": "The world’s largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centres.",
+      "why_it_matters": "",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "power",
+        "talent",
+        "hyperscale",
+        "ai"
+      ],
+      "published_at": "2026-12-21T12:37:20Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/830599",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "AI巨头竞相招募能源专家以满足数据中心巨大电力需求",
+      "content": "(Dec 21): The world’s largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centres.\n\nIn recent weeks, Nvidia Corp, Oracle Corp, Anthropic PBC, OpenAI, Alphabet Inc, Amazon.com Inc and Microsoft Corp have all posted job openings for energy traders, contract negotiators and engineers.\n\nThe companies are looking for energy professionals to cultivate relationships with utilities and develop strategies for generating power. Because it can take years for data centers to secure connections to US grids, several of the job postings focus on developing power plants specifically for AI facilities. They're also on the hunt for gas and power traders, a domain that has long been the province of power producers and commodity trading houses.\n\nSmaller or less well-capitalised energy consumers typically rely on commodity merchants and other intermediaries to manage their fuel procurement and price risk. By bringing those capabilities in-house, technology giants are signalling that managing their rapidly growing exposure to gas and power markets is becoming a strategic imperative, particularly as surging demand threatens to exacerbate price volatility. In doing so, they are also taking a page from the playbook of other large commodity consumers, such as airlines, that have developed trading and hedging capabilities around their core business.\n\n“Having traders in-house provides more control, efficiency and the people who understand the firm’s specific load profile,” said JP McNichol, head of commodity recruiting at Carrington Fox and former chief operating officer of Cogent Energy, a natural gas and power hedge fund.\n\nTechnology companies are pouring huge amounts of capital into AI capabilities and related infrastructure. Data centre spending is set to reach US$31.6 trillion (RM132.3 trillion) globally through 2050, an investment boom with no precedent in history, according to PwC.\n\nIn the US, power demand from data centers is expected to more than double by 2030, according to a forecast from BloombergNEF.\n\nBut that enormous demand has made electricity the biggest constraint on the country’s historic buildout of AI computing capacity. That’s forcing Silicon Valley to rethink how and where it can be sourced.\n\nMany tech firms had experience in energy even before the 2022 arrival of ChatGPT heralded an era of power scarcity in the US. Some, including Google, are longstanding buyers of renewable energy. But now they’re moving deeper into the notoriously complex world of US power markets.\n\nMeta Platforms Inc previously ventured into power trading, allowing it to make long-term commitments for large amounts of electricity.\n\nAnthropic is offering as much as US$485,000 in salary for a Data Center Energy Lead to oversee electricity procurement and build relationships with utilities and grid operators. It was also recently looking for a Data Centre Power Generation and Microgrids Engineer to oversee power generation and storage for data centres, at an annual salary of US$405,000 — more than comparable roles at power companies and utilities typically pay.\n\nAnthropic, Nvidia and Microsoft declined to comment, while other technology and AI companies didn’t respond to inquiries.\n\nBig Tech’s hiring push into energy has also focused on natural gas — a shift for some firms that boasted of their green bonafides before the AI boom.\n\nExposure to natural gas — a fuel source capable of providing reliable, round-the-clock power, unlike intermittent wind and solar generation — means needing employees who understand how to move fuel through the vast US pipeline network and how to hedge that risk.\n\nData-centre developer Nscale is looking for a gas supply manager to develop and oversee natural gas trading and hedging strategies for its power plants. That includes the Nvidia-backed company’s Monarch campus in West Virginia. The posting says knowledge of shale fields in Appalachia — and its dense web of interstate pipelines — is preferred. The salary range for that role is a more modest US$120,000 to\n\nUS$200,000.\n\nA swing in gas or power prices can have significant impacts on the profits or losses of AI labs if they’re not hedged, McNichol said.\n\n“They need to have in-house traders to manage risk in the portfolio,” he said.\n\n*Uploaded by Evelyn Chan*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/830599",
+      "published_precision": "day"
+    },
+    {
       "id": "2026-12-22-00a683",
       "title": "PDG completes Phase 1 of US$1 billion JC3 data center campus in Greater Jakarta",
       "summary": "Princeton Digital Group has brought online Phase 1 of its JC3 campus in Greater Jakarta, approximately one year after breaking ground on the 120 MW AI-ready hyperscale facility. The US$1 billion project represents one of Indonesia's largest purpose-built data center developments targeting cloud and AI workloads.",
@@ -606,7 +639,7 @@
       "summary": "Asian equities declined Tuesday, led by Taiwan and South Korea, as investor anxiety over AI trade restrictions resurfaced following US House approval of sweeping chip export-control legislation. The market weakness comes ahead of a January 10 deadline that could determine the trajectory of US-China technology tensions.",
       "why_it_matters": "Taiwan and South Korea's outsized market reaction reflects their concentrated exposure to semiconductor manufacturing and AI supply chains, meaning any sustained US legislative pressure on chip exports directly threatens the earnings visibility of TSMC, Samsung, and SK Hynix while potentially redirecting regional data center investment flows toward less politically exposed markets.",
       "score": 80,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "global",
         "china",
@@ -630,6 +663,11 @@
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/830626",
           "type": "html-list"
+        },
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures",
+          "type": "rss"
         }
       ],
       "title_zh": "美国芯片限制在1月10日截止日期前考验中美贸易休战",
@@ -638,35 +676,6 @@
       "published_precision": "day",
       "content": "NEW YORK -- Sweeping U.S. legislation to tighten restrictions on exports of advanced artificial intelligence chips to China threatens to complicate efforts to extend a fragile trade truce between the world's two largest economies before it expires on Jan. 10.\n\nThe bipartisan Multilateral Alignment of Technology Controls on Hardware (MATCH) Act was passed by the House of Representatives on Monday and now awaits U.S. President Donald Trump's signature. It comes as Washington and Beijing weigh an extension of an agreement that has helped ease tensions over tariffs, critical minerals and technology exports.\n\nUnder the truce, China agreed to ease restrictions on rare-earth exports in exchange for U.S. tariff relief and a pause in additional technology export controls. Both sides have signaled interest in extending the arrangement, but analysts warn that the latest U.S. measures could jeopardize those efforts.\n\nAlong with other recent legislative efforts to curb China's access to U.S. advanced chips, the bill is \"going to be perceived by the Beijing side as an abrogation of the truce,\" said former U.S. diplomat Kurt Tong.\n\nTong, managing partner at The Asia Group, said Beijing could respond in one of three ways: limit its reaction to rhetoric, retaliate aggressively by restricting critical mineral exports to the U.S. or pursue a middle course.\n\nThe third option would be \"a Goldilocks solution, which would be to retaliate meaningfully, but in a way that doesn't really sacrifice the relationship with President Trump, which is valuable to China for a couple more years,\" he said.\n\nThe legislation combines three export control measures aimed primarily at China. They would codify some existing restrictions, require Washington to deny licenses for exports of the most advanced chips to companies operating in China and entities allegedly linked to its military, and tighten oversight of access to advanced chips through data centers in the U.S. and third countries.\n\nThe package would also require companies to adopt chip-tracking technology to combat smuggling, a concern that has intensified following the scandal involving Nvidia CEO Jensen Huang.\n\nThe provisions governing export licenses for advanced chips would take effect immediately, while restrictions on foreign semiconductor manufacturing equipment would take effect within 150 days. The latter would seek to align U.S. export controls with those of allied equipment suppliers, particularly Japan and the Netherlands.\n\nTighter restrictions on chipmaking equipment could hamper China's efforts to reduce its dependence on foreign technology, affecting domestic semiconductor manufacturers such as SMIC and CXMT.\n\n\"If Beijing decides to hold off retaliation until it better understands how the new U.S. export controls would be implemented, there could be an important window for a short extension of the trade truce, putting off a confrontation until next year,\" said Wendy Cutler, a senior vice president at the Asia Society Policy Institute and former acting deputy U.S. trade representative.\n\nA spokesperson for China's Commerce Ministry on Tuesday said that \"should the U.S. persist in its unilateral course, China will take resolute countermeasures,\" according to a Q&A published on the ministry's website.\n\nThe spokesperson accused Washington of overextending the concept of national security, threatening the stability of global supply chains and infringing on other nations' sovereignty. The official said the U.S. was \"turning a deaf ear to reason\" and seeking a \"fleeting technological advantage monopoly,\" while urging the American side to \"work in the same direction as China to jointly implement the important consensus reached by the two heads of state\" -- a reference to repeated summits between Trump and Chinese President Xi Jinping.\n\nWashington has already tightened scrutiny of advanced chip shipments through third countries. In November, the Commerce Department's Bureau of Industry and Security designated Indonesia, Malaysia, Singapore, Thailand and Brazil as countries presenting an \"unacceptable risk of diversion,\" requiring new export licenses for shipments to those destinations.\n\nThe latest measures follow a year of unprecedented summit diplomacy between Trump and Xi, who met four times as both governments sought to preserve their fragile trade agreement.\n\nAccording to a readout published by China's state news agency Xinhua following their latest meeting, Trump said the U.S. was willing to export more semiconductors to China and cooperate in the chip sector. A U.S. official, however, told American media that Washington's semiconductor export policy had not changed.\n\nThe conflicting signals underscore the difficulty of maintaining the truce as pressure builds in Washington for tougher restrictions on Chinese access to advanced technology.\n\nThat pressure could intensify next year, when a new Congress takes office. Democrats, along with Republicans willing to challenge Trump, could push for additional legislation targeting China, further complicating bilateral relations.\n\nExport controls have come under particular scrutiny following congressional testimony from Nvidia's Huang, the company's general counsel Tim Teter and Commerce Secretary Howard Lutnick, which raised questions about Chinese access to advanced U.S. AI hardware.\n\n\"Today's legislation is about keeping America's best technology out of the hands of the \\[Chinese Communist Party\\],\" said House Rep. John Moolenaar, Republican of Michigan and chairman of the House's China committee. \"It cracks down on chip smuggling efforts like the Megaspeed scandal and puts in place strong licensing rules to prohibit the sale of our best chips. Overall, the bill passed today will grow America's advantage against China in the AI race.\"\n\n*Additional reporting by CK Tan in Tokyo.*",
       "content_url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline"
-    },
-    {
-      "id": "2026-12-22-5e33da",
-      "title": "AI giants rushing to recruit energy experts to meet massive power needs",
-      "summary": "The world’s largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centres.",
-      "why_it_matters": "",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "power",
-        "talent",
-        "hyperscale",
-        "ai"
-      ],
-      "published_at": "2026-12-21T12:37:20Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/830599",
-          "type": "html-list"
-        }
-      ],
-      "title_zh": "AI巨头竞相招募能源专家以满足数据中心巨大电力需求",
-      "content": "(Dec 21): The world’s largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centres.\n\nIn recent weeks, Nvidia Corp, Oracle Corp, Anthropic PBC, OpenAI, Alphabet Inc, Amazon.com Inc and Microsoft Corp have all posted job openings for energy traders, contract negotiators and engineers.\n\nThe companies are looking for energy professionals to cultivate relationships with utilities and develop strategies for generating power. Because it can take years for data centers to secure connections to US grids, several of the job postings focus on developing power plants specifically for AI facilities. They're also on the hunt for gas and power traders, a domain that has long been the province of power producers and commodity trading houses.\n\nSmaller or less well-capitalised energy consumers typically rely on commodity merchants and other intermediaries to manage their fuel procurement and price risk. By bringing those capabilities in-house, technology giants are signalling that managing their rapidly growing exposure to gas and power markets is becoming a strategic imperative, particularly as surging demand threatens to exacerbate price volatility. In doing so, they are also taking a page from the playbook of other large commodity consumers, such as airlines, that have developed trading and hedging capabilities around their core business.\n\n“Having traders in-house provides more control, efficiency and the people who understand the firm’s specific load profile,” said JP McNichol, head of commodity recruiting at Carrington Fox and former chief operating officer of Cogent Energy, a natural gas and power hedge fund.\n\nTechnology companies are pouring huge amounts of capital into AI capabilities and related infrastructure. Data centre spending is set to reach US$31.6 trillion (RM132.3 trillion) globally through 2050, an investment boom with no precedent in history, according to PwC.\n\nIn the US, power demand from data centers is expected to more than double by 2030, according to a forecast from BloombergNEF.\n\nBut that enormous demand has made electricity the biggest constraint on the country’s historic buildout of AI computing capacity. That’s forcing Silicon Valley to rethink how and where it can be sourced.\n\nMany tech firms had experience in energy even before the 2022 arrival of ChatGPT heralded an era of power scarcity in the US. Some, including Google, are longstanding buyers of renewable energy. But now they’re moving deeper into the notoriously complex world of US power markets.\n\nMeta Platforms Inc previously ventured into power trading, allowing it to make long-term commitments for large amounts of electricity.\n\nAnthropic is offering as much as US$485,000 in salary for a Data Center Energy Lead to oversee electricity procurement and build relationships with utilities and grid operators. It was also recently looking for a Data Centre Power Generation and Microgrids Engineer to oversee power generation and storage for data centres, at an annual salary of US$405,000 — more than comparable roles at power companies and utilities typically pay.\n\nAnthropic, Nvidia and Microsoft declined to comment, while other technology and AI companies didn’t respond to inquiries.\n\nBig Tech’s hiring push into energy has also focused on natural gas — a shift for some firms that boasted of their green bonafides before the AI boom.\n\nExposure to natural gas — a fuel source capable of providing reliable, round-the-clock power, unlike intermittent wind and solar generation — means needing employees who understand how to move fuel through the vast US pipeline network and how to hedge that risk.\n\nData-centre developer Nscale is looking for a gas supply manager to develop and oversee natural gas trading and hedging strategies for its power plants. That includes the Nvidia-backed company’s Monarch campus in West Virginia. The posting says knowledge of shale fields in Appalachia — and its dense web of interstate pipelines — is preferred. The salary range for that role is a more modest US$120,000 to\n\nUS$200,000.\n\nA swing in gas or power prices can have significant impacts on the profits or losses of AI labs if they’re not hedged, McNichol said.\n\n“They need to have in-house traders to manage risk in the portfolio,” he said.\n\n*Uploaded by Evelyn Chan*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/830599"
     },
     {
       "id": "2026-12-22-4ca1ed",
@@ -697,41 +706,8 @@
       "summary_zh": "经济分析显示，马来西亚批准的外国投资流入预计将在近年数据中心和云计算承诺激增后趋于缓和。这种降温反映了全球对AI基础设施需求的不确定性，以及国内电力和连接基础设施的能力限制。",
       "why_zh": "投资流的正常化将考验马来西亚的政策改革和激励方案能否在最初的hyperscale进入者浪潮之后维持兴趣，同时也将揭示该国能否将批准的投资快速转化为运营产能，以维持相对于拥有更成熟数字基础设施生态系统的区域竞争对手的可信度。",
       "content": "This article first appeared in The Edge Malaysia Weekly on December 14, 2026 - December 20, 2026\n\nFOREIGN investment in Malaysia is likely to moderate going forward, especially as data centre and cloud computing investments are expected to ease following a surge in approved investments across both segments in recent years.\n\nAt this juncture, however, approved foreign investment momentum appears intact.\n\nIn the first nine months of 2026 (9M2026), approved foreign investment totalled RM212.3 billion, higher by 40.7% year on year (y-o-y). It also surpassed domestic investment of RM138.1 billion for the period, which dipped by a marginal 1%. However, shifts lie ahead due to stricter criteria for data centre projects, including a minimum 30% local content requirement for new projects approved by the Data Centre Task Force (DCTF).\n\nPrime Minister Datuk Seri Anwar Ibrahim also told a recent parliamentary sitting that the government will consider a multi-tier tariff policy for water and electricity consumed by data centres.\n\nAn even bigger deterrent to future foreign investment in the data centre space could likely come from the US Commerce Department’s new stipulations that companies must hold licences to export, re-export or transfer advanced computing items to Malaysia.\n\nLicensing requirements have also been introduced for data centres that provide significant computing capacity to companies headquartered in China and other restricted destinations.\n\nExecutive director of the Associated Chinese Chambers of Commerce and Industry of Malaysia’s (ACCCIM) Socio-economic Research Centre Lee Heng Guie reckons that Malaysia will likely see a shift in the data centre and cloud computing space, where investments will move from a “land grab approach to disciplined execution” as that segment of investment is tested by tighter rules, pricier capital costs and selective artificial intelligence (AI) spending.\n\n“While long-term fundamentals remain intact, the near-term rush is slowing down,” he observes.\n\nLee believes that tighter US semiconductor export licensing, controls and heightened security scrutiny can affect foreign investment, expansion plans and multinational corporation (MNC) confidence in Malaysia, though the net impact is likely to be uneven across sectors rather than causing a complete halt to data centre and AI infrastructure spending.\n\nJeffrey Cheah Institute on Southeast Asia professor of Economics and director of the Economic Studies Programme Yeah Kim Leng points out that the underlying investment momentum has remained strong in 9M2026, supported by the government’s pivot towards AI-focused projects and the country’s geographic and cost advantages. However, like Lee, he expects foreign investment growth in data centres to cool going forward alongside greater project differentiation.\n\n“As US efforts to block China technology firms’ access to advanced chips intensify, foreign investment in Malaysia is likely to become more cautious and compliance-sensitive,” he points out.\n\nYeah believes investments that are less geopolitically sensitive — including clean energy, environmental health, advanced manufacturing and services and infrastructure-related projects — will help sustain Malaysia’s overall foreign investment growth momentum.\n\nThe Malaysian Investment Development Authority’s (Mida) 2025 annual report noted that data centres have become a “major source of foreign direct investment” supported by Malaysia’s investment ecosystem, regulatory clarity and regional connectivity. It also said that approved digital investment projects reached RM425.7 billion between 2021 and 2025, with digital infrastructure projects — mainly data centres, cloud computing and data hosting — acting as the main catalysts for the growth.\n\nWhat is worth highlighting is how approved investments in the services sector have outpaced manufacturing since 2022 in a reversal of fortunes. In 2021, the services sector recorded RM94.1 billion compared to RM195.1 billion in manufacturing. In the year that followed, services overtook manufacturing, coming in at RM154 billion versus RM84 billion.\n\nAs momentum for data centres grew, so did approved investments in the services sector. By 2025, approved investments in the services sector had jumped to RM281.3 billion, compared to the manufacturing sector’s RM131.3 billion.\n\nBreaking it down further, one can track a steep jump in approved investments within the information and communications subsector over the last five years — the category under which data centre and cloud computing investments fall.\n\nBased on Mida annual reports, approved investments in the information and communications subsector totalled RM11.04 billion in 2021. By 2025, that firgure had soared to a whopping RM152.9 billion.\n\nHowever, there is no detailed breakdown of how much of the approved investment from data centre and cloud computing projects is attributable to foreign sources.\n\nAt the time of writing, Mida had not responded to questions from The Edge regarding the breakdown of foreign investment in data centres and the outlook for foreign investment in the country.\n\nIn 9M2026, approved investments in information and communications totalled RM133.5 billion, about 87% of the amount achieved in 2025.\n\nData centre and cloud computing projects accounted for RM123.5 billion across 86 projects, up 44.5% from the previous year, according to 9M2026 statistics from Mida. The subsegment represented 35.2% of all approved investments.\n\nNevertheless, UOB Global Economics and Market Research observed in a report that only about RM27.7 billion in data centre and cloud computing projects materialised in the third quarter of 2026 (3Q2026), compared with RM95.8 billion in the first half of the year, indicating that a cooling of sorts had taken place.\n\n“The easing is consistent with tighter power, water and local content approval conditions (minimum 30% local content for new data centres) and a more selective approval process under the DCTF,” noted UOB.\n\nIt has been reported that as at October 2026, some 117 data centre investments worth RM385.7 billion have been approved in Malaysia. Of these 117 investments, 55 data centres are operational.\n\nWhile the US licensing requirements would likely see existing projects backed by US-headquartered technology firms proceed with limited disruption, UOB says a longer approval chain for new operators and phased hyperscaler spending are likely on uncommitted expansions.\n\n“Physical constraints reinforce this: Johor’s co-location vacancy is about 0.7% against a pipeline of 8,542MW versus 1,110MW live, and the Ministry of Energy Transition and Water Transformation projects data centre peak demand in Peninsular Malaysia at 8.39GW by 2030, of which Johor accounts for 4.42GW,” it explains.\n\nYeah says that approved foreign investment in 2027 is expected to remain “cautiously positive”, with the cooling in data centres and AI-related segments offset by diversification into other areas.\n\n“US chip export controls and compliance scrutiny will moderate the growth rate of new data centre approvals, particularly for projects tied to Chinese clients, but this will not cause an overall retreat as approved investment momentum remains strong and the government is incentivising higher-value activities such as advanced packaging, green technology and global services hubs, alongside infrastructure, advanced manufacturing and clean energy projects,” he says.\n\nHe expects overall foreign investment to continue at a more moderate but healthy level, with political uncertainty ahead of the 2028 general election and external protectionist pressures as the main risks to watch.\n\nSave by subscribing to us for your print and/or digital copy.\n\n**P/S: The Edge is also available on\n      Apple's App Store and \n      Android's Google Play.**\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/829735"
-    },
-    {
-      "id": "2026-12-22-2a4e6e",
-      "title": "Investors sue Australian data centre developer NextDC over 42% share price crash",
-      "summary": "Shareholders have filed suit against Australian data center operator NextDC, alleging inadequate disclosure of problems at a Melbourne project that preceded a 42% collapse in the company's stock price. The legal action targets one of Australia's largest domestic data center developers and raises governance questions about project transparency.",
-      "why_it_matters": "The steep share price decline and subsequent litigation could tighten disclosure standards across Australia's data center sector, making it harder for developers to manage market expectations during construction delays while potentially increasing capital costs as investors demand greater risk premiums for opacity in project execution.",
-      "score": 85,
-      "heat": 1,
-      "regions": [
-        "australia"
-      ],
-      "topics": [
-        "investment",
-        "legal",
-        "nextdc",
-        "capacity"
-      ],
-      "published_at": "2026-12-21T07:37:19Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/830526",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "NextDC"
-      ],
-      "title_zh": "投资者起诉澳大利亚数据中心开发商NextDC，因其股价暴跌42%",
-      "summary_zh": "股东已对澳大利亚数据中心运营商NextDC提起诉讼，指控其对墨尔本项目问题披露不足，导致公司股价暴跌42%。这一法律行动针对澳大利亚最大的本土数据中心开发商之一，引发了关于项目透明度的治理问题。",
-      "why_zh": "股价大幅下跌和随后的诉讼可能收紧澳大利亚数据中心行业的披露标准，使开发商在建设延误期间更难管理市场预期，同时可能增加资本成本，因为投资者会对项目执行中的不透明要求更高的风险溢价。",
-      "content": "SYDNEY (Dec 21): Investors launched a lawsuit on Monday against NextDC, one of Australia's biggest data centre developers, claiming they were inadequately informed of setbacks at a Melbourne project that led to a 42% share price crash.\n\nThe class action suit, filed by compensation firm Gordon Legal on behalf of investors, alleged NextDC breached its disclosure obligations and misled shareholders by failing to report the problems as soon as it became aware of them.\n\nNextDC acknowledged the lawsuit in a statement to the ASX and said it would defend the proceedings.\n\nThe company on Oct 21 cut its forecasts and put future developments on hold following a suspension of work on its flagship M3 data centre expansion in Melbourne due to power delays and community opposition.\n\nThe announcement sent its shares plunging 41.7% and wiped about A$3 billion (US$1.94 billion or RM8.1 billion) from its market value in its worst day of trade since listing in 2010.\n\nThe price plunge was also seized on by rivals Goodman Group and its New York-listed partner, Digital Realty, who bought a 9.9% stake in the company shortly after. They have since increased their holding to just under 20%.\n\n\"Today's filing in the Federal Court marks a crucial step in seeking compensation for investors and shareholders of NEXTDC,\" Gordon Legal partner James Naughton said in a statement.\n\n\"The affected cohort will include ordinary mum and dad investors and people investing for their retirement through self-managed superfunds, and the loss of value in their shares is significant.\"\n\nThe lawsuit said energy company Jemena suspended power infrastructure upgrades on the project in late August.\n\nBut it took until Oct 21 for investors to be informed of the issues, when NextDC cut its guidance for the 2027 financial year to A$475 to A$500 million in net revenue, down from its prior outlook of A$615 million to A$640 million.\n\nIts underlying earnings before interest, taxes, depreciation and amortisation forecast was slashed to A$245 million to A$265 million, from A$385 million to A$410 million.\n\nIn the meantime, NextDC raised A$1.1 billion through convertible notes.\n\nGordon Legal said the class action would focus on whether and when NextDC knew its guidance was at risk, and why investors were not informed sooner.\n\n\"Once NEXTDC was or became aware of any information concerning it that a reasonable person would expect to have a material effect on the price or value of NXT shares, NEXTDC was required to immediately tell the ASX that information,\" the lawsuit said.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
-      "content_url": "https://theedgemalaysia.com/node/830526"
+      "content_url": "https://theedgemalaysia.com/node/829735",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-22-87305f",
@@ -766,6 +742,40 @@
       "why_zh": "一家顶级汽车集团以如此规模进入数据中心行业，将重塑韩国云基础设施市场的竞争格局，并可能吸引更多工业投资进入Saemangeum区域，同时还将创造对国内可再生能源产能的新需求。",
       "content": "Hyundai Motor Group (HMG), a South Korean multinational conglomerate and automotive manufacturer has raised its planned investment for a data center in Saemangeum, South Korea, to KRW 10 trillion (US$ 7.39 billion) from KRW 5.8 trillion (US$ 4.35 billion), as it moves ahead with plans to develop the site into an AI and energy hub. HMG signed investment agreements with the Saemangeum Development and Investment Agency, Jeonbuk State, Gunsan City and other organizations, setting out investment amounts, project locations, development schedules and responsibilities.\n\nAccording to a press release, the data center will be developed by HMG AI Data Center, while HMG AI Factory will provide GPU-based computing services, known as GPU-as-a-Service (GPUaaS). Construction is scheduled to begin in March 2027, with completion targeted for 2029, subject to regulatory approvals and infrastructure arrangements. The facility will support Hyundai Motor Group’s research and development in autonomous driving, robotics, manufacturing AI and vehicle engineering, including the training and validation of AI models for Physical AI applications.\n\nHMG has also agreed to invest KRW 344.2 billion (US$ 254 million) in the first phase of a solar power project in Saemangeum. The planned 200 MW facility is scheduled to begin construction in December 2027 and be completed by the end of 2029. It will supply renewable electricity to the data center and other facilities in the planned Saemangeum AI Valley. HMG is considering further solar power development on a gigawatt scale, with the capacity and timing of subsequent phases to be discussed with relevant authorities.\n\nThe AI data center and solar projects are part of HMG’s wider Saemangeum AI Valley initiative, which also includes plans for a water electrolysis plant, a robot manufacturing factory and an AI Hydrogen City. HMG is assessing the commercial viability of the electrolysis project and seeking strategic partners, while development plans for the other facilities remain underway.\n\nUnder a separate memorandum of understanding signed in July 2026, HMG is also working with Jeonbuk State and Jeonbuk National University on education and joint research in AI, robotics and hydrogen energy.",
       "content_url": "https://w.media/hyundai-motor-group-advances-plans-for-major-ai-and-renewable-energy-hub-in-south-korea/"
+    },
+    {
+      "id": "2026-12-22-2a4e6e",
+      "title": "Investors sue Australian data centre developer NextDC over 42% share price crash",
+      "summary": "Shareholders have filed suit against Australian data center operator NextDC, alleging inadequate disclosure of problems at a Melbourne project that preceded a 42% collapse in the company's stock price. The legal action targets one of Australia's largest domestic data center developers and raises governance questions about project transparency.",
+      "why_it_matters": "The steep share price decline and subsequent litigation could tighten disclosure standards across Australia's data center sector, making it harder for developers to manage market expectations during construction delays while potentially increasing capital costs as investors demand greater risk premiums for opacity in project execution.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "investment",
+        "legal",
+        "nextdc",
+        "capacity"
+      ],
+      "published_at": "2026-12-21T07:37:19Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/830526",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NextDC"
+      ],
+      "title_zh": "投资者起诉澳大利亚数据中心开发商NextDC，因其股价暴跌42%",
+      "summary_zh": "股东已对澳大利亚数据中心运营商NextDC提起诉讼，指控其对墨尔本项目问题披露不足，导致公司股价暴跌42%。这一法律行动针对澳大利亚最大的本土数据中心开发商之一，引发了关于项目透明度的治理问题。",
+      "why_zh": "股价大幅下跌和随后的诉讼可能收紧澳大利亚数据中心行业的披露标准，使开发商在建设延误期间更难管理市场预期，同时可能增加资本成本，因为投资者会对项目执行中的不透明要求更高的风险溢价。",
+      "content": "SYDNEY (Dec 21): Investors launched a lawsuit on Monday against NextDC, one of Australia's biggest data centre developers, claiming they were inadequately informed of setbacks at a Melbourne project that led to a 42% share price crash.\n\nThe class action suit, filed by compensation firm Gordon Legal on behalf of investors, alleged NextDC breached its disclosure obligations and misled shareholders by failing to report the problems as soon as it became aware of them.\n\nNextDC acknowledged the lawsuit in a statement to the ASX and said it would defend the proceedings.\n\nThe company on Oct 21 cut its forecasts and put future developments on hold following a suspension of work on its flagship M3 data centre expansion in Melbourne due to power delays and community opposition.\n\nThe announcement sent its shares plunging 41.7% and wiped about A$3 billion (US$1.94 billion or RM8.1 billion) from its market value in its worst day of trade since listing in 2010.\n\nThe price plunge was also seized on by rivals Goodman Group and its New York-listed partner, Digital Realty, who bought a 9.9% stake in the company shortly after. They have since increased their holding to just under 20%.\n\n\"Today's filing in the Federal Court marks a crucial step in seeking compensation for investors and shareholders of NEXTDC,\" Gordon Legal partner James Naughton said in a statement.\n\n\"The affected cohort will include ordinary mum and dad investors and people investing for their retirement through self-managed superfunds, and the loss of value in their shares is significant.\"\n\nThe lawsuit said energy company Jemena suspended power infrastructure upgrades on the project in late August.\n\nBut it took until Oct 21 for investors to be informed of the issues, when NextDC cut its guidance for the 2027 financial year to A$475 to A$500 million in net revenue, down from its prior outlook of A$615 million to A$640 million.\n\nIts underlying earnings before interest, taxes, depreciation and amortisation forecast was slashed to A$245 million to A$265 million, from A$385 million to A$410 million.\n\nIn the meantime, NextDC raised A$1.1 billion through convertible notes.\n\nGordon Legal said the class action would focus on whether and when NextDC knew its guidance was at risk, and why investors were not informed sooner.\n\n\"Once NEXTDC was or became aware of any information concerning it that a reasonable person would expect to have a material effect on the price or value of NXT shares, NEXTDC was required to immediately tell the ASX that information,\" the lawsuit said.\n\n*Uploaded by Magessan Varatharaja*\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/830526"
     },
     {
       "id": "2026-12-22-1350e9",

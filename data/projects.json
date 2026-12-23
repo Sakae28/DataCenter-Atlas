@@ -106763,7 +106763,49 @@
       "first_seen": "2026-12-20",
       "last_updated": "2026-12-22",
       "seed": false
+    },
+    {
+      "id": "mid-west-region-western-australia-sovereign-green-compute-ai-campus",
+      "name": "Sovereign Green Compute AI Campus",
+      "operator": "Sovereign Green Compute",
+      "region": "australia",
+      "country": "Australia",
+      "city": "Mid West region, Western Australia",
+      "capacity_mw": 1200,
+      "status": "announced",
+      "developer": null,
+      "investor": null,
+      "investment": null,
+      "phases": "Phase 1: 135MW (2029); total planned 1.2GW",
+      "anchor_tenants": [],
+      "power": null,
+      "announced": null,
+      "construction_start": null,
+      "rfs": "2029",
+      "lat": null,
+      "lon": null,
+      "category": null,
+      "company_type": null,
+      "description": null,
+      "year_built": null,
+      "stage_detail": null,
+      "expansion_planned": null,
+      "specs": null,
+      "status_history": [
+        {
+          "status": "announced",
+          "date": "2026-12-23",
+          "story_id": "2026-12-23-a76a16"
+        }
+      ],
+      "story_ids": [
+        "2026-12-23-a76a16"
+      ],
+      "first_seen": "2026-12-23",
+      "last_updated": "2026-12-23",
+      "seed": false,
+      "capacity_note": "total planned"
     }
   ],
-  "updated_at": "2026-12-22T07:45:33Z"
+  "updated_at": "2026-12-23T07:29:55Z"
 }
