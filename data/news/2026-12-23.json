@@ -2,8 +2,8 @@
   "date": "2026-12-23",
   "generated_at": "2026-12-23T07:23:01Z",
   "hot": [
-    "2026-12-23-1b1c49",
     "2026-12-23-a76a16",
+    "2026-12-23-1b1c49",
     "2026-12-23-1b9a37",
     "2026-12-23-865d6c",
     "2026-12-23-f4ae47"
@@ -191,7 +191,7 @@
       "summary": "Sovereign Green Compute has secured land rights for a massive AI data center campus in Western Australia's Mid West region, with plans to eventually scale to 1.2GW of IT capacity starting with a 135MW phase operational by 2029.",
       "why_it_matters": "The project would establish one of the largest AI-focused data center campuses in the Southern Hemisphere, intensifying competition for renewable energy allocations in Western Australia and potentially redirecting hyperscale investment flows from saturated East Coast markets to underutilized regional infrastructure corridors.",
       "score": 80,
-      "heat": 2,
+      "heat": 3,
       "regions": [
         "australia"
       ],
@@ -213,10 +213,16 @@
           "name": "ET Datacenters",
           "url": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/sovereign-green-compute-plans-up-to-1-2gw-ai-campus-in-western-australia/136967202",
           "type": "rss"
+        },
+        {
+          "name": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+          "type": "rss"
         }
       ],
       "companies": [
-        "Sovereign Green Compute"
+        "Sovereign Green Compute",
+        "Sovereign Green"
       ],
       "title_zh": "Sovereign Green Compute计划在西澳大利亚建设最高1.2GW的AI园区",
       "summary_zh": "Sovereign Green Compute已在西澳大利亚中西部地区获得土地权利，计划建设大规模AI data center campus，最终IT capacity将扩展至1.2GW，首期135MW阶段目标于2029年投入运营。",
