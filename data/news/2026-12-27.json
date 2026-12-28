@@ -12,7 +12,7 @@
       "summary": "SK Hynix has begun manufacturing HBM4E memory chips, which it claims will enable AI processors to manage complex workloads with greater speed and efficiency. The move comes as rival Samsung accelerates its own efforts to catch up in the high-bandwidth memory market critical to Nvidia's AI accelerators.",
       "why_it_matters": "SK Hynix's early HBM4E production tightens its grip on the most lucrative segment of AI memory just as Samsung attempts to recover lost ground. For data center operators and GPU manufacturers, the rivalry could improve supply security and pricing power, though any Samsung resurgence would challenge SK Hynix's margins and Nvidia's single-supplier risk exposure.",
       "score": 90,
-      "heat": 3,
+      "heat": 4,
       "regions": [
         "korea",
         "global"
@@ -40,6 +40,11 @@
           "name": "The Edge Malaysia — data centre search",
           "url": "https://theedgemalaysia.com/node/831070",
           "type": "html-list"
+        },
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/sk-hynix-earmarks-10-billion-for-ai-semiconductor-fund-in-2027/137097771",
+          "type": "rss"
         }
       ],
       "companies": [

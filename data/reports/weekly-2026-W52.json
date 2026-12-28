@@ -1,0 +1,141 @@
+{
+  "type": "weekly",
+  "period": "2026-W52",
+  "date_range": {
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+  },
+  "generated_at": "2026-12-28T08:26:37Z",
+  "complete": true,
+  "stats": {
+    "stories": 77,
+    "sources": 12,
+    "days": 7,
+    "read_minutes": 3
+  },
+  "title": "US chip curbs tighten as power crunch looms",
+  "lede": "The final week of 2026 saw Washington's AI chip restrictions harden into law, sending tremors through Asian markets and supply chains while underscoring a deepening infrastructure dilemma. President Trump allowed bipartisan China chip curbs to take effect without signing, extending export controls to cloud computing access and triggering rare-earth retaliation threats from Beijing. The legislation compounded anxiety across Taiwan, South Korea, and Southeast Asia, where regulators in Singapore escalated criminal charges against alleged smuggling networks and Malaysia warned data center operators against blacklisted entities. Meanwhile, the sector's fundamental constraint—electricity—grew more acute. Japan unveiled a 30GW power infrastructure target by 2035, tech giants rushed to hire energy traders, and PJM's capacity auction fell 16.3 GW short, revealing widening gaps between data center demand and available grid supply. Against this backdrop, construction milestones in Indonesia and Australia, cooling technology advances, and SK Hynix's HBM4E production offered reminders that physical buildout continues even as geopolitical and energy headwinds intensify.",
+  "themes": [
+    {
+      "heading": "US chip curbs tighten across Asia",
+      "narrative": "Washington's AI chip restrictions expanded significantly as President Trump allowed the Match Act to become law without signature, while a separate rule targeting Chinese cloud access neared finalization. The measures triggered immediate market reactions across Asian equities and drew rare-earth retaliation threats from Beijing, with the EU and Netherlands formally pushing back. Singapore escalated its Megaspeed probe to criminal charges, underscoring enforcement risks for the regional supply chain.",
+      "story_ids": [
+        "2026-12-22-a2ee5f",
+        "2026-12-22-407d53",
+        "2026-12-23-bbbeed",
+        "2026-12-24-e8ca2c",
+        "2026-12-24-3c6ce2",
+        "2026-12-25-a7d02f",
+        "2026-12-28-77b98f"
+      ],
+      "heading_zh": "美国芯片限制在亚洲收紧",
+      "narrative_zh": "华盛顿的AI芯片限制大幅扩大，特朗普总统允许《Match Act》不经签署成为法律，同时另一项针对中国云访问的规则接近最终敲定。这些措施立即引发了亚洲股市的波动，并招致北京以稀土反制相威胁，欧盟和荷兰也正式提出反对。新加坡将其对Megaspeed的调查升级为刑事指控，凸显了对区域供应链的执法风险。"
+    },
+    {
+      "heading": "Power constraints threaten expansion",
+      "narrative": "Electricity availability emerged as the dominant operational constraint, with Japan targeting 30GW of new power infrastructure by 2035 and PJM's capacity auction missing its reliability target by 16.3 GW. Major technology firms including Nvidia and OpenAI are building internal energy trading teams to secure supply, while Morgan Stanley projected $940 billion in AI infrastructure debt issuance as capital shifts toward compute hardware and grid interconnection.",
+      "story_ids": [
+        "2026-12-22-9b2e75",
+        "2026-12-24-bd624d",
+        "2026-12-24-01df5b",
+        "2026-12-26-b3a09a",
+        "2026-12-24-644393",
+        "2026-12-22-5e33da"
+      ],
+      "heading_zh": "电力限制威胁扩张",
+      "narrative_zh": "电力可用性成为首要的运营制约因素，日本计划到2035年新增30GW电力基础设施，而PJM的容量拍卖未能达到其可靠性目标，缺口达16.3 GW。包括Nvidia和OpenAI在内的主要科技公司正在组建内部能源交易团队以保障供应，同时Morgan Stanley预测AI基础设施债务发行规模将达9400亿美元，资本正转向计算硬件和电网互联。"
+    },
+    {
+      "heading": "Southeast Asia faces regulatory headwinds",
+      "narrative": "Malaysia's data center boom showed signs of strain as foreign investment inflows were expected to moderate and Sunway Construction's record 2026 contract awards were deemed difficult to repeat. The Ministry of International Trade renewed warnings to operators after nine Malaysian entities joined the US Entity List, while construction disputes and substation contracts illustrated both the momentum and friction in the buildout.",
+      "story_ids": [
+        "2026-12-22-4ca1ed",
+        "2026-12-21-0169f2",
+        "2026-12-23-f4ae47",
+        "2026-12-24-251b27",
+        "2026-12-24-52da52",
+        "2026-12-24-c15919"
+      ],
+      "heading_zh": "东南亚面临监管阻力",
+      "narrative_zh": "马来西亚的数据中心热潮出现承压迹象，外国投资流入预计将放缓，Sunway Construction创纪录的2026年合同授予被认为难以复制。国际贸易部在九家马来西亚实体被列入美国Entity List后再次向运营商发出警告，而建设纠纷和变电站合同则体现了扩张中的动力与摩擦。"
+    },
+    {
+      "heading": "Australia sees project setbacks and new ground",
+      "narrative": "NextDC faced a shareholder class action and board pressure from Goodman Group and Digital Realty after a 42% share price collapse linked to Melbourne power infrastructure delays. Against this turbulence, new projects advanced including Sovereign Green Compute's planned 1.2GW Western Australia campus, Sharon AI's 80MW Albury development, and Fortescue's Pilbara data center ambitions.",
+      "story_ids": [
+        "2026-12-22-2a4e6e",
+        "2026-12-23-1b1c49",
+        "2026-12-23-a76a16",
+        "2026-12-24-30ad9e",
+        "2026-12-25-00b2bf"
+      ],
+      "heading_zh": "澳大利亚遭遇项目挫折与新进展",
+      "narrative_zh": "NextDC因墨尔本电力基础设施延迟导致股价暴跌42%，面临股东集体诉讼以及Goodman Group和Digital Realty的董事会压力。在这一动荡背景下，新项目仍在推进，包括Sovereign Green Compute计划建设的1.2GW西澳大利亚园区、Sharon AI的80MW Albury开发项目，以及Fortescue在Pilbara的数据中心雄心。"
+    },
+    {
+      "heading": "Korea doubles down on AI infrastructure",
+      "narrative": "South Korean conglomerates accelerated sovereign AI investments, with Hyundai Motor Group nearly doubling its Saemangeum data center commitment to KRW 10 trillion and SK Hynix beginning HBM4E production while announcing a $10 billion AI and semiconductor investment. LG and SK Group are competing for government backing in the national sovereign AI initiative, reflecting Seoul's strategic priority in compute infrastructure.",
+      "story_ids": [
+        "2026-12-22-87305f",
+        "2026-12-27-1f587b",
+        "2026-12-23-307dbb",
+        "2026-12-24-cfd40e"
+      ],
+      "heading_zh": "韩国加倍投入AI基础设施",
+      "narrative_zh": "韩国企业集团加速主权AI投资，现代汽车集团将其Saemangeum数据中心承诺几乎翻倍至10万亿韩元，SK Hynix开始HBM4E生产并宣布100亿美元的AI和半导体投资。LG和SK集团正在争夺国家主权AI倡议的政府支持，反映了首尔将计算基础设施作为战略优先事项。"
+    },
+    {
+      "heading": "Cooling and density challenges intensify",
+      "narrative": "Physical infrastructure limitations are mounting as rack densities exceed 100kW per cabinet, driving hybrid cooling architectures and integrated power-compute designs. Kehua Data and Trina Solar unveiled coordinated systems addressing the density inflection point, while Nscale's Anthropic facility reportedly sustained damage before development paused, illustrating operational risks in the AI buildout.",
+      "story_ids": [
+        "2026-12-21-f15c0f",
+        "2026-12-22-c0f032",
+        "2026-12-23-316291",
+        "2026-12-24-76c032",
+        "2026-12-23-488a48"
+      ],
+      "heading_zh": "散热与密度挑战加剧",
+      "narrative_zh": "物理基础设施限制正在加剧，机架密度超过每柜100kW，推动了混合冷却架构和集成电力-计算设计。Kehua Data和Trina Solar unveiled coordinated systems addressing the density inflection point, while Nscale's Anthropic facility reportedly sustained damage before development paused, illustrating operational risks in the AI buildout."
+    }
+  ],
+  "project_milestones": [
+    {
+      "project_id": "jakarta-princeton-pdg-jc3-campus",
+      "name": "Princeton PDG: JC3 Campus",
+      "operator": "Princeton Digital Group",
+      "date": "2026-12-22",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "operational",
+      "prev_status": null,
+      "change": "First tracked as operational",
+      "story_id": "2026-12-22-00a683"
+    },
+    {
+      "project_id": "mid-west-region-western-australia-sovereign-green-compute-ai-campus",
+      "name": "Sovereign Green Compute AI Campus",
+      "operator": "Sovereign Green Compute",
+      "date": "2026-12-23",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-23-a76a16"
+    },
+    {
+      "project_id": "fortescue-pilbara-pilbara-data-centres",
+      "name": "Pilbara data centres",
+      "operator": "Fortescue",
+      "date": "2026-12-25",
+      "kind": "first_tracked",
+      "origin": "news",
+      "status": "announced",
+      "prev_status": null,
+      "change": "First tracked as announced",
+      "story_id": "2026-12-25-00b2bf"
+    }
+  ],
+  "title_zh": "美国芯片管制收紧，电力危机迫在眉睫",
+  "lede_zh": "2026年的最后一周，华盛顿的AI芯片限制措施正式成为法律，在亚洲市场和供应链中引发震动，同时凸显了一个日益加深的基础设施困境。特朗普总统未签署即让两党共同支持的对华芯片限制措施生效，将出口管制扩展至云计算访问领域，并引发北京方面的稀土报复威胁。该立法加剧了台湾、韩国和东南亚地区的焦虑情绪，新加坡监管机构对涉嫌走私网络升级了刑事指控，马来西亚则警告数据中心运营商不得与黑名单实体合作。与此同时，该行业的根本性制约因素——电力——变得愈发严峻。日本公布了到2035年实现30GW电力基础设施的目标，科技巨头们争相招聘能源"
+}
