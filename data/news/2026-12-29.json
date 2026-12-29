@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:27:01Z",
+  "hot": [
+    "2026-12-29-e7568a",
+    "2026-12-29-42fbce",
+    "2026-12-29-10c145",
+    "2026-12-29-2fb6b8",
+    "2026-12-29-eacd79"
+  ],
+  "stories": [
+    {
+      "id": "2026-12-29-eacd79",
+      "title": "US removes Chinese memory firm CXMT from Pentagon blacklist",
+      "summary": "The US Department of Defense has unexpectedly removed Chinese memory chipmaker CXMT from its list of companies alleged to support China's military, reversing course shortly after Washington and Beijing clashed over new AI chip export restrictions.",
+      "why_it_matters": "The delisting may signal tactical flexibility in US tech containment strategy or respond to specific diplomatic negotiations, creating uncertainty for APAC component buyers and data center builders about which Chinese suppliers face sanctions risk and which may be rehabilitated.",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-29T01:30:37Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/831227",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "CXMT"
+      ],
+      "title_zh": "美国将中国存储芯片公司 CXMT 从五角大楼黑名单中移除",
+      "summary_zh": "美国国防部意外将中国存储芯片制造商CXMT从涉嫌支持中国军方的公司名单中移除，这一逆转发生在华盛顿和北京就新AI芯片出口限制发生冲突后不久。",
+      "why_zh": "该除名可能表明美国技术遏制策略中的战术灵活性，或响应特定外交谈判，为APAC元件采购商和数据中心建设商制造不确定性，不知哪些中国供应商面临制裁风险，哪些可能恢复合作。",
+      "content": "The Defense Department said it’s dropping CXMT, known also as ChangXin Memory Technologies Inc, from its so-called 1260H roster of companies it identifies as supporting the Chinese military. It cited an August court ruling in which the judge said the Pentagon had violated the rights of Hesai Technology Co when it didn’t give the firm a chance to contest its inclusion on the same list.\n\nThe move comes days before new US legislation goes into effect that will further curtail China’s access to advanced artificial intelligence processors and chipmaking machinery. Beijing has threatened retaliation to the new measures, which President Donald Trump has said he’ll allow to go through. A series of high-profile meetings between the two nations’ leaders this year yielded positive comments from both sides but little progress on a long-term trade agreement. Earlier this month, they extended their truce until the summer.\n\nHefei-based CXMT is seen as instrumental to China’s tech self-sufficiency drive and ranks as one of the country’s most valuable businesses. Its shares rose as much as 1.8% in Shanghai on Tuesday. The company designs and manufactures DRAM, the memory chips that have grown in importance as AI data centre demand drives shortages across the global electronics supply chain.\n\nWashington has this year increasingly relied on its Pentagon blacklist to target China’s biggest companies from Alibaba Group Holding Ltd to Yangtze Memory Technologies Co. While it carries few immediate legal repercussions, the once-obscure roster has become one of the Trump administration’s favored tools to pressure Beijing.\n\nSeveral Chinese companies including Xiaomi Corp have successfully sued to get themselves removed. CXMT filed its own lawsuit in August to that effect, saying it designs chips for civilian and commercial use and had been wrongly included.\n\nAs China’s best alternative to international memory-chip suppliers, CXMT is considered one of several national champions at the forefront of Beijing’s effort to reduce reliance on foreign technology. Founded by US-trained chip veteran Zhu Yiming, it competes with Samsung Electronics Co, SK Hynix Inc and Micron Technology Inc.",
+      "content_url": "https://theedgemalaysia.com/node/831227"
+    },
+    {
+      "id": "2026-12-29-2fb6b8",
+      "title": "Hao Peng Technology secures computing power safety base with lithium-sodium synergy for AIDC high-rate backup power",
+      "summary": "Hao Peng Technology has established a computing power safety base utilizing a lithium-sodium hybrid battery system to provide high-rate backup power for AIDC facilities. The approach aims to address the unique reliability demands of AI data centers during grid instability.",
+      "why_it_matters": "As APAC markets face power constraints and renewable intermittency, alternative backup architectures that reduce reliance on traditional diesel generators could become competitive differentiators for data center developers seeking faster permitting and sustainability credentials.",
+      "score": 72,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "aidc",
+        "power",
+        "backup-power",
+        "battery"
+      ],
+      "published_at": "2026-12-29T10:40:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208881.shtml",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "豪鹏科技",
+        "Hao Peng Technology"
+      ],
+      "title_zh": "聚焦AIDC高倍率备电：豪鹏科技以锂钠协同筑牢算力安全底座",
+      "summary_zh": "Hao Peng Technology已建立算力安全基地，利用锂钠协同电池系统为AIDC设施提供高倍率备用电源。该方法旨在解决AI数据中心在电网不稳定期间的独特可靠性需求。",
+      "why_zh": "随着APAC市场面临电力限制和可再生能源间歇性问题，减少对传统柴油发电机依赖的替代备用架构可能成为数据中心开发商寻求更快审批和可持续发展资质的竞争优势。",
+      "content": "当大模型参数量与智算集群规模持续向万卡、十万卡跃迁，“算力的尽头是电力”已从行业预言变为摆在每一座AI数据中心（AIDC）面前的硬约束。单机柜功率密度的指数级攀升，不仅倒逼散热与配电架构全面升级，也让长期隐身于基础设施幕后的“备电系统”，站到了决定算力集群生死存亡的台前。\n\n近日，在第二十一届中国IDC产业年度大典（IDCC2026）期间，中国IDC圈专访了广东省豪鹏新能源科技有限公司 储能&AIDC能源事业部总经理 王奇志，围绕AIDC高倍率备电的技术发展趋势与市场需求，深入探讨了豪鹏科技在高倍率锂离子电池、钠离子电池及配套系统领域的技术布局，以及面向UPS、HVDC和800V高压直流等供电架构的产品适配与应用探索，解读下一代智算中心能源底座的重塑逻辑。\n\n### IDC备电需求升级：高倍率、高功率与高可靠性成为核心需求\n\n随着AI大模型训练与推理规模持续扩大，智算中心服务器功率密度不断提升，负载波动也更加频繁，对数据中心供电及备电系统提出了更高要求。与传统通用数据中心相比，AIDC不仅需要更高的供电功率，也对备电系统的高倍率放电能力、瞬时功率输出、快速响应及运行可靠性提出了更高要求。\n\n王奇志指出，当前AI数据中心备电技术正围绕高倍率、高功率输出及系统架构适配等方向持续升级。尤其随着HVDC及800V高压直流供电架构逐步发展，备电系统还需要进一步提升电压适配能力和系统集成水平，在满足高功率负载需求的同时，兼顾安全运行和全生命周期成本。\n\n从电池性能来看，高倍率放电能力正在成为AIDC备电的重要技术指标。根据不同备电时长、功率需求及系统设计，电池需要具备相应的倍率性能。对于数据中心5至10分钟的短时备用供电场景，电池放电倍率可能达到6–12C，对电池的瞬时功率输出能力提出了更高要求。这也意味着，面向AI数据中心的电池产品，需要在高功率输出、热管理及安全可靠性之间实现综合平衡。\n\n在这一轮技术演进中，传统铅酸电池方案也面临新的升级需求。王奇志认为，随着AI数据中心对功率密度、响应能力及系统空间利用率提出更高要求，电池技术需要持续迭代。相比传统铅酸电池，高倍率锂电池在功率性能、能量密度及循环寿命等方面具有一定优势，正在成为数据中心备电技术升级的重要方向。与此同时，钠离子电池也为未来数据中心备电提供了新的技术选择。\n\n对于豪鹏科技而言，AIDC备电的技术竞争并非单纯追求更高的倍率参数，而是需要围绕不同供电架构和应用场景，形成兼顾高功率输出、安全性、可靠性与全生命周期成本的产品能力。\n\n### 赛道价值：AIDC备电市场的高门槛与高价值\n\n近年来，随着AI算力基础设施建设提速，AIDC备电市场受到越来越多电池企业关注。但在王奇志看来，与动力电池和传统储能领域相比，AIDC备电市场有着不同的发展逻辑，其核心价值不仅在于市场规模，更在于较高的技术门槛和应用价值。\n\n首先，数据中心涉及服务器、网络设备、制冷系统及供配电基础设施等多个建设环节，备电系统虽非主要投资构成，却是维持供电连续性、保障算力基础设施稳定运行的关键环节。一旦发生供电异常，备电系统能否及时响应、稳定输出，将直接影响数据中心业务的连续运行。因此，客户在选择备电产品时，不仅关注初始采购成本，更加重视电池的功率性能、安全性、运行可靠性及全生命周期成本，对产品品质和技术能力有着更高要求。\n\n其次，AIDC备电具有较高的技术门槛。随着AI服务器功率密度提升，以及UPS、HVDC和800V高压直流等供电架构发展，电池产品需要在高倍率放电能力、系统适配、安全管理和长期可靠性等方面满足更高要求。这不仅考验电池企业的电化学技术积累，也对电芯研发、产品设计、制造工艺及系统协同能力提出了综合要求。因此，AIDC备电并非简单将常规储能电池应用于数据中心，而是需要针对应用场景进行专业化开发和验证。\n\n从市场空间来看，AIDC高倍率备电虽然是电池市场中的细分领域，整体规模难以与动力电池及大规模储能市场相比，但随着全球AI算力基础设施持续扩张，相关需求有望进一步增长。据高工产业研究相关预测，到2030年，全球UPS及直流备用锂电池市场规模有望达到48GWh。\n\n随着AI数据中心建设提速，以及供电架构向高功率、高可靠性方向演进，数据中心备电市场有望迎来进一步增长。“这是一个对电池企业技术积累和综合能力要求都比较高的细分市场。”王奇志表示。对于具备长期电池研发经验、深厚电化学技术积累及成熟制造能力的企业而言，AIDC备电不仅是新的市场增长机会，也为电池技术向高性能、高附加值应用领域延伸提供了空间。\n\n### 产品布局：豪鹏围绕AIDC高倍率备电，推进锂电与钠电双路线\n\n面向算力中心向HVDC及800V高压直流供电架构演进带来的备电需求变化，豪鹏科技围绕AIDC高倍率备电这一核心定位，布局高倍率电芯与电池系统两类产品形态，以适配不同客户的采购模式和系统集成需求。\n\n王奇志介绍，不同类型的客户对电池产品的交付形态有不同要求：部分海内外头部UPS厂商更倾向于采购成熟的电池系统，而具备PACK及系统集成能力的厂商，则可能更关注高倍率电芯产品。因此，豪鹏一方面推进高倍率电芯研发，另一方面同步开展适配UPS、HVDC及800V高压直流架构的电池系统开发。\n\n在产品布局上，公司重点推进LFP 85Ah、LFP 130Ah等高倍率锂电池产品，以及SIB 55Ah、SIB 160Ah等钠离子电池产品，并针对不同电压架构和应用场景开展产品适配与系统开发。其中，高倍率锂电芯产品已覆盖10–12C、8C等不同倍率规格，钠离子电池产品也在持续推进高倍率应用开发。在系统层面，公司持续完善适配UPS/HVDC供电架构的智能锂电系统，并开展面向800V HVDC架构的系统开发，进一步提升从电芯、模组到系统的整体协同适配能力。\n\n据王奇志介绍，目前豪鹏相关高倍率电芯产品已进入测试验证阶段，后续还将根据目标市场和客户要求推进海外认证、系统安全测试等工作，并逐步推动产品走向规模化交付。\n\n在技术路线选择上，豪鹏坚持锂电与钠电并行布局。王奇志认为，短期来看，锂电在产业链成熟度、成本及产品应用基础方面具备优势，仍将是数据中心高倍率备电的重要技术路线。随着数据中心备电需求持续升级，钠离子电池也有望凭借自身材料体系和低温性能等特点，在部分应用场景中形成补充。\n\n具体来看，钠电在资源可获得性、低温性能等方面具有一定特点，但其体积能量密度等指标仍需结合具体产品和系统设计综合评估。对于数据中心而言，电池技术路线的选择不仅取决于倍率性能，还需要综合考虑安全性、可靠性、寿命、成本以及与供电系统的适配程度。未来，锂电与钠电有望根据不同应用场景形成差异化布局，共同满足AIDC备电及相关储能需求。\n\n### 全球竞速：豪鹏深耕重点市场，强化客户服务与本地化支持\n\n随着全球AI算力基础设施建设持续推进，数据中心产业链企业也在加快海外市场布局。对于电池供应商而言，进入海外AIDC市场不仅需要具备符合客户要求的产品和技术能力，还需要适应不同市场的认证标准、项目交付要求及后续服务需求。\n\n与常规储能项目相比，AIDC备电对系统可靠性、供电连续性及动态负载响应能力提出了更高要求。电池产品不仅需要具备高倍率放电、高功率输出等性能，还需要通过严格的安全性与可靠性验证，并与UPS、HVDC等供电系统实现良好的适配。因此，客户在选择供应商时，除了关注产品性能和成本，也会综合考察企业的技术研发、质量管理、项目交付及持续服务能力。\n\n王奇志表示，豪鹏科技将持续聚焦美国、欧洲、东南亚及印度等重点区域的数据中心市场。围绕当地市场需求和客户项目进展，有序推进海外业务拓展。公司已在部分海外市场设立办事处，未来将进一步加强与国际电源厂商、数据中心产业链客户的沟通协作，围绕产品认证、技术适配、项目导入及交付支持等环节，逐步完善海外业务体系。\n\n着眼未来三到五年算力与绿电协同发展的趋势，王奇志将AI数据中心相关的电池需求归纳为三大板块：服务器侧的BBU备电、UPS系统配套的高倍率备电，以及面向园区级电力保障与绿电消纳的大容量储能。根据高工产业研究院（GGII）预测，到2030年，大储、UPS和BBU预计分别占据87%、8%和5%的份额，大储将成为AIDC电池需求的主要增长来源。这也意味着，随着AI数据中心建设规模扩大，以及绿电消纳、园区能源调节等需求增长，大容量储能有望成为AIDC电池市场的重要组成部分。\n\n围绕这一市场趋势，豪鹏科技将继续以AIDC高倍率备电为重点方向，推进高倍率锂电与钠离子电池产品开发，同时布局600Ah以上大容量储能电芯，拓展数据中心园区储能等相关应用场景。未来，豪鹏将结合不同应用场景的需求，持续完善产品布局，加强与产业链客户的协同，并稳步推进海外市场拓展，将自身在电池研发、制造及品质管理方面的积累延伸至数据中心能源领域。",
+      "content_url": "https://news.idcquan.com/news/208881.shtml"
+    },
+    {
+      "id": "2026-12-29-862687",
+      "title": "China's Moore Threads unveil new chips for AI model training",
+      "summary": "Chinese GPU startup Moore Threads has unveiled new processors designed for training AI models, advancing its challenge to Nvidia's dominance in the domestic market. The chips represent another milestone in China's push for semiconductor self-sufficiency.",
+      "why_it_matters": "If Moore Threads can deliver viable training performance, it would accelerate Chinese AI labs' migration from Nvidia and reduce vulnerability to US sanctions, though software ecosystem maturity remains a critical gap that could limit near-term deployment in production data centers.",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "investment"
+      ],
+      "published_at": "2026-12-29T08:27:01Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Moore Threads"
+      ],
+      "title_zh": "中国Moore Threads发布用于AI模型训练的新芯片",
+      "summary_zh": "中国GPU初创公司Moore Threads发布了专为AI模型训练设计的新处理器，推进其在国内市场挑战Nvidia主导地位的步伐。这些芯片代表了中国推动半导体自给自足的又一里程碑。",
+      "why_zh": "如果Moore Threads能够提供可行的训练性能，将加速中国AI实验室从Nvidia迁移，并降低对美国制裁的脆弱性，尽管软件生态系统成熟度仍是关键差距，可能限制其在生产数据中心的近期部署。"
+    },
+    {
+      "id": "2026-12-29-e7568a",
+      "title": "NEXTDC rebuffs Goodman-Digital Realty proposal",
+      "summary": "Australian data center operator NEXTDC has rejected a joint takeover approach from Goodman Group and Digital Realty, insisting that any potential acquirer must pay a premium for full control rather than pursuing a partial or discounted deal. The rebuff signals management's confidence in standalone value and sets a high bar for future negotiations.",
+      "why_it_matters": "This hardens the negotiating position for APAC data center M&A and could force suitors to raise bids or walk away, affecting how regional assets are priced in a consolidating market.",
+      "score": 85,
+      "heat": 3,
+      "regions": [
+        "australia"
+      ],
+      "topics": [
+        "investment",
+        "mergers",
+        "colocation",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-29T05:53:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "iTnews",
+          "url": "https://www.itnews.com.au/news/nextdc-rebuffs-goodman-digital-realty-proposal-631278?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+          "type": "rss"
+        },
+        {
+          "name": "AFR — Data Centres topic",
+          "url": "https://www.afr.com/markets/equity-markets/here-s-a-radical-thought-why-not-take-nextdc-s-suitors-at-their-word-20261229-p61p6x",
+          "type": "html-list"
+        },
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/831226",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "NEXTDC",
+        "Goodman",
+        "Digital Realty",
+        "NextDC",
+        "Goodman Group",
+        "Ackland Investments"
+      ],
+      "title_zh": "NEXTDC拒绝Goodman-Digital Realty的收购提议",
+      "summary_zh": "澳大利亚数据中心运营商NEXTDC拒绝了Goodman Group与Digital Realty的联合收购提议，坚称任何潜在收购方必须支付溢价以获得完全控制权，而非寻求部分或折价交易。此举表明管理层对独立估值充满信心，并为未来谈判设定了高门槛。",
+      "why_zh": "此举强化了APAC数据中心并购谈判中的地位，可能迫使收购方提高出价或退出，从而影响区域资产在整合市场中的定价方式。",
+      "content": "NEXTDC has rejected a proposal from Ackland Investments, a venture of competitors Goodman Group and Digital Realty, for two board seats and an assets-for-shares deal that would raise their stake.\n\nNEXTDC said the plan would hand ‌Ackland effective control without paying a takeover premium.\n\nThe tussle ‌tests ‌what established capacity is worth in the AI ‌boom, with Goodman and Digital Realty seeking sway over a scaled operator without buying it outright.\n\n\"If Goodman and Digital Realty want control of NEXTDC, they should make an offer to every shareholder at a price that reflects control,\" NEXTDC Chairman Doug Flynn said in a statement.\n\nAbout half of Ackland's 19.9 percent interest is held through total return swaps, contracts giving economic exposure but, for now, no vote.\n\nDigital Realty and Goodman did not immediately respond to Reuters requests for comment.\n\nAckland wants both companies' CEOs on NEXTDC's board and new shares issued for Digital Realty's Australian and New Zealand colocation assets, facilities where customers house their servers.\n\nGoodman has indicated it may also add a Sydney development.\n\nThe proposal does not value the assets or specify the number or price of shares, NEXTDC said.\n\nQueensland-headquartered NEXTDC had 288 megawatts (MW) built and over 500 MW in progress as of June 30. Digital Realty reports about 40 MW in Australia, where Goodman operates no data centres, NEXTDC said.\n\nAckland also wants NEXTDC to focus solely on Australia and New Zealand. NEXTDC said that implies leaving ‌Asia; it opened its first overseas data centre, in Kuala Lumpur, in May and is developing another in Tokyo.\n\n\"I wouldn't be surprised if Ackland comes back with a higher proposal, but the ‌board has drawn a very clear line,\" said Tim Waterer, chief market analyst at KCM Trade.\n\nNEXTDC had announced a board revamp in October after a Melbourne power delay forced a guidance revision. It expects to name Flynn's successor and another independent director in early 2027.\n\nThe board remains open to takeover proposals offering all shareholders a full control premium.",
+      "content_url": "https://www.itnews.com.au/news/nextdc-rebuffs-goodman-digital-realty-proposal-631278"
+    },
+    {
+      "id": "2026-12-29-42fbce",
+      "title": "Global data center backlash reaches courts in Japan and Virginia",
+      "summary": "Legal challenges against data center projects have reached courts in Japan and Virginia, with residents filing suits to block developments and contest operations at existing campuses over noise, emissions, and infrastructure strain. The actions represent an escalation from grassroots opposition to formal judicial obstruction.",
+      "why_it_matters": "As judicial avenues open, data center developers face longer approval timelines, higher legal costs, and potential precedent-setting restrictions that could spread to APAC markets where community resistance is already growing in Australia, Singapore, and parts of Japan.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "japan",
+        "global"
+      ],
+      "topics": [
+        "regulation",
+        "legal",
+        "community-opposition",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-29T02:25:25Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "ET Datacenters",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/operations-resilience/global-data-center-backlash-reaches-courts-in-japan-and-virginia/137125805",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "全球数据中心反对浪潮蔓延至日本与弗吉尼亚法院",
+      "summary_zh": "针对数据中心项目的法律挑战已蔓延至日本和Virginia的法院，居民提起诉讼以阻止开发并质疑现有园区运营，理由包括噪音、排放和基础设施压力。这些行动标志着从草根反对升级为正式司法阻挠。",
+      "why_zh": "随着司法途径的开启，数据中心开发商面临更长的审批时间线、更高的法律成本以及可能形成先例的限制，这些可能蔓延至APAC市场，其中澳大利亚、新加坡和日本部分地区的社区抵制已经在增长。",
+      "content": "Global opposition to data center expansion has escalated from zoning disputes into courtroom litigation as communities challenge developers over environmental and infrastructure impacts. In Japan, eight residents filed suit Dec. 25 against GLP Japan to block a planned complex with eight data centers and three logistics facilities in Akishima. The plaintiffs cited concerns regarding noise, waste heat, truck traffic, fire risks, electricity consumption, and carbon emissions.In the United States, two homeowners filed a proposed class-class action suit against Vantage Data Centers in Sterling, Virginia, on Dec. 21. The complaint alleges that the company misled officials about plans to power its campus using natural gas turbines while awaiting grid connections. Developers face mounting local resistance globally, with researchers tracking numerous project cancellations and pauses across international markets due to community pushback and moratoriums.Legal challenges now extend beyond initial planning approvals to address operational impacts and interim power generation. Industry observers note that while developers increasingly deploy on-site generation to bypass utility connection delays, the practice brings industrial-scale power equipment closer to residential areas and intensifies neighbor friction.\n\n- Operations & Resilience\n- 1 min Read\n\n# Global data center backlash reaches courts in Japan and Virginia\n\nResidents in Japan and Virginia have filed lawsuits against data center developers to halt projects and challenge operating campuses. The legal actions mark a new front in a growing global backlash driven by local opposition to noise, emissions, and infrastructure impacts.\n\n- Published On Dec 29, 2026 at 07:55 AM IST\n\n## Highlights\n\n- Residents in Akishima filed suit against GLP Japan to block an eight-building data center complex.\n- Homeowners in Sterling, Virginia, sued Vantage Data Centers over interim gas turbine power generation.\n- Researchers tracked hundreds of U.S. data center projects paused or canceled amid local opposition.\n\n## Comments\n\nWhat are your thoughts?",
+      "content_url": "https://datacenters.economictimes.indiatimes.com/news/operations-resilience/global-data-center-backlash-reaches-courts-in-japan-and-virginia/137125805"
+    },
+    {
+      "id": "2026-12-29-10c145",
+      "title": "How China can hit back at US over new AI chip curbs",
+      "summary": "Beijing has developed a comprehensive toolkit of economic and legal countermeasures to respond to US restrictions on AI chip exports, including potential retaliation through supply chain leverage, market access limits, and regulatory actions against American companies operating in China.",
+      "why_it_matters": "Any Chinese retaliation would directly affect APAC-based multinationals with China exposure, reshape regional supply chain routing for chips and components, and force data center operators to accelerate contingency planning for bifurcated technology ecosystems.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "regulation",
+        "geopolitics"
+      ],
+      "published_at": "2026-12-28T23:41:44Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/how-china-can-hit-back-us-over-new-ai-chip-curbs",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "中国如何就美国新AI芯片限制进行反击",
+      "summary_zh": "北京已制定全面的经济和法律反制工具包，以应对美国对AI芯片出口的限制，包括通过供应链杠杆、市场准入限制以及针对在华运营美国公司的监管行动进行潜在报复。",
+      "why_zh": "任何中国报复措施都将直接影响在中国有业务的APAC跨国公司，重塑芯片和元件的区域供应链路线，并迫使数据中心运营商加速为分裂的技术生态系统制定应急计划。",
+      "content": "Beijing has assembled a sophisticated arsenal of economic, legal tools to counter US tech restrictions\n\n\\[BEIJING\\] The US Congress has passed legislation that will further restrict China’s access to advanced artificial intelligence chips and chipmaking equipment, and US President Donald Trump has said he’ll allow it to become law.\n\nThe move would likely escalate tensions with the Chinese government, which has already vowed to retaliate if Washington presses ahead. Over the past few years, Beijing has assembled a sophisticated arsenal of economic and legal tools to counter US technology restrictions, giving it a broad menu of options to retaliate.\n\nHere are some of the measures China could deploy, including ones targeting companies in third countries for complying with US restrictions.\n\n## Tighten rare earth flows\n\nCritical minerals, particularly rare earths, are China’s most potent source of economic leverage. Its ability to choke off supplies vital to American manufacturing helped bring Washington to the negotiating table during last year’s trade war.\n\nIndustries reliant on rare earths in the US account for about 4 per cent of the country’s gross domestic product, or US$1.2 trillion, according to Bloomberg Economics.\n\nAs part of the earlier trade truce, China suspended extra rare-earth export controls that were announced in October 2025. Those controls would extend Beijing’s regulatory reach to foreign-made products containing even traces of certain Chinese rare earths or goods made using its tech.\n\nIt also suspended a ban on exports to the US of gallium, germanium and antimony – materials critical to making goods from chips to military equipment.\n\nWhile the rival economic superpowers have extended the trade truce until July 2027, allaying the risk of another round of escalatory tariffs, Chinese Foreign Ministry spokesman Guo Jiakun said China will still take “resolute countermeasures” if the US implements the new chip control bills.\n\nChina’s rare-earth export controls are suspended until July. Beijing could turn up the pressure by allowing the suspensions to lapse, or by tightening the enforcement of existing export controls by subjecting end users to greater scrutiny or slowing licensing approvals.\n\nIts leverage extends beyond direct shipments to the US. Many of the minerals subject to Chinese export controls reach America through intermediate goods made elsewhere, giving Beijing scope to squeeze US supply chains, said Cory Combs, head of supply chain research at Trivium China.\n\n“Beijing has already proven its ability to throttle licences, including for specific end users, even without formal announcement,” he added.\n\n## Target the AI build-out\n\nBeyond critical minerals, Beijing could exploit China’s growing strength in advanced manufacturing – including by restricting supplies of components essential to America’s AI expansion.\n\nOne potential target is optical transceivers, which enable high-speed data transmission within data centres.\n\nChinese manufacturers account for about 60 per cent of global revenue from optical data communications transceivers, according to Counterpoint Research. China also dominates the production of indium phosphide, a key material used for making these devices, and has subjected it to export controls since February 2025.\n\nBeijing could target US AI infrastructure by placing optical transceivers under export control or simply tightening shipments of indium phosphide without announcing any new measure, Combs said.\n\nRobotics is another area where China enjoys a supply chain edge. Beijing announced new export controls on certain advanced robots and their components, effective Dec 29.\n\nThe US is the largest overseas market for China’s intelligent bionic robots and its integrated robotic joints – key components for humanoids and robotic arms. That dependence could leave American companies racing to develop and commercialise their own robots vulnerable to disruptions in Chinese supplies.\n\nBeijing could also leverage its existing restrictions on lithium battery, photovoltaic and biopharmaceutical tech – or add more goods and technologies to its export control list – to inflict pain on other American industries.\n\nAnother way for China to retaliate is to impose the kind of extraterritorial reach envisioned in its suspended October 2025 rules to some items already under export controls.\n\n## Punish firms obeying the US\n\nBeijing has developed a legal toolbox to counter foreign sanctions and export controls, potentially putting multinational companies in the crossfire.\n\nThe Anti-Foreign Sanctions Law, enacted in 2021 and bolstered by implementing regulations in 2025, gives Beijing broad powers to penalise foreign companies and individuals involved in implementing measures it deems discriminatory against China.\n\nBeijing also has legal mechanisms that could be used to prohibit companies from complying with US restrictions, including a blocking measure introduced in 2021.\n\nIn May, China invoked those rules for the first time, ordering companies not to comply with US sanctions on five Chinese oil refiners linked to the Iranian oil trade. Beijing also unveiled new regulations in April to counter what it calls improper extraterritorial jurisdiction by foreign countries.\n\nThese laws and regulations provide for a range of penalties, from trade and investment restrictions to fines, asset seizures, visa cancellations and exit bans.\n\nCrucially, Beijing could deploy these tools against not just American companies but also firms in countries involved in implementing Washington’s restrictions.\n\nThat is particularly significant given that one of the provisions of the Congress-passed legislation, the Match Act, seeks to further restrict the sales of chipmaking equipment to China, including from suppliers in the Netherlands and Japan.\n\nSuch countermeasures could leave some of the world’s biggest semiconductor equipment makers, including Dutch lithography giant ASML, caught between legal obligations in China and the US.\n\nBeijing also has an array of blacklists at its disposal, including the Unreliable Entity List, Export Control List, Counter-Sanctions List and Malicious Entity List. It could use them to selectively target American companies and those from allied countries.\n\nIt could also subject those businesses to greater regulatory scrutiny, including antitrust investigations and cybersecurity reviews. BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/international/how-china-can-hit-back-us-over-new-ai-chip-curbs"
+    },
+    {
+      "id": "2026-12-29-95b8e6",
+      "title": "Wall Street opens lower as China chip curbs, Cuba strikes weigh",
+      "summary": "The legislation in Washington has revived worries about the AI trade",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "regulation",
+        "geopolitics"
+      ],
+      "published_at": "2026-12-28T14:45:38Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-lower-china-chip-curbs-cuba-strikes-weigh",
+          "type": "rss"
+        }
+      ],
+      "title_zh": "华尔街低开，中国芯片限制和古巴打击带来压力",
+      "content": "The legislation in Washington has revived worries about the AI trade\n\n\\[BENGALURU\\] Wall Street’s main indices opened lower on Monday (Dec 28) after a US Bill proposing tighter chip curbs on China revived concerns about the artificial intelligence trade, while Washington’s strikes on Cuba stoked geopolitical tensions.\n\nThe Dow Jones Industrial Average fell 83.2 points or 0.16 per cent at the open to 50,455.94. The S&P 500 fell 35.9 points or 0.48 per cent to 7,395, while the Nasdaq Composite dropped 155.3 points or 0.62 per cent to 25,031.822.\n\nUS President Donald Trump said the US had attacked military targets in Havana. Reports cited him as saying that Cuban leaders “knew it was coming” and were “ready to talk”.\n\n“Unless there is retaliation or further escalation, I don’t think this particular strike, or a potential widening of this geopolitical concern, is likely to weigh heavily,” said Peter Cardillo, chief market economist at Spartan Capital Securities.\n\n“I expect these headlines to cause (market) volatility, but not necessarily a severe downward turn from these levels.”\n\nChip export controls have drawn greater scrutiny after revelations of Nvidia CEO Jensen Huang’s admitted affair with a Megaspeed executive suspected of ties to Chinese intelligence, which prompted lawmakers to question Huang and US Commerce Secretary Howard Lutnick.\n\nMore Nvidia executives are expected to testify, while lawmakers are also seeking testimony from Treasury Secretary Scott Bessent.\n\nTrading volumes are expected to be low this holiday-shortened week.\n\nConcerns over interest rates being higher in 2027 linger after economic data this month showed inflation remained high enough to reinforce bets on rate hikes by the US Federal Reserve. REUTERS\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-lower-china-chip-curbs-cuba-strikes-weigh"
+    },
+    {
+      "id": "2026-12-29-ea790e",
+      "title": "Nexgram terminates RM250 mil fundraising mandate with MCI Capital for AI data centre project",
+      "summary": "Nexgram Holdings Bhd (KL:NEXGRAM) has terminated a memorandum of understanding (MOU) with private equity firm MCI Capital Sdn Bhd for a fundraising mandate of up to RM250 million for its artificial intelligence (AI) data centre project in Cyberjaya, Selangor.",
+      "why_it_matters": "",
+      "score": 60,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "ai",
+        "investment",
+        "capacity",
+        "colocation"
+      ],
+      "published_at": "2026-12-28T11:14:54Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/831192",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Nexgram",
+        "MCI Capital"
+      ],
+      "title_zh": "Nexgram 终止与 MCI Capital 的2.5亿令吉融资委托，用于 AI data centre 项目",
+      "content": "KUALA LUMPUR (Dec 28): Nexgram Holdings Bhd (KL:NEXGRAM) has terminated a memorandum of understanding (MOU) with private equity firm MCI Capital Sdn Bhd for a fundraising mandate of up to RM250 million for its artificial intelligence (AI) data centre project in Cyberjaya, Selangor.\n\nIn a filing with Bursa Malaysia on Monday, Nexgram said NNDC-I Sdn Bhd had issued a termination notice to MCI Capital in relation to the MOU signed on June 29, 2026. NNDC-I is an indirect subsidiary of Neu Nexus Century City Sdn Bhd.\n\nThe group said the decision followed NNDC-I's assessment of the progress of the fundraising mandate against the project's prevailing financing requirements.\n\nThe proposed Neu Nexus Century City (NNCC) development, undertaken by Neu Nexus Century City Sdn Bhd, forms part of Nexgram's broader strategy to expand into AI, data centres and digital infrastructure, according to the company’s 2026 annual report.\n\nThe integrated development comprises two proposed AI-ready data centre facilities, each with an indicative capacity of 20 megawatts (MW), giving a combined planned capacity of 40MW. It also includes commercial and hospitality components, as well as supporting infrastructure.\n\nIn its latest annual report, filed with Bursa Malaysia on Nov 30, Nexgram said the project had reached a milestone with its groundbreaking ceremony on June 29, 2026.\n\nThe group said development would proceed in stages, subject to infrastructure readiness, regulatory requirements, technical specifications and commercial viability. It had also identified potential strategic partnerships, funding arrangements and commercial opportunities to support the project.\n\nNexgram in its filing with the bourse Monday said that, apart from Datuk Cannis Chan Chee Yan, none of its other directors or major shareholders had any interest in the termination. Chan is MCI Capital's founder and managing partner since 2023 and was appointed Nexgram's independent non-executive director on March 31, 2026.\n\nThe termination comes as Nexgram faces proposed changes to its board after shareholder Datuk Yek Siew Lee issued a special notice seeking the removal of three directors and proposing the appointment of two others at the group's upcoming annual general meeting (AGM) on Jan 21, 2027.\n\nYek has proposed ordinary resolutions to remove executive director Chung Kah Haur, 36, and independent directors Tan Eng Keat, 41, and Chan Siu Hua, 53. Tan and Chan were appointed to the board on April 23, 2024.\n\nHe has also proposed his own return to the board, alongside Datuk Leong Chee Mun, more than two years after resigning as managing director on March 15, 2024.\n\nThe proposed resolutions require a simple majority of votes cast by shareholders to pass. Yek owns a 5.423% interest in the company after acquiring another 100,000 shares last Wednesday.\n\nNexgram, which plans to rename itself Neu Atlantic Group Bhd pending shareholders' approval at the Jan 21 AGM, said it would seek legal advice on the notice and requisition.\n\nThe company's external auditor has raised a material uncertainty over its ability to continue as a going concern, citing a net loss and a short-term working capital deficit. The auditor also highlighted three key audit matters in its FY2026 financial report.\n\nIndependent auditor Daxin KF&C PLT noted that Nexgram recorded a net loss of RM2.13 million for the audited financial year ended July 31, 2026 (FY2026), while its current liabilities exceeded its current assets by RM13.77 million, according to a bourse filing in early December.\n\nNexgram's shares fell 14.29%, or half a sen, to three sen, valuing the company at RM29.33 million. Year to date, the stock has more than doubled.\n\nEdited ByPresenna Nambiar\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/831192"
+    }
+  ]
+}
