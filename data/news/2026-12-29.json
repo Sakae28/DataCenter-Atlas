@@ -6,44 +6,9 @@
     "2026-12-29-42fbce",
     "2026-12-29-10c145",
     "2026-12-29-2fb6b8",
-    "2026-12-29-eacd79"
+    "2026-12-29-862687"
   ],
   "stories": [
-    {
-      "id": "2026-12-29-eacd79",
-      "title": "US removes Chinese memory firm CXMT from Pentagon blacklist",
-      "summary": "The US Department of Defense has unexpectedly removed Chinese memory chipmaker CXMT from its list of companies alleged to support China's military, reversing course shortly after Washington and Beijing clashed over new AI chip export restrictions.",
-      "why_it_matters": "The delisting may signal tactical flexibility in US tech containment strategy or respond to specific diplomatic negotiations, creating uncertainty for APAC component buyers and data center builders about which Chinese suppliers face sanctions risk and which may be rehabilitated.",
-      "score": 70,
-      "heat": 1,
-      "regions": [
-        "china",
-        "global"
-      ],
-      "topics": [
-        "chips",
-        "regulation",
-        "ai",
-        "supply-chain"
-      ],
-      "published_at": "2026-12-29T01:30:37Z",
-      "featured": true,
-      "sources": [
-        {
-          "name": "The Edge Malaysia — data centre search",
-          "url": "https://theedgemalaysia.com/node/831227",
-          "type": "html-list"
-        }
-      ],
-      "companies": [
-        "CXMT"
-      ],
-      "title_zh": "美国将中国存储芯片公司 CXMT 从五角大楼黑名单中移除",
-      "summary_zh": "美国国防部意外将中国存储芯片制造商CXMT从涉嫌支持中国军方的公司名单中移除，这一逆转发生在华盛顿和北京就新AI芯片出口限制发生冲突后不久。",
-      "why_zh": "该除名可能表明美国技术遏制策略中的战术灵活性，或响应特定外交谈判，为APAC元件采购商和数据中心建设商制造不确定性，不知哪些中国供应商面临制裁风险，哪些可能恢复合作。",
-      "content": "The Defense Department said it’s dropping CXMT, known also as ChangXin Memory Technologies Inc, from its so-called 1260H roster of companies it identifies as supporting the Chinese military. It cited an August court ruling in which the judge said the Pentagon had violated the rights of Hesai Technology Co when it didn’t give the firm a chance to contest its inclusion on the same list.\n\nThe move comes days before new US legislation goes into effect that will further curtail China’s access to advanced artificial intelligence processors and chipmaking machinery. Beijing has threatened retaliation to the new measures, which President Donald Trump has said he’ll allow to go through. A series of high-profile meetings between the two nations’ leaders this year yielded positive comments from both sides but little progress on a long-term trade agreement. Earlier this month, they extended their truce until the summer.\n\nHefei-based CXMT is seen as instrumental to China’s tech self-sufficiency drive and ranks as one of the country’s most valuable businesses. Its shares rose as much as 1.8% in Shanghai on Tuesday. The company designs and manufactures DRAM, the memory chips that have grown in importance as AI data centre demand drives shortages across the global electronics supply chain.\n\nWashington has this year increasingly relied on its Pentagon blacklist to target China’s biggest companies from Alibaba Group Holding Ltd to Yangtze Memory Technologies Co. While it carries few immediate legal repercussions, the once-obscure roster has become one of the Trump administration’s favored tools to pressure Beijing.\n\nSeveral Chinese companies including Xiaomi Corp have successfully sued to get themselves removed. CXMT filed its own lawsuit in August to that effect, saying it designs chips for civilian and commercial use and had been wrongly included.\n\nAs China’s best alternative to international memory-chip suppliers, CXMT is considered one of several national champions at the forefront of Beijing’s effort to reduce reliance on foreign technology. Founded by US-trained chip veteran Zhu Yiming, it competes with Samsung Electronics Co, SK Hynix Inc and Micron Technology Inc.",
-      "content_url": "https://theedgemalaysia.com/node/831227"
-    },
     {
       "id": "2026-12-29-2fb6b8",
       "title": "Hao Peng Technology secures computing power safety base with lithium-sodium synergy for AIDC high-rate backup power",
@@ -191,6 +156,42 @@
       "why_zh": "随着司法途径的开启，数据中心开发商面临更长的审批时间线、更高的法律成本以及可能形成先例的限制，这些可能蔓延至APAC市场，其中澳大利亚、新加坡和日本部分地区的社区抵制已经在增长。",
       "content": "Global opposition to data center expansion has escalated from zoning disputes into courtroom litigation as communities challenge developers over environmental and infrastructure impacts. In Japan, eight residents filed suit Dec. 25 against GLP Japan to block a planned complex with eight data centers and three logistics facilities in Akishima. The plaintiffs cited concerns regarding noise, waste heat, truck traffic, fire risks, electricity consumption, and carbon emissions.In the United States, two homeowners filed a proposed class-class action suit against Vantage Data Centers in Sterling, Virginia, on Dec. 21. The complaint alleges that the company misled officials about plans to power its campus using natural gas turbines while awaiting grid connections. Developers face mounting local resistance globally, with researchers tracking numerous project cancellations and pauses across international markets due to community pushback and moratoriums.Legal challenges now extend beyond initial planning approvals to address operational impacts and interim power generation. Industry observers note that while developers increasingly deploy on-site generation to bypass utility connection delays, the practice brings industrial-scale power equipment closer to residential areas and intensifies neighbor friction.\n\n- Operations & Resilience\n- 1 min Read\n\n# Global data center backlash reaches courts in Japan and Virginia\n\nResidents in Japan and Virginia have filed lawsuits against data center developers to halt projects and challenge operating campuses. The legal actions mark a new front in a growing global backlash driven by local opposition to noise, emissions, and infrastructure impacts.\n\n- Published On Dec 29, 2026 at 07:55 AM IST\n\n## Highlights\n\n- Residents in Akishima filed suit against GLP Japan to block an eight-building data center complex.\n- Homeowners in Sterling, Virginia, sued Vantage Data Centers over interim gas turbine power generation.\n- Researchers tracked hundreds of U.S. data center projects paused or canceled amid local opposition.\n\n## Comments\n\nWhat are your thoughts?",
       "content_url": "https://datacenters.economictimes.indiatimes.com/news/operations-resilience/global-data-center-backlash-reaches-courts-in-japan-and-virginia/137125805"
+    },
+    {
+      "id": "2026-12-29-eacd79",
+      "title": "US removes Chinese memory firm CXMT from Pentagon blacklist",
+      "summary": "The US Department of Defense has unexpectedly removed Chinese memory chipmaker CXMT from its list of companies alleged to support China's military, reversing course shortly after Washington and Beijing clashed over new AI chip export restrictions.",
+      "why_it_matters": "The delisting may signal tactical flexibility in US tech containment strategy or respond to specific diplomatic negotiations, creating uncertainty for APAC component buyers and data center builders about which Chinese suppliers face sanctions risk and which may be rehabilitated.",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "chips",
+        "regulation",
+        "ai",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-29T01:30:37Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/831227",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "CXMT"
+      ],
+      "title_zh": "美国将中国存储芯片公司 CXMT 从五角大楼黑名单中移除",
+      "summary_zh": "美国国防部意外将中国存储芯片制造商CXMT从涉嫌支持中国军方的公司名单中移除，这一逆转发生在华盛顿和北京就新AI芯片出口限制发生冲突后不久。",
+      "why_zh": "该除名可能表明美国技术遏制策略中的战术灵活性，或响应特定外交谈判，为APAC元件采购商和数据中心建设商制造不确定性，不知哪些中国供应商面临制裁风险，哪些可能恢复合作。",
+      "content": "The Defense Department said it’s dropping CXMT, known also as ChangXin Memory Technologies Inc, from its so-called 1260H roster of companies it identifies as supporting the Chinese military. It cited an August court ruling in which the judge said the Pentagon had violated the rights of Hesai Technology Co when it didn’t give the firm a chance to contest its inclusion on the same list.\n\nThe move comes days before new US legislation goes into effect that will further curtail China’s access to advanced artificial intelligence processors and chipmaking machinery. Beijing has threatened retaliation to the new measures, which President Donald Trump has said he’ll allow to go through. A series of high-profile meetings between the two nations’ leaders this year yielded positive comments from both sides but little progress on a long-term trade agreement. Earlier this month, they extended their truce until the summer.\n\nHefei-based CXMT is seen as instrumental to China’s tech self-sufficiency drive and ranks as one of the country’s most valuable businesses. Its shares rose as much as 1.8% in Shanghai on Tuesday. The company designs and manufactures DRAM, the memory chips that have grown in importance as AI data centre demand drives shortages across the global electronics supply chain.\n\nWashington has this year increasingly relied on its Pentagon blacklist to target China’s biggest companies from Alibaba Group Holding Ltd to Yangtze Memory Technologies Co. While it carries few immediate legal repercussions, the once-obscure roster has become one of the Trump administration’s favored tools to pressure Beijing.\n\nSeveral Chinese companies including Xiaomi Corp have successfully sued to get themselves removed. CXMT filed its own lawsuit in August to that effect, saying it designs chips for civilian and commercial use and had been wrongly included.\n\nAs China’s best alternative to international memory-chip suppliers, CXMT is considered one of several national champions at the forefront of Beijing’s effort to reduce reliance on foreign technology. Founded by US-trained chip veteran Zhu Yiming, it competes with Samsung Electronics Co, SK Hynix Inc and Micron Technology Inc.",
+      "content_url": "https://theedgemalaysia.com/node/831227",
+      "published_precision": "day"
     },
     {
       "id": "2026-12-29-10c145",

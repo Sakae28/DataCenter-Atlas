@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:01:37Z",
+  "hot": [
+    "2026-12-30-43a52e",
+    "2026-12-30-3a0cf9",
+    "2026-12-30-679bb2",
+    "2026-12-30-fe4411",
+    "2026-12-30-b96be3"
+  ],
+  "stories": [
+    {
+      "id": "2026-12-30-b48553",
+      "title": "Siemens Zhu Chengshi: Green computing power is not single-point technology, computing-electricity-heat-carbon synergy is key",
+      "summary": "Siemens executive Zhu Chengshi argues that sustainable computing power requires integrated optimization across computing, electricity, heat, and carbon systems rather than isolated efficiency improvements, advocating for a systems-level approach to green data center design.",
+      "why_it_matters": "Zhu's integrated framework challenges vendors pitching single-point solutions like liquid cooling or renewable energy procurement, favoring infrastructure operators and engineering firms capable of orchestrating multi-vector optimization—potentially advantaging full-stack technology providers over niche specialists.",
+      "score": 70,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "power",
+        "sustainability",
+        "cooling",
+        "ai"
+      ],
+      "published_at": "2026-12-30T14:15:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208920.shtml",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Siemens"
+      ],
+      "title_zh": "西门子朱诚实：绿色算力不是单点技术，算电热碳协同才是关键",
+      "summary_zh": "Siemens高管Zhu Chengshi认为，可持续计算能力需要计算、电力、热力和碳系统的集成优化，而非孤立的效率改进，倡导绿色数据中心设计的系统级方法。",
+      "why_zh": "Zhu的集成框架挑战了推销液冷或可再生能源采购等单点解决方案的供应商，青睐能够协调多向量优化的基础设施运营商和工程公司——可能使全栈技术提供商相对于利基专业公司获得优势。",
+      "content": "2026年12月10日至11日，第二十一届中国IDC产业年度大典在北京举行。大会期间，西门子举办AIDC竞争力大会，并发布多款数据中心新品与协同方案。会后，西门子中国数据中心行业负责人朱诚实接受媒体采访，就国内数据中心产业的变化进行了深度解析。\n\n### 西门子中国数据中心行业负责人 朱诚实\n\n谈及过去一年国内算力基建市场的剧烈变化，朱诚实用“期房销售”形容当下的行业局面：机房尚未动工，算力资源便被大厂提前锁定。这种变化印证了AI算力的真实短缺，据此朱诚实判断，中国算力基础设施仍将保持每年两位数的增速。\n\n“把德国的严谨与在中国的速度结合，做点不一样的东西。”朱诚实表示，面对互联网企业开放且高频的迭代需求，西门子也在加快节奏，尝试在新时代破局。\n\n### 算电热碳协同\n\n### 跨越业务边界的系统实验\n\n算力的绿色低碳演进，是人工智能产业高质量发展的必然，也是全行业共同面对的挑战。西门子在本届大会上提出了“算电协同”、“算热协同”与“算碳协同”三大方向。\n\n“西门子传递的是一种价值主张”，朱诚实解释，这并非一套标好价格，直接就能下单采购的设备和系统，而是呼吁生态一起研究、共同解决算力产业绿色发展难题。包括去年西门子推出数据中心解决方案5.0顶层框架，到此次提出三大协同，都是在绿色算力的赛道上进一步下沉的探索。\n\n算电协同的推进在实践中呈现清晰的分层。在传统的产业分工中，电力、算力、热力与碳排放属于四个不同方向，单一厂商无法独自解决，必须依靠产业链伙伴联合设计。\n\n第一层规划协同处于起点位置，建设一座GW级算力中心时，企业需要决定是选址在风电光伏配套成熟的区域，还是同步规划分布式发电与园区储能。进入实际运行阶段，第二层源荷协同成为核心难点。\n\n为此，西门子联合沨呵智慧推出智算中心算电协同一体化解决方案，在软件层面将西门子智慧能碳管理平台Smart ECX与天邃智算平台打通，让算力调度数据实时传导至微电网能量优化机制中，共同决定电力调配策略。\n\n而在更高的层面，朱诚实指出，算电热碳协同的第三层则是**全国电力网和算力网的协同**。他表示，这属于国家层面的中长期愿景，一方面将带来庞大的基础设施投资机遇，一方面也将是AI与算力价值的落地体现。\n\n### 双管齐下：800伏直流与液冷\n\n宏观趋势的发展，需要产业技术的支撑和推动。算电热碳的三大协同也是如此，要落在具体的技术上来达成现实。\n\n伴随AI芯片功耗攀升，智算中心机柜功率密度正从过去的10千瓦迈向兆瓦级，传统配电架构触及物理边界。同时高功率密度也导致配电部件和导线体积倍增，占据额外的空间，导致部署服务器的空间不足，这也正是英伟达一年多前提出800伏直流供电架构的动因。\n\n谈及直流供电演进，朱诚实特别指出，中国实际上是全球最早用直流驱动数据中心的国家之一，早期借鉴通信行业经验，基于IT负载本质均为直流电的底层逻辑，将220伏、270伏直流引入机房，成为了最早的数据中心高压直流应用案例。\n\n进入800V时代，需要全新的电气器件与保护措施。特别是直流电没有过零点，一旦短路电流会瞬间飙升，毫秒级响应已经无法满足需求，必须把切断速度提升千倍至微秒级。\n\n西门子此次将SENTRON 3QD2半导体断路器首次带到中国，这款产品今年发布于汉诺威工业博览会，也是西门子全球首款同类产品，可实现纳秒级故障检测与微秒级分断。\n\n供电之外，高密散热同样步入深水区。行业内普遍认同液冷可将PUE降至1.1以下，但朱诚实强调，液冷并不会完全取代风冷，数据中心内部始终存在合理的风液比，比技术路径更紧迫的是AI时代极快的迭代周期。\n\n如今的算力服务器几乎每8到12个月推出一代新品，单柜功率动辄增加30千瓦或50千瓦，许多液冷厂商刚研发出新产品，上市不到半年就接到下一代改造需求，一代产品买二十年的传统稳定周期已经不复存在。\n\n针对这一现状，西门子在大会期间发布液冷系统自动化标准工程框架与不锈钢智能阀EVT系列。自动化标准框架基于通用AF标准架构搭建，内置液冷专用CFL功能库与八大群控功能，支持各类传感器与执行器免二次开发接入，EVT系列则专为冷板式液冷提供机柜级动态水力控制，帮助液冷设备商缩短研发与上市周期。\n\n目前，西门子也在全球范围与英伟达展开共创，针对500千瓦级服务器协同验证800伏直流与液冷散热的可行性。\n\n### 快速迭代时代的产业务实\n\n算力需求的快速增长，对算力中心的交付周期带来极大压力。相比传统数据中心动辄一年半到两年的建设周期，如今数月交付已经成为行业主流，部分企业甚至提出将AI数据中心交付周期缩短至100天左右。\n\n极限交付的实现，依赖工作前置与高度标准化。\n\n首先是预制化，朱诚实强调，能在虚拟世界解决的，就不要带到现实世界；能在工厂里解决的，就不要带到现场。第二则是标准化，要“把工程问题产品化”，朱诚实指出传统工业项目依赖反复的设计联络会对齐需求，百余日的周期内根本没有余地，只有标准化才能解决这些问题。\n\n据西门子透露，2026年，中金数据乌兰察布零碳算力基地投运，西门子为其交付中压配电系统，涵盖NXAirS智能中压开关柜和SIVACON S8低压柜，采用工厂预制化模式，推动项目工程周期缩短60%，占地面积减少30%，供电可靠性达到99.99%。\n\n此外，面对新建智算中心的火热，大量存量数据中心如何跟上AI步伐成为业界关注焦点。从生命周期规律来看，数据中心供电与冷却塔等基础设施设计寿命通常为20年，而交换机与服务器等核心IT设备寿命约为5至8年，照理每隔几年便应迎来一波翻新改造潮。\n\n但朱诚实观察到，在中国乃至全球市场，真正将折旧归零的服务器直接淘汰的情况极少发生，老旧设备往往退居二线，继续承担网络存储或简单推理任务。即便业主有意升级高密AI机柜，现实条件也构成刚性制约，高功率服务器对楼板承重、机房层高以及原有配电容量要求极高，空间与供电限制让许多老旧机房难以简单翻新。\n\n针对新建项目未来的不确定性，模块化预制成为提升适配性的关键方法，机房初期按1兆瓦配置电力与冷源方舱，后续扩建时可以按需求横向追加模块，应对算力密度爬坡。对于无法更换硬件设备的存量机房，软件与算法优化提供了低成本切入口。\n\n而在高密金融数据中心领域，物理安全底座依然是改造与新建的重中之重。上海交通银行新同城数据中心在2026年落地上海闵行区，作为该行规模最大的金融数据中心，项目规划设置5550个机柜与10万台服务器，机柜密度处于近年最高水平。\n\n西门子为其提供了专业细水雾消防方案，部署两套紧凑型高压泵组单元、上百个分区控制阀组及近5000个喷头，覆盖数据大厅、配电室、柴油发电机室与电池室等区域，团队更在施工前开展实体模拟火灾试验，通过当地权威消防研究所测试并取得认证报告。\n\n### 全球化下的技术定位\n\n在产业链协作愈发复杂的背景下，西门子对自身角色保持着清醒界定。\n\n朱诚实明确表示，无论是参与国内东数西算工程，还是协助算力企业探索绿电协同，西门子依然将自己定位为技术供应商与技术合作伙伴，而不是跨界包揽全部环节的能源运营商。即便是热度极高的800伏直流领域，西门子也不会从头到尾独自包揽，而是聚焦自身最擅长的线路分段保护、故障检测、系统平抑以及智能化运维软件。\n\n在本次大会期间，西门子同步推出智算中心DCIM系统。该系统基于XPHERE新一代架构自主研发，集成三维数字孪生与能效分析等功能，此外还有PAC4220高精度电测量与电能质量治理组合等产品，均围绕核心能力底座展开，力求与设计院、集成商和算力调度厂商形成互补，调动产业链的共同发展。\n\n谈及行业未来的不确定性与高速变革，朱诚实保持着务实判断，产业短期难免经历起伏，他坦言“与其担心那些你不知道他到底是明天来还是后年来，那咱先服务当下，这个非常重要。”",
+      "content_url": "https://news.idcquan.com/news/208920.shtml"
+    },
+    {
+      "id": "2026-12-30-b96be3",
+      "title": "Maximum 220kV access, data center green power direct connection and grid integration standards released",
+      "summary": "New Chinese technical standards now permit data centers to connect directly to green power sources at voltages up to 220kV, establishing grid integration protocols that bypass traditional distribution networks and enable larger renewable energy offtake agreements.",
+      "why_it_matters": "The 220kV access standard removes a key infrastructure barrier for hyperscale operators seeking to power AI training clusters with dedicated renewable capacity, potentially triggering a wave of direct power purchase agreements with wind and solar developers in China's western provinces.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "power",
+        "regulation",
+        "renewable-energy",
+        "grid"
+      ],
+      "published_at": "2026-12-30T13:17:50Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208902.shtml",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "最高接入220千伏，数据中心绿电直连并网规范发布！",
+      "summary_zh": "新的中国技术标准允许数据中心以最高220kV电压直接连接绿色电源，建立了绕过传统配电网的电网集成协议，并实现了更大的可再生能源购电协议。",
+      "why_zh": "220kV接入标准消除了hyperscale运营商寻求用专用可再生能源容量为AI训练集群供电的关键基础设施障碍，可能引发与中国西部省份风能和太阳能开发商的直接购电协议浪潮。",
+      "content": "2026年12月29日，国家能源局发布《电力领域新业态并网技术经济规范（暂行）》（国能发电力〔2026〕113号，12月11日落款），自发布之日起实施。规范覆盖源网荷储一体化、绿电直连、智能微电网和新能源接入增量配电网，数据中心作为绿电直连的用电负荷，首次有了成套的并网接入、流程时限和运行调控规则。\n\n接入方式上，绿电直连和源网荷储一体化最高并网电压等级原则上不超过220（330）千伏，原则上专线并网、鼓励单点并网；但新增负荷需双电源或多电源供电、并网容量超过单一公共连接点容量的，可以多点并网，开环运行并满足故障快速隔离和电源切换要求——这为大型数据中心双路供电留出了明确通道。电源与负荷应集约布局，距离超出同一地级市行政区范围的，须由省级能源主管部门会同国家能源局派出机构组织论证；接入220（330）千伏或多点并网的，还要做安全风险专题评估，30个工作日内出具意见。\n\n并网流程首次写明时限：电网企业收到并网意向书后5个工作日内回复，10个工作日内一次性提供设计所需基础资料，接入方案评审110千伏及以上30个工作日、35千伏及以下20个工作日内出具意见，评审通过后30个工作日内签订并网工程协议，验收申请受理后30个工作日内完成验收。电网企业不得增设程序、超标提高技术要求或转嫁应由其承担的费用，争议可申请省级能源主管部门协调。\n\n运行与交易上，项目须明确主责单位整体负责聚合资源、建设运营、涉网安全和市场交易，建一体化监控平台，内部电源、储能和负荷具备“可观、可测、可调、可控”能力，35千伏及以上电源、储能和纳入涉网安全管理的负荷须满足调度直采直控。内部新能源以自用消纳为主，符合政策时可上网送电；项目以新型经营主体身份注册，原则上整体参与电力交易，按公共连接点计量结算。储能等调节资源须与项目全寿命周期匹配，到期及时补足；配套电源、储能退出时，电网企业对负荷履行保底供电义务。",
+      "content_url": "https://news.idcquan.com/news/208902.shtml"
+    },
+    {
+      "id": "2026-12-30-56d0ca",
+      "title": "Huawei touts sales record and massive AI chip demand",
+      "summary": "Huawei disclosed record annual sales of one trillion yuan for 2026 and emphasized massive demand for its Ascend AI chips, while pledging continued investment to resolve persistent supply constraints affecting its advanced semiconductor production.",
+      "why_it_matters": "Huawei's sales milestone demonstrates that US sanctions have failed to cripple its commercial operations, with AI chip demand creating a revenue engine that funds further R&D and domestic supply chain development, potentially accelerating China's semiconductor self-sufficiency timeline.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "chips",
+        "ai",
+        "investment",
+        "supply-chain"
+      ],
+      "published_at": "2026-12-30T04:30:40Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/831432",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Huawei"
+      ],
+      "title_zh": "Huawei宣称销售创纪录且AI chip需求巨大",
+      "summary_zh": "华为披露2026年创纪录的年销售额达一万亿元，并强调其Ascend AI芯片的巨大需求，同时承诺继续投资以解决影响其先进半导体生产的持续供应限制。",
+      "why_zh": "华为的销售额里程碑表明美国制裁未能 cripple 其商业运营，AI芯片需求创造了为进一步研发和国内供应链发展提供资金的收入引擎，可能加速中国半导体自给自足的时间表。",
+      "content": "“Geopolitical uncertainty will keep the supply of advanced semiconductor processes, underlying equipment, and materials tight for the foreseeable future,” rotating chairman Eric Xu wrote in his new year’s address to staff on Wednesday. Huawei will prepare all its businesses for the change that comes with artificial intelligence and is “off to a good start,” he added.\n\nShenzhen-based Huawei serves as China’s de facto national champion for advancing indigenous chipmaking, essential for developing a supply chain free of technology that the US has barred from importing to the country. To that end, Huawei announced its Tau Scaling Law — a novel approach to advancing semiconductor design that prioritises transmission speeds — this year.\n\nXu said Huawei’s Ascend 950 AI chips are now serving customers “at scale, providing immense computational horsepower for model training and inference.”\n\nTop of the list for Huawei’s goals in 2027 will be pursuing opportunities around AI and infrastructure for related cloud services. Beyond processing and training, the company sees data centres driving demand for faster networking and more sophisticated power supply systems. It intends to fully fund its priority areas but also plans on “scaling back or pulling out where needed,” Xu said.\n\nHuawei plans to increase some incentives for employees and facilitate more effective talent mobility, Xu added, to encourage those making the biggest contributions. The company will implement what it calls a dual-commander system across its regional representative offices, with a chief executive officer and country board chair.\n\n*Uploaded by Liza Shireen Koshy*",
+      "content_url": "https://theedgemalaysia.com/node/831432"
+    },
+    {
+      "id": "2026-12-30-8abb6d",
+      "title": "Samsung shares poised for worst quarter in 26 years on AI doubts",
+      "summary": "The market values of Samsung and SK Hynix topped US$1 trillion just a few months ago",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "korea",
+        "global"
+      ],
+      "topics": [
+        "ai",
+        "chips",
+        "investment",
+        "semiconductors"
+      ],
+      "published_at": "2026-12-30T04:52:12Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/samsung-shares-poised-worst-quarter-26-years-ai-doubts",
+          "type": "rss"
+        }
+      ],
+      "companies": [
+        "Samsung",
+        "SK Hynix"
+      ],
+      "title_zh": "因AI疑虑，Samsung股价面临26年来最差季度",
+      "content": "The market values of Samsung and SK Hynix topped US$1 trillion just a few months ago\n\nSAMSUNG Electronics shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.\n\nShares fell more than 2 per cent on Wednesday (Dec 30), the last trading day of the year in Seoul, taking their drop for the three-month period to 34 per cent. Rival chipmaker SK Hynix dropped more than 3 per cent, poised to cap its biggest quarterly loss since 2008.\n\nThe declines highlight how the biggest beneficiaries of the AI boom earlier this year have become the worst hit by the recent selloff on doubts over sustainability. Traders are now focused on weakening chip prices as well as safety worries that threaten to slow the AI buildout.\n\n“Investors aren’t concerned about what these two giants are earning today, they’re concerned about how long it can last,” said Josh Gilbert, lead analyst for Asia Pacific and the Middle East at eToro. “The market is already looking past the record profits to the next downturn.”\n\nSouth Korea’s benchmark Kospi is also on track for its worst quarter in 26 years, weighed down by the slumping chipmakers. The index’s 25 per cent loss since the end of September makes it the worst performer among major global equity gauges, followed by Taiwan’s Taiex. Kospi is still up more than 20 per cent for the year.\n\nThe market values of Samsung and SK Hynix topped US$1 trillion just a few months ago. Investors were piling in as massive spending by the world’s largest tech companies drove record profits for the Korean memory firms.\n\nWhile the pair are still expected to report record earnings this year, doubts are emerging over how long that can continue. Analysts have started to trim 2027 and 2028 earnings outlooks for Samsung and SK Hynix, citing chip-price declines amid increased capacity and an expected slowdown in the AI buildout.\n\nThere has been little sign of bargain hunting by investors, even as the share price corrections have driven the memory makers to their lowest valuations in decades.\n\n“Trading at less than three times forward earnings looks like a bargain, but that’s only the case if the earnings deliver,” said Gilbert. Still, “a lot of bad news is already priced in, and if Big Tech keeps spending and memory prices hold their ground as new supply lands, that could be what brings buyers back in 2027.” BLOOMBERG\n\nDecoding Asia newsletter: your guide to navigating Asia in a new global order. Sign up here to get Decoding Asia newsletter. Delivered to your inbox. Free.\n\nShare with us your feedback on BT's products and services",
+      "content_url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/samsung-shares-poised-worst-quarter-26-years-ai-doubts"
+    },
+    {
+      "id": "2026-12-30-679bb2",
+      "title": "Registered capital 11 billion yuan, National Data Group establishes five second-tier subsidiaries in one day",
+      "summary": "China's newly formed National Data Group has established five second-tier subsidiaries in a single day with combined registered capital of 11 billion yuan, rapidly building out its operational architecture to execute the state's data infrastructure and data要素 marketization mandates.",
+      "why_it_matters": "The speed and scale of subsidiary formation signals aggressive state-backed consolidation of China's data infrastructure sector, potentially crowding out private colocation operators and reshaping competitive dynamics in a market where government contracts increasingly determine survival.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "investment",
+        "regulation",
+        "state-owned",
+        "data-sovereignty"
+      ],
+      "published_at": "2026-12-29T14:19:30Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208904.shtml",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "National Data Group"
+      ],
+      "title_zh": "注册资本110亿，国家数据集团一天设立五家二级子公司",
+      "summary_zh": "中国新成立的国家数据集团一天内设立了五家二级子公司，注册资本合计110亿元，快速构建其运营架构以执行国家数据基础设施和数据要素市场化任务。",
+      "why_zh": "子公司组建的速度和规模表明国家支持的中国数据基础设施行业整合正在积极推进，可能挤出私人colocation运营商，并在政府合同日益决定生存的市场中重塑竞争动态。",
+      "content": "12月25日，国家数据集团有限公司在河北雄安新区同日登记设立五家二级子公司，注册资本（认缴）合计**110亿元**。五家公司分别为国家数据集团数据服务有限公司、国家数据集团数据基础设施有限公司、国家数据集团共享服务有限公司、国家数据集团数据开发有限公司、国家数据集团投资有限公司。登记类型均为“有限责任公司（非自然人投资或控股的法人独资）”，注册地址均位于中国（河北）自由贸易试验区雄安片区华望城丰华谷，与母公司同址。\n\n从经营范围与许可资质看，五家公司大致对应集团“基础设施—开发—服务—后台—投资”的分工。\n\n**国家数据集团数据基础设施有限公司**注册资本**15亿元**，登记于软件和信息技术服务业，经营范围涉及人工智能公共数据平台、云计算装备技术服务、区块链、卫星遥感数据处理等，并含增值电信、在线数据处理与交易处理、认证服务等许可项，对应集团“数据基础设施互联互通引领者”的定位。\n\n**国家数据集团数据开发有限公司**注册资本**20亿元**，经营范围含数据处理、地理遥感信息服务等，是五家中唯一持测绘服务许可的主体，对应数据集与语料库的“供给端”。\n\n**国家数据集团数据服务有限公司**注册资本**20亿元**，经营范围在五家中最宽，含工业互联网数据服务、信息安全设备、商用密码产品生产与销售，并持增值电信、商用密码进出口、检验检测服务等许可，面向政企客户提供数据服务，兼具安全合规载体功能。\n\n**国家数据集团共享服务有限公司**注册资本**25亿元**，登记于商务服务业，含企业总部管理、供应链与采购代理、招投标代理、财务税务薪酬人力与档案外包、园区管理、非居住房地产租赁等，并持代理记账许可，属集团中后台职能共享平台。\n\n**国家数据集团投资有限公司**注册资本**30亿元**，为五家中最高，经营范围为以自有资金从事投资活动，无许可项目，属投融资与资本运作平台。\n\n五家二级公司完成注册，是国家数据集团成立后业务架构首次以法人实体形式固定下来。集团于2026年9月21日完成工商注册（注册资本**300亿元**），10月20日在雄安揭牌，列入国务院国资委监管央企名录；工商登记显示其股东为国务院国资委（20%）、中国电信、中国移动、中国联通（各15%）、国家电网、南方电网（各12.5%）、中国雄安集团（10%）。\n\n政策端，12月20日国家数据局就《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见，提出到2028年深入开展试点试验、到2030年初步形成国家数据基础设施体系；12月下旬，中国地震局与国家数据集团签署公共数据资源开发利用合作框架协议。\n\n工商注册仅代表主体成立，不代表订单、收入与利润。五家公司的实际进展，需后续关注股权公示、资质取得、实缴节奏与首批合作的实际交付。",
+      "content_url": "https://news.idcquan.com/news/208904.shtml"
+    },
+    {
+      "id": "2026-12-30-782a3d",
+      "title": "Nexgram now says board yet to decide on terminating RM250 mil fundraising",
+      "summary": "Nexgram Holdings Bhd (KL:NEXGRAM), which is likely to miss a Dec 31 deadline to release its quarterly results, said on Tuesday that its board has yet to deliberate on terminating a fundraising mandate of up to RM250 million for its proposed artificial intelligence (AI) data centre project in Cyberjaya, Selangor.",
+      "why_it_matters": "",
+      "score": 55,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "ai",
+        "investment",
+        "capacity"
+      ],
+      "published_at": "2026-12-29T12:38:46Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/831349",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Nexgram"
+      ],
+      "title_zh": "Nexgram现称董事会尚未决定是否终止2.5亿令吉融资",
+      "content": "KUALA LUMPUR (Dec 29): Nexgram Holdings Bhd (KL:NEXGRAM), which is likely to miss a Dec 31 deadline to release its quarterly results, said on Tuesday that its board has yet to deliberate on terminating a fundraising mandate of up to RM250 million for its proposed artificial intelligence (AI) data centre project in Cyberjaya, Selangor.\n\nThe clarification comes a day after the company announced that its indirect subsidiary had issued a notice to terminate a memorandum of understanding (MoU) with private equity firm MCI Capital Sdn Bhd to raise the sum, which is about eight times the group's market capitalisation.\n\nNexgram said in a bourse filing, that no decision on terminating the MoU had been made and the board will deliberate on the matter at a coming meeting.\n\nThe company also assured shareholders and investors that its day-to-day operations are continuing as usual.\n\nIn a separate filing, Nexgram said it had applied to Bursa Malaysia for more time to release its first-quarter financial results for the period ended Oct 31, 2026. The results are supposed to be filed by Dec 31.\n\nThe company said its management needs more information from its subsidiaries to verify the accuracy of its accounts.\n\nNexgram expects to release the results by Jan 8, failing which trading in its shares will be suspended from Jan 11. It also risks delisting if the results are still not released six months after the applicable deadline.\n\nThe developments come amid a tussle over Nexgram's board, with former managing director Datuk Yek Siew Lee seeking the removal of three directors at an annual general meeting (AGM) on Jan 21.\n\nAmong them is Tan Eng Keat, who was appointed independent non-executive chairman on Monday. The other two are Chung Kah Haur and Chan Siu Hua.\n\nYek, who holds a 5.423% stake in Nexgram, has also proposed his return to the board alongside Datuk Leong Chee Mun.\n\nIn a Monday filing, Nexgram rescinded the appointment of banker Aimi Aizreen Nasharuddin to its board, which was announced in a Dec 2 bourse disclosure.\n\nThe company said the appointment was \"made erroneous\" by the previous secretary as the board of directors did not approve it. A company secretary identified as Wong Youn Kim had resigned, according to a Dec 24 filing.\n\nEarlier this month, Nexgram's external auditor Daxin KF&C PLT flagged uncertainty over the holding company's ability to continue as a going concern, citing a net loss of RM2.13 million and a working capital deficit of RM13.77 million for the financial year ended July 31, 2026 (FY2026).\n\nNexgram subsequently clarified that the concerns did not extend to its operating subsidiaries. It is targeting completion of a revised debt settlement scheme in the first quarter of 2027 to address the deficit, subject to the necessary approvals.\n\nNexgram's shares closed unchanged at three sen on Tuesday, valuing the company at RM29.33 million. Year to date, the stock has more than doubled.\n\nEdited BySyed Azahedi\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/831349"
+    },
+    {
+      "id": "2026-12-30-51cccf",
+      "title": "Crescendo declares two sen special dividend despite 3Q profit shrinking in absence of major land sales",
+      "summary": "Crescendo Corp Bhd (KL:CRESNDO) saw its third-quarter net profit drop 95.7% from a year earlier on weaker contributions from its property development and construction operations, in the absence of data centre land sales.",
+      "why_it_matters": "",
+      "score": 50,
+      "heat": 1,
+      "regions": [
+        "southeast-asia"
+      ],
+      "topics": [
+        "capacity",
+        "investment",
+        "land"
+      ],
+      "published_at": "2026-12-29T12:26:14Z",
+      "featured": false,
+      "sources": [
+        {
+          "name": "The Edge Malaysia — data centre search",
+          "url": "https://theedgemalaysia.com/node/831347",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Crescendo"
+      ],
+      "title_zh": "Crescendo宣布派发2仙特别股息，尽管三季度因缺乏重大土地销售利润大幅下滑",
+      "content": "KUALA LUMPUR (Dec 29): Crescendo Corp Bhd (KL:CRESNDO) saw its third-quarter net profit drop 95.7% from a year earlier on weaker contributions from its property development and construction operations, in the absence of data centre land sales.\n\nNet profit for the three months ended Oct 31, 2026 (3QFY2027) fell to RM3.02 million from RM70.42 million, while revenue slumped 78.8% to RM45.82 million from RM216.5 million, according to the group's bourse filing.\n\nDespite the sharp decline in earnings, Crescendo declared a special dividend of two sen per share, payable on Feb 16. This is lower than the six sen special dividend declared in the corresponding quarter last year, and brings total dividend declared for FY2027 to date to four sen per share.\n\nCrescendo said its property development and construction segment recorded a sharp decline in operating profit to RM9.96 million from RM83.14 million a year earlier, while revenue fell to RM28.48 million from RM222.75 million.\n\nThe manufacturing and trading segment, meanwhile, swung to an operating loss of RM2.97 million from an operating profit of RM3.72 million. Revenue declined to RM12.32 million from RM19.08 million, mainly due to lower precast operations following the relocation of its factory.\n\nFor the first nine months of FY2027, Crescendo’s net profit jumped 129.4% to RM209.33 million from RM91.24 million a year earlier, while revenue grew 57.1% to RM565.12 million from RM359.68 million.\n\nLooking ahead, Crescendo said it remains optimistic about Johor's property market, supported by continued investment interest under the Johor-Singapore Special Economic Zone (JS-SEZ) and key infrastructure developments, including the Johor Bahru-Singapore Rapid Transit System (RTS) Link.\n\nHowever, it cautioned that the operating environment remains challenging amid geopolitical tensions, volatility in global supply chains and energy markets, as well as rising construction costs.\n\n“The group will monitor closely the market situation and implement appropriate measures, where necessary, to mitigate potential impacts on its operations. The group will adopt a prudent approach by leveraging on its strategic land bank to develop properties that meet market needs and manage the rising cost,\" the group said.\n\nAs at Oct 31, 2026, Crescendo’s land bank totalled 2,452 acres, including parcels currently under development.\n\nThe group has launched 167 units of mid- to high-end landed residential properties in Bandar Cemerlang and 24 units of Rumah Mampu Milik Johor homes in Taman Dato' Chellam — both within the Johor Bahru district — with a combined gross development value (GDV) of RM167 million.\n\nIt also plans to launch 18 semi-detached factories at the nearby Kota Cemerlang Industrial Park (KCIP) with a GDV of RM115 million, within the next year.\n\nBased on locked-in sales and land sales at KCIP and Nusa Cemerlang Industrial Park in Iskandar Puteri, Crescendo expects the group to continue performing reasonably well in FY2027 despite ongoing geopolitical and economic uncertainties.\n\nShares of Crescendo closed unchanged at RM1.15 on Tuesday, valuing the group at RM981.6 million.\n\nEdited ByS Kanagaraju\n\nPrint\n\nText Size\n\nShare",
+      "content_url": "https://theedgemalaysia.com/node/831347"
+    },
+    {
+      "id": "2026-12-30-d3ab27",
+      "title": "Focusing on AIDC high-rate backup power: Highpower Technology builds computing power safety foundation with lithium-sodium synergy",
+      "summary": "Highpower Technology is positioning lithium-sodium hybrid battery systems as the preferred backup power solution for high-rate AIDC applications, combining the energy density of lithium with sodium-ion's thermal stability and cost advantages for computing infrastructure resilience.",
+      "why_it_matters": "The lithium-sodium synergy approach challenges dominant diesel generator and pure lithium-ion backup architectures in data centers, offering a chemistry that reduces fire risk while maintaining power density requirements of GPU-intensive facilities facing stricter emissions regulations.",
+      "score": 75,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "power",
+        "battery",
+        "ai",
+        "aidc"
+      ],
+      "published_at": "2026-12-29T10:40:00Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208905.shtml",
+          "type": "html-list"
+        }
+      ],
+      "companies": [
+        "Highpower Technology"
+      ],
+      "title_zh": "聚焦AIDC高倍率备电：豪鹏科技以锂钠协同筑牢算力安全底座",
+      "summary_zh": "Highpower Technology正将锂钠混合电池系统定位为高速率AIDC应用的首选备用电源解决方案，结合锂的能量密度与钠离子热稳定性和成本优势，用于计算基础设施的弹性保障。",
+      "why_zh": "锂钠协同方法挑战了数据中心中占主导地位的柴油发电机和纯锂离子备用架构，提供了一种在降低火灾风险的同时满足GPU密集型设施严格排放法规的功率密度要求的化学方案。",
+      "content": "当AI算力需求以近乎指数级的速度增长，电力系统却仍然按照传统基础设施的节奏建设，一场围绕电力、算力与资本的错位正在发生。\n\n从GPU功耗攀升、数据中心向百兆瓦乃至吉瓦级扩张，到绿电直联、源网荷储和新型储能方案加速落地，AI正在重新定义数据中心的能源需求。\n\n电力不再只是数据中心的配套资源，而是直接影响项目选址、投资回报、算力交付乃至运营安全的核心变量。\n\n但一个容易被忽视的问题是：算力要的是随时可用、持续增长的电力，能源企业要的却是长期稳定、可以预测的负荷。\n\n两种需求看似指向同一个市场，背后却有着截然不同的商业逻辑。\n\n在IDCC2026「问道词元」年度对话中，围绕“从电力到算力，AIDC到底需要什么样的能源基础设施？”主题，来自第三方数据中心运营商、能源企业、备用电源供应商等产业链代表，共同揭示了算电协同真正的难点：缺电只是表象，供需错位、技术适配、投资周期和利益分配，才是这场产业变革需要解决的问题。\n\n### 01、低电价不再是唯一答案确定性成为AIDC第一资源\n\n在传统数据中心的建设逻辑中，选址主要围绕客户、网络、土地和机房资源展开。但当AI算力进入大规模集群阶段，电力开始向项目决策的前端移动。\n\n一个数据中心能否落地，首先要看当地是否有足够的电力接入容量、能否按期获得供电指标，以及长期用电成本是否可控。\n\n即使某个地区拥有极具吸引力的电价，如果电网容量不足、扩容周期需要三四年，低价电力也很难转化为实际的算力供给。\n\n这意味着，AIDC选址正在从单纯寻找资源，转向对电力、土地、工程、网络、客户和芯片进行系统性规划。电力不只是成本项，更是决定项目能否交付的前置条件。\n\n这种变化也在重新划分数据中心的区域布局。东部核心城市拥有客户、网络和推理需求，西部地区则拥有更丰富的能源资源和绿电供给。\n\n训练业务通常具有大规模、阶段性集中的负荷特征，对时延的容忍度相对较高；推理业务则需要持续响应用户请求，更关注网络距离和服务半径。\n\n因此，数据中心并不会简单地从东部整体迁往西部，而是可能形成核心城市、周边绿电资源区与西部大型算力基地分工协作的格局。\n\n更值得关注的是，电力的价值正在从价格转向确定性。对于AIDC运营商而言，能否稳定获得电力、能否按照业务增长节奏扩容，往往比每度电便宜几分钱更加重要。\n\n圆桌对话专家指出，AIDC的电力成本与机房成本，在Token总成本中的占比约为6%-8%。如果这一测算成立，那么单纯压低电价的边际价值，可能远不及保障算力持续运行所带来的价值。\n\n### 当算力基础设施进入高密度、高投入阶段，便宜的电不一定是好电，能够按时交付、长期稳定供应的电，才是真正稀缺的资源。\n\n### 02、算力半年迭代电力却难以半年建成\n\n算电协同最深层的矛盾，并不只是供电能力不足，而是两个行业的发展节奏并不匹配。\n\nAI芯片迭代速度快，大模型的升级周期不断缩短，算力需求也随之快速变化。与之相比，电厂、输电网络和配套能源设施属于典型的重资产项目，从规划、审批到建设投运，需要更长的时间。\n\n更关键的是，两类资产的折旧周期存在明显差异：GPU通常按照约5年折旧，数据中心约为10-15年，而新能源项目的投资周期则可能超过20年。\n\n这意味着，算力企业可能已经开始考虑下一代芯片和新一轮扩容，能源企业却仍然需要为一项长期资产寻找足够稳定的负荷和收益预期。\n\n双方都没有错，但各自的商业逻辑很难天然衔接。\n\n这种错位在电力扩容环节表现得尤为明显。算力企业希望能源企业提前建设，确保有需求时能够及时扩容；能源企业则担心提前投资后，数据中心建设、客户入驻和实际用电没有按预期兑现，最终形成空载资产。\n\n据圆桌对话专家分享，乌兰察布数据中心用电量与已取得的客户订单规模，并没有形成简单对应关系。即使项目订单规模已经超过1GW，从建设、交付到实际部署和上架，仍然需要经历较长过程，实际负荷释放存在时间差。\n\n于是，一个典型的行业困局出现了：算力企业担心电力不够，不愿意等到需求真正释放才申请扩容；能源企业担心负荷不实，不愿意在没有确定需求的情况下大规模投资。\n\n### 算力要的是扩容确定性，电力要的是负荷确定性。\n\n**两者都希望对方先迈一步。**解决这一矛盾，不能简单依靠超前建设，也不能要求算力企业等电力完全准备就绪，而是需要建立动态容量管理机制，让电力规划、算力部署和客户需求形成更紧密的联动。\n\n从这个角度看，算电协同不仅是基础设施的联合建设，更是两套产业投资机制和运营机制的重新磨合。\n\n### 03、比缺电更值得警惕的是 AI 负荷冲击电网\n\n如果说电力扩容解决的是AIDC能不能建起来，那么负荷波动解决的则是建成之后能不能安全运行。这可能是整个算电协同过程中，最容易被低估的技术问题。\n\n传统数据中心的用电负荷相对平稳，供电架构主要围绕持续供电和故障备份设计。但AI训练任务具有明显的阶段性，GPU集群在不同计算任务下可能出现较大的功率波动，负荷能够在较短时间内快速上升，也可能突然下降。\n\n对于数据中心而言，这可能只是计算任务的正常变化；但对于电网而言，大规模、高密度、快速变化的负荷，可能形成新的运行压力。\n\n据圆桌对话专家分享，一座约 80MW 规模的智算中心，起因可能是UPS负阻尼与新能源阻抗特性耦合引发的高频振荡，对骨干电网造成冲击并被迫离网。该项目一度转为依靠柴油发电机独立供电，持续66天，额外投入估算至少达到5000万元。\n\n这一案例的产业意义，不只是说明数据中心需要更高等级的备用电源，而是暴露出一个新的问题：当算力负荷的变化速度超过传统电力系统的适配能力，数据中心本身也可能成为电网的扰动源。\n\n这意味着，AIDC不能只考虑自己有没有足够的供电容量，还必须考虑自身负荷特性是否能够被电网安全承载。\n\n解决路径也不应全部压在电网一侧。一种思路是从算力调度和软件控制入手，对训练任务、GPU负载和功率变化进行实时监测，通过任务编排降低负荷波动；另一种思路则是在供电系统内部建立分层防护机制。\n\n从白区、灰区到绿区，不同层级承担不同的电力保障责任：白区通过CBU、BBU、Sidecar等设备实现毫秒级响应，尽可能在负荷端平抑瞬时波动；灰区通过高倍率锂电池提供分钟级保护；绿区则通过园区级储能与能源管理系统，降低对电网的冲击，并参与调峰调频。\n\n这也意味着，AIDC的供电方案正在从单一的备用电源配置，转向覆盖芯片负荷、机房供电和园区能源系统的全域电力管理。\n\n对产业链而言，真正的机会不只是更大功率的UPS和更高密度的电池，还包括负荷预测、能源管理、算力调度和电力控制软件。\n\n### 04、储能从成本中心走向利润中心仍需算清商业账\n\n在AIDC能源基础设施中，储能正在经历角色变化。\n\n传统数据中心配置储能，核心目的是备用：电网断电时，电池接管供电，为柴油发电机启动争取时间。但AI负荷的高功率和强波动，正在让储能承担更多任务。\n\n一方面，储能可以平抑算力负荷波动，降低峰值功率；另一方面，可以提高绿电利用率，并在具备条件时参与电力现货交易、调峰和调频。\n\n这意味着，储能不再只是故障发生时才发挥作用的保障型资产，也有机会成为日常运营中的收益型资产。\n\n与此同时，AI数据中心对备电系统提出了更高要求。传统铅酸电池在部分高倍率、快速响应场景下已经难以满足需求，锂电池的应用比例随之提升。\n\n电池企业也开始探索备电与储能一体化方案，在保障关键负荷的同时，通过SOC控制参与日常能源管理。\n\n但储能的商业化并没有想象中简单。\n\n首先，不同地区的峰谷价差、绿电比例、电力市场规则和电网要求不同，同一套储能方案在不同地区可能呈现完全不同的经济性。\n\n其次，部分地区取消行政分时电价后，储能收益模型也会受到影响。再次，如果绿电直联项目本身的绿电占比不高，额外配置储能能否带来足够的经济价值，仍然需要具体测算。\n\n因此，储能并不是越多越好，也不意味着所有AIDC项目都必须采用相同配置。\n\n更现实的问题在于，储能参与电力市场，需要具备明确的交易机制、调度权限和收益分配方式。如果只能承担备用功能，却无法参与日常电力调节，那么它仍然主要是一项成本支出。\n\n储能能否真正成为收益资产，取决于安全保障、绿电消纳和电力市场收益能否形成统一的商业模型。\n\n对电池、UPS、能源管理和储能系统企业而言，这意味着市场空间正在扩大，但单纯销售设备的商业模式也需要升级。能够提供系统解决方案、长期运营服务和能源收益管理能力的企业，才更有机会参与价值分配。\n\n### 05、算电协同最大的商业门槛不是技术而是利益分配\n\n绿电直联、源网荷储、增量配电网和零碳园区，正在为数据中心与能源企业提供新的合作入口。但政策允许合作，不代表商业模式自然成立。\n\n从项目落地来看，至少有三道关必须跨过：时间、账目和责任。\n\n时间上，算力企业希望尽快交付，能源企业需要完成项目审批、建设和并网，双方的投资与建设周期必须匹配。\n\n账目上，数据中心关注长期用电成本和算力收益，新能源投资方关注项目回报，电网则有自身的输配电及运行管理机制。各方的收益来源不同，如果无法建立统一、透明的收益分配模型，项目很难持续。\n\n责任上，新能源企业擅长电厂开发、电力交易和能源管理，数据中心运营商则擅长机房建设和IT基础设施运维。一旦出现设备故障、供电中断或能源管理问题，谁负责维护、谁承担损失、谁提供售后，都需要提前明确。\n\n这也是为什么一些看似合理的合作模式，最终可能卡在合同细节和运营边界上。\n\n尤其是一对一绿电直联项目，如果数据中心只有一个客户，一旦客户退出，能源侧与数据中心侧都要面对资产闲置、投资无法回收的风险。\n\n因此，多客户、多主体参与的增量配电网和零碳园区，或许更有机会分散单一客户带来的经营风险。\n\n但这也意味着更多参与方需要共同算账、共同承担风险。\n\n算电协同真正需要的，不是简单地让数据中心投资电厂，或者让能源企业投资数据中心，而是建立一种能够贯穿能源开发、基础设施建设、算力部署和长期运营的商业关系。\n\n### 06、写在最后\n\nAI正在改变数据中心的产业边界，也在推动能源行业寻找新的增长空间。\n\n从绿电直联到储能，从高倍率电池到能源管理软件，从电网接入到算力负荷调度，围绕AIDC形成的产业链条正在延伸。\n\n但这并不意味着所有参与者都能分享到增量。算力、能源和基础设施都是重资产行业，资源投入越大，对长期经营能力和投资回报的要求就越高。\n\n当数据中心不再只是电力消费者，而开始承担负荷调节、绿电消纳和电网协同的角色，行业的价值评估标准也将随之变化。\n\n### 下一阶段，AIDC真正稀缺的可能不是拥有多少机柜、多少GPU，甚至不是拿到了多少电力指标，而是能否把芯片、电力、储能、网络和客户需求组织成一个可持续运转的系统。\n\n算力决定电力需求的上限，电力决定算力部署的边界，而两者之间的协同效率，将决定AI基础设施的实际产出。",
+      "content_url": "https://news.idcquan.com/news/208905.shtml"
+    },
+    {
+      "id": "2026-12-30-fe4411",
+      "title": "Shen Cheng: From AIDC to AGIDC, how GW-scale intelligent computing parks pave the way for AGI",
+      "summary": "Industry analyst Shen Cheng proposes an evolution from AIDC to AGIDC—artificial general intelligence data centers—arguing that gigawatt-scale intelligent computing parks with unified power, cooling, and network architectures are prerequisites for achieving AGI.",
+      "why_it_matters": "Shen's conceptual reframing elevates infrastructure scale from operational detail to strategic differentiator in the AGI race, potentially justifying unprecedented capital concentration in mega-campus developments while marginalizing smaller, distributed data center models.",
+      "score": 80,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "ai",
+        "aidc",
+        "capacity",
+        "hyperscale"
+      ],
+      "published_at": "2026-12-28T15:11:46Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208907.shtml",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "沈诚：从AIDC到AGIDC，GW级智算园区如何为AGI铺路？",
+      "summary_zh": "行业分析师Shen Cheng提出了从AIDC到AGIDC（artificial general intelligence data center）的演进，认为具有统一电力、冷却和网络架构的GW级智能计算园区是实现AGI的先决条件。",
+      "why_zh": "Shen的概念重构将基础设施规模从运营细节提升为AGI竞赛中的战略差异化因素，可能为mega-campus开发中前所未有的资本集中提供正当理由，同时边缘化较小的分布式数据中心模式。",
+      "content": "过去几年，人工智能产业的发展，正在不断抬高算力基础设施的建设门槛。从最初的通用数据中心（IDC），到面向大模型训练与推理的人工智能数据中心（AIDC），算力基础设施的建设逻辑已经发生了深刻变化。\n\n随着大模型能力持续提升，训练规模不断扩大，推理需求加速增长，未来算力基础设施还将面临新的挑战：不仅要支撑超大规模模型训练，还要承接多模型并行、持续迭代以及海量智能体（Agent）的并发交互。单纯扩大GPU数量和数据中心规模，已经不足以满足下一阶段的算力需求。\n\n在这一背景下，一个新的概念开始进入产业视野——AGIDC（面向AGI的原生智算基础设施）。AGIDC并不是AIDC的简单扩容，而是面向通用人工智能时代，对算力规模、园区架构、供电系统、散热能力和高速网络进行系统性重构。\n\n尤其当智算园区迈向GW级规模，如何解决超大功率密度下的散热问题、十万卡级集群的网络互联、GW级负荷的电力接入，以及超大规模单体建筑的工程设计，将成为产业必须面对的现实课题。\n\n润泽集团副总经理兼首席技术官 沈诚\n\n12月11日，在IDCC2026 GW级智算集群建设与运营论坛上，润泽集团副总经理兼首席技术官沈诚发表了《不止大模型算力：AGIDC——GW级智算集群的下一程》主题演讲。\n\n他从AGI时代的算力需求出发，结合润泽科技在GW级智算园区规划中的实践，系统分享了超大规模智算园区在散热、网络、配电和单体建筑设计方面的技术探索，以及不同区域、不同冷源条件下的工程方案选择。\n\n以下为沈诚的演讲实录，经IDC圈编辑整理：\n\n今天分享的主题是AGIDC——GW级智算集群的下一程，主要围绕GW级智算园区应该如何建设、如何规划，以及当前建设过程中有哪些问题需要破解。\n\n### 01、从IDC到AIDC，再到AGIDC算力基础设施正在进入下一阶段\n\n这几年行业讨论比较多的是AIGC。我今天想提出一个新的概念：AGIDC。\n\nAGI就是通用人工智能（Artificial General Intelligence）。如果大家看过《终结者》，里面的天网就是一种典型的AGI形态；《流浪地球》中的MOSS也是如此；《钢铁侠》中的贾维斯，则可以理解为一种相对弱一些的AGI。\n\n我们在AGI的基础上加上DC，就是AGIDC。\n\n那么，为什么现在要讨论AGIDC？\n\n首先要看AGI对算力提出了什么样的要求。目前，国内大规模训练集群的建设已经面临比较高的门槛。比如，2万卡、4万卡规模的训练集群，对基础设施而言已经是非常大的挑战。目前，在国内除了郑州之外，十万卡级别的旗舰集群寥寥无几。\n\n从基础设施角度看，十万卡级训练任务对应的IT功率需求已经达到百兆瓦级。一次十万卡训练任务，IT负载约为180MW；以1390个NVL72机柜、单柜130kW计算，园区总用电约为220MW（PUE按1.2计算）。\n\n需要强调的是，这只是一个训练任务对应的负载，并不意味着整个园区的总容量。\n\n与此同时，AGI所需要的也不只是训练算力。一个完整的算力体系，需要覆盖预训练、模型迭代、大规模推理以及运维等多个环节。尤其随着智能体应用的发展，推理将成为持续性的算力消耗。按照我们的分析，推理在算力全生命周期能耗中的占比可能达到60%-90%。\n\n这意味着，未来的算力基础设施必须具备更大的容量、更高的功率密度，以及持续承载多种算力负载的能力。\n\n从产业发展来看，我认为算力基础设施将经历三个阶段。\n\n第一个阶段是IDC，主要承载通用计算、存储以及互联网和云计算业务。第二个阶段是AIDC，主要服务于大模型训练与推理，是当前产业发展的主要方向。第三个阶段就是AGIDC，面向AGI和海量Agent并发交互，构建更加原生的算力架构与调度体系。\n\n2022年11月30日，ChatGPT上线，成为市场认知发生转变的重要节点，也推动了AIDC产业的快速发展。未来，IDC、AIDC和AGIDC三条曲线将长期并存，并不是简单的替代关系。\n\n我们判断，2030年之后，AGIDC有望成为新的产业增长方向。当然，这属于基于技术演进和产业需求作出的前瞻性推演，并不是已经确定的市场结果。\n\n从这个角度看，GW级园区并不是单纯为了建设更大的数据中心，而是为了给未来AGI训练和规模化推理提供一个能够承接全链条算力需求的基础设施底座。\n\n### 02、散热是第一道关：400MW单体如何实现高密度液冷？\n\n下面结合我们正在做的规划，谈一谈GW级智算园区建设过程中需要解决的几个问题。\n\n**首先是**散热。\n\n大家可以看到，数据中心单机柜功率已经从过去的5kW、8kW、10kW，逐步提升到60kW、100kW，海外已经出现140kW、230kW级别的机柜方案，行业也开始讨论未来500kW级机柜的可能性。\n\n当单机柜功率不断提高，同时又要在一个园区内承载更大规模的智算集群，散热就不再是一个单纯的设备问题，而是直接关系到整个园区能否落地的系统性问题。\n\n我们目前规划的一个400MW级智算单体，目标是承载约20万卡规模的算力。围绕这一规模，我们对屋面冷源布置和不同区域的气候条件进行了大量模拟。\n\n在冷源设计上，我们主要研究了三种方案：全冷却塔、全干冷器，以及冷却塔与干冷器混合布置。\n\n其中，全冷却塔方案采用192台冷却塔，屋面布置余量相对较大，通道也比较宽，在配置导流挡板后能够满足相应的设计要求，适合对PUE有较高要求的场景。\n\n全干冷器方案采用448台干冷器，优势是节水，尤其适合内蒙古这样的区域。第三种是冷却塔与干冷器按照40%和60%的比例混合布置，主要考虑在节水、散热能力和屋面空间之间取得平衡。\n\n但不同方案并不是放在哪里都能使用，区域气候条件非常关键。\n\n我们专门对内蒙古和廊坊两个区域进行了干冷器屋面湿球温度的CFD模拟。内蒙古夏季设计工况下，室外干球温度为37.3℃，湿球温度为25.2℃；廊坊夏季设计工况下，室外干球温度为43℃，湿球温度达到30.9℃。\n\n这两个区域的气候条件差异非常明显。\n\n我们对全液冷系统设置了一个关键判据：服务器进液温度为40℃，CDU端差按照2.5℃计算，那么干冷器出液温度必须不高于37.5℃，才能实现自然冷却，由干冷器直接向CDU供液。\n\n模拟结果显示，内蒙古屋面干冷器平均出液温度为33.39℃，最不利模块为35.58℃，仍然低于37.5℃的自然冷却上限，可以满足直接供液要求。\n\n但廊坊的情况不同。其屋面平均出液温度为37.56℃，最不利模块达到39.24℃，已经超过自然冷却要求。因此，在极端高温工况下，需要配置冷机进行补冷削峰。\n\n也就是说，内蒙古可以更多考虑干冷器自然冷却，廊坊则需要根据极端工况配置相应的冷机补冷能力。\n\n除了能不能散热，还要考虑PUE和WUE之间的平衡。\n\n在我们的测算中，100% IT液冷条件下，内蒙古采用干冷器方案的年均PUE为1.109，年均WUE为0.051；廊坊采用干冷器加削峰冷机的方案，年均PUE为1.115，年均WUE为0.194。\n\n相比之下，同样采用液冷，冷却塔方案的年均WUE明显更高。\n\n这说明，在超大规模智算园区建设中，不能只盯着PUE一个指标。对于不同区域，要同时考虑能源消耗和水资源使用效率。\n\n我们的研究结论是：内蒙古可以优先考虑全干冷器或者干冷器与冷却塔混合布置，兼顾节水和供冷能力；廊坊则需要更加重视高温工况下的供冷保障，优先研究配置导流挡板的冷却塔方案。如果采用干冷器，则必须做好冷机补冷设计。\n\n未来，随着液冷技术进一步普及，冷源系统还可以通过延后喷淋、自然冷却与冷机补冷切换等方式，进一步优化全年能耗和用水水平。\n\n### 03、十万卡集群的另一道难题：网络距离与上万条光缆如何解决？\n\n**第二个问题是**网络。\n\n当一个400MW级智算单体承载20万卡规模的集群时，网络架构和布线就会变得非常复杂。\n\n对于服务器和网络设备厂商来说，大家都知道，算力集群不仅需要足够大的网络容量，还需要尽可能缩短网络连接距离，控制通信时延。\n\n我们研究了大规模集群的网络架构，包括核心交换机部署位置、网络分层以及不同机房之间的连接关系。\n\n以其中一个方案为例，我们需要在园区内设置核心网络区域，并将相关网络设备分布到不同机房，通过多层网络架构实现集群互联。\n\n这就带来了一个非常现实的问题：布线。\n\n在超大规模网络中，从Spine到CO等网络节点之间，需要部署大量光缆。按照我们的方案测算，仅一个标准机房模块涉及的预端接光缆数量就达到万条级别。\n\n所以，这已经不是简单增加几条桥架就能解决的问题。\n\n我们需要从建筑规划阶段就考虑强弱电分层隔离、光纤主槽道布局、分束分区以及多路由汇聚，避免上万条光缆集中在单一通道内。\n\n同时，还要考虑光缆自重、转弯堆积、弯曲半径和未来扩容空间。\n\n除了布线空间，核心网络设备究竟应该集中部署，还是分散部署在各个末端机房，也是我们需要研究的问题。\n\n我们在规划中提出了不同的网络布置方案，通过调整CO和核心网络区域的位置，优化网络节点之间的距离。\n\n核心目标只有一个：在满足超大规模集群互联需求的同时，尽可能缩短网络距离，降低布线复杂度，为未来更大规模的算力集群留出扩展空间。\n\n对于GW级智算园区来说，网络不能等到机房建成之后再考虑，而必须与建筑设计、设备布置和园区整体规划同步开展。\n\n### 04、GW级园区供电：220kV与110kV如何协同？\n\n**第三个问题是**配电。\n\n当园区规模达到1GW甚至更高，供电就不再是单个数据中心内部的配电问题，而是整个园区与区域电网之间的系统性协同问题。\n\n一个GW级园区，如果按照设计PUE 1.2计算，1GW IT容量对应的进线容量约为1.2GW。因此，必须在园区规划阶段就做好电力容量的整体安排。\n\n我们认为，GW级园区的供电架构主要有三种思路。\n\n第一种是110kV分散接入，比较适合百兆瓦级、分散地块的项目。它的优势是供电链路相对短，单站建设比较灵活，但随着园区规模扩大，变电站数量、线路和电网间隔需求也会增加，跨站统筹和后续扩建的压力比较大。\n\n第二种是220kV与110kV分层分区。这是我们认为GW级园区值得优先研究的方向。\n\n220kV主要负责电源组织和供电分区，110kV负责匹配不同楼栋组团和分期建设需求。通过这种方式，可以兼顾园区的扩展能力和故障域隔离。\n\n第三种是220kV直接降至中压，比较适合负荷集中、地块紧凑的场景。它的优势是配电层级少、链路相对短，但对单站容量、中压出线数量以及通道条件提出了更高要求。\n\n在我们的规划思路中，220kV负责电源组织，110kV负责负荷分配。\n\n例如，通过建设多个220kV枢纽站，再由不同的110kV分区站接入，形成相对独立的供电区域。每个110kV分区站的两回进线应来自不同的220kV枢纽站，形成独立的供电保障和故障隔离边界。\n\n这样做的好处是，每个供电分区都可以独立建设、独立投运，同时为后续园区扩容留出空间。\n\n当然，GW级园区还有一个非常重要的原则：必须分期建设。\n\n我们将一个1GW级园区的建设过程划分为三个阶段。\n\n一期为0—250MW，主要完成基础设施建设，规划建设1座220kV变电站，首期配置2台主变，同时建设3—4座110kV分区站，满足约250MW IT负载需求。这一阶段以成熟的240V HVDC方案为主。\n\n二期为250—600MW，随着算力规模扩大，220kV变电站逐步扩建，并启动第二座220kV变电站，同时将110kV分区站增加到7—8座。在这一阶段，可以引入800V HVDC进行试点。\n\n三期为600—1000MW，两座220kV变电站达到终期规模，110kV分区站增加至10—12座，并逐步推广800V HVDC架构，同时探索SST固态变压器的示范应用。\n\n为什么一定要分期？\n\n因为GW级园区的建设不仅取决于土地和投资，还受到电网接入条件、电力指标、能耗指标以及算力实际投产节奏的共同约束。\n\n我们经常看到一些地方公布GW级智算集群规划，包括乌兰察布等区域，以及海外的一些项目。但大家要理解，规划容量并不等于短期内全部建成和投运。\n\n一个GW级园区，必须根据电力资源的落实情况，分阶段建设、分阶段接入、分阶段投产。\n\n在一期建设时，就要把后续主变位置、出线间隔和站址预留好，做到后续扩建尽量只增加设备，不影响已经投运的业务。\n\n这才是GW级园区能够持续扩大的基础。\n\n### 05、从400MW到450MW：超大规模单体建筑如何设计？\n\n前面讲了散热、网络和供电，最后一个问题，是如何把这些系统真正整合到一个超大规模单体建筑中。\n\n我们目前研究的400MW和450MW单体方案，在建筑层数、占地面积、屋面布置和网络距离方面都有不同的考虑。\n\n450MW方案总建筑面积约35万平方米，采用四层建筑形式（含一层夹层），占地面积约8.2万平方米，也就是123亩左右，建筑高度约38.1米。\n\n400MW方案总建筑面积约37万平方米，采用五层建筑形式（含一层夹层），占地面积约5.8万平方米，约86.9亩，建筑高度约42.6米。\n\n两种方案的标准层IT容量也有所不同：450MW方案每层约150MW，400MW方案每层约100MW。每层均按照4个模组进行配置。\n\n在单机配置方面，我们按照单个包间3.2MW IT容量、单机柜40kW进行规划。\n\n两种建筑形式各有特点。建筑高度、楼层布局和设备布置会影响网络距离、屋面冷源空间以及整体工程设计。\n\n例如，楼层更高，在一定条件下可以缩短部分网络连接距离，但也会带来建筑结构和垂直运输等方面的设计要求；建筑规模和布局不同，也会影响冷却塔、干冷器的屋面布置条件。\n\n所以，我们不能单纯追求单体容量越大越好，而是需要综合考虑网络、散热、建筑高度、供电和水资源条件。\n\n在园区总体规划方面，我们展示了一个140万平方米建筑面积、4栋智算中心、设计IT容量达到1400MW的项目规划，设计PUE小于1.2，机房等级按照Uptime Tier 3、国标A级进行规划。\n\n这类项目的核心，是提前把主机房区域、动力中心、变电站以及相关配套设施进行整体布局，而不是先建机房，再逐步补充基础设施。\n\n未来真正的大规模智算园区，一定需要从单体建筑设计开始，就把算力、供电、散热和网络作为一个整体来考虑。\n\n### 06、GW级AGIDC，不是更大的AIDC而是面向AGI的系统性底座\n\n最后，我想回到今天的主题。\n\n我们为什么要做AGIDC？\n\n如果未来要实现真正意义上的AGI，仅仅依靠现在的十万卡规模可能还不够。此前，行业普遍期待通过百万卡级集群冲击AGI，但随着芯片性能和整体算力效率的提升，50万卡规模或许就有机会支撑AGI的突破。\n\n目前具备建设50万卡级超大规模集群能力的主要还是美国，但美国在电力、能源等基础设施方面同样存在短板。也许未来在中国大基建的加持下，中国的AGI也许会和美国同步往前走。\n\n从AGIDC的角度看，我们认为至少需要关注五个方面。\n\n**第一，供电与场地。**需要具备GW级园区容量，以及220kV双路供电等基础条件。\n\n**第二，高速互联。**需要支撑十万卡级Scale-up域以及大规模集群网络互联，网络架构必须先行。\n\n**第三，功率密度与散热。**未来单机柜可能达到100—500kW，需要进一步发展冷板液冷等技术，并将PUE控制在合理范围内。\n\n**第四，弹性与调度。**面向海量Agent并发、长任务运行以及任务抢占和迁移，需要更加灵活的算力调度体系。\n\n**第五，长稳与高可用。**超大规模智算园区必须具备长期稳定运行能力，并通过双活容灾等机制保障业务连续性。\n\n这五个方面共同决定了未来AGIDC的建设方向。\n\n所以，我个人认为，AGIDC不是下一个简单扩容版的AIDC，而是面向AGI时代，在算力规模、网络架构、能源保障、散热能力和智能调度等多重约束下形成的体系化基础设施。\n\n未来，GW级园区已经不再遥远。无论是400MW、500MW的超大规模单体，还是多个园区组合形成的GW级算力集群，行业都已经开始向这个方向探索。\n\n我们希望通过现在的基础设施规划和建设实践，提前解决未来超大规模智算集群可能面临的问题，为AGI时代的到来做好准备。\n\n也希望未来在产业链上下游同行的共同努力下，推动中国GW级智算园区建设不断向前发展，为AGI的发展铺平道路。",
+      "content_url": "https://news.idcquan.com/news/208907.shtml"
+    },
+    {
+      "id": "2026-12-30-43a52e",
+      "title": "Yang Ronggui: The end of AI is energy, the bottleneck of computing power is heat dissipation",
+      "summary": "Veteran Chinese data center executive Yang Ronggui argues that energy availability represents the ultimate limiting factor for AI development, while heat dissipation rather than raw compute capacity has emerged as the critical bottleneck constraining computing power scaling.",
+      "why_it_matters": "Yang's framing shifts industry focus from chip procurement to infrastructure thermodynamics and power sourcing, suggesting that cooling technology providers and renewable energy developers may capture more value than hardware vendors in the next phase of AI buildout.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "power",
+        "cooling",
+        "ai",
+        "chips"
+      ],
+      "published_at": "2026-12-28T14:26:40Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208906.shtml",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "杨荣贵：AI的尽头是能源，算力的瓶颈是散热",
+      "summary_zh": "中国资深数据中心高管Yang Ronggui认为，能源可用性代表了AI发展的最终限制因素，而散热而非原始计算能力已成为制约计算能力扩展的关键瓶颈。",
+      "why_zh": "Yang的观点将行业焦点从芯片采购转向基础设施热力学和电力采购，表明在AI建设的下一阶段，冷却技术提供商和可再生能源开发商可能比硬件供应商获取更多价值。",
+      "content": "在AI芯片功耗迈向千瓦级、芯片热流密度不断突破的背景下，传统风冷和单相液冷面临越来越大的技术挑战。液冷究竟应该如何定义？单相液冷和两相液冷之间有什么区别？当芯片热流密度进一步提升，现有散热方案还能否满足需求？\n\n北京大学讲席教授、能源与资源工程系系主任 杨荣贵\n\n在北京大学讲席教授、能源与资源工程系系主任杨荣贵看来，AI的尽头是能源，但高功率芯片和数据中心真正需要解决的关键问题之一，是热管理。随着高性能芯片功耗和热流密度持续攀升，如何保障芯片安全运行，同时实现低碳、高效的散热，正在成为AI算力基础设施必须面对的挑战。\n\n从1996年开始研究相变传热，到微纳结构表面设计，再到超薄两相均热板和高功率两相均热板、泵驱两相流和微通道冷却技术，杨荣贵团队长期围绕高性能芯片和电子系统的热管理问题开展研究。在他看来，未来芯片散热技术需要从传统单相冷却进一步走向相变传热，通过对相变传热过程中气泡、液滴和液膜等的调控，提高散热能力。\n\n12月10日，在2026 中国智算液冷产业发展论坛暨COOL-AIDC论坛上，杨荣贵分享《人工智能时代高性能芯片热管理》主题演讲，介绍了数据中心热管理的发展趋势、液冷技术与热管理架构、相变传热强化、高性能芯片的液冷技术，以及团队在两相均热板和泵驱两相流散热方面的研究进展。\n\n### 以下为杨荣贵的演讲实录，经IDC圈编辑整理：\n\n### 01、AI的尽头是能源真正的挑战是热管理\n\n我的报告主要分为几个部分。首先，大家都知道AI数据中心非常重要，也逐渐意识到，随着芯片功率越来越高，液冷技术的重要性也在不断提升。不过，不同的人对液冷的理解并不完全一样。因此，我会先简单介绍一下液冷技术及其相关架构，再介绍我们团队在这方面开展的一些研究工作。\n\nAI数据中心是支撑人工智能发展的重要基础设施，也是提升我国算力供给的关键基础设施。\n\n奥特曼曾经说过，AI的尽头是能源。现在数据中心的耗电量非常大，而从我们的研究来看，数据中心面临的另一个重要问题，就是热管理。\n\n大家可以看到，英伟达芯片的功耗已经达到千瓦级，热流密度达到300瓦每平方厘米。这个数字是什么概念？我们家里做饭使用的炉子，功率大概是1000—2000瓦，但它的面积约有40-100平方厘米，最大热流密度几十瓦每平方厘米。相比之下，300瓦每平方厘米是一个非常大的数量级。\n\n再来看数据中心的能耗结构。以前主要采用风冷散热，散热能耗大约占数据中心总能耗的40%左右。采用液冷之后，散热能耗有可能降低到9%左右。\n\n所以，AI的尽头是能源，但从数据中心的实际运行来看，最后一个非常关键的问题就是热管理。它不仅关系到芯片能否安全工作，也关系到整个数据中心能否实现低碳、高效运行。\n\n在我看来，芯片散热涉及很多重要环节，包括AI数据中心中的功率芯片, 如800V直流供电和固态变压器、智算芯片以及光模块等。这些环节都涉及非常复杂的热管理问题。\n\n我自己可以算是第一代专业从事芯片热管理研究的人，博士期间就专门研究芯片散热，做过很多方面的工作，包括芯片内部如何产热、芯片如何封装等，这些都是我早期研究比较多的方向。\n\n当芯片完成封装并部署到系统中后，在运行过程中会产生大量热量。那么，接下来就需要解决热量如何向外传递的问题。这涉及芯片外围的热扩散和散热，也是今天我主要想介绍的内容。\n\n### 02、液冷路线各有千秋冷却位置向芯片靠近\n\n刚才提到液冷，不同的人对液冷的理解其实不太一样。我刚才在外面跟一个人聊天，他说自己做的是液冷。我问他具体怎么做，他说自己的空调是液冷空调。所以，大家对液冷的理解可能存在一定差异。\n\n我简单介绍一下液冷到底是什么样的架构。\n\n从芯片到机柜，通常涉及二次回路，最终需要把芯片产生的热量散发出去。在过去四五年里，大家对液冷技术非常感兴趣，也非常兴奋，主要是因为单相液冷技术的发展，比如液冷板，以及后端的冷却塔等。\n\n但是，随着芯片功率进一步提高，未来的散热需求会发生很大变化。\n\n最近大家讨论比较多的是2028年之后英伟达Feynman芯片的功率可能达到4000瓦以上。在我看来，液冷将成为保障芯片安全运行、提高能效的关键因素。\n\n从目前的技术路线来看，风冷、单相液冷以及两相冷却等方案各有特点，没有哪一种方案能够在所有情况下都占据绝对优势。具体选择哪种方案，需要结合实际应用环境，综合考虑可靠性、原有系统结构等因素。\n\n这也是目前液冷技术发展的一个特点：大家都在比较客观地看待不同技术路线，没有人能够简单地说自己的方案一定比其他方案更好。\n\n从系统架构来看，芯片冷却也在发生变化，整体趋势是从远端冷却逐渐走向近端冷却。\n\n目前，围绕PUE 1.2以下的数据中心建设需求，已经出现了单相、两相、浸没式等多种技术方案。不同方案有不同的适用场景，需要结合具体需求进行选择。\n\n由于我们主要在高校从事研究，所以与企业展示已经成熟的产品不太一样，我们更多关注一些相对早期、面向未来的技术。\n\n一个典型的研究方向，就是2028年之后芯片功率达到4000瓦以上、热流密度达到300瓦每平方厘米时，究竟应该采用什么样的散热方案。\n\n针对这样的需求，我们开展了大量相变传热研究。这也是我自己长期从事的研究方向。\n\n### 03、从气泡到液膜：相变传热如何突破散热瓶颈？\n\n相变传热是我研究时间最长的方向。从1996年在清华大学读研究生开始，我就一直在研究相变传热。\n\n大家可能都了解，相变最简单的例子就是家里烧水。烧水的过程中，水从液体变成气体，这就是一个相变过程。\n\n但在这个过程中，如何控制气泡的产生、成长、合并以及脱离，实际上涉及非常复杂的物理机理。我们围绕这些过程开展了大量研究。\n\n最终的目标非常明确：当芯片热流密度达到300瓦每平方厘米时，我们应该采用什么样的技术方案？\n\n高校研究一方面要开展基础机理研究，另一方面也要能够真正做出器件。比如均热板、液冷板，以及能够适应实际应用环境的散热器件，都是我们团队长期以来一直在做的工作。\n\n我个人认为，我们比较重要的研究优势，是对整个相变传热过程有比较深入的理解。\n\n在高热流密度条件下，普通的铜表面可能已经不能满足要求，需要设计更多具有特殊结构的表面。我们最重要的工作，就是理解整个传热过程，并通过结构设计，让气泡和液体按照我们设计的方式运动，从而提高热流密度。\n\n这其中涉及基础传热过程的理解、理论模型的建立，以及如何根据理论设计和制造相应的结构表面。\n\n制造方法也有很多种，既有比较复杂的工艺，也有相对简单的机械加工和3D打印。高校研究的一个优势，就是有很多学生可以参与不同方向的探索，尝试不同的技术方案，找到效果更好的路径。\n\n这些结构最终可以应用到具体器件中，比如均热板，以及两相液冷板。\n\n在我回国之后，2018年先回到华中科技大学建立实验室，后来来到北京大学。我们一直希望能够把基础研究与实际器件结合起来，最终做出真正有用的东西。\n\n在相变传热强化方面，我们主要围绕结构化表面开展研究。普通的均热板，通常利用毛细液膜蒸发过程进行传热。过去，我们分别研究如何提高蒸发能力，以及如何提升池沸腾的沸腾极限。\n\n在做了大量研究之后，我们发现，可以把蒸发和沸腾这两个过程结合起来，通过设计一种合适的毛细结构，让它超越原有的毛细蒸发和池沸腾，我们把这种新的传热模式称为薄液膜沸腾。\n\n这是一个比较理论性的研究结果，但它可以进一步用于具体器件的设计和开发。\n\n另外一个研究方向是冷凝。液到汽相变发生之后，最终还需要通过冷凝过程完成汽到液的循环。我们围绕冷凝开展了大量研究，希望通过结构设计，提高冷凝效率。\n\n如果能够将冷凝性能提高两到三倍，最终就有可能把冷凝器做得更小。这些研究涉及的都是比较基础的传热学过程，但它们对于未来高性能芯片散热器件的开发非常重要。\n\n### 04、从均热板到泵驱两相流探索更高热流密度的散热方案\n\n前面介绍的主要是我们在相变传热强化方面开展的一些基础研究，包括表面结构设计与制造、薄液膜沸腾以及冷凝强化等。\n\n但这些基础理论最终必须应用到实际器件中，最典型的应用就是芯片散热。\n\n从芯片散热的基本架构来看，一次侧与外部环境相连，二次侧则涉及芯片内部和周围的热量传递。我们在这方面开展了相关系统研究，例如与开利空调合作，研究如何减少相关系统中的异丙环酸，以及如何让冷却器变得更小。\n\n在二次侧，我们目前采用的一个重要技术架构就是热扩技术。\n\n大家比较熟悉的热扩材料是金刚石，其热导率可以达到2000瓦每米每度左右。我们研究的方向，是利用汽液相变循环实现高效热扩散，如果采用这种两相热扩技术，等效热导率可以达到2万，甚至更高。\n\n热扩技术的核心目标其实很简单：如果芯片上出现一个热点，怎样通过高导热材料把这个热点迅速扩散开来？\n\n比如，金刚石的热导率可以达到1000或者2000。这里的计算显示, 如果能够做到4000，热量就可以扩散得更快；如果能够做到2万，效果可能会更好。\n\n这也是我们开展两相热扩研究的一个重要出发点。\n\n我们做了不少工作，主要是利用前面提到的复杂表面结构，包括薄液膜沸腾技术，提高热流密度，最终开发出相应的高性能均热板。\n\n目前，我们研制的均热板可以达到400多瓦每平方厘米的热流密度，而市场上销售的产品通常只有几十瓦每平方厘米。\n\n在此基础上，我们还可以获得等效热导率达到4万瓦每米每度的技术方案。通过这些结构设计，可以实现非常高的热流密度，也有望成为金刚石热扩方案之外的一种选择。\n\n除了两相均热板，我们还开展了泵驱两相流散热技术研究。\n\n无论最终采用风冷还是液冷，都需要把芯片产生的热量散发出去。我们可以先通过热扩技术，把芯片上的热量尽可能均匀地扩散开来，降低后续散热环节的压力。\n\n在最终散热方式上，主要包括风冷和液冷。液冷本身又有很多不同的技术路线，我们团队做得比较多的是泵驱两相流。\n\n为什么要研究这项技术？主要还是因为未来芯片的热流密度会进一步提高。根据我们目前的推测，2028年之后芯片热流密度可能达到300瓦每平方厘米以上。因此，我们需要提前布局一系列技术，解决现有单相液冷方案可能无法满足需求的问题。\n\n泵驱两相流也有很多不同的实现方式，其中微通道冷却就是一个重要方向。\n\n微通道冷却可以采用铜基材料，也可以采用硅基材料，甚至可以在金刚石上制造微通道。\n\n目前，市场上已经销售的液冷板，主要采用铜基微通道，相关结构尺寸已经做到200微米以下。\n\n硅基微通道则是大家比较感兴趣的一个方向。我刚去美国读书时，研究的就是MEMS，当时微通道是一个非常重要的研究内容，所以我对这个方向也比较熟悉。2010年左右，我们还专门围绕硅基微通道开展了一系列热管理技术研究。\n\n### 05、硅基、铜基与金刚石：微通道冷却还有哪些技术路线？\n\n微通道冷却技术最终能不能真正应用到芯片上，是一个值得深入研究的问题。\n\n大概两三年前，台积电已经做出了比较好的案例，通过CoWoS封装采用硅硅键合技术。\n\n硅硅键合在高校研究中相对容易开展，但真正应用到产业中仍然存在不少困难，其中一个问题就是芯片本身的翘曲比较严重。\n\n所以，从目前来看，我个人认为铜基微通道可能是一个更加现实的技术方案。当然，如果未来能够在金刚石上制造微通道，也是一条值得探索的技术路线。\n\n这些都是不同的技术方案和发展方向。\n\n我们在高校做研究，与企业做产品不太一样。企业在选择产品技术路线时，如果选错方向，可能会带来比较大的影响。而高校研究可以相对客观地评估不同路线，也可以根据研究进展随时调整方向。\n\n事实上，我们在硅基微通道方面已经开展了比较长时间的研究。2010年前后，我们就一直在研究硅基微通道，包括单相和两相冷却。\n\n除此之外，两三年前我们还专门面向机器人做了嵌入式冷却研究。最近，我们开展得比较多的是分布式射流技术，这些技术都能够进一步提高散热性能。\n\n### 06、相变或将成为2028年后高性能芯片散热的重要选择\n\n最后，简单总结一下我们的研究工作。\n\n我们认为，未来数据中心的芯片确实需要更加复杂的热管理系统。随着芯片功耗和热流密度不断提高，传统散热技术面临越来越大的挑战。\n\n从目前的发展趋势来看，相变传热应该会成为2028年之后高性能芯片热管理的一个非常重要的技术选项，甚至可能成为必选项。\n\n在相变器件方面，我们目前主要开展了两个方向的工作。\n\n第一个方向是两相均热板，也就是利用两相汽液相变循环实现高效热扩散。这与大家比较感兴趣的金刚石热扩散技术有一定关联，我们希望通过两相热扩技术，实现更高的等效热导率和更高的热流密度。\n\n第二个方向是微通道冷却技术。我们既开展了铜基微通道研究，也开展了嵌入式微通道以及分布式射流等方面的研究，希望通过不同技术路线的结合，进一步提升高性能芯片的散热能力。\n\n总体来说，我们希望通过基础机理研究、结构设计和器件开发，为未来高性能芯片提供更加高效的热管理解决方案。",
+      "content_url": "https://news.idcquan.com/news/208906.shtml"
+    },
+    {
+      "id": "2026-12-30-3a0cf9",
+      "title": "S.6088 to take effect January 2, 2027! Will China's AI computing power and domestic substitution face comprehensive test?",
+      "summary": "China's S.6088 semiconductor regulations are set to take effect on January 2, 2027, establishing a compliance deadline that will test the progress of domestic AI computing power substitution efforts and the resilience of supply chains currently dependent on foreign technology.",
+      "why_it_matters": "The two-year countdown forces Chinese hyperscalers and state-backed computing initiatives to accelerate localization timelines, creating procurement windows for domestic chip designers like Moore Threads and Hygon while potentially disrupting existing contracts with NVIDIA and AMD.",
+      "score": 85,
+      "heat": 1,
+      "regions": [
+        "china",
+        "global"
+      ],
+      "topics": [
+        "regulation",
+        "chips",
+        "ai",
+        "trade"
+      ],
+      "published_at": "2026-12-28T11:21:54Z",
+      "featured": true,
+      "sources": [
+        {
+          "name": "中国IDC圈",
+          "url": "https://news.idcquan.com/news/208908.shtml",
+          "type": "html-list"
+        }
+      ],
+      "title_zh": "S.6088将于2027年1月2日生效！中国AI算力与国产替代将迎全面大考？",
+      "summary_zh": "中国S.6088半导体法规将于2027年1月2日生效，设立了一个合规截止日期，将考验国内AI计算能力替代努力的进展，以及目前依赖外国技术的供应链的韧性。",
+      "why_zh": "两年倒计时迫使中国hyperscalers和国家支持的计算项目加速本地化时间表，为Moore Threads和Hygon等国内芯片设计商创造采购窗口，同时可能扰乱与NVIDIA和AMD的现有合同。",
+      "content": "北京时间28日，美国总统特朗普公开表态拒绝签署国会通过的《2026年出口管制现代化法案》（以下简称S.6088），但未宣布行使否决权。按宪法程序，该法案将于美东时间2027年1月1日午夜满10天决定期，并于**2027年1月2日**（北京时间同日下午）自动成为法律并生效。事实上，但即便特朗普转而动用否决权，该法案此前已在参议院无异议通过、众议院以331票赞成、0票反对全票过关，远超推翻总统否决所需的三分之二多数门槛，总否决也大概率会被国会强行推翻。\n\n**为何会自动成法？**根据美国宪法，法案呈递总统后（国会官方记录显示S.6088于12月21日呈递），总统有10天（不含周日）的审查期；由于本届国会任期持续至1月3日且休假期间保留“形式会议”，无法触发令法案作废的“口袋否决 Pocket Veto ”，只要总统既不签字也不否决，期满即自动成法。\n\n**这意味着什么？**自动成法与总统签署具有完全同等的法律效力，标志着美国对华芯片管制彻底从白宫可松紧调节的“行政规则”，升级为连总统也无法单方面松绑的“成文法”，中国AI算力和国产替代可能将迎来全面大考？\n\n要知道，这部法案最大的变化不是多禁了哪款芯片，而是把芯片管制用法律彻底锁死，也就是说今后无论谁主政白宫，想放宽都必须先过国会这一关。\n\n主要影响主要包括以下几个方面：\n\n1\\. 最高性能芯片直接封死，没有许可通道。S.6088把芯片分两档。最高一档叫“受限集成电路”：总处理性能（TPP）达到21,000，或DRAM带宽达到6,500GB/s（Blackwell这一代就在这个档里）。对位于受关注国家的实体，商务部必须拒绝全部许可申请，不是“原则上拒”，是法定拒发。境外实体若被列为军工企业，同样拒发。也就是说，英伟达最强芯片卖给受关注国家客户这条路，法律上锁死了，总统想开绿灯也不行。\n\n2\\. 次一档芯片能卖，但要过整套认证，且有总量天花板。较低一档“受管制集成电路”（TPP 4,800起，或TPP 2,400加性能密度1.6等，H200这类在这一档）不是禁售，但每一单都要逐项申领许可、禁止发通用许可。获批要同时满足一串条件，这几条值得重点关注一下：\n\n一是对受关注国家累计出货量的管控：不得超过同款芯片在美国本土出货量的50%（受关注国家能买多少，取决于美国市场规模）；\n\n二是不能挤占美国客户的订单和代工产能；\n\n三是申请人要提交远程用户名单、做严格的客户审查，防止算力被转给被禁方。商务部批准前15天须把申请和拟发许可送国会，国会没有否决权，但每一单都在国会都会看到。\n\n结果就是，合规芯片的对受关注国的销售从“商业订单”变成“逐单审批”，量、节奏、客户名单都不再由企业说了算。\n\n3\\. 海外租算力这条绕行通道，60天内会被彻底封堵。这是最直接的一条。S.6088成法60天内，商务部必须发布最终规则：位于或总部在受关注国家的企业，通过网络、云服务远程访问受管制芯片的算力，达到某个聚合算力门槛就要申领许可，“故意、明知、鲁莽或疏忽”都算。换句话说，在马来西亚、新加坡、泰国机房里装英伟达芯片、再把算力通过API卖回受关注国客户的模式，将被纳入许可管理。但这个总额度门槛由美商务部定，S.6088里面没写具体数字，这是接下来60天最值得关注的动态。东南亚数据中心若以受关注国客户为主要租户，合规风险会直接传导到融资和租约上。\n\n4\\. 芯片要带“定位”，转运和走私的成本被抬高。法案要求一年内建立芯片安全机制：270天内出拟议规则，一年内定稿，出口芯片须具备位置验证等防转运技术。S.6088明确不要求远程停用开关，所以不是“美国能一键关机”，但芯片在哪、被谁用，将变得可核查。（经第三国转运等进货的模式，技术上越来越难藏；合规机房和灰色机房的成本差会拉大。）\n\n5\\. 制造设备管制拉盟友对齐，国产替代的窗口被压缩。S.6088第3条（MATCH）要求：90天内审查关键制造设备清单，150天内推动荷兰、日本等盟友把对华设备管制对齐到美国水平，包括深紫外浸没式光刻机等；盟友不对齐，美国可以单边扩大管制。这一条主要影响是光刻、刻蚀、沉积、量测设备的进口和维保都会被逐项卡。对国产算力芯片厂商，这是双刃剑：需求被逼向国产，但扩产所需的设备同样受限，产能爬坡速度决定谁能吃到这波替代红利。\n\n6\\. 连模型蒸馏也管，AI能力本身成为管制对象。第6条针对大规模对抗性蒸馏：用美国前沿模型的输出去训练他国模型，达到规模门槛将被限制，并配有处罚。这是管制第一次从硬件延伸到“模型能力”本身。对大模型厂商，靠蒸馏海外模型快速追赶的路径，合规风险上升；自研训练数据和算力的重要性被进一步抬高。\n\n7\\. 处罚加重，合规成为硬成本。民事罚款上限提高到120万美元或交易金额的四倍，取高者。对数据中心运营商、算力租赁商、云厂商来说，客户审查、远程用户名单、位置验证、蒸馏监测，都将变成必须投入的合规系统。谁的合规做得早，谁在承接国际客户时越有优势；靠模糊地带做生意的模式，风险定价会明显上升。\n\n8\\. 时间表和不确定性。成法日（预计1月2日）许可要求先生效；60天远程访问规则；90天设备清单审查；150天盟友对齐；180天美国提交“AI胜利战略”，其中专门评估中国2027至2029年受管制芯片的产量和能力（中国国产算力将将面临被美国官方逐年摸排）。\n\n总之，现货芯片将分档封顶、海外租算力将封死、算力设备端拉盟友围堵、模型蒸馏纳入管制，几条线同时收紧，且从行政规则升级为法律，松动空间被锁死。对中国算力产业，真正的变量只剩两个：国产芯片的产能爬坡速度，以及60天内远程访问规则的门槛。\n\n### 信息来源：IDCNOVA根据公开信息整理，不代表IDC圈及IDCNOVA官方观点",
+      "content_url": "https://news.idcquan.com/news/208908.shtml"
+    }
+  ]
+}
